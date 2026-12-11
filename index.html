@@ -1,0 +1,1126 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0d9488" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="UKMPPD CBT" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/png" href="icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <title>UKMPPD CBT Simulator</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+  <!-- SheetJS untuk membaca file Excel (.xlsx / .csv) langsung di browser -->
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-100 antialiased selection:bg-teal-100 selection:text-teal-900 dark:selection:bg-teal-900 dark:selection:text-teal-100 transition-colors duration-200">
+
+  <!-- Toast / Notification Banner -->
+  <div id="toast-banner" class="hidden fixed bottom-20 lg:bottom-6 right-4 left-4 sm:left-auto sm:right-6 z-[70] sm:max-w-sm rounded-2xl bg-slate-900 dark:bg-slate-800 text-white px-4 py-3 shadow-2xl border border-slate-700/80 flex items-center gap-3 animate-fade-in">
+    <span id="toast-icon" class="text-teal-400 font-bold text-sm shrink-0">i</span>
+    <div id="toast-message" class="text-xs sm:text-sm leading-snug flex-1 font-medium"></div>
+    <button type="button" id="toast-close" class="text-slate-400 hover:text-white text-lg leading-none px-1 cursor-pointer">&times;</button>
+  </div>
+
+  <!-- ==================== VIEW 1: DASHBOARD MENU UTAMA ==================== -->
+  <section id="view-dashboard" class="min-h-screen flex flex-col">
+    <!-- Clean Sticky Header -->
+    <header class="sticky top-0 z-30 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-200/80 dark:border-slate-800 px-4 sm:px-6 py-3">
+      <div class="max-w-6xl mx-auto flex items-center justify-between gap-2">
+        <!-- Brand -->
+        <div class="flex items-center gap-2.5 min-w-0">
+          <div class="w-9 h-9 rounded-xl bg-teal-600 text-white flex items-center justify-center shrink-0 shadow-xs">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v12m6-6H6"/></svg>
+          </div>
+          <div class="min-w-0">
+            <h1 class="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white tracking-tight truncate">UKMPPD CBT</h1>
+            <p class="text-[11px] text-slate-500 dark:text-slate-400 hidden sm:block leading-none mt-0.5">Simulator &amp; Bank Soal Modular</p>
+          </div>
+        </div>
+
+        <!-- Clean Action Group -->
+        <div class="flex items-center gap-1.5 sm:gap-2">
+          <!-- Install PWA button (auto-shown when browser supports install) -->
+          <button type="button" id="btn-install-pwa" class="hidden rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold px-3 py-2 transition cursor-pointer items-center gap-1.5 shadow-xs">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+            <span class="hidden sm:inline">Install App</span>
+          </button>
+
+          <!-- Mobile / Android Connect -->
+          <button type="button" id="btn-open-mobile-connect" class="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-semibold px-2.5 sm:px-3 py-2 transition cursor-pointer flex items-center gap-1.5" title="Buka di HP / Android">
+            <svg class="w-4 h-4 text-teal-600 dark:text-teal-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+            <span class="hidden md:inline">Buka di HP</span>
+          </button>
+
+          <!-- Dark Mode Toggle -->
+          <button type="button" id="btn-toggle-theme" class="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 p-2 transition cursor-pointer" title="Mode Terang / Gelap">
+            <svg id="icon-sun" class="hidden w-4 h-4 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+            <svg id="icon-moon" class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>
+          </button>
+
+          <!-- Primary Import Button -->
+          <label for="file-upload-input" class="rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs sm:text-sm font-semibold px-3 sm:px-3.5 py-2 transition cursor-pointer shadow-xs flex items-center gap-1.5">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+            <span>Impor</span>
+          </label>
+          <input type="file" id="file-upload-input" accept=".json,.xlsx,.xls,.csv,application/json,text/plain,*/*" class="hidden" />
+
+          <!-- Overflow Dropdown Menu (keeps header super clean) -->
+          <div class="relative">
+            <button type="button" id="btn-header-menu" class="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 p-2 transition cursor-pointer" title="Menu Lainnya">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 5v.01M12 12v.01M12 19v.01"/></svg>
+            </button>
+
+            <div id="header-dropdown-menu" class="hidden absolute right-0 mt-2 w-56 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 shadow-xl py-1.5 z-40 animate-fade-in">
+              <button type="button" id="btn-dash-open-lab" class="w-full text-left px-4 py-2.5 text-xs sm:text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-700/60 flex items-center gap-2.5 cursor-pointer">
+                <svg class="w-4 h-4 text-teal-600 dark:text-teal-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                Nilai Normal Lab
+              </button>
+              <button type="button" id="btn-dash-open-calc" class="w-full text-left px-4 py-2.5 text-xs sm:text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-700/60 flex items-center gap-2.5 cursor-pointer">
+                <svg class="w-4 h-4 text-blue-600 dark:text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+                Kalkulator &amp; Rumus Klinis
+              </button>
+              <div class="my-1 border-t border-slate-100 dark:border-slate-700"></div>
+              <button type="button" id="btn-open-ai-guide" class="w-full text-left px-4 py-2.5 text-xs sm:text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-700/60 flex items-center gap-2.5 cursor-pointer">
+                <svg class="w-4 h-4 text-teal-600 dark:text-teal-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                Format &amp; Prompt AI
+              </button>
+              <button type="button" id="btn-open-merge-modal" class="w-full text-left px-4 py-2.5 text-xs sm:text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-700/60 flex items-center gap-2.5 cursor-pointer">
+                <svg class="w-4 h-4 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"/></svg>
+                Gabung Paket (Merge)
+              </button>
+              <div class="my-1 border-t border-slate-100 dark:border-slate-700"></div>
+              <button type="button" id="btn-refresh-packs" class="w-full text-left px-4 py-2.5 text-xs sm:text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-700/60 flex items-center gap-2.5 cursor-pointer">
+                <svg class="w-4 h-4 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+                Sinkronkan Folder Soal
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Dashboard Content -->
+    <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-5 sm:py-7 space-y-5">
+
+      <!-- Auto-Saved Session Resume Banner -->
+      <div id="resume-session-banner" class="hidden rounded-2xl bg-teal-50 dark:bg-teal-950/50 border border-teal-200 dark:border-teal-800 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 animate-fade-in">
+        <div class="flex items-start gap-3">
+          <div class="w-9 h-9 rounded-xl bg-teal-600 text-white flex items-center justify-center shrink-0 mt-0.5">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <div>
+            <div class="text-xs font-bold uppercase tracking-wider text-teal-700 dark:text-teal-400">Sesi Ujian Tersimpan</div>
+            <p id="resume-session-desc" class="text-sm font-semibold text-slate-900 dark:text-white mt-0.5">Melanjutkan paket sebelumnya...</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <button type="button" id="btn-discard-session" class="rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 text-xs font-semibold px-3 py-2 cursor-pointer">
+            Hapus
+          </button>
+          <button type="button" id="btn-resume-saved-session" class="rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-semibold px-4 py-2 cursor-pointer shadow-xs">
+            Lanjutkan &rarr;
+          </button>
+        </div>
+      </div>
+
+      <!-- Compact Summary & Title Row -->
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div>
+          <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white tracking-tight">Paket Latihan</h2>
+          <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-0.5">Pilih paket soal untuk simulasi CBT atau mode belajar interaktif.</p>
+        </div>
+
+        <!-- 3 Minimal Metric Pills -->
+        <div class="grid grid-cols-3 gap-2 sm:flex sm:items-center sm:gap-2.5">
+          <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 px-3.5 py-2 text-center sm:text-left">
+            <div class="text-[10px] font-semibold uppercase tracking-wider text-slate-400">Paket</div>
+            <div id="stat-total-packs" class="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white tabular-nums">0</div>
+          </div>
+          <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 px-3.5 py-2 text-center sm:text-left">
+            <div class="text-[10px] font-semibold uppercase tracking-wider text-slate-400">Total Soal</div>
+            <div id="stat-total-questions" class="text-sm sm:text-base font-extrabold text-teal-600 dark:text-teal-400 tabular-nums">0</div>
+          </div>
+          <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 px-3.5 py-2 text-center sm:text-left">
+            <div class="text-[10px] font-semibold uppercase tracking-wider text-slate-400">Rata-rata</div>
+            <div id="stat-avg-score" class="text-sm sm:text-base font-extrabold text-blue-600 dark:text-blue-400 tabular-nums">-</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Streamlined Filter & Settings Bar -->
+      <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 p-3.5 sm:p-4 space-y-3 shadow-2xs">
+        <div class="flex flex-col md:flex-row md:items-center gap-3">
+          <!-- Search -->
+          <div class="flex-1 relative">
+            <input type="text" id="dashboard-search-input" placeholder="Cari paket atau bidang (Bedah, Neuro, Kardiologi)..." class="w-full pl-9 pr-4 py-2 text-sm rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-teal-500/40 focus:border-teal-500 transition" />
+            <svg class="w-4 h-4 text-slate-400 absolute left-3 top-2.5 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+          </div>
+
+          <!-- Mode & Duration Compact Selectors -->
+          <div class="grid grid-cols-2 sm:flex sm:items-center gap-2">
+            <!-- Mode Latihan -->
+            <div class="flex items-center rounded-xl bg-slate-100 dark:bg-slate-800 p-1 text-xs font-semibold">
+              <button type="button" data-exam-mode="cbt" id="mode-btn-cbt" class="flex-1 sm:flex-none px-2.5 py-1.5 rounded-lg bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-2xs transition cursor-pointer">
+                Ujian CBT
+              </button>
+              <button type="button" data-exam-mode="study" id="mode-btn-study" class="flex-1 sm:flex-none px-2.5 py-1.5 rounded-lg text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-white transition cursor-pointer">
+                Mode Belajar
+              </button>
+            </div>
+
+            <!-- Durasi -->
+            <select id="setting-duration-mode" class="rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-xs font-semibold text-slate-700 dark:text-slate-200 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-teal-500/40 cursor-pointer">
+              <option value="60">1 mnt / soal</option>
+              <option value="80">80 dtk / soal</option>
+              <option value="45">45 dtk / soal</option>
+              <option value="0">Tanpa Batas</option>
+            </select>
+
+            <!-- Acak Soal & Opsi Otomatis -->
+            <label class="col-span-2 sm:col-span-1 inline-flex items-center justify-center sm:justify-start gap-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs font-semibold text-slate-700 dark:text-slate-200 cursor-pointer select-none hover:bg-slate-100 dark:hover:bg-slate-700/70 transition" title="Acak urutan soal dan pilihan A-E secara otomatis saat mulai ujian">
+              <input type="checkbox" id="setting-shuffle-mode" checked class="rounded text-teal-600 focus:ring-teal-500 cursor-pointer" />
+              <span>Acak Soal &amp; Opsi</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Horizontal Scrollable Source Filter Pills (Medsense, Mediko, Ingenio, dll) -->
+        <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pt-0.5" id="source-pills-container"></div>
+
+        <!-- Horizontal Scrollable Type Filter Pills -->
+        <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar" id="filter-pills-container">
+          <button type="button" data-filter-tipe="ALL" class="filter-pill shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-slate-900 dark:bg-teal-600 text-white cursor-pointer transition">Semua</button>
+          <button type="button" data-filter-tipe="UKMPPD" class="filter-pill shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 cursor-pointer transition">UKMPPD</button>
+          <button type="button" data-filter-tipe="UKNPDPD" class="filter-pill shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 cursor-pointer transition">UKNPDPD</button>
+          <button type="button" data-filter-tipe="AKTAPRO" class="filter-pill shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 cursor-pointer transition">AKTAPRO</button>
+          <button type="button" data-filter-tipe="UKDI" class="filter-pill shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 cursor-pointer transition">UKDI</button>
+          <button type="button" data-filter-tipe="CBT" class="filter-pill shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 cursor-pointer transition">Try Out CBT</button>
+          <button type="button" data-filter-tipe="Stase" class="filter-pill shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 cursor-pointer transition">Stase</button>
+          <button type="button" data-filter-tipe="Batch" class="filter-pill shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 cursor-pointer transition">Batch</button>
+          <button type="button" data-filter-tipe="Custom" class="filter-pill shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 cursor-pointer transition">Impor / Custom</button>
+        </div>
+      </div>
+
+      <!-- Drag & Drop Zone Hint -->
+      <div id="drop-zone-overlay" class="hidden p-6 border-2 border-dashed border-teal-500 bg-teal-50 dark:bg-teal-950/60 rounded-2xl text-center">
+        <p class="text-sm font-bold text-teal-800 dark:text-teal-300">Lepaskan file JSON / Excel / CSV di sini untuk mengimpor paket soal</p>
+      </div>
+
+      <!-- Pack Cards Container -->
+      <div id="pack-cards-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 pb-8"></div>
+    </main>
+  </section>
+
+  <!-- ==================== VIEW 2: FASE PENGERJAAN CBT ==================== -->
+  <section id="view-exam" class="hidden min-h-screen flex flex-col bg-slate-50 dark:bg-slate-950">
+    <!-- Minimal Sticky Exam Header -->
+    <header class="sticky top-0 z-30 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-b border-slate-200/80 dark:border-slate-800">
+      <div class="max-w-[1400px] mx-auto px-3.5 sm:px-6 py-2.5 flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <button type="button" id="btn-exam-back-confirm" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition cursor-pointer shrink-0" title="Keluar ke Menu Utama">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+          </button>
+          <div class="min-w-0">
+            <h2 id="exam-header-title" class="text-xs sm:text-sm font-bold text-slate-900 dark:text-white truncate">Try Out UKMPPD</h2>
+            <p id="exam-header-subtitle" class="text-[11px] text-slate-500 dark:text-slate-400 truncate">1 soal / menit</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          <!-- Countdown Timer Pill -->
+          <div id="exam-timer-wrapper" class="flex items-center gap-1.5 bg-slate-900 dark:bg-slate-800 text-white border border-slate-700 px-2.5 sm:px-3 py-1.5 rounded-xl">
+            <svg class="w-3.5 h-3.5 text-teal-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            <div id="exam-timer-box" class="tabular-nums text-xs sm:text-sm font-bold tracking-wide">00:00:00</div>
+          </div>
+
+          <button type="button" id="btn-exam-pause" class="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-semibold px-2.5 sm:px-3 py-1.5 transition cursor-pointer" title="Jeda Ujian">
+            <span class="hidden sm:inline">Jeda</span>
+            <span class="sm:hidden">❚❚</span>
+          </button>
+
+          <button type="button" id="btn-exam-finish" class="rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-semibold px-3 sm:px-4 py-1.5 transition cursor-pointer shadow-xs">
+            Selesai
+          </button>
+        </div>
+      </div>
+
+      <!-- Thin Progress Bar -->
+      <div class="w-full h-1 bg-slate-100 dark:bg-slate-800 overflow-hidden">
+        <div id="exam-progress-bar" class="h-full bg-teal-500 transition-all duration-300" style="width: 0%"></div>
+      </div>
+    </header>
+
+    <!-- Main Exam Workspace (extra bottom padding on mobile for sticky bottom bar) -->
+    <div class="flex-1 max-w-[1400px] w-full mx-auto px-3 sm:px-6 py-4 sm:py-5 pb-24 lg:pb-6 grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+
+      <!-- Left (9 cols): Question Area (supports touch swipe left/right) -->
+      <main id="exam-question-card" class="lg:col-span-9 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 p-4 sm:p-7 shadow-2xs">
+        <!-- Question Top Meta & Tools -->
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-3.5 mb-4 border-b border-slate-100 dark:border-slate-800">
+          <div class="flex items-center gap-2 flex-wrap">
+            <span id="exam-q-counter" class="text-base sm:text-xl font-extrabold text-slate-900 dark:text-white tabular-nums">1 / 150</span>
+            <span id="exam-q-category" class="text-[11px] sm:text-xs font-semibold text-teal-700 dark:text-teal-300 bg-teal-50 dark:bg-teal-950/70 border border-teal-200/70 dark:border-teal-800 px-2.5 py-0.5 rounded-full">Neurologi</span>
+            <span id="exam-mode-badge" class="hidden text-[11px] font-semibold text-indigo-700 dark:text-indigo-300 bg-indigo-50 dark:bg-indigo-950/70 border border-indigo-200 dark:border-indigo-800 px-2.5 py-0.5 rounded-full">Mode Belajar</span>
+            <span id="exam-shuffle-badge" class="hidden text-[11px] font-semibold text-teal-700 dark:text-teal-300 bg-teal-50 dark:bg-teal-950/70 border border-teal-200/70 dark:border-teal-800 px-2.5 py-0.5 rounded-full">Acak Soal &amp; Opsi</span>
+          </div>
+
+          <!-- Compact Tools -->
+          <div class="flex items-center gap-1 sm:gap-1.5">
+            <button type="button" id="btn-font-minus" class="rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-bold px-2 py-1.5 transition cursor-pointer" title="Perkecil huruf">A-</button>
+            <button type="button" id="btn-font-plus" class="rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-bold px-2 py-1.5 transition cursor-pointer" title="Perbesar huruf">A+</button>
+            <button type="button" id="btn-open-lab" class="rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-semibold px-2.5 py-1.5 transition cursor-pointer" title="Nilai Normal Lab">
+              Lab
+            </button>
+            <button type="button" id="btn-open-calc" class="rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-semibold px-2.5 py-1.5 transition cursor-pointer flex items-center gap-1" title="Kalkulator Standar & Klinis">
+              <svg class="w-3.5 h-3.5 text-teal-600 dark:text-teal-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+              <span class="hidden sm:inline">Kalk</span>
+            </button>
+            <button type="button" id="btn-toggle-flag" class="hidden lg:inline-flex items-center gap-1 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 hover:bg-amber-50 dark:hover:bg-amber-950/40 text-slate-700 dark:text-slate-200 text-xs font-semibold px-2.5 py-1.5 transition cursor-pointer">
+              <span>&#9873;</span> <span id="flag-label">Ragu</span>
+            </button>
+            <button type="button" id="btn-exam-edit-q" class="rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 hover:bg-teal-50 dark:hover:bg-teal-950/40 text-slate-600 dark:text-slate-300 hover:text-teal-700 dark:hover:text-teal-300 text-xs font-semibold px-2.5 py-1.5 transition cursor-pointer flex items-center gap-1" title="Edit teks atau gambar soal ini">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z"/></svg>
+              <span class="hidden sm:inline">Edit</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Optional Question Image -->
+        <div id="exam-q-image-wrapper" class="hidden mb-4 rounded-2xl border border-slate-200/80 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/50 p-3 text-center">
+          <img id="exam-q-image" src="" alt="Gambar penunjang soal" class="max-h-72 sm:max-h-80 mx-auto rounded-xl object-contain cursor-zoom-in" />
+          <p class="text-[11px] text-slate-400 mt-1.5">Ketuk gambar untuk memperbesar</p>
+        </div>
+
+        <!-- Question Body / Vignette -->
+        <div id="exam-q-text" class="text-slate-800 dark:text-slate-100 leading-relaxed whitespace-pre-line mb-5 font-normal"></div>
+
+        <!-- Options A - E -->
+        <div id="exam-q-options" class="space-y-2.5"></div>
+
+        <!-- Tip for elimination -->
+        <p class="text-[11px] text-slate-400 dark:text-slate-500 mt-3 text-right">
+          Tip: Ketuk ikon <span class="font-bold">⊘</span> di kanan opsi untuk mencoret pilihan yang dieliminasi.
+        </p>
+
+        <!-- Instant Feedback Panel (Visible ONLY in Mode Belajar after answering) -->
+        <div id="study-instant-feedback" class="hidden mt-5 rounded-2xl border border-blue-200 dark:border-blue-900/60 bg-blue-50/70 dark:bg-blue-950/30 p-4 sm:p-5 space-y-3 animate-fade-in">
+          <div class="flex items-center justify-between gap-2">
+            <span id="study-feedback-badge" class="text-xs font-bold px-2.5 py-1 rounded-full"></span>
+            <span class="text-xs font-semibold text-blue-800 dark:text-blue-300">Pembahasan Instan</span>
+          </div>
+          <p id="study-feedback-text" class="text-xs sm:text-sm text-slate-800 dark:text-slate-200 leading-relaxed whitespace-pre-line"></p>
+          <div id="study-feedback-img-wrap" class="hidden text-center pt-1">
+            <img id="study-feedback-img" src="" alt="Gambar pembahasan" class="max-h-56 mx-auto rounded-xl border border-slate-200 dark:border-slate-700 bg-white p-1.5 object-contain cursor-zoom-in" />
+          </div>
+          <div id="study-feedback-reasons" class="space-y-1.5 pt-2 border-t border-blue-200/70 dark:border-blue-900/60"></div>
+        </div>
+
+        <!-- Desktop Bottom Controls -->
+        <div class="hidden lg:flex mt-7 pt-5 border-t border-slate-100 dark:border-slate-800 items-center justify-between gap-3">
+          <button type="button" id="btn-q-prev" class="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 disabled:opacity-40 disabled:cursor-not-allowed text-slate-700 dark:text-slate-200 text-sm font-semibold px-4 py-2.5 transition cursor-pointer">
+            &larr; Sebelumnya
+          </button>
+
+          <div class="text-xs text-slate-400">
+            Pintasan: <kbd class="px-1.5 py-0.5 bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded font-mono text-[11px]">A–E</kbd> pilih &bull; <kbd class="px-1.5 py-0.5 bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded font-mono text-[11px]">F</kbd> ragu &bull; <kbd class="px-1.5 py-0.5 bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded font-mono text-[11px]">←/→</kbd> pindah
+          </div>
+
+          <button type="button" id="btn-q-next" class="rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-sm font-semibold px-5 py-2.5 transition cursor-pointer shadow-xs">
+            Selanjutnya &rarr;
+          </button>
+        </div>
+      </main>
+
+      <!-- Desktop Right Sidebar (3 cols): Navigation Grid -->
+      <aside class="hidden lg:block lg:col-span-3 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 p-4 shadow-2xs sticky top-20">
+        <div class="flex items-center justify-between gap-2 pb-3 mb-3 border-b border-slate-100 dark:border-slate-800">
+          <h3 class="text-sm font-bold text-slate-800 dark:text-white">Navigasi</h3>
+          <label class="inline-flex items-center gap-1.5 text-xs font-medium text-slate-600 dark:text-slate-400 cursor-pointer select-none">
+            <input type="checkbox" id="toggle-autonext" checked class="rounded text-teal-600 focus:ring-teal-500" />
+            <span>Auto Next</span>
+          </label>
+        </div>
+
+        <div class="flex items-center justify-between text-[11px] text-slate-500 dark:text-slate-400 mb-3 pb-2 border-b border-slate-100 dark:border-slate-800">
+          <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-xs bg-teal-600 inline-block"></span> <span id="count-answered">0</span></span>
+          <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-xs bg-amber-400 inline-block"></span> <span id="count-flagged">0</span></span>
+          <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-xs border border-slate-300 dark:border-slate-600 inline-block"></span> <span id="count-empty">0</span></span>
+        </div>
+
+        <div id="exam-nav-grid" class="nav-grid grid grid-cols-5 gap-1.5 max-h-[62vh] overflow-y-auto pr-1"></div>
+      </aside>
+    </div>
+
+    <!-- Mobile Sticky Bottom Thumb Bar (Android-first Ergonomics) -->
+    <nav id="mobile-exam-bar" class="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 px-3 pt-2.5 pb-safe shadow-lg">
+      <div class="max-w-lg mx-auto grid grid-cols-4 gap-2">
+        <button type="button" id="btn-mobile-prev" class="min-h-[44px] rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 disabled:opacity-40 text-slate-700 dark:text-slate-200 text-xs font-bold flex items-center justify-center gap-1 cursor-pointer active:scale-95 transition">
+          &larr; Prev
+        </button>
+        <button type="button" id="btn-mobile-open-nav" class="min-h-[44px] rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-800 dark:text-slate-100 text-xs font-bold flex items-center justify-center gap-1.5 cursor-pointer active:scale-95 transition tabular-nums">
+          <svg class="w-4 h-4 text-teal-600 dark:text-teal-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          <span id="mobile-nav-counter">1/1</span>
+        </button>
+        <button type="button" id="btn-mobile-flag" class="min-h-[44px] rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs font-bold flex items-center justify-center gap-1 cursor-pointer active:scale-95 transition">
+          <span>&#9873;</span> Ragu
+        </button>
+        <button type="button" id="btn-mobile-next" class="min-h-[44px] rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-bold flex items-center justify-center gap-1 cursor-pointer active:scale-95 transition shadow-xs">
+          Next &rarr;
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Slide-Up Navigation Drawer -->
+    <div id="mobile-nav-drawer" class="hidden lg:hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-2xs flex items-end">
+      <div class="bg-white dark:bg-slate-900 w-full rounded-t-3xl border-t border-slate-200 dark:border-slate-800 p-5 pb-safe max-h-[78vh] flex flex-col animate-slide-up">
+        <div class="w-10 h-1.5 rounded-full bg-slate-300 dark:bg-slate-700 mx-auto mb-4"></div>
+        <div class="flex items-center justify-between mb-3">
+          <h3 class="text-sm font-bold text-slate-900 dark:text-white">Peta Nomor Soal</h3>
+          <div class="flex items-center gap-3">
+            <label class="inline-flex items-center gap-1.5 text-xs font-medium text-slate-600 dark:text-slate-400">
+              <input type="checkbox" id="toggle-autonext-mobile" checked class="rounded text-teal-600 focus:ring-teal-500" />
+              <span>Auto Next</span>
+            </label>
+            <button type="button" id="btn-close-mobile-nav" class="text-slate-400 hover:text-slate-700 dark:hover:text-white text-xl font-bold px-1">&times;</button>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-around text-xs text-slate-600 dark:text-slate-400 bg-slate-50 dark:bg-slate-800/70 rounded-xl py-2 mb-3.5">
+          <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-xs bg-teal-600 inline-block"></span> Terjawab (<span id="m-count-answered">0</span>)</span>
+          <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-xs bg-amber-400 inline-block"></span> Ragu (<span id="m-count-flagged">0</span>)</span>
+          <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-xs border border-slate-300 dark:border-slate-600 inline-block"></span> Kosong (<span id="m-count-empty">0</span>)</span>
+        </div>
+
+        <div id="mobile-exam-nav-grid" class="nav-grid grid grid-cols-6 sm:grid-cols-8 gap-2 overflow-y-auto pb-2"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== VIEW 3: FASE PEMBAHASAN & HASIL ==================== -->
+  <section id="view-review" class="hidden min-h-screen flex flex-col bg-slate-50 dark:bg-slate-950">
+    <header class="sticky top-0 z-30 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-b border-slate-200/80 dark:border-slate-800 px-4 sm:px-6 py-3">
+      <div class="max-w-5xl mx-auto flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <button type="button" id="btn-back-dashboard" class="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-semibold px-3 py-2 transition cursor-pointer shrink-0">
+            &larr; Menu
+          </button>
+          <h1 id="review-header-title" class="text-sm sm:text-base font-bold text-slate-900 dark:text-white truncate">Pembahasan</h1>
+        </div>
+
+        <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          <button type="button" id="btn-print-review" class="hidden sm:inline-flex rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-semibold px-3 py-2 transition cursor-pointer items-center gap-1.5">
+            Cetak PDF
+          </button>
+          <button type="button" id="btn-retry-wrong" class="hidden rounded-xl bg-amber-500 hover:bg-amber-600 text-white text-xs font-semibold px-3 py-2 transition cursor-pointer shadow-xs">
+            Latih Soal Salah
+          </button>
+          <button type="button" id="btn-retry-exam" class="rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-semibold px-3.5 py-2 transition cursor-pointer shadow-xs">
+            Ulangi
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-5 sm:py-7 space-y-5">
+      <!-- Score Summary Card -->
+      <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 p-5 sm:p-6 shadow-2xs flex flex-col md:flex-row md:items-center md:justify-between gap-5">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Skor Akhir</span>
+          <div class="flex items-baseline gap-2.5 mt-1 flex-wrap">
+            <div id="review-score-value" class="text-4xl font-black text-teal-600 dark:text-teal-400 tabular-nums">0.00%</div>
+            <span id="review-pass-badge" class="text-xs font-bold px-2.5 py-1 rounded-full">Evaluasi</span>
+          </div>
+          <p id="review-score-desc" class="text-xs text-slate-500 dark:text-slate-400 mt-1.5">Standar kelulusan UKMPPD ≥ 66.00%</p>
+        </div>
+
+        <div class="grid grid-cols-4 gap-2 sm:gap-3">
+          <div class="rounded-xl border border-emerald-200/80 dark:border-emerald-900 bg-emerald-50/70 dark:bg-emerald-950/40 p-2.5 sm:p-3 text-center">
+            <div id="review-stat-correct" class="text-lg sm:text-xl font-extrabold text-emerald-700 dark:text-emerald-400 tabular-nums">0</div>
+            <div class="text-[11px] font-medium text-emerald-800 dark:text-emerald-300">Benar</div>
+          </div>
+          <div class="rounded-xl border border-rose-200/80 dark:border-rose-900 bg-rose-50/70 dark:bg-rose-950/40 p-2.5 sm:p-3 text-center">
+            <div id="review-stat-wrong" class="text-lg sm:text-xl font-extrabold text-rose-700 dark:text-rose-400 tabular-nums">0</div>
+            <div class="text-[11px] font-medium text-rose-800 dark:text-rose-300">Salah</div>
+          </div>
+          <div class="rounded-xl border border-amber-200/80 dark:border-amber-900 bg-amber-50/70 dark:bg-amber-950/40 p-2.5 sm:p-3 text-center">
+            <div id="review-stat-empty" class="text-lg sm:text-xl font-extrabold text-amber-700 dark:text-amber-400 tabular-nums">0</div>
+            <div class="text-[11px] font-medium text-amber-800 dark:text-amber-300">Kosong</div>
+          </div>
+          <div class="rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 p-2.5 sm:p-3 text-center">
+            <div id="review-stat-time" class="text-lg sm:text-xl font-extrabold text-slate-800 dark:text-slate-100 tabular-nums">00:00</div>
+            <div class="text-[11px] font-medium text-slate-500 dark:text-slate-400">Waktu</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Topic Breakdown -->
+      <div id="review-topic-breakdown" class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 p-5 shadow-2xs">
+        <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-3">Analisis per Bidang / Sistem</h3>
+        <div id="review-topic-bars" class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-3"></div>
+      </div>
+
+      <!-- Filter Bar Pembahasan -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+        <p class="text-xs text-slate-500 dark:text-slate-400">
+          Ketuk opsi A–E untuk membuka alasan benar/salah tiap pilihan.
+        </p>
+        <div class="flex items-center gap-2">
+          <select id="review-filter-status" class="flex-1 sm:flex-none rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs font-semibold text-slate-700 dark:text-slate-200 px-3 py-2">
+            <option value="ALL">Semua Jawaban</option>
+            <option value="CORRECT">Hanya Benar</option>
+            <option value="WRONG">Hanya Salah</option>
+            <option value="EMPTY">Tidak Dijawab</option>
+          </select>
+          <select id="review-filter-category" class="flex-1 sm:flex-none rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs font-semibold text-slate-700 dark:text-slate-200 px-3 py-2">
+            <option value="ALL">Semua Bidang</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Review Cards List -->
+      <div id="review-cards-list" class="space-y-4 pb-10"></div>
+    </main>
+  </section>
+
+  <!-- ==================== MODAL: BUKA DI HP / ANDROID (QR & PWA) ==================== -->
+  <div id="modal-mobile-connect" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-2xs flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 max-w-md w-full p-6 shadow-2xl">
+      <div class="flex items-center justify-between mb-4">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-xl bg-teal-50 dark:bg-teal-950 text-teal-600 dark:text-teal-400 flex items-center justify-center">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+          </div>
+          <div>
+            <h3 class="text-base font-bold text-slate-900 dark:text-white">Buka di HP / Android</h3>
+            <p class="text-xs text-slate-500 dark:text-slate-400">Latihan langsung di layar HP melalui WiFi yang sama</p>
+          </div>
+        </div>
+        <button type="button" data-close-modal="modal-mobile-connect" class="text-slate-400 hover:text-slate-700 dark:hover:text-white text-2xl leading-none px-1 cursor-pointer">&times;</button>
+      </div>
+
+      <div class="space-y-4">
+        <!-- QR Code Container -->
+        <div class="rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700 p-5 text-center">
+          <img id="mobile-qr-img" src="" alt="QR Code Akses HP" class="w-44 h-44 mx-auto rounded-xl bg-white p-2 border border-slate-200 hidden" />
+          <p id="mobile-url-status" class="text-xs text-slate-500 dark:text-slate-400">Mendeteksi alamat jaringan lokal...</p>
+
+          <div id="mobile-url-box" class="hidden mt-3 flex items-center gap-2 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-xl px-3 py-2">
+            <code id="mobile-url-text" class="text-xs font-mono text-teal-700 dark:text-teal-400 flex-1 truncate text-left"></code>
+            <button type="button" id="btn-copy-mobile-url" class="text-xs font-bold text-slate-700 dark:text-slate-200 hover:text-teal-600 px-2 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 cursor-pointer shrink-0">
+              Salin
+            </button>
+          </div>
+        </div>
+
+        <!-- 3 Simple Steps for Android -->
+        <div class="text-xs text-slate-600 dark:text-slate-300 space-y-2 leading-relaxed">
+          <div class="flex items-start gap-2">
+            <span class="w-5 h-5 rounded-full bg-teal-100 dark:bg-teal-900 text-teal-800 dark:text-teal-300 font-bold text-[11px] flex items-center justify-center shrink-0 mt-0.5">1</span>
+            <span>Pastikan HP Android dan laptop terhubung di <strong>WiFi atau Hotspot yang sama</strong> (dan <code class="font-mono">start_app.bat</code> sedang berjalan).</span>
+          </div>
+          <div class="flex items-start gap-2">
+            <span class="w-5 h-5 rounded-full bg-teal-100 dark:bg-teal-900 text-teal-800 dark:text-teal-300 font-bold text-[11px] flex items-center justify-center shrink-0 mt-0.5">2</span>
+            <span>Scan QR Code di atas dengan kamera HP atau ketik alamatnya di Google Chrome Android.</span>
+          </div>
+          <div class="flex items-start gap-2">
+            <span class="w-5 h-5 rounded-full bg-teal-100 dark:bg-teal-900 text-teal-800 dark:text-teal-300 font-bold text-[11px] flex items-center justify-center shrink-0 mt-0.5">3</span>
+            <span>Di Chrome Android, ketuk menu <strong>⋮ &rarr; Tambahkan ke Layar Utama / Install Aplikasi</strong> agar tampil penuh seperti aplikasi Android native dan bisa dibuka offline.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: EDIT PAKET & BUTIR SOAL ==================== -->
+  <div id="modal-edit-pack" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-2xs flex items-center justify-center p-2.5 sm:p-5">
+    <div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 max-w-4xl w-full max-h-[92vh] flex flex-col shadow-2xl overflow-hidden">
+      <div class="px-5 sm:px-6 py-4 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between">
+        <div class="min-w-0">
+          <h3 class="text-sm sm:text-base font-bold text-slate-900 dark:text-white truncate" id="edit-modal-main-title">Kelola Paket Soal</h3>
+          <p class="text-xs text-slate-500 dark:text-slate-400">Ubah informasi paket, koreksi teks, atau pasang gambar soal.</p>
+        </div>
+        <button type="button" data-close-modal="modal-edit-pack" class="text-slate-400 hover:text-slate-700 dark:hover:text-white text-2xl font-bold px-2 cursor-pointer">&times;</button>
+      </div>
+
+      <div class="flex border-b border-slate-200 dark:border-slate-800 px-5 sm:px-6 gap-5 text-xs sm:text-sm font-bold">
+        <button type="button" id="tab-btn-edit-info" class="py-3 border-b-2 border-teal-600 text-teal-700 dark:text-teal-400 cursor-pointer">1. Info Paket</button>
+        <button type="button" id="tab-btn-edit-questions" class="py-3 border-b-2 border-transparent text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-white cursor-pointer">2. Butir Soal (<span id="edit-q-total-count">0</span>)</button>
+      </div>
+
+      <!-- Tab 1: Info -->
+      <div id="tab-content-edit-info" class="p-5 sm:p-6 overflow-y-auto space-y-4 custom-scrollbar flex-1">
+        <div>
+          <label for="edit-pack-judul" class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1.5">Nama / Judul Paket Ujian</label>
+          <input type="text" id="edit-pack-judul" class="w-full px-3.5 py-2.5 text-sm rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-teal-500 font-semibold" />
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div>
+            <label for="edit-pack-sumber" class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1.5">Sumber / Bimbel</label>
+            <input type="text" id="edit-pack-sumber" placeholder="Medsense, Mediko, Ingenio..." class="w-full px-3.5 py-2.5 text-sm rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-teal-500" />
+          </div>
+          <div>
+            <label for="edit-pack-tipe" class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1.5">Tipe Ujian</label>
+            <select id="edit-pack-tipe" class="w-full px-3.5 py-2.5 text-sm rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-teal-500">
+              <option value="CBT">Try Out CBT</option>
+              <option value="Stase">Latihan Stase</option>
+              <option value="Batch">Batch Ujian</option>
+              <option value="Custom">Custom / Impor</option>
+            </select>
+          </div>
+          <div>
+            <label for="edit-pack-durasi" class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1.5">Alokasi Waktu per Soal (Detik)</label>
+            <input type="number" id="edit-pack-durasi" min="10" max="300" class="w-full px-3.5 py-2.5 text-sm rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-teal-500" />
+          </div>
+        </div>
+
+        <div>
+          <label for="edit-pack-deskripsi" class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1.5">Deskripsi Singkat</label>
+          <textarea id="edit-pack-deskripsi" rows="3" class="w-full px-3.5 py-2.5 text-sm rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-teal-500"></textarea>
+        </div>
+      </div>
+
+      <!-- Tab 2: Questions -->
+      <div id="tab-content-edit-questions" class="hidden p-5 sm:p-6 overflow-y-auto custom-scrollbar flex-1 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-200 dark:border-slate-800">
+          <select id="edit-q-selector" class="rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-xs font-bold text-slate-800 dark:text-white px-3 py-2 focus:outline-none focus:ring-2 focus:ring-teal-500 max-w-[220px] sm:max-w-xs"></select>
+          <div class="flex items-center gap-1.5">
+            <button type="button" id="btn-edit-q-prev" class="rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-2.5 py-1.5 text-xs font-semibold hover:bg-slate-50 dark:hover:bg-slate-700 cursor-pointer">&larr; Prev</button>
+            <button type="button" id="btn-edit-q-next" class="rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-2.5 py-1.5 text-xs font-semibold hover:bg-slate-50 dark:hover:bg-slate-700 cursor-pointer">Next &rarr;</button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-12 gap-3">
+          <div class="sm:col-span-8">
+            <label for="edit-q-bidang" class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">Bidang / Sistem Organ</label>
+            <select id="edit-q-bidang" class="w-full px-3.5 py-2 text-xs rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-teal-500 cursor-pointer"></select>
+            <input type="text" id="edit-q-bidang-custom" placeholder="Tulis nama kategori baru..." class="hidden mt-1.5 w-full px-3.5 py-2 text-xs rounded-xl bg-white dark:bg-slate-900 border border-teal-400 dark:border-teal-600 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-teal-500" />
+          </div>
+          <div class="sm:col-span-4">
+            <label for="edit-q-kunci" class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">Kunci Jawaban</label>
+            <select id="edit-q-kunci" class="w-full px-3.5 py-2 text-xs rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 font-black text-emerald-600 dark:text-emerald-400">
+              <option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Question Image Box -->
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-800/50 p-3.5">
+          <div class="flex items-center justify-between gap-2 mb-2">
+            <span class="text-xs font-bold text-slate-800 dark:text-slate-200">Gambar Soal</span>
+            <button type="button" id="btn-remove-q-image" class="hidden text-xs text-rose-600 hover:text-rose-700 font-semibold cursor-pointer">Hapus Gambar</button>
+          </div>
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2">
+            <label for="edit-q-image-upload" class="rounded-xl border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-semibold px-3 py-2 cursor-pointer text-center shrink-0">
+              Pilih File Gambar
+            </label>
+            <input type="file" id="edit-q-image-upload" accept="image/*" class="hidden" />
+            <button type="button" id="btn-edit-q-search-img" class="rounded-xl border border-teal-300 dark:border-teal-700 bg-teal-50 dark:bg-teal-950/50 hover:bg-teal-100 dark:hover:bg-teal-900/60 text-teal-800 dark:text-teal-300 text-xs font-semibold px-3 py-2 cursor-pointer shrink-0">
+              Cari Foto Medis
+            </button>
+            <input type="text" id="edit-q-image-path" placeholder="data/images/nama.jpg atau https://..." class="flex-1 px-3 py-2 text-xs rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 font-mono text-slate-700 dark:text-slate-200" />
+          </div>
+          <div id="edit-q-img-search-box" class="hidden mt-2.5 p-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 space-y-2">
+            <div class="flex items-center gap-2">
+              <input type="text" id="edit-q-img-search-input" placeholder="Kata kunci medis (Inggris, mis. psoriasis plaque, herpes zoster)..." class="flex-1 px-2.5 py-1.5 text-xs rounded-lg bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-white" />
+              <button type="button" id="btn-edit-q-img-search-go" class="rounded-lg bg-teal-600 hover:bg-teal-700 text-white text-xs font-semibold px-3 py-1.5 cursor-pointer">Cari</button>
+            </div>
+            <div id="edit-q-img-search-results" class="grid grid-cols-3 gap-2"></div>
+          </div>
+          <div id="edit-q-paste-zone" tabindex="0" class="mt-2.5 p-2.5 border-2 border-dashed border-teal-300 dark:border-teal-800 hover:border-teal-500 bg-teal-50/50 dark:bg-teal-950/30 rounded-xl text-center cursor-pointer transition select-none text-xs font-semibold text-teal-800 dark:text-teal-300">
+            Paste Gambar (Ctrl + V) dari Clipboard / Screenshot atau Drag &amp; Drop ke sini
+          </div>
+          <div id="edit-q-image-preview-wrapper" class="hidden mt-3 p-2 bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-700 text-center">
+            <img id="edit-q-image-preview" src="" alt="Pratinjau gambar" class="max-h-40 mx-auto rounded-lg object-contain" />
+          </div>
+        </div>
+
+        <div>
+          <label for="edit-q-pertanyaan" class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">Teks Pertanyaan</label>
+          <textarea id="edit-q-pertanyaan" rows="4" class="w-full px-3.5 py-2.5 text-xs sm:text-sm rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white leading-relaxed"></textarea>
+        </div>
+
+        <div class="space-y-2">
+          <label class="block text-xs font-bold text-slate-700 dark:text-slate-300">Pilihan Jawaban A – E</label>
+          <div class="grid grid-cols-1 gap-2">
+            <div class="flex items-center gap-2"><span class="w-5 font-bold text-xs text-slate-400">A.</span><input type="text" id="edit-q-opsi-A" class="flex-1 px-3 py-1.5 text-xs rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white" /></div>
+            <div class="flex items-center gap-2"><span class="w-5 font-bold text-xs text-slate-400">B.</span><input type="text" id="edit-q-opsi-B" class="flex-1 px-3 py-1.5 text-xs rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white" /></div>
+            <div class="flex items-center gap-2"><span class="w-5 font-bold text-xs text-slate-400">C.</span><input type="text" id="edit-q-opsi-C" class="flex-1 px-3 py-1.5 text-xs rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white" /></div>
+            <div class="flex items-center gap-2"><span class="w-5 font-bold text-xs text-slate-400">D.</span><input type="text" id="edit-q-opsi-D" class="flex-1 px-3 py-1.5 text-xs rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white" /></div>
+            <div class="flex items-center gap-2"><span class="w-5 font-bold text-xs text-slate-400">E.</span><input type="text" id="edit-q-opsi-E" class="flex-1 px-3 py-1.5 text-xs rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white" /></div>
+          </div>
+        </div>
+
+        <div>
+          <label for="edit-q-pembahasan" class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">Pembahasan Klinis</label>
+          <textarea id="edit-q-pembahasan" rows="3" class="w-full px-3.5 py-2 text-xs rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white leading-relaxed"></textarea>
+        </div>
+      </div>
+
+      <div class="px-5 sm:px-6 py-3.5 border-t border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900 flex flex-wrap items-center justify-between gap-2">
+        <button type="button" id="btn-export-edited-json" class="rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-semibold px-3 py-2 cursor-pointer">
+          Unduh .json
+        </button>
+        <div class="flex items-center gap-2">
+          <button type="button" data-close-modal="modal-edit-pack" class="rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs font-semibold px-3.5 py-2 cursor-pointer">Batal</button>
+          <button type="button" id="btn-save-pack-edits" class="rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-semibold px-4 py-2 cursor-pointer shadow-xs">Simpan</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: EDIT SOAL SATU PER SATU ==================== -->
+  <div id="modal-single-question-edit" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-2xs flex items-center justify-center p-2.5 sm:p-5">
+    <div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 max-w-3xl w-full max-h-[90vh] flex flex-col shadow-2xl overflow-hidden">
+      <div class="px-5 sm:px-6 py-4 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between">
+        <div>
+          <h3 class="text-sm sm:text-base font-bold text-slate-900 dark:text-white" id="sq-edit-title">Edit Soal</h3>
+          <p class="text-xs text-slate-500 dark:text-slate-400" id="sq-edit-subtitle">Koreksi teks atau tambahkan gambar untuk soal ini.</p>
+        </div>
+        <button type="button" data-close-modal="modal-single-question-edit" class="text-slate-400 hover:text-slate-700 dark:hover:text-white text-2xl font-bold px-2 cursor-pointer">&times;</button>
+      </div>
+
+      <div class="p-5 sm:p-6 overflow-y-auto space-y-4 custom-scrollbar flex-1 text-xs sm:text-sm">
+        <div class="grid grid-cols-1 sm:grid-cols-12 gap-3">
+          <div class="sm:col-span-8">
+            <label for="sq-edit-bidang" class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">Bidang / Stase</label>
+            <select id="sq-edit-bidang" class="w-full px-3.5 py-2 text-xs rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-teal-500 cursor-pointer"></select>
+            <input type="text" id="sq-edit-bidang-custom" placeholder="Tulis nama kategori baru..." class="hidden mt-1.5 w-full px-3.5 py-2 text-xs rounded-xl bg-white dark:bg-slate-900 border border-teal-400 dark:border-teal-600 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-teal-500" />
+          </div>
+          <div class="sm:col-span-4">
+            <label for="sq-edit-kunci" class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">Kunci Jawaban</label>
+            <select id="sq-edit-kunci" class="w-full px-3.5 py-2 text-xs rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 font-black text-emerald-600 dark:text-emerald-400">
+              <option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/50 p-3.5">
+          <div class="flex items-center justify-between gap-2 mb-2">
+            <span class="text-xs font-bold text-slate-800 dark:text-slate-200">Gambar Soal</span>
+            <button type="button" id="sq-btn-remove-image" class="hidden text-xs text-rose-600 hover:text-rose-700 font-semibold cursor-pointer">Hapus Gambar</button>
+          </div>
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2">
+            <label for="sq-file-image-upload" class="rounded-xl border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-semibold px-3 py-2 cursor-pointer text-center shrink-0">
+              Pilih File Gambar
+            </label>
+            <input type="file" id="sq-file-image-upload" accept="image/*" class="hidden" />
+            <button type="button" id="btn-sq-search-img" class="rounded-xl border border-teal-300 dark:border-teal-700 bg-teal-50 dark:bg-teal-950/50 hover:bg-teal-100 dark:hover:bg-teal-900/60 text-teal-800 dark:text-teal-300 text-xs font-semibold px-3 py-2 cursor-pointer shrink-0">
+              Cari Foto Medis
+            </button>
+            <input type="text" id="sq-input-image-path" placeholder="data/images/nama.jpg atau https://..." class="flex-1 px-3 py-2 text-xs rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 font-mono text-slate-700 dark:text-slate-200" />
+          </div>
+          <div id="sq-img-search-box" class="hidden mt-2.5 p-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 space-y-2">
+            <div class="flex items-center gap-2">
+              <input type="text" id="sq-img-search-input" placeholder="Kata kunci medis (Inggris, mis. psoriasis plaque, chest x-ray pneumothorax)..." class="flex-1 px-2.5 py-1.5 text-xs rounded-lg bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-white" />
+              <button type="button" id="btn-sq-img-search-go" class="rounded-lg bg-teal-600 hover:bg-teal-700 text-white text-xs font-semibold px-3 py-1.5 cursor-pointer">Cari</button>
+            </div>
+            <div id="sq-img-search-results" class="grid grid-cols-3 gap-2"></div>
+          </div>
+          <div id="sq-paste-zone" tabindex="0" class="mt-2.5 p-2.5 border-2 border-dashed border-teal-300 dark:border-teal-800 hover:border-teal-500 bg-teal-50/50 dark:bg-teal-950/30 rounded-xl text-center cursor-pointer transition select-none text-xs font-semibold text-teal-800 dark:text-teal-300">
+            Paste Gambar (Ctrl + V) dari Clipboard / Screenshot atau Drag &amp; Drop ke sini
+          </div>
+          <div id="sq-image-preview-wrapper" class="hidden mt-3 p-2 bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-700 text-center">
+            <img id="sq-image-preview" src="" alt="Pratinjau gambar" class="max-h-44 mx-auto rounded-lg object-contain" />
+          </div>
+        </div>
+
+        <div>
+          <label for="sq-edit-pertanyaan" class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">Teks Pertanyaan</label>
+          <textarea id="sq-edit-pertanyaan" rows="4" class="w-full px-3.5 py-2.5 text-xs sm:text-sm rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white leading-relaxed"></textarea>
+        </div>
+
+        <div class="space-y-2">
+          <label class="block text-xs font-bold text-slate-700 dark:text-slate-300">Pilihan Opsi A – E</label>
+          <div class="grid grid-cols-1 gap-2">
+            <div class="flex items-center gap-2"><span class="w-5 font-bold text-xs text-slate-400">A.</span><input type="text" id="sq-edit-opsi-A" class="flex-1 px-3 py-1.5 text-xs rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white" /></div>
+            <div class="flex items-center gap-2"><span class="w-5 font-bold text-xs text-slate-400">B.</span><input type="text" id="sq-edit-opsi-B" class="flex-1 px-3 py-1.5 text-xs rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white" /></div>
+            <div class="flex items-center gap-2"><span class="w-5 font-bold text-xs text-slate-400">C.</span><input type="text" id="sq-edit-opsi-C" class="flex-1 px-3 py-1.5 text-xs rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white" /></div>
+            <div class="flex items-center gap-2"><span class="w-5 font-bold text-xs text-slate-400">D.</span><input type="text" id="sq-edit-opsi-D" class="flex-1 px-3 py-1.5 text-xs rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white" /></div>
+            <div class="flex items-center gap-2"><span class="w-5 font-bold text-xs text-slate-400">E.</span><input type="text" id="sq-edit-opsi-E" class="flex-1 px-3 py-1.5 text-xs rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white" /></div>
+          </div>
+        </div>
+
+        <div>
+          <label for="sq-edit-pembahasan" class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">Pembahasan Klinis</label>
+          <textarea id="sq-edit-pembahasan" rows="3" class="w-full px-3.5 py-2 text-xs rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white leading-relaxed"></textarea>
+        </div>
+      </div>
+
+      <div class="px-5 sm:px-6 py-3.5 border-t border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900 flex items-center justify-end gap-2">
+        <button type="button" data-close-modal="modal-single-question-edit" class="rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs font-semibold px-4 py-2 cursor-pointer">Batal</button>
+        <button type="button" id="sq-btn-save" class="rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-semibold px-5 py-2 cursor-pointer shadow-xs">Simpan ke Paket</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: GABUNG PAKET (MERGE) ==================== -->
+  <div id="modal-merge-packs" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-2xs flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 max-w-lg w-full p-6 shadow-2xl">
+      <div class="flex items-center justify-between mb-4">
+        <div>
+          <h3 class="text-base font-bold text-slate-900 dark:text-white">Gabung Paket Soal (Merge)</h3>
+          <p class="text-xs text-slate-500 dark:text-slate-400">Satukan beberapa berkas JSON menjadi satu paket utuh.</p>
+        </div>
+        <button type="button" data-close-modal="modal-merge-packs" class="text-slate-400 hover:text-slate-700 dark:hover:text-white text-2xl font-bold px-1 cursor-pointer">&times;</button>
+      </div>
+
+      <div class="space-y-4">
+        <div>
+          <label for="merge-files-input" class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1.5">Pilih Beberapa Berkas JSON</label>
+          <input type="file" id="merge-files-input" accept=".json,application/json,text/plain,*/*" multiple class="block w-full text-xs text-slate-500 file:mr-3 file:py-2 file:px-3.5 file:rounded-xl file:border-0 file:text-xs file:font-semibold file:bg-teal-50 dark:file:bg-teal-950 file:text-teal-700 dark:file:text-teal-300 cursor-pointer" />
+        </div>
+        <div id="merge-preview-list" class="hidden p-3 bg-slate-50 dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 text-xs space-y-1.5 max-h-36 overflow-y-auto"></div>
+        <div>
+          <label for="merge-pack-title" class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1.5">Nama Paket Hasil Gabungan</label>
+          <input type="text" id="merge-pack-title" placeholder="Contoh: Try Out UKMPPD 150 Soal" class="w-full px-3.5 py-2 text-sm rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white" />
+        </div>
+      </div>
+
+      <div class="mt-6 flex items-center justify-end gap-2">
+        <button type="button" data-close-modal="modal-merge-packs" class="rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs font-semibold px-4 py-2 cursor-pointer">Batal</button>
+        <button type="button" id="btn-execute-merge" class="rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-semibold px-5 py-2 cursor-pointer shadow-xs">Gabung Sekarang</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: KONFIRMASI SELESAI UJIAN ==================== -->
+  <div id="modal-confirm-finish" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-2xs flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 max-w-md w-full p-6 shadow-2xl">
+      <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">Kumpulkan &amp; Lihat Pembahasan?</h3>
+      <p id="confirm-finish-desc" class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-2 leading-relaxed"></p>
+      <div class="mt-6 flex items-center justify-end gap-2.5">
+        <button type="button" id="btn-cancel-finish" class="rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs sm:text-sm font-semibold px-4 py-2 cursor-pointer">Lanjut</button>
+        <button type="button" id="btn-do-finish" class="rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs sm:text-sm font-semibold px-5 py-2 cursor-pointer shadow-xs">Ya, Kumpulkan</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: JEDA UJIAN ==================== -->
+  <div id="modal-pause" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 max-w-sm w-full p-6 text-center shadow-2xl">
+      <div class="w-12 h-12 rounded-2xl bg-teal-50 dark:bg-teal-950 text-teal-600 dark:text-teal-400 font-extrabold text-lg flex items-center justify-center mx-auto mb-3">❚❚</div>
+      <h3 class="text-base font-bold text-slate-900 dark:text-white">Ujian Dijeda</h3>
+      <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1.5">Waktu dihentikan sementara dan soal disembunyikan.</p>
+      <button type="button" id="btn-resume-exam" class="mt-5 w-full rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-sm font-semibold py-2.5 transition cursor-pointer shadow-xs">Lanjutkan Ujian</button>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: NILAI NORMAL LAB LENGKAP (UKMPPD) ==================== -->
+  <div id="modal-lab" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-2xs flex items-center justify-center p-3 sm:p-4">
+    <div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 max-w-2xl w-full max-h-[88vh] flex flex-col shadow-2xl overflow-hidden">
+      <div class="px-5 py-4 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between gap-3">
+        <div>
+          <h3 class="text-sm sm:text-base font-bold text-slate-900 dark:text-white">Nilai Normal Laboratorium</h3>
+          <p class="text-[11px] text-slate-500 dark:text-slate-400">Standar rujukan klinis CBT UKMPPD</p>
+        </div>
+        <button type="button" data-close-modal="modal-lab" class="text-slate-400 hover:text-slate-700 dark:hover:text-white text-2xl font-bold px-1 cursor-pointer">&times;</button>
+      </div>
+
+      <div class="px-5 pt-3 space-y-2.5">
+        <input type="text" id="lab-search-input" placeholder="Cari parameter (Hb, MCV, PT, Na, K, HbA1c, LCS, Troponin, pH)..." class="w-full px-3.5 py-2 text-xs rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-teal-500/40" />
+        <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1" id="lab-cat-pills">
+          <button type="button" data-lab-cat="ALL" class="lab-cat-pill shrink-0 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-teal-600 text-white cursor-pointer">Semua</button>
+          <button type="button" data-lab-cat="hemato" class="lab-cat-pill shrink-0 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 cursor-pointer">Hematologi</button>
+          <button type="button" data-lab-cat="kimia" class="lab-cat-pill shrink-0 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 cursor-pointer">Kimia &amp; Ginjal</button>
+          <button type="button" data-lab-cat="hati" class="lab-cat-pill shrink-0 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 cursor-pointer">Hati &amp; Pankreas</button>
+          <button type="button" data-lab-cat="elektrolit" class="lab-cat-pill shrink-0 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 cursor-pointer">Elektrolit</button>
+          <button type="button" data-lab-cat="agd" class="lab-cat-pill shrink-0 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 cursor-pointer">AGD</button>
+          <button type="button" data-lab-cat="cairan" class="lab-cat-pill shrink-0 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 cursor-pointer">Urin &amp; LCS</button>
+          <button type="button" data-lab-cat="hormon" class="lab-cat-pill shrink-0 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 cursor-pointer">Tiroid &amp; Jantung</button>
+        </div>
+      </div>
+
+      <div id="lab-table-body" class="p-5 pt-2 overflow-y-auto space-y-4 text-xs custom-scrollbar">
+        <!-- Hematologi & Koagulasi -->
+        <div class="lab-group" data-group="hemato">
+          <h4 class="font-bold text-teal-700 dark:text-teal-400 uppercase tracking-wider text-[11px] mb-1.5">Hematologi Rutin &amp; Koagulasi</h4>
+          <table class="w-full border-collapse"><tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">Hemoglobin (Hb)</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">Pria: 13–17,5 &bull; Wanita: 12–15,5 &bull; Anak: 11–13 g/dL</td></tr>
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">Hematokrit (Ht)</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">Pria: 40–52% &bull; Wanita: 36–48%</td></tr>
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">Eritrosit (RBC)</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">Pria: 4,5–5,9 &bull; Wanita: 4,0–5,2 juta/µL</td></tr>
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">Leukosit (WBC)</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">4.500 – 10.000 /µL (Anak: 5.000–15.000)</td></tr>
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">Trombosit (PLT)</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">150.000 – 450.000 /µL</td></tr>
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">MCV / MCH / MCHC</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">80–100 fL &bull; 27–33 pg &bull; 32–36 g/dL</td></tr>
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">Hitung Jenis (Diff)</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">Baso 0–1 &bull; Eos 1–3 &bull; Btg 2–6 &bull; Seg 50–70 &bull; Limf 20–40 &bull; Mono 2–8%</td></tr>
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">Retikulosit / LED</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">Retik 0,5–1,5% &bull; LED: Pria &lt;15, Wanita &lt;20 mm/jam</td></tr>
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">PT / aPTT / INR</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">PT 11–13,5 dtk &bull; aPTT 25–35 dtk &bull; INR 0,8–1,2</td></tr>
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">BT / CT / D-dimer</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">BT 2–7 mnt &bull; CT 5–15 mnt &bull; D-dimer &lt; 500 ng/mL</td></tr>
+          </tbody></table>
+        </div>
+
+        <!-- Kimia Darah, Metabolik & Ginjal -->
+        <div class="lab-group pt-2 border-t border-slate-100 dark:border-slate-800" data-group="kimia">
+          <h4 class="font-bold text-teal-700 dark:text-teal-400 uppercase tracking-wider text-[11px] mb-1.5">Kimia Darah, Metabolik &amp; Ginjal</h4>
+          <table class="w-full border-collapse"><tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">Glukosa Puasa (GDP)</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">70–99 mg/dL (DM &ge; 126 mg/dL)</td></tr>
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">Glukosa Sewaktu / 2PP</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">&lt; 140 mg/dL (DM &ge; 200 mg/dL)</td></tr>
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">HbA1c</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">&lt; 5,7% Normal &bull; 5,7–6,4% Prediabetes &bull; &ge; 6,5% DM</td></tr>
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">Ureum / BUN</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">Ureum 15–45 mg/dL &bull; BUN 7–20 mg/dL</td></tr>
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">Kreatinin Serum</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">Pria: 0,7–1,3 &bull; Wanita: 0,6–1,1 mg/dL</td></tr>
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">Asam Urat</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">Pria: 3,4–7,0 &bull; Wanita: 2,4–6,0 mg/dL</td></tr>
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">Kolesterol Total</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">&lt; 200 mg/dL</td></tr>
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">LDL / HDL / Trigliserida</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">LDL &lt; 100 &bull; HDL &gt; 40/50 &bull; TG &lt; 150 mg/dL</td></tr>
+          </tbody></table>
+        </div>
+
+        <!-- Faal Hati & Pankreas -->
+        <div class="lab-group pt-2 border-t border-slate-100 dark:border-slate-800" data-group="hati">
+          <h4 class="font-bold text-teal-700 dark:text-teal-400 uppercase tracking-wider text-[11px] mb-1.5">Faal Hati &amp; Pankreas</h4>
+          <table class="w-full border-collapse"><tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">SGOT (AST) / SGPT (ALT)</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">AST &lt; 35 U/L &bull; ALT &lt; 45 U/L</td></tr>
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">Bilirubin Total / Direk / Indirek</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">Tot 0,3–1,2 &bull; Dir &lt; 0,3 &bull; Indir 0,2–0,8 mg/dL</td></tr>
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">Albumin / Protein Total</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">Alb 3,5–5,0 g/dL &bull; Prot Tot 6,0–8,0 g/dL</td></tr>
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">ALP / GGT</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">ALP 40–130 U/L &bull; GGT &lt; 55 U/L</td></tr>
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">Amilase / Lipase</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">Amilase 30–110 U/L &bull; Lipase 10–140 U/L</td></tr>
+          </tbody></table>
+        </div>
+
+        <!-- Elektrolit & Mineral -->
+        <div class="lab-group pt-2 border-t border-slate-100 dark:border-slate-800" data-group="elektrolit">
+          <h4 class="font-bold text-teal-700 dark:text-teal-400 uppercase tracking-wider text-[11px] mb-1.5">Elektrolit &amp; Mineral</h4>
+          <table class="w-full border-collapse"><tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">Natrium (Na+)</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">135 – 145 mEq/L</td></tr>
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">Kalium (K+)</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">3,5 – 5,0 mEq/L</td></tr>
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">Klorida (Cl-)</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">98 – 106 mEq/L</td></tr>
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">Kalsium Total (Ca2+)</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">8,5 – 10,5 mg/dL (Ion: 1,1–1,3 mmol/L)</td></tr>
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">Magnesium (Mg) / Fosfat</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">Mg 1,7–2,2 &bull; Fosfat 2,5–4,5 mg/dL</td></tr>
+          </tbody></table>
+        </div>
+
+        <!-- Analisis Gas Darah (AGD) -->
+        <div class="lab-group pt-2 border-t border-slate-100 dark:border-slate-800" data-group="agd">
+          <h4 class="font-bold text-teal-700 dark:text-teal-400 uppercase tracking-wider text-[11px] mb-1.5">Analisis Gas Darah (AGD)</h4>
+          <table class="w-full border-collapse"><tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">pH Arteri</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">7,35 – 7,45</td></tr>
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">pCO2</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">35 – 45 mmHg</td></tr>
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">HCO3-</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">22 – 26 mEq/L</td></tr>
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">pO2 / SaO2</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">80 – 100 mmHg &bull; 95 – 100%</td></tr>
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">Base Excess (BE) / Anion Gap</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">BE -2 s/d +2 &bull; AG 8 – 12 mEq/L</td></tr>
+          </tbody></table>
+        </div>
+
+        <!-- Urinalisis & LCS -->
+        <div class="lab-group pt-2 border-t border-slate-100 dark:border-slate-800" data-group="cairan">
+          <h4 class="font-bold text-teal-700 dark:text-teal-400 uppercase tracking-wider text-[11px] mb-1.5">Urinalisis &amp; Cairan Serebrospinal (LCS)</h4>
+          <table class="w-full border-collapse"><tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">Urin: BJ / pH</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">BJ 1,005–1,030 &bull; pH 4,5–8,0</td></tr>
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">Urin: Leukosit / Eritrosit</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">Leu &lt; 5/LPB &bull; Eri &lt; 2/LPB</td></tr>
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">LCS: Tekanan Pembukaan</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">70 – 180 mmH2O (Jernih, tidak berwarna)</td></tr>
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">LCS: Sel / Protein / Glukosa</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">Sel &lt; 5/µL &bull; Prot 15–45 mg/dL &bull; Glu 45–80 (&gt;60% GDS)</td></tr>
+          </tbody></table>
+        </div>
+
+        <!-- Tiroid & Marka Jantung -->
+        <div class="lab-group pt-2 border-t border-slate-100 dark:border-slate-800" data-group="hormon">
+          <h4 class="font-bold text-teal-700 dark:text-teal-400 uppercase tracking-wider text-[11px] mb-1.5">Hormon Tiroid &amp; Marka Jantung</h4>
+          <table class="w-full border-collapse"><tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">TSH / FT4</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">TSH 0,4–4,5 mIU/L &bull; FT4 0,8–1,8 ng/dL</td></tr>
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">Troponin I / CK-MB</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">Trop I &lt; 0,04 ng/mL &bull; CK-MB &lt; 5 ng/mL</td></tr>
+            <tr class="lab-row"><td class="py-1.5 font-medium pr-2">CRP / Prokalsitonin</td><td class="py-1.5 text-slate-500 dark:text-slate-400 text-right">CRP &lt; 5 mg/L &bull; PCT &lt; 0,5 ng/mL</td></tr>
+          </tbody></table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: KALKULATOR STANDAR & KLINIS UKMPPD ==================== -->
+  <div id="modal-calculator" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-2xs flex items-center justify-center p-3 sm:p-4">
+    <div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 max-w-md w-full max-h-[90vh] flex flex-col shadow-2xl overflow-hidden">
+      <div class="px-5 py-3.5 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between">
+        <h3 class="text-sm sm:text-base font-bold text-slate-900 dark:text-white">Kalkulator</h3>
+        <button type="button" data-close-modal="modal-calculator" class="text-slate-400 hover:text-slate-700 dark:hover:text-white text-2xl font-bold px-1 cursor-pointer">&times;</button>
+      </div>
+
+      <!-- Tabs: Standar vs Klinis -->
+      <div class="flex border-b border-slate-200 dark:border-slate-800 px-5 gap-4 text-xs font-bold">
+        <button type="button" id="tab-btn-calc-std" class="py-2.5 border-b-2 border-teal-600 text-teal-700 dark:text-teal-400 cursor-pointer">Kalkulator Standar</button>
+        <button type="button" id="tab-btn-calc-med" class="py-2.5 border-b-2 border-transparent text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-white cursor-pointer">Rumus Klinis UKMPPD</button>
+      </div>
+
+      <!-- TAB 1: KALKULATOR STANDAR -->
+      <div id="tab-content-calc-std" class="p-4 sm:p-5 space-y-3">
+        <div class="rounded-2xl bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 p-4 text-right">
+          <div id="calc-expr" class="text-xs text-slate-400 min-h-[18px] truncate tabular-nums"></div>
+          <div id="calc-display" class="text-3xl font-extrabold text-slate-900 dark:text-white truncate tabular-nums mt-0.5">0</div>
+        </div>
+
+        <div class="grid grid-cols-4 gap-2 text-base font-bold select-none">
+          <button type="button" data-calc="C" class="h-12 rounded-xl bg-rose-50 dark:bg-rose-950/60 text-rose-600 dark:text-rose-400 hover:bg-rose-100 dark:hover:bg-rose-900/60 cursor-pointer active:scale-95 transition">C</button>
+          <button type="button" data-calc="BS" class="h-12 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-700 cursor-pointer active:scale-95 transition">⌫</button>
+          <button type="button" data-calc="%" class="h-12 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-700 cursor-pointer active:scale-95 transition">%</button>
+          <button type="button" data-calc="/" class="h-12 rounded-xl bg-teal-50 dark:bg-teal-950/70 text-teal-700 dark:text-teal-300 hover:bg-teal-100 dark:hover:bg-teal-900/60 cursor-pointer active:scale-95 transition">÷</button>
+
+          <button type="button" data-calc="7" class="h-12 rounded-xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-white hover:bg-slate-50 dark:hover:bg-slate-700 cursor-pointer active:scale-95 transition">7</button>
+          <button type="button" data-calc="8" class="h-12 rounded-xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-white hover:bg-slate-50 dark:hover:bg-slate-700 cursor-pointer active:scale-95 transition">8</button>
+          <button type="button" data-calc="9" class="h-12 rounded-xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-white hover:bg-slate-50 dark:hover:bg-slate-700 cursor-pointer active:scale-95 transition">9</button>
+          <button type="button" data-calc="*" class="h-12 rounded-xl bg-teal-50 dark:bg-teal-950/70 text-teal-700 dark:text-teal-300 hover:bg-teal-100 dark:hover:bg-teal-900/60 cursor-pointer active:scale-95 transition">×</button>
+
+          <button type="button" data-calc="4" class="h-12 rounded-xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-white hover:bg-slate-50 dark:hover:bg-slate-700 cursor-pointer active:scale-95 transition">4</button>
+          <button type="button" data-calc="5" class="h-12 rounded-xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-white hover:bg-slate-50 dark:hover:bg-slate-700 cursor-pointer active:scale-95 transition">5</button>
+          <button type="button" data-calc="6" class="h-12 rounded-xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-white hover:bg-slate-50 dark:hover:bg-slate-700 cursor-pointer active:scale-95 transition">6</button>
+          <button type="button" data-calc="-" class="h-12 rounded-xl bg-teal-50 dark:bg-teal-950/70 text-teal-700 dark:text-teal-300 hover:bg-teal-100 dark:hover:bg-teal-900/60 cursor-pointer active:scale-95 transition">−</button>
+
+          <button type="button" data-calc="1" class="h-12 rounded-xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-white hover:bg-slate-50 dark:hover:bg-slate-700 cursor-pointer active:scale-95 transition">1</button>
+          <button type="button" data-calc="2" class="h-12 rounded-xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-white hover:bg-slate-50 dark:hover:bg-slate-700 cursor-pointer active:scale-95 transition">2</button>
+          <button type="button" data-calc="3" class="h-12 rounded-xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-white hover:bg-slate-50 dark:hover:bg-slate-700 cursor-pointer active:scale-95 transition">3</button>
+          <button type="button" data-calc="+" class="h-12 rounded-xl bg-teal-50 dark:bg-teal-950/70 text-teal-700 dark:text-teal-300 hover:bg-teal-100 dark:hover:bg-teal-900/60 cursor-pointer active:scale-95 transition">+</button>
+
+          <button type="button" data-calc="SIGN" class="h-12 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-700 cursor-pointer active:scale-95 transition">±</button>
+          <button type="button" data-calc="0" class="h-12 rounded-xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-white hover:bg-slate-50 dark:hover:bg-slate-700 cursor-pointer active:scale-95 transition">0</button>
+          <button type="button" data-calc="." class="h-12 rounded-xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-white hover:bg-slate-50 dark:hover:bg-slate-700 cursor-pointer active:scale-95 transition">.</button>
+          <button type="button" data-calc="=" class="h-12 rounded-xl bg-teal-600 hover:bg-teal-700 text-white cursor-pointer active:scale-95 transition shadow-xs">=</button>
+        </div>
+      </div>
+
+      <!-- TAB 2: KALKULATOR KLINIS UKMPPD -->
+      <div id="tab-content-calc-med" class="hidden p-4 sm:p-5 overflow-y-auto space-y-4 custom-scrollbar">
+        <div>
+          <label for="med-calc-select" class="block text-xs font-bold text-slate-600 dark:text-slate-300 mb-1.5">Pilih Rumus Klinis</label>
+          <select id="med-calc-select" class="w-full px-3.5 py-2.5 text-xs sm:text-sm font-semibold rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-teal-500">
+            <option value="bmi">IMT / BMI (Klasifikasi Asia-Pasifik)</option>
+            <option value="map">MAP (Mean Arterial Pressure)</option>
+            <option value="parkland">Cairan Luka Bakar (Parkland / Baxter)</option>
+            <option value="infus">Tetesan Infus (TPM Makro / Mikro)</option>
+            <option value="egfr">Klirens Kreatinin / eGFR (Cockcroft-Gault)</option>
+            <option value="na_corr">Koreksi Natrium pada Hiperglikemia</option>
+            <option value="ag">Anion Gap (AG)</option>
+          </select>
+        </div>
+
+        <!-- Dynamic inputs container -->
+        <div id="med-calc-inputs" class="space-y-3"></div>
+
+        <!-- Live Result Card -->
+        <div id="med-calc-result" class="rounded-2xl bg-teal-50/70 dark:bg-teal-950/40 border border-teal-200 dark:border-teal-800 p-4 text-center">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-teal-700 dark:text-teal-400">Hasil Perhitungan</div>
+          <div id="med-calc-output" class="text-2xl font-extrabold text-slate-900 dark:text-white mt-1 tabular-nums">-</div>
+          <div id="med-calc-detail" class="text-xs text-slate-600 dark:text-slate-300 mt-1.5 leading-relaxed">Masukkan nilai untuk menghitung otomatis.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: PANDUAN FORMAT & PROMPT AI ==================== -->
+  <div id="modal-ai-guide" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-2xs flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 max-w-3xl w-full max-h-[88vh] flex flex-col shadow-2xl overflow-hidden">
+      <div class="px-6 py-4 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between">
+        <div>
+          <h3 class="text-sm sm:text-base font-bold text-slate-900 dark:text-white">Format Paket Soal &amp; Prompt Ekstraksi AI</h3>
+          <p class="text-xs text-slate-500 dark:text-slate-400">Template prompt terstruktur untuk mengekstrak naskah soal menjadi format JSON UKMPPD.</p>
+        </div>
+        <button type="button" data-close-modal="modal-ai-guide" class="text-slate-400 hover:text-slate-700 dark:hover:text-white text-2xl font-bold px-2 cursor-pointer">&times;</button>
+      </div>
+
+      <div class="p-6 overflow-y-auto space-y-5 custom-scrollbar">
+        <div>
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-300">1. Prompt Ekstraksi Naskah Soal ke JSON</span>
+            <button type="button" id="btn-copy-prompt" class="rounded-xl bg-slate-900 dark:bg-teal-600 hover:bg-slate-800 dark:hover:bg-teal-700 text-white text-xs font-semibold px-3 py-1.5 cursor-pointer">Salin Prompt</button>
+          </div>
+          <pre id="ai-prompt-text" class="bg-slate-900 text-slate-100 text-xs p-4 rounded-2xl overflow-x-auto whitespace-pre-wrap leading-relaxed font-mono">Bertindaklah sebagai parser soal ujian UKMPPD dan spesialis kedokteran klinis.
+
+TUGAS:
+Ekstrak dan konversi teks/dokumen terlampir menjadi format JSON standar UKMPPD.
+
+PETUNJUK SPESIFIKASI:
+1. Rentang Nomor Soal:
+   - Konversi seluruh butir soal nomor [SEBUTKAN RANGE, CONTOH: 1 SAMPAI 20] tanpa melewati nomor soal.
+
+2. Identitas Paket:
+   - Tentukan judul paket sesuai naskah dokumen (Contoh: "Try Out CBT AIPKI").
+   - Tipe paket: "CBT" atau "Stase".
+
+3. Klasifikasi Bidang Klinis (SKDI):
+   Klasifikasikan setiap nomor soal ke salah satu sistem organ/bidang berikut:
+   Neurologi & Psikiatri, Kardiologi & Vaskular, Pulmonologi & Respirasi, Gastroenterohepatologi, Nefrologi & Urologi, Endokrinologi & Metabolik, Infeksi Tropis & Imunologi, Hematologi & Onkologi, Bedah Umum & Traumatologi, Bedah Saraf & Ortopedi, Obstetri & Ginekologi (Obgyn), Kesehatan Anak (Pediatri), Dermatovenerologi, THT-KL & Mata, Forensik & IKM.
+
+4. Penanganan Gambar / Foto Medis (WAJIB DICARI BILA SOAL BUTUH GAMBAR):
+   - Apabila soal merujuk pada foto lesi kulit, EKG, foto toraks/rontgen, apusan darah, atau ilustrasi klinis:
+     a. WAJIB carikan foto/gambar open-access yang relevan (misalnya dari Wikimedia Commons) lalu isi "gambar_soal" dengan URL gambar langsungnya, ATAU isi "kata_kunci_gambar" dalam bahasa Inggris medis (mis. "herpes zoster rash", "atrial fibrillation ECG") agar sistem dapat mengunduhnya otomatis.
+     b. Cantumkan deskripsi temuan visual di dalam vignette soal.
+   - Apabila soal murni teks tanpa butuh gambar: "gambar_soal": null
+
+5. Aturan Ketat Kualitas Soal & Anti-Bias AI:
+   - DILARANG membuat soal duplikat atau mirip antar nomor, dan DILARANG membuat opsi A-E yang sama/ganda dalam satu soal.
+   - Kunci jawaban WAJIB tersebar seimbang di antara A, B, C, D, dan E (~20% masing-masing; DILARANG dominan A atau B).
+   - Panjang teks seluruh opsi A-E WAJIB homogen/setara (DILARANG membuat jawaban yang benar selalu paling panjang/rinci dibanding pengecohnya).
+   - Setiap opsi A-E wajib memiliki alasan di "alasan_opsi" yang 100% konsisten dengan "kunci_jawaban" ("BENAR. ..." untuk kunci, "SALAH. ..." untuk 4 opsi lainnya).
+
+6. Struktur Output (JSON Valid):
+{
+  "pack_info": {
+    "id": "nama-id-paket",
+    "judul": "[Judul Dokumen / Paket Ujian]",
+    "tipe": "CBT",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Paket soal UKMPPD"
+  },
+  "soal": [
+    {
+      "nomor": 1,
+      "bidang": "[Nama Bidang SKDI]",
+      "pertanyaan": "...",
+      "gambar_soal": null,
+      "opsi": { "A": "...", "B": "...", "C": "...", "D": "...", "E": "..." },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": { "A": "BENAR. ...", "B": "SALAH. ...", "C": "SALAH. ...", "D": "SALAH. ...", "E": "SALAH. ..." }
+    }
+  ]
+}</pre>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/50 p-4">
+          <div class="flex items-center justify-between mb-1.5">
+            <span class="text-xs font-bold text-slate-700 dark:text-slate-200">2. Prompt Sekuensial (Nomor Lanjutan)</span>
+            <button type="button" id="btn-copy-continue-prompt" class="rounded-lg bg-teal-600 hover:bg-teal-700 text-white text-xs font-semibold px-2.5 py-1 cursor-pointer">Salin</button>
+          </div>
+          <pre id="continue-prompt-text" class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-200 text-xs p-3 rounded-xl overflow-x-auto whitespace-pre-wrap font-mono">Lanjutkan konversi untuk butir soal nomor [SEBUTKAN RANGE, CONTOH: 21 SAMPAI 40] dari naskah sebelumnya.
+Gunakan struktur JSON yang sama persis dan pertahankan penomoran berurutan.</pre>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-700 p-4 bg-slate-50 dark:bg-slate-800/50 flex items-center justify-between gap-3">
+          <div>
+            <div class="text-xs font-bold text-slate-800 dark:text-slate-200">Template Spreadsheet Excel / CSV</div>
+            <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Unduh format kolom CSV standar untuk pengisian via Excel.</p>
+          </div>
+          <button type="button" id="btn-download-csv-template" class="rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-semibold px-3.5 py-2 cursor-pointer shrink-0">Unduh CSV</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: ZOOM GAMBAR ==================== -->
+  <div id="modal-image-zoom" class="hidden fixed inset-0 z-[60] bg-slate-950/90 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="relative max-w-4xl w-full bg-white dark:bg-slate-900 rounded-3xl p-3 sm:p-4 shadow-2xl text-center">
+      <button type="button" data-close-modal="modal-image-zoom" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-800 dark:text-white font-bold text-lg flex items-center justify-center cursor-pointer">&times;</button>
+      <img id="zoomed-image-el" src="" alt="Perbesaran gambar" class="max-h-[82vh] mx-auto rounded-2xl object-contain" />
+    </div>
+  </div>
+
+  <script src="data/packs_bundle.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+{
+  "pack_info": {
+    "id": "tryout-pediatri-interna",
+    "judul": "Try Out Mini: Pediatri, Interna & Kegawatdaruratan",
+    "tipe": "CBT",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Simulasi kasus anak, penyakit dalam, dan resusitasi gawat darurat (SKDI 4A) alokasi 1 menit per soal."
+  },
+  "soal": [
+    {
+      "nomor": 1,
+      "bidang": "Pediatri",
+      "pertanyaan": "Seorang anak laki-laki usia 3 tahun dibawa ibunya ke IGD dengan keluhan kejang 15 menit yang lalu. Kejang berlangsung selama 3 menit, seluruh tubuh kelojotan, dan setelah kejang anak menangis lalu tertidur. Ini merupakan kejang pertama kali dalam hidupnya. Riwayat demam tinggi sejak 1 hari yang lalu disertai batuk pilek. Pada pemeriksaan fisik: somnolen saat datang, suhu 39.2 C, frekuensi nadi 118x/mnt, RR 26x/mnt. Kaku kuduk (-), tanda Kernig (-), refleks fisiologis normal, refleks patologis (-). Diagnosis yang paling tepat adalah?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Kejang Demam Sederhana (KDS)",
+        "B": "Kejang Demam Kompleks (KDK)",
+        "C": "Meningitis bakterial akut",
+        "D": "Ensefalitis virus",
+        "E": "Epilepsi simtomatik"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Kejang Demam Sederhana (KDS) didefinisikan sebagai kejang pada anak usia 6 bulan sampai 5 tahun yang disertai kenaikan suhu tubuh (suhu rektal > 38 C) tanpa infeksi intrakranial atau gangguan elektrolit, dengan karakteristik: kejang umum (tonik/klonik), durasi singkat (< 15 menit), tidak berulang dalam 24 jam, dan tidak ada defisit neurologis fokal pasca kejang.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Kejang umum, durasi < 15 menit, tidak berulang dalam 24 jam pada anak 3 tahun dengan demam tanpa tanda rangsang meningeal sesuai KDS.",
+        "B": "SALAH. Kejang demam kompleks ditandai kejang fokal, durasi > 15 menit, atau berulang > 1 kali dalam 24 jam.",
+        "C": "SALAH. Tidak ditemukan tanda rangsang meningeal (kaku kuduk negatif, Kernig negatif) maupun penurunan kesadaran menetap.",
+        "D": "SALAH. Ensefalitis ditandai penurunan kesadaran progresif, perubahan perilaku/letargi mendalam, dan kejang fokal.",
+        "E": "SALAH. Epilepsi ditegakkan pada kejang tanpa provokasi demam berulang minimal 2 kali dengan interval > 24 jam."
+      }
+    },
+    {
+      "nomor": 2,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Seorang perempuan usia 30 tahun datang dengan keluhan badan lemas, sering berdebar-debar, tidak tahan cuaca panas, dan berat badan menurun 6 kg dalam 2 bulan meskipun nafsu makan meningkat. Pemeriksaan fisik: TD 140/80 mmHg, HR 112x/mnt reguler, mata tampak eksoftalmus bilateral, dan teraba pembesaran difus kelenjar tiroid tanpa nyeri tekan disertai bruit (+). Pemeriksaan tremor halus (+). Hasil laboratorium yang paling diharapkan sesuai kasus ini adalah?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "TSH meningkat, FT4 meningkat",
+        "B": "TSH tersupresi (rendah), FT4 meningkat",
+        "C": "TSH meningkat, FT4 normal",
+        "D": "TSH tersupresi, FT4 menurun",
+        "E": "TSH normal, FT4 menurun"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Gambaran klinis hipertiroidisme dengan struma difus, eksoftalmus (oftalmopati), dan bruit tiroid merupakan karakteristik klasik Penyakit Graves (Morbus Graves). Kondisi hipertiroidisme primer akibat stimulasi antibodi reseptor TSH (TRAb) menghasilkan peningkatan sekresi hormon tiroid perifer (FT4/FT3 meningkat) yang melalui umpan balik negatif menyebabkan penekanan kuat pada sekresi TSH hipofisis (TSH < 0.01 mIU/L atau tersupresi).",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Pola TSH meningkat dan FT4 meningkat menandakan adenoma hipofisis penghasil TSH (hipertiroidisme sekunder yang sangat jarang).",
+        "B": "BENAR. Hipertiroidisme primer akibat penyakit Graves menunjukkan FT4 tinggi dengan TSH tersupresi akibat feedback negatif.",
+        "C": "SALAH. TSH meningkat dengan FT4 normal merupakan gambaran hipotiroidisme subklinis.",
+        "D": "SALAH. Pola ini tidak sesuai secara fisiologis pada kelainan primer tiroid.",
+        "E": "SALAH. Pola ini dapat ditemukan pada hipotiroidisme sentral ringan."
+      }
+    },
+    {
+      "nomor": 3,
+      "bidang": "Kegawatdaruratan Medis",
+      "pertanyaan": "Seorang pria usia 55 tahun tiba-tiba kolaps di ruang tunggu rumah sakit. Petugas kesehatan segera menghampiri, memastikan lingkungan aman, dan memeriksa respons: pasien tidak merespons. Petugas memanggil bantuan darurat dan meminta defibrilator (AED). Pemeriksaan nadi karotis dan pernapasan selama 7 detik memastikan nadi tidak teraba dan tidak ada napas normal (gasping). Langkah resusitasi berikutnya yang harus segera dilakukan adalah?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Berikan 2 kali bantuan napas buatan mulut-ke-mulut terlebih dahulu",
+        "B": "Lakukan kompresi dada berkualitas tinggi dengan rasio 30:2 berkecepatan 100-120x/menit",
+        "C": "Pasang infus intravena dan berikan Epinefrin 1 mg IV bolus",
+        "D": "Lakukan intubasi endotrakeal darurat segera",
+        "E": "Tunggu kedatangan tim dokter spesialis anestesi"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Berdasarkan pedoman Resusitasi Jantung Paru (RJP / BLS) AHA/ERC terkini, urutan algoritma henti jantung adalah C-A-B (Chest compressions - Airway - Breathing). Pada korban henti jantung dewasa tanpa nadi, prioritas mutlak yang harus segera dimulai tanpa penundaan adalah kompresi dada kontinu berkualitas tinggi (kecepatan 100-120x/menit, kedalaman 5-6 cm, recoil dada penuh, minimalisasi interupsi) dengan siklus 30 kompresi : 2 ventilasi sampai AED tiba dan siap menganalisis ritme.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Urutan resusitasi modern adalah C-A-B, bukan A-B-C. Kompresi dada diutamakan sebelum ventilasi.",
+        "B": "BENAR. Kompresi dada segera dengan perbandingan 30:2 berkecepatan 100-120 kpm adalah langkah utama penyelamatan nyawa.",
+        "C": "SALAH. Akses obat diberikan pada tahap ALS (Advanced Life Support) setelah RJP berjalan dan ritme diidentifikasi.",
+        "D": "SALAH. Intubasi dilakukan saat manajemen jalan napas lanjut tanpa menghentikan kompresi secara berkepanjangan.",
+        "E": "SALAH. Menunda kompresi akan menyebabkan kerusakan otak ireversibel dalam hitungan menit."
+      }
+    }
+  ]
+}

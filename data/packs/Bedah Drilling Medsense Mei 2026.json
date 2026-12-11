@@ -1,0 +1,242 @@
+{
+  "pack_info": {
+    "id": "pack-ai-batch-1",
+    "judul": "Bedah Drilling Medsense Mei 2026",
+    "sumber": "Medsense",
+    "tipe": "CBT",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Paket soal latihan kasus klinis komprehensif"
+  },
+  "soal": [
+    {
+      "nomor": 1,
+      "bidang": "Ilmu Bedah - Urologi",
+      "pertanyaan": "Seorang laki-laki berusia 17 tahun dibawa ke praktik dokter umum dengan keluhan skrotum kanan nyeri hebat mendadak sejak 1 jam yang lalu setelah terjatuh dari sepeda dan mengenai skrotum. Keluhan disertai rasa mual. Tanda vital dalam batas normal. Pemeriksaan fisik didapatkan testis kanan bengkak, kemerahan, letak lebih tinggi dan posisi mendatar dibanding testis kiri, refleks kremaster negatif, serta Phren sign/elevasi skrotum tidak mengurangi nyeri. Apakah tatalaksana definitif yang paling tepat untuk pasien tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Reduksi manual medial ke lateral",
+        "B": "Reduksi manual lateral ke medial",
+        "C": "Orkidopeksi bilateral",
+        "D": "Orkidopeksi unilateral",
+        "E": "Pemberian antibiotik dosis tinggi"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Kasus ini mengarah kuat pada torsio testis kanan akut (onset mendadak, nyeri hebat, mual, testis tinggi dan horizontal/bell-clapper deformity, refleks kremaster hilang, dan nyeri tidak berkurang saat skrotum diangkat). Window period penyelamatan testis umumnya <6 jam sebelum terjadi iskemia-nekrosis irreversibel. Tatalaksana definitif adalah eksplorasi bedah segera dan orkidopeksi bilateral (fiksasi testis yang mengalami torsio setelah detorsi bila viabel, serta fiksasi testis kontralateral secara profilaksis karena kelainan anatomi bell-clapper sering bersifat bilateral).",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Detorsi/reduksi manual torsio testis umumnya dilakukan dari arah medial ke lateral (seperti membuka buku), namun sifatnya hanya tindakan sementara sebelum operasi dan tidak menggantikan tatalaksana definitif.",
+        "B": "SALAH. Reduksi manual ke arah lateral ke medial bukan arah detorsi standar yang umum diajarkan dan tetap bukan merupakan terapi definitif untuk mencegah rekurensi.",
+        "C": "BENAR. Orkidopeksi bilateral merupakan tatalaksana definitif untuk memfiksasi testis yang mengalami torsio agar tidak terpuntir ulang sekaligus mencegah torsio pada testis kontralateral yang memiliki risiko anatomis serupa.",
+        "D": "SALAH. Fiksasi unilateral saja tidak mencegah terjadinya torsio pada testis sisi kontralateral yang sering memiliki predisposisi anatomi yang sama.",
+        "E": "SALAH. Torsio testis merupakan kedaruratan vaskular/iskemik, bukan infeksi bakterial primer, sehingga antibiotik dosis tinggi tidak mengatasi obstruksi aliran darah spermatika."
+      }
+    },
+    {
+      "nomor": 2,
+      "bidang": "Ilmu Bedah - Vaskular",
+      "pertanyaan": "Seorang perempuan berusia 60 tahun datang dengan keluhan rasa tidak nyaman, berat, dan bengkak pada kedua tungkai sejak 1 tahun terakhir. Pasien berprofesi sebagai guru yang banyak berdiri dan keluhan memburuk setelah mengajar, serta membaik saat berbaring dan kaki diganjal bantal. Tanda vital TD 110/70 mmHg, HR 86x/menit, RR 20x/menit, suhu afebris. Pemeriksaan fisik menunjukkan pitting edema bilateral, hiperpigmentasi dan penebalan kulit pergelangan kaki, serta vena berkelok-kelok pada tungkai. Apakah diagnosis yang paling tepat?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Deep vein thrombosis",
+        "B": "Limfedema",
+        "C": "Peripheral arterial disease",
+        "D": "Chronic venous insufficiency",
+        "E": "Cellulitis"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Chronic Venous Insufficiency (CVI) terjadi akibat hipertensi vena kronik karena inkompetensi katup vena, obstruksi aliran vena, atau disfungsi pompa otot betis. Gejala khasnya berupa nyeri/rasa berat pada tungkai yang memburuk saat berdiri lama dan membaik dengan elevasi tungkai, disertai edema, varises, serta perubahan kulit kronik pergelangan kaki seperti hiperpigmentasi hemosiderin dan lipodermatosklerosis.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Deep vein thrombosis (DVT) umumnya tampil lebih akut dengan nyeri lokal betis/paha, bengkak asimetris mendadak, hangat, dan eritema akibat trombus akut di vena profunda.",
+        "B": "SALAH. Limfedema biasanya ditandai pembengkakan non-pitting pada stadium lanjut, kulit menebal dengan gambaran hiperkeratotik/papilomatosa, serta Stemmer sign positif, dan tidak membaik dramatis hanya dengan elevasi tungkai.",
+        "C": "SALAH. Peripheral arterial disease (PAD) disebabkan insufisiensi arteri perifer yang menimbulkan klaudikasio intermiten saat berjalan, nyeri istirahat pada kasus berat, tungkai teraba dingin, pucat, dan pulsasi arteri melemah/menghilang.",
+        "D": "BENAR. Keluhan kronik akibat posisi berdiri lama, membaik dengan elevasi tungkai, disertai varises, pitting edema, dan hiperpigmentasi kulit pergelangan kaki merupakan gambaran klasik chronic venous insufficiency.",
+        "E": "SALAH. Selulitis merupakan infeksi kulit dan jaringan subkutan akut yang ditandai eritema difus berbatas tidak tegas, hangat, nyeri tekan, dan sering disertai demam."
+      }
+    },
+    {
+      "nomor": 3,
+      "bidang": "Ilmu Bedah - Urologi",
+      "pertanyaan": "Seorang laki-laki berusia 60 tahun datang dengan keluhan berkemih tersendat-sendat dan tidak lancar, namun aliran kemih menjadi lancar kembali ketika pasien berguling ke samping atau mengubah posisi tubuh. Keluhan disertai butiran halus pada urin, kadang berdarah, dan nyeri tekan suprapubik (+). Pemeriksaan penunjang menunjukkan batu berukuran 3 cm di dalam kandung kemih. Apakah tatalaksana kuratif yang paling tepat?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Watchful waiting",
+        "B": "Pemberian diuretik dan minum air putih banyak",
+        "C": "Vesikolitotomi terbuka",
+        "D": "ESWL",
+        "E": "Pemasangan kateter foley permanen"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Gejala aliran urin terputus/tersendat yang membaik dengan perubahan posisi tubuh (ball-valve effect) disertai hematuria dan nyeri suprapubik merupakan ciri khas batu buli (vesikolitiasis). Batu kandung kemih berukuran besar (seperti 3 cm) memiliki kemungkinan kecil keluar spontan dan memerlukan pengangkatan/fragmentasi operatif atau endoskopik; pada kasus dengan batu besar, vesikolitotomi terbuka merupakan tindakan kuratif yang definitif.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Watchful waiting tidak sesuai untuk batu buli simtomatik berukuran besar (3 cm) karena berisiko obstruksi outlet kandung kemih, infeksi saluran kemih berulang, dan kerusakan ginjal.",
+        "B": "SALAH. Diuretik dan hidrasi saja tidak mampu melarutkan atau mengeluarkan batu buli berukuran 3 cm secara kuratif.",
+        "C": "BENAR. Vesikolitotomi terbuka mengangkat batu buli berukuran besar secara langsung dan kuratif untuk mengatasi obstruksi serta mencegah komplikasi lanjutan.",
+        "D": "SALAH. ESWL (Extracorporeal Shock Wave Lithotripsy) umumnya kurang efektif atau bukan pilihan utama untuk batu buli berukuran besar (3 cm) dibandingkan tindakan litotomi/litotripsi langsung.",
+        "E": "SALAH. Kateter foley permanen hanya bersifat paliatif/sementara untuk dekompresi urin dan berisiko infeksi serta pembentukan krusta batu, bukan terapi kuratif."
+      }
+    },
+    {
+      "nomor": 4,
+      "bidang": "Ilmu Bedah - Urologi",
+      "pertanyaan": "Seorang anak laki-laki berusia 5 tahun dibawa orang tuanya ke IGD RS dengan keluhan nyeri pada kemaluannya sejak 2 jam yang lalu saat berkemih. Sebelumnya preputium ditarik ke belakang dan saat ini tidak dapat dikembalikan ke posisi normal. Tanda vital HR 110x/menit, RR 22x/menit, suhu 36,5°C. Pemeriksaan fisik menunjukkan nyeri tekan dan edema pada glans penis dengan struktur menyerupai cincin konstriksi di belakang glans. Reposisi manual telah dicoba dan gagal. Apakah tatalaksana yang sesuai?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Pemberian analgetik injeksi",
+        "B": "Sirkumsisi",
+        "C": "Dorsumsisi",
+        "D": "Pemasangan Foley catheter",
+        "E": "Observasi"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Kondisi preputium yang terjepit di belakang sulkus koronarius sehingga membentuk cincin konstriksi dan menimbulkan edema serta nyeri pada glans penis disebut parafimosis. Ini merupakan kegawatdaruratan urologi karena cincin konstriksi dapat mengganggu aliran balik vena dan perfusi glans hingga iskemia/nekrosis. Bila reduksi manual gagal, dilakukan dorsumsisi (insisi longitudinal cincin konstriksi pada sisi dorsal) untuk membebaskan jeratan dengan cepat.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Analgetik injeksi dapat membantu mengurangi nyeri sebagai terapi suportif, tetapi tidak membebaskan cincin konstriksi yang menyebabkan iskemia.",
+        "B": "SALAH. Sirkumsisi definitif umumnya dijadwalkan elektif setelah edema dan inflamasi akut mereda, atau setelah cincin konstriksi dibebaskan pada fase akut bila diperlukan.",
+        "C": "BENAR. Dorsumsisi membelah cincin konstriksi preputium secara emergensi ketika reposisi manual gagal sehingga mencegah iskemia dan nekrosis glans penis.",
+        "D": "SALAH. Pemasangan kateter foley bukan tindakan untuk melepaskan jeratan parafimosis dan dapat menyulitkan/menimbulkan trauma bila edema berat.",
+        "E": "SALAH. Observasi tanpa membebaskan konstriksi berisiko tinggi menimbulkan gangguan vaskularisasi progresif dan nekrosis glans."
+      }
+    },
+    {
+      "nomor": 5,
+      "bidang": "Ilmu Bedah - Traumatologi & Infeksi Bedah",
+      "pertanyaan": "Seorang laki-laki berusia 35 tahun datang ke klinik setelah tertusuk paku 3 jam yang lalu saat survei lokasi pembangunan. Luka tampak nyeri dengan bekuan darah, tanda infeksi belum tampak, dan luka telah dibersihkan di IGD. Tanda vital TD 130/80 mmHg, HR 80x/menit, RR 18x/menit, suhu afebris. Pasien tidak ingat kapan terakhir mendapat vaksin tetanus. Apakah profilaksis tetanus yang paling tepat diberikan?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Cukup pembersihan luka saja",
+        "B": "Hanya vaksin Tetanus Toksoid (TT)",
+        "C": "Hanya Human Tetanus Immunoglobulin (HTIG)",
+        "D": "Kombinasi vaksin TT dan HTIG",
+        "E": "Pemberian antibiotik penisilin profilaksis"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Luka tusuk akibat paku di lokasi pembangunan tergolong luka berisiko tinggi (contaminated/tetanus-prone wound) karena jaringan nekrotik/bekuan darah dan lingkungan anaerob/kontaminasi tanah/logam memfasilitasi pertumbuhan Clostridium tetani. Karena riwayat imunisasi tetanus pasien tidak diketahui/tidak lengkap, profilaksis yang tepat adalah imunisasi aktif (vaksin tetanus toksoid/TT) dikombinasikan dengan imunisasi pasif (Human Tetanus Immunoglobulin/HTIG) di tempat suntikan yang berbeda, di samping perawatan luka yang adekuat.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Pembersihan luka saja tidak cukup pada luka berisiko tinggi dengan riwayat vaksinasi tetanus yang tidak diketahui.",
+        "B": "SALAH. Vaksin TT saja merangsang imunitas aktif yang membutuhkan waktu untuk membentuk antibodi protektif, sehingga pada luka berisiko tinggi dengan status vaksinasi tidak jelas perlu ditambah HTIG.",
+        "C": "SALAH. HTIG saja memberikan proteksi pasif jangka pendek, sedangkan vaksin TT tetap diperlukan untuk stimulasi imun aktif jangka panjang.",
+        "D": "BENAR. Kombinasi vaksin TT dan HTIG pada luka berisiko tinggi dengan status imunisasi tidak diketahui memberikan perlindungan pasif segera sekaligus induksi imunitas aktif.",
+        "E": "SALAH. Antibiotik bukan pengganti imunoprofilaksis tetanus (TT dan HTIG) dalam mencegah tetanus."
+      }
+    },
+    {
+      "nomor": 6,
+      "bidang": "Ilmu Bedah - Toraks & Trauma",
+      "pertanyaan": "Seorang laki-laki berusia 35 tahun diantar ke IGD setelah kecelakaan lalu lintas mobil 30 menit lalu dengan dada terbentur setir. Pasien sadar penuh dan mengeluh sesak napas. Pemeriksaan fisik menunjukkan hematom luas pada hemitoraks kiri tanpa krepitasi. Foto toraks menunjukkan udara di rongga pleura dengan kolaps paru kiri sebesar 10%. Apakah tatalaksana yang tepat untuk pasien tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Needle thoracocentesis",
+        "B": "Pemasangan WSD (Water Sealed Drainage)",
+        "C": "Perikardiosintesis",
+        "D": "Observasi dan oksigenisasi",
+        "E": "Torakotomi emergensi"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien mengalami pneumotoraks traumatik kecil (kolaps paru 10%) dengan kondisi hemodinamik/kesadaran stabil tanpa tanda tension pneumothorax. Pada pneumotoraks traumatik kecil (<15–20%) yang stabil dan asimtomatik/ringan, observasi ketat dengan suplementasi oksigen aliran tinggi (untuk mempercepat reabsorpsi udara pleura) serta evaluasi klinis/radiologis serial merupakan pendekatan yang tepat.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Needle thoracocentesis (dekompresi jarum) diindikasikan untuk tension pneumothorax darurat, bukan pneumotoraks kecil stabil 10%.",
+        "B": "SALAH. Pemasangan WSD/chest tube diindikasikan pada pneumotoraks berukuran besar, simtomatik berat, tension pneumothorax pasca-dekompresi, atau pneumotoraks yang memburuk/gagal observasi.",
+        "C": "SALAH. Perikardiosintesis dilakukan untuk tamponade jantung, bukan udara pada rongga pleura.",
+        "D": "BENAR. Pneumotoraks kecil (10%) yang stabil tanpa tanda tension dapat ditatalaksana dengan observasi ketat dan pemberian oksigen.",
+        "E": "SALAH. Torakotomi emergensi diindikasikan pada perdarahan masif/syok hemoragik persisten atau trauma toraks berat tertentu, bukan pneumotoraks kecil stabil 10%."
+      }
+    },
+    {
+      "nomor": 7,
+      "bidang": "Ilmu Bedah - Luka Bakar & Trauma",
+      "pertanyaan": "Seorang pria berusia 24 tahun datang ke IGD dengan luka bakar akibat petasan 1 jam yang lalu. Pasien sadar penuh dengan TD 120/70 mmHg, HR 98x/menit, RR 22x/menit, suhu afebris. Pemeriksaan fisik menunjukkan eritema, bula luas, dan nyeri hebat pada seluruh lengan kanan dan dada depan. Berat badan pasien 60 kg. Berapa jumlah cairan yang diberikan pada pasien dalam 8 jam pertama menurut rumus Parkland?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "1.080 ml",
+        "B": "2.160 ml",
+        "C": "4.320 ml",
+        "D": "5.400 ml",
+        "E": "8.640 ml"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Berdasarkan Rule of Nines pada dewasa, seluruh lengan kanan bernilai 9% TBSA dan dada depan (anterior chest) bernilai 9% TBSA, sehingga total luas luka bakar adalah 18% TBSA. Rumus Parkland: Kebutuhan cairan 24 jam = 4 ml x BB (kg) x %TBSA = 4 x 60 x 18 = 4.320 ml. Separuhnya (50%) diberikan dalam 8 jam pertama terhitung sejak waktu kejadian luka bakar: 4.320 ml / 2 = 2.160 ml.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. 1.080 ml adalah seperempat dari kebutuhan total 24 jam (4.320 ml / 4), bukan porsi 8 jam pertama.",
+        "B": "BENAR. Total kebutuhan 24 jam adalah 4 x 60 kg x 18% = 4.320 ml, sehingga 50% yang diberikan dalam 8 jam pertama adalah 2.160 ml.",
+        "C": "SALAH. 4.320 ml adalah total kebutuhan cairan selama 24 jam penuh, bukan hanya 8 jam pertama.",
+        "D": "SALAH. 5.400 ml berasal dari perhitungan luas area yang tidak sesuai (misalnya 22,5% TBSA).",
+        "E": "SALAH. 8.640 ml merupakan dua kali lipat kebutuhan total 24 jam."
+      }
+    },
+    {
+      "nomor": 8,
+      "bidang": "Ilmu Bedah - Bedah Anak",
+      "pertanyaan": "Seorang bayi laki-laki berusia 5 minggu dibawa ke puskesmas karena muntah setiap selesai menyusu sejak 1 minggu terakhir. Muntah berwarna putih (tidak berwarna empedu) dan menyemprot (projectile vomiting). Setelah muntah, bayi tampak tetap lapar dan ingin menyusu kembali, sementara frekuensi BAB dan BAK berkurang. Pemeriksaan fisik menunjukkan penurunan berat badan dan teraba massa seperti buah zaitun di regio epigastrium. Apakah patofisiologi keluhan pada kasus tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Gangguan relaksasi sfingter esofagus",
+        "B": "Relaksasi sfingter pilorus akibat gangguan saraf vagus",
+        "C": "Hipertrofi otot sfingter pilorus",
+        "D": "Kegagalan rekanalisasi lumen duodenum",
+        "E": "Kegagalan migrasi sel krista neural"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Gambaran klinis usia sekitar 3–8 minggu, muntah non-bilious yang menyemprot setelah menyusu, bayi tetap lapar (hungry vomiter), tanda dehidrasi/penurunan berat badan, dan teraba olive mass di epigastrium/kuadran kanan atas mengarah pada Hypertrophic Pyloric Stenosis (HPS). Patofisiologinya adalah hipertrofi dan hiperplasia lapisan otot sirkular pilorus yang menyebabkan obstruksi mekanik pintu keluar lambung.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Gangguan relaksasi sfingter esofagus bagian bawah berhubungan dengan akalasia, bukan obstruksi pilorus dengan olive mass.",
+        "B": "SALAH. Pada stenosis pilorus hipertrofik terjadi penebalan otot pilorus yang menghambat pengosongan lambung, bukan relaksasi sfingter pilorus.",
+        "C": "BENAR. Hipertrofi otot sfingter pilorus menyempitkan kanalis pilorus dan menimbulkan muntah proyektil non-bilious serta massa menyerupai buah zaitun.",
+        "D": "SALAH. Kegagalan rekanalisasi lumen duodenum menyebabkan atresia duodenum yang umumnya muncul lebih dini (hari-hari pertama kehidupan) dan sering disertai muntah bilious serta gambaran double bubble.",
+        "E": "SALAH. Kegagalan migrasi sel krista neural ke pleksus mienterikus/submukosa kolon menyebabkan penyakit Hirschsprung, yang bermanifestasi sebagai gangguan pasase feses/megakolon."
+      }
+    },
+    {
+      "nomor": 9,
+      "bidang": "Ilmu Bedah - Digestif",
+      "pertanyaan": "Seorang laki-laki berusia 20 tahun datang ke IGD dengan keluhan nyeri perut sejak 12 jam yang lalu. Awalnya nyeri dirasakan di ulu hati kemudian berpindah ke perut kanan bawah, disertai demam dan muntah 3 kali. Pemeriksaan fisik didapatkan TD 110/70 mmHg, HR 98x/menit, RR 20x/menit, suhu 38,5°C, nyeri tekan di titik McBurney (+), dan Rovsing sign (+). Apakah pemeriksaan penunjang awal yang paling tepat pada pasien tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Pemeriksaan darah lengkap",
+        "B": "USG abdomen",
+        "C": "Foto polos abdomen",
+        "D": "CT-scan abdomen",
+        "E": "MRI abdomen"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Riwayat nyeri periumbilikal/ulu hati yang bermigrasi ke kuadran kanan bawah, mual/muntah, demam, nyeri tekan titik McBurney, dan Rovsing sign positif sangat mendukung apendisitis akut. Pemeriksaan penunjang awal yang cepat, rutin, dan mendasar adalah pemeriksaan darah lengkap (terutama untuk menilai leukositosis dan hitung jenis), yang dapat dilengkapi dengan pencitraan seperti USG abdomen bila diperlukan.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Pemeriksaan darah lengkap merupakan pemeriksaan awal dasar untuk mengevaluasi respons inflamasi/leukositosis pada dugaan apendisitis akut.",
+        "B": "SALAH. USG abdomen berguna sebagai modalitas pencitraan (terutama pada anak atau wanita hamil), namun bukan pemeriksaan laboratorium awal pertama yang paling dasar sebelum/bersamaan evaluasi klinis.",
+        "C": "SALAH. Foto polos abdomen memiliki sensitivitas dan spesifisitas rendah untuk menegakkan apendisitis akut.",
+        "D": "SALAH. CT-scan abdomen memiliki akurasi tinggi namun bukan pemeriksaan awal rutin pertama karena paparan radiasi, biaya, dan waktu.",
+        "E": "SALAH. MRI abdomen bukan pemeriksaan awal standar untuk kasus apendisitis akut rutin."
+      }
+    },
+    {
+      "nomor": 10,
+      "bidang": "Ilmu Bedah - Ortopedi",
+      "pertanyaan": "Seorang perempuan berusia 55 tahun datang ke IGD dengan keluhan nyeri hebat pada pergelangan tangan kanan setelah terjatuh dengan posisi tangan kanan menahan badan. Pemeriksaan fisik menunjukkan deformitas dengan tonjolan ke arah palmar pada pergelangan tangan kanan, edema (+), nyeri tekan (+), ROM terbatas karena nyeri, dan status neurovaskular distal dalam batas normal. Apakah diagnosis yang paling tepat pada pasien tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Fraktur Colles",
+        "B": "Fraktur Smith",
+        "C": "Fraktur Barton",
+        "D": "Fraktur Galeazzi",
+        "E": "Fraktur Monteggia"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Fraktur Smith merupakan fraktur ekstra-artikular radius distal dengan angulasi/displacement fragmen distal ke arah volar/palmar (sering disebut reverse Colles fracture), menimbulkan deformitas 'garden spade' dengan tonjolan ke sisi palmar pergelangan tangan.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Fraktur Colles ditandai pergeseran/angulasi fragmen distal radius ke arah dorsal sehingga menimbulkan deformitas 'dinner fork' ke arah punggung tangan.",
+        "B": "BENAR. Fraktur Smith menunjukkan pergeseran fragmen distal radius ke arah palmar/volar dengan deformitas yang menonjol ke sisi palmar.",
+        "C": "SALAH. Fraktur Barton adalah fraktur intra-artikular pada tepi dorsal atau volar radius distal yang disertai subluksasi sendi radiokarpal.",
+        "D": "SALAH. Fraktur Galeazzi merupakan fraktur pada 1/3 distal tulang radius yang disertai dislokasi sendi radioulnar distal (DRUJ).",
+        "E": "SALAH. Fraktur Monteggia merupakan fraktur pada 1/3 proksimal tulang ulna yang disertai dislokasi kaput radius."
+      }
+    }
+  ]
+}

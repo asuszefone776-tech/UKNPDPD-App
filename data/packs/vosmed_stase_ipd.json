@@ -1,0 +1,1001 @@
+{
+  "pack_info": {
+    "id": "vosmed-stase-ipd",
+    "judul": "Stase Ilmu Penyakit Dalam (IPD) — VOSMED",
+    "sumber": "VOSMED",
+    "tipe": "Stase",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Paket fokus Stase Ilmu Penyakit Dalam VOSMED lengkap dengan kunci jawaban dan pembahasan."
+  },
+  "soal": [
+    {
+      "nomor": 1,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Laki-laki usia 46 tahun datang ke poli paru dengan keluhan batuk berdahak disertai darah sejak 2 bulan lalu, badan sering demam tanpa sebab dan berat badan menurun dalam 2 bulan ini. Sudah periksa dan berobat di puskesmas namun belum membaik. Dokter berencana melakukan biakan pada dahak pasien. Media yang tepat digunakan oleh dokter adalah?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Agar darah",
+        "B": "Agar McConkey",
+        "C": "Agar Lowenstein Jensen",
+        "D": "Agar eosin/methylen blue",
+        "E": "Agar Ziehl-Neelsen SOAL"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Diagnosis Kerja: Tuberkulosis Paru\n\n● Infeksi paru yang disebabkan oleh kuman Mycobacterium tuberkulosis. \nDEFINISI INFEKSI TUBERKULOSIS\nHarrison’s internal medicine 20th ed, IPD UI 6th ed. \nRobert Koch \nPenemu Mycobacterium tuberculosis\n\n● Karakteristik Mycobacterium tuberkulosis : \n○ Bakteri tahan asam\n○ Berbentuk batang (Basil)\n● Pewarnaan khusus Mycobacterium tuberculosis \n○ Kinyoun-Gabbet\n○ Ziehl Neelsen\nYang memberikan warna merah\nETIOLOGI INFEKSI TUBERKULOSIS\nHarrison’s internal medicine 20th ed, IPD UI 6th ed. \nMycobacterium tuberculosis\n\nKLASIFIKASI DAN \nDEFINISI\nINFEKSI TUBERKULOSIS \nPedoman Tuberkulosis Paru Indonesia, 2014 \nTB milier merupkan \nTB paru karena \nterdapat lesi di \nparenkim paru\n\nFAKTOR RISIKO DAN \nGEJALA\nTUBERKULOSIS PARU\nPedoman Tuberkulosis Paru Indonesia, 2014 \nFaktor risiko terjadinya TB paru\npada seseorang adalah\na. Kontak erat dengan\npenderita TB paru lainnya\nb. Tinggal di pemukiman padat\npenduduk dan kumuh\n\nTANDA KLINIS DIAGNOSIS KERJA:TUBERKULOSIS PARU\nHarrison’s internal medicine 20th ed, IPD UI 6th ed. \nPemeriksaan klinis dapat ditemukan adanya: \na. Friction rub (pada kasus pleuritis TB)\nb. Amforik di apeks paru\n\nALUR DIAGNOSIS DIAGNOSIS KERJA:TUB",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Agar darah merupakan media diperkaya non-selektif untuk bakteri umum seperti Streptococcus atau Staphylococcus, bukan untuk isolasi Mycobacterium tuberculosis.",
+        "B": "SALAH. Agar MacConkey merupakan media selektif dan diferensial khusus untuk bakteri batang Gram negatif enterik seperti Enterobacteriaceae.",
+        "C": "BENAR. Agar Lowenstein-Jensen merupakan media kultur standar berbasis telur yang bersifat selektif untuk menumbuhkan Mycobacterium tuberculosis guna menegakkan diagnosis pasti tuberkulosis paru.",
+        "D": "SALAH. Agar Eosin Methylene Blue (EMB) merupakan media selektif untuk bakteri batang Gram negatif enterik yang memfermentasi laktosa seperti Escherichia coli.",
+        "E": "SALAH. Ziehl-Neelsen merupakan metode pewarnaan mikroskopis untuk mendeteksi bakteri tahan asam (BTA), bukan media kultur atau agar."
+      }
+    },
+    {
+      "nomor": 2,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Seorang laki-laki 55 tahun datang ke IGD RS dengan keluhan nyeri pada kaki sebelah kanan. Nyeri dirasakan saat pasien berjalan jauh sekitar 500m, dan mereda jika istirahat. Saat ini nyeri sudah muncul walaupun hanya berjalan 100m. Riwayat trauma (-) Pasien memiliki riwayat diabetes melitus dan kolesterol tinggi. TD 150/90 mmHg, Nadi 80 x/m, RR 20 x/m. Dari pemeriksaan indeks Ankle-Brachial 0,7. Proses apakah yang sering ditemukan pada penyakit pasien tersebut",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Vaskulitis",
+        "B": "Spasme otot",
+        "C": "Arteriosklerosis",
+        "D": "Atherosklerosis",
+        "E": "Kelemahan saraf SOAL"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "● Kelainan klinis yang ditandai terdapatnya stenosis atau oklusi \npada arteri ekstrimitas. \nDEFINISI PERIPHERAL ARTERY DISEASE (PAD)\nHarrison’s internal medicine 20th ed, IPD UI 6th ed. \nPenyebab lainnya\nPenyebab utama PAD \nAterosklerosis\nTrombosi\ns Vaskulitis\nEmboli Trauma\n\nFAKTOR RISIKO PERIPHERAL ARTERY DISEASE (PAD)\nHarrison’s internal medicine 20th ed, IPD UI 6th ed. \nMerokok Diabetes mellitus\nHipertensi Dislipidemia\nInsufisiensi \nrenal\n\nPATOLOGI PERIPHERAL ARTERY DISEASE (PAD)\nHarrison’s internal medicine 20th ed, IPD UI 6th ed. \nPAD\nAterosklerosis dgn \ndeposisi Ca2+\nTunika media \nmenipis\nTrombus (platelet \ndan trombus)\nA. Femoral \ndan poplitea \n(80%)\nA.Tibial (40%)\nA.Abdominal \n(30%)\nArteri yang terkena:\n\nGEJALA PERIPHERAL ARTERY DISEASE (PAD)\nHarrison’s internal medicine 20th ed, IPD UI 6th ed. \nGejala (5P)\nPain Pulselessness Pallor Paresthesia Paralysis\nPain yang terjadi pada PAD dinamakan \nKlaudikasio Intermiten : Nyeri otot yang terjadi saat beraktivitas dan \nmereda saat istirahat\n\nPEMERIKSAAN PENUNJANG PERIPHERAL ARTERY DISEASE (PAD)\nHarrison’s internal medicine 20th ed, IPD UI 6th ed.\n\nANKLE BRACHIAL INDEX PERIPHERAL ARTERY DISEASE (PAD)\nHarrison’s internal medicine 20",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Vaskulitis merupakan peradangan dinding pembuluh darah yang jauh lebih jarang menyebabkan penyakit arteri perifer dibandingkan proses degeneratif pada pasien dengan faktor risiko metabolik.",
+        "B": "SALAH. Spasme otot tidak menyebabkan penurunan menetap pada indeks Ankle-Brachial (<0,9) maupun klaudikasio intermiten kronis.",
+        "C": "SALAH. Arteriosklerosis merujuk secara umum pada pengerasan dan hilangnya elastisitas dinding arteri, bukan proses spesifik pembentukan plak lipid obstruktif penyebab utama PAD.",
+        "D": "BENAR. Aterosklerosis berupa pembentukan plak lipid dan fibrosis yang menyumbat lumen arteri ekstremitas bawah merupakan penyebab tersering penyakit arteri perifer (PAD), terutama pada pasien dengan diabetes melitus, dislipidemia, dan hipertensi.",
+        "E": "SALAH. Kelemahan atau gangguan saraf (neuropati) tidak menurunkan nilai indeks Ankle-Brachial dan tidak menimbulkan klaudikasio vaskular yang mereda saat istirahat."
+      }
+    },
+    {
+      "nomor": 3,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Perempuan berusia 27 tahun datang dengan keluhan nyeri pada sendi-sendi kedua tangan disertai kaku pada pagi hari 30 menit. Pada pemeriksaan fisik didapatkan tampak tangan swan neck. Terapi yang tepat untuk pasien adalah...",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Kortikosteroid",
+        "B": "MTX",
+        "C": "Aspirin",
+        "D": "Meloxicam",
+        "E": "Paracetamol SOAL"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "DEFINISI DIAGNOSIS KERJA:RHEUMATOID ARTHRITIS\nArtritis Reumatoid (AR) adalah penyakit autoimun yang etiologinya belum diketahui dan ditandai \noleh sinovitis erosif yang simetris dan pada beberapa kasus disertai keterlibatan jaringan \nekstraartikular.\n\nDIAGNOSIS KERJA:\nPENDEKATAN \nDIAGNOSIS\nDIAGNOSIS KERJA:\nRHEUMATOID ARTHRITIS\nDiagnosis definitif RA jika \ndidapati skor >= 6\n● Sendi DIP, CMC I, dan MTP \nI tidak termasuk dalam \nkriteria.\n● Sendi besar adalah bahu, \nsiku, lutut, pangkal paha \ndan pergelangan kaki.\n● Sendi kecil adalah MCP, \nPIP, MTP II-V, IP ibu jari \ndan pergelangan tangan.\n● Jika RF hanya diketahui \npositif atau negatif, maka \npositif harus dianggap \nsebagai positif rendah\n\nApabila pasien AR akan mendapatkan DMARD maka perlu dilakukan pemeriksaan :\n● Darah perifer lengkap\n● LED\n● CRP\n● RF/ACPA\n● Fungsi hati dan ginjal (beberapa obat DMARD toksik terhadap hati dan ginjal)\n● Foto toraks diperlukan untuk mendeteksi ada tidaknya infeksi (TB paru), karena \nbeberapa jenis DMARD → meningkatkan kerentanan infeksi\n● Jika wanita, pastikan tidak hamil\n● Rontgen tangan dan atau kaki harus dilakukan \nDIAGNOSIS KERJA:\nPP DIAGNOSIS KERJA:RHEUMATOID ARTHRITIS\n\n● Poliartritis inlama",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Kortikosteroid sistemik jangka panjang memiliki profil efek samping metabolik yang luas sehingga bukan terapi tunggal pilihan utama untuk kontrol nyeri harian bila OAINS dapat digunakan.",
+        "B": "SALAH. Metotreksat merupakan agen DMARD dengan mula kerja lambat yang tidak memberikan peredaan nyeri cepat pada keluhan akut dan umumnya diinisiasi setelah evaluasi lanjutan.",
+        "C": "SALAH. Aspirin membutuhkan dosis tinggi untuk mencapai efek antiinflamasi pada artritis reumatoid sehingga meningkatkan risiko iritasi dan perdarahan saluran cerna dibandingkan OAINS lain.",
+        "D": "BENAR. Meloxicam adalah obat antiinflamasi nonsteroid (OAINS) dengan selektivitas lebih tinggi terhadap COX-2 sehingga efektif meredakan nyeri dan inflamasi sendi pada artritis reumatoid sebagai terapi simtomatik awal dengan risiko efek samping gastrointestinal lebih rendah.",
+        "E": "SALAH. Parasetamol hanya memiliki efek analgesik dan antipiretik tanpa aktivitas antiinflamasi yang memadai untuk menekan sinovitis pada artritis reumatoid."
+      }
+    },
+    {
+      "nomor": 4,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Seorang wanita usia 45 tahun mengeluh lutut kanan bengkak, nyeri dan teraba agak panas sejak 3 hari yll. Riwayat trauma atau sakit dengan keluhan yang sama sebelumnya disangkal. Tidak terdapat keluhan pada sendi yang lain. Dikatakan bahwa pasien memiliki riwayat DM sejak 10 tahun yll. Hasil pemeriksaan fisik didapatkan BB 80 kg, TB 150 cm, dan kesan adanya cairan sendi di lutu kanan. Hasil laboratorium asam urat 7,1 mg/dl, titer ASTO < 200 IU/mL. jumlah sel dalam cairan sendi 100.000/m3 dengan PMN 85%. Rontgen lutut kanan dalam batas normal. Penanganan yang tepat pada pasien ini adalah… SOAL",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Penicilin",
+        "B": "MTX",
+        "C": "Asam Mefenamat",
+        "D": "Paracetamol",
+        "E": "Na Diclofenac"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Diagnosis Kerja: SEPTIC ARTHRITIS\n\nDEFINISI DIAGNOSIS KERJA:SEPTIC ARTHRITIS\nArtritis septik adalah infeksi bakterial yang merusak kartilago hyalin \nartikular dan menyebabkan kehilangan fungsi sendi yang ireversibel\n\nDIAGNOSIS KERJA:\nKuman penyebab yang paling banyak adalah Staphylococcus aureus disusul oleh \nStreptococcus pneumoniae, Streptococcus pyogenes\nFaktor risiko :\n● Usia ekstrim\n● Artritis rheumatoid\n● Diabetes melitus\n● Pemakaian obat imunosupresi\n● Penyakit hati, alkoholisme, penyakit hati kronik\n● Malignansi\n● Penyakit ginjal kronik\n● Memakai obat suntik \n● Hemodialisis\n● Transplantasi organ\n● Faktor lokal seperti sendi prostetik, infeksi kulit, operasi sendi, trauma sendi,osteoartritis\nETIOLOGI DIAGNOSIS KERJA:SEPTIC ARTHRITIS\n\nDIAGNOSIS KERJA:\nGEJALA KLINIS DIAGNOSIS KERJA:SEPTIC ARTHRITIS\n● Anamnesis:\n○ Gejala klasik artritis septik adalah demam yang mendadak, malaise, nyeri lokal pada \nsendi yang terinfeksi (terjadi saat istirahat maupun dengan gerakan aktif maupun \npasif), pembengkakan sendi, dan penurunan kemampuan ruang lingkup gerak sendi.\n○ Sumber bakterimia yang transien atau menetap (infeksi kulit, pneumonia, infeksi \nsaluran kemih, adanya tindakan invasif, p",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Pasien mengalami artritis septik akut (monoartritis akut lutut dengan jumlah leukosit cairan sendi 100.000/mm³ dominasi PMN 85% dan faktor risiko DM), sehingga tata laksana kausatif utamanya adalah pemberian antibiotik seperti golongan penisilin (bersama drainase sendi).",
+        "B": "SALAH. Metotreksat merupakan obat imunosupresan (DMARD) untuk artritis autoimun dan dikontraindikasikan pada kondisi infeksi sendi aktif.",
+        "C": "SALAH. Asam mefenamat hanya berfungsi sebagai OAINS pereda nyeri simtomatik dan tidak mengeradikasi bakteri penyebab artritis septik.",
+        "D": "SALAH. Parasetamol hanya meredakan nyeri dan demam secara simtomatik tanpa aktivitas antibakteri terhadap infeksi rongga sendi.",
+        "E": "SALAH. Natrium diklofenak hanya mengurangi peradangan dan nyeri lokal tanpa mengatasi etiologi infeksi bakterial pada artritis septik."
+      }
+    },
+    {
+      "nomor": 5,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Seorang laki-laki 36 th datang dengankeluhan nyeri sendi. Nyeri dirasakan hilang timbul, nyeri disertai dengan kekakuan sendi selama 30 menit, saat sendi di gerakan berbunyi kretak. Tanda vital dlm batas normal. Status lokalis, kemerahan dan nyeri tekan. Pengobatan yang untuk pasien ini adalah?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Parasetamol",
+        "B": "Aspirin",
+        "C": "Piroksikam",
+        "D": "Meloksikam",
+        "E": "Antalgin SOAL"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Diagnosis Kerja: RHEUMATOID ARTHRITIS\n\nDEFINISI DIAGNOSIS KERJA:RHEUMATOID ARTHRITIS\nArtritis Reumatoid (AR) adalah penyakit autoimun yang etiologinya belum diketahui dan ditandai \noleh sinovitis erosif yang simetris dan pada beberapa kasus disertai keterlibatan jaringan \nekstraartikular.\n\nDIAGNOSIS KERJA:\nPENDEKATAN \nDIAGNOSIS\nDIAGNOSIS KERJA:\nRHEUMATOID ARTHRITIS\nDiagnosis definitif RA jika \ndidapati skor >= 6\n● Sendi DIP, CMC I, dan MTP \nI tidak termasuk dalam \nkriteria.\n● Sendi besar adalah bahu, \nsiku, lutut, pangkal paha \ndan pergelangan kaki.\n● Sendi kecil adalah MCP, \nPIP, MTP II-V, IP ibu jari \ndan pergelangan tangan.\n● Jika RF hanya diketahui \npositif atau negatif, maka \npositif harus dianggap \nsebagai positif rendah\n\nApabila pasien AR akan mendapatkan DMARD maka perlu dilakukan pemeriksaan :\n● Darah perifer lengkap\n● LED\n● CRP\n● RF/ACPA\n● Fungsi hati dan ginjal (beberapa obat DMARD toksik terhadap hati dan ginjal)\n● Foto toraks diperlukan untuk mendeteksi ada tidaknya infeksi (TB paru), karena \nbeberapa jenis DMARD → meningkatkan kerentanan infeksi\n● Jika wanita, pastikan tidak hamil\n● Rontgen tangan dan atau kaki harus dilakukan \nDIAGNOSIS KERJA:\nPP DIAGNOSIS KERJA:RHEU",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Parasetamol tidak memiliki efek antiinflamasi yang bermakna untuk mengatasi tanda peradangan sendi berupa kemerahan dan nyeri tekan.",
+        "B": "BENAR. Aspirin merupakan obat antiinflamasi nonsteroid (OAINS) golongan salisilat yang memberikan efek analgesik sekaligus antiinflamasi untuk meredakan nyeri, kekakuan, dan tanda radang sendi pada pasien ini.",
+        "C": "SALAH. Piroksikam merupakan OAINS dengan waktu paruh panjang yang memiliki risiko efek samping tukak dan perdarahan lambung lebih tinggi.",
+        "D": "SALAH. Meloksikam berperan sebagai alternatif OAINS selektif COX-2 dan bukan pilihan utama pada konteks terapi antiinflamasi salisilat dalam soal ini.",
+        "E": "SALAH. Antalgin (metamizol) terutama bersifat analgesik dan antipiretik dengan efek antiinflamasi yang lemah serta berisiko memicu agranulositosis."
+      }
+    },
+    {
+      "nomor": 6,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Seorang wanita 30 tahun mengeluhkan nyeri sendi tangan kanan dan kiri kumat- kumatan sejak 3 bulan. Pasien juga menderita sariawan yang tak kunjung sembuh sejak 2 bulan. Dari pemeriksaan fisik TTV dalam batas normal, konjuctiva pucat. Laboratorium Hb 8 mg/dl, Ur 120 mg/dl dan Cr 2.5 mg/dl. UL proteinuria (++) dan hematuria (+). Terdapar ruam kemerahan di pipi pasien. Apa pemeriksaan yang sebaiknya dilakukan pada pasien ini?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "USG ginjal",
+        "B": "ANA test",
+        "C": "dsDnA test",
+        "D": "Photo x ray manus",
+        "E": "ASTO SOAL"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Diagnosis Kerja: SYSTEMIC LUPUS ERYTHEMATOSUS\n\nLupus eritematosus sistemik (systemic lupus erythematosus)\n(SLE) merupakan penyakit inflamasi autoimun kronis dengan\netiologi yang belum diketahui serta manifestasi klinis,\nperjalanan penyakit dan prognosis yang sangat beragam.\nDEFINISI DIAGNOSIS KERJA:SYSTEMIC LUPUS ERYTHEMATOSUS\n\nKRITERIA \nDIAGNOSIS\nDIAGNOSIS KERJA:\nSYSTEMIC LUPUS ERYTHEMATOSUS\nDiagnosis \nSLE jika \nterpenuhi \n4 dari 11 \nkriteria\n\nDIAGNOSIS KERJA:\nKRITERIA \nDIAGNOSIS\nDIAGNOSIS KERJA:\nSYSTEMIC LUPUS ERYTHEMATOSUS\n\nDIAGNOSIS KERJA:\nGEJALA KLINIS DIAGNOSIS KERJA:SYSTEMIC LUPUS ERYTHEMATOSUS\n\nPemeriksaan penunjang minimal yang harus dilakukan untuk diagnosis dan monitor :\n● Hemoglobin, leukosit, hitung jenis sel, laju endap darah (LED)\n● Urin rutin dan mikroskopik, protein kuantitatif 24 jam, dan bila diperlukan kreatinin urin\n● Kimia darah (ureum, kreatinin, fungsi hati, pro il lipid)\n○ Setiap 3-6 bulan bila pasien stabil\n● PT, aPTT pada sindroma antifosfolipid\n● Serologi ANA\n○ pemeriksaan hanya untuk awal diagnosis, tidak diperlukan untuk monitoring\n● anti-dsDNA, komplemen (C3,C4)\n○ Setiap 3-6 bulan pada pasien dengan penyakit ginjal aktif.\n● Foto polos thorax\nDIAGNOSI",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. USG ginjal hanya menilai struktur anatomi ginjal dan tidak dapat menegakkan diagnosis penyakit autoimun sistemik yang mendasari keluhan pasien.",
+        "B": "BENAR. Pemeriksaan Antinuclear Antibody (ANA) merupakan uji skrining awal dengan sensitivitas tertinggi untuk menegakkan diagnosis Systemic Lupus Erythematosus (SLE) pada pasien dengan manifestasi multiorgan (artritis, ulkus oral, ruam malar, anemia, dan gangguan ginjal).",
+        "C": "SALAH. Pemeriksaan anti-dsDNA bersifat spesifik untuk konfirmasi dan pemantauan aktivitas nefritis lupus, namun dilakukan sebagai langkah lanjutan setelah hasil skrining ANA positif.",
+        "D": "SALAH. Foto polos manus tidak spesifik untuk SLE karena artritis pada SLE umumnya bersifat non-erosif tanpa kelainan radiologis khas.",
+        "E": "SALAH. Titer ASTO digunakan untuk mendeteksi riwayat infeksi Streptococcus beta-hemolitikus grup A, bukan untuk menegakkan diagnosis SLE."
+      }
+    },
+    {
+      "nomor": 7,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Seorang wanita, usia 40 tahun, datang dengan keluhan nyeri pada persendian pergelangan tangan, siku, lutut dan pergelangan kaki sejak kurang lebih 6 bulan lalu. Keluhan disertai mudah lelah dan lemas. Pada wajah tampak sedikit bercak kemerahan di pipi dan ulkus multiple pada rongga mulut. Pemeriksaan fisik didapatkan TD 110/70 mmHg, nadi 88x/menit, RR 18x/menit. Suplementasi mikronutrien yang paling tepat diberikan untuk pasien adalah? SOAL",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Piridoxin (vit B6)",
+        "B": "Mecobalamin (vit B12)",
+        "C": "Sulfas ferrous",
+        "D": "Calcitriol (vit D)",
+        "E": "Tocopherol (vit E)"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Diagnosis Kerja: SYSTEMIC LUPUS ERYTHEMATOSUS\n\nLupus eritematosus sistemik (systemic lupus erythematosus)\n(SLE) merupakan penyakit inflamasi autoimun kronis dengan\netiologi yang belum diketahui serta manifestasi klinis,\nperjalanan penyakit dan prognosis yang sangat beragam.\nDEFINISI DIAGNOSIS KERJA:SYSTEMIC LUPUS ERYTHEMATOSUS\n\nKRITERIA \nDIAGNOSIS\nDIAGNOSIS KERJA:\nSYSTEMIC LUPUS ERYTHEMATOSUS\nDiagnosis \nSLE jika \nterpenuhi \n4 dari 11 \nkriteria\n\nDIAGNOSIS KERJA:\nKRITERIA \nDIAGNOSIS\nDIAGNOSIS KERJA:\nSYSTEMIC LUPUS ERYTHEMATOSUS\n\nDIAGNOSIS KERJA:\nGEJALA KLINIS DIAGNOSIS KERJA:SYSTEMIC LUPUS ERYTHEMATOSUS\n\nPemeriksaan penunjang minimal yang harus dilakukan untuk diagnosis dan monitor :\n● Hemoglobin, leukosit, hitung jenis sel, laju endap darah (LED)\n● Urin rutin dan mikroskopik, protein kuantitatif 24 jam, dan bila diperlukan kreatinin urin\n● Kimia darah (ureum, kreatinin, fungsi hati, pro il lipid)\n○ Setiap 3-6 bulan bila pasien stabil\n● PT, aPTT pada sindroma antifosfolipid\n● Serologi ANA\n○ pemeriksaan hanya untuk awal diagnosis, tidak diperlukan untuk monitoring\n● anti-dsDNA, komplemen (C3,C4)\n○ Setiap 3-6 bulan pada pasien dengan penyakit ginjal aktif.\n● Foto polos thorax\nDIAGNOSI",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Piridoksin (vitamin B6) digunakan untuk mencegah neuropati perifer akibat isoniazid atau gangguan metabolisme asam amino, bukan suplementasi utama pada SLE.",
+        "B": "SALAH. Mekobalamin (vitamin B12) diindikasikan untuk anemia megaloblastik atau neuropati defisiensi B12, bukan untuk proteksi tulang atau imunomodulasi pada SLE.",
+        "C": "SALAH. Sulfas ferosus hanya diberikan bila terbukti terdapat anemia defisiensi besi, sedangkan keluhan lemas pada SLE umumnya berkaitan dengan penyakit autoimun kronis.",
+        "D": "BENAR. Pasien SLE berisiko tinggi mengalami defisiensi vitamin D akibat penghindaran paparan sinar matahari serta osteoporosis akibat terapi steroid, sehingga suplementasi vitamin D aktif (kalsitriol) penting untuk menjaga kesehatan tulang dan modulasi imun.",
+        "E": "SALAH. Tokoferol (vitamin E) merupakan antioksidan umum yang tidak direkomendasikan sebagai suplementasi mikronutrien utama pada tata laksana SLE."
+      }
+    },
+    {
+      "nomor": 8,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "SOAL Seorang wanita 45 tahun datang ke UGD dengan fraktur kollum femoris dextra paska terjatuh dari kamar mandi. Dari hasil pemeriksaa radiologi tambak tulang femur porotik. Pasien merupakan seorang penderita AIHA sejak 20 tahun. Dari hasil anamnesa pasien masih dalam keadaan aktif menstruasi dan mengkonsumsi KB pil. Apa diagnose yang tepat untuk pasien saat ini?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Osteoarthritis primer",
+        "B": "Osteoporosis primer",
+        "C": "Osteoporosis sekunder",
+        "D": "Osteoporosis senilis",
+        "E": "Osteoarthritis sekunder"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Diagnosis Kerja: OSTEOPOROSIS SEKUNDER\n\nDEFINISI DIAGNOSIS KERJA:OSTEOPOROSIS\nOsteoporosis merupakan penyakit skeletal sistemik yang\nditandai dengan massa tulang rendah dan kerusakan\nmikroarsitektur jaringan tulang dengan konsekuensi\ntulang menjadi lebih rapuh dan lebih mudah fraktur.\n\nKLASIFIKASI DIAGNOSIS KERJA:OSTEOPOROSIS\n\nDIAGNOSIS KERJA:\nDalam bone remodelling, dua jenis sel yang berperan, yaitu:\n● Sel osteoblas, membentuk tulang baru (formasi tulang)\n● Sel osteoklas, merombak/menghancurkan tulang (resorpsi \ntulang)\nKetidakseimbangan kecepatan perombakan tulang oleh \nosteoklas dengan pembentukan tulang baru oleh osteoblas \ndapat menyebabkan osteoporosis.\nETIOLOGI DIAGNOSIS KERJA:OSTEOPOROSIS\n\nDIAGNOSIS KERJA:\nOsteoporosis merupakan “silent disease” karena tidak\nmemiliki tanda dan gejala kecuali jika terjadi fraktur. Fraktur\ndapat berakibat rasa nyeri, deformitas tulang, kecacatan,\nbahkan kematian.\nGEJALA KLINIS DIAGNOSIS KERJA:OSTEOPOROSIS\n\nDIAGNOSIS KERJA:\nPENDEKATAN \nDIAGNOSIS\nDIAGNOSIS KERJA:\nOSTEOPOROSIS\nClinically, osteoporosis can be diagnosed if there is a low-trauma (i.e., fragility) fracture in the \nabsence of other metabolic bone disease, independent of the BMD (T-s",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Osteoartritis primer merupakan kelainan degeneratif kartilago sendi yang tidak menyebabkan gambaran tulang femur porotik.",
+        "B": "SALAH. Osteoporosis primer tipe I (pascamenopause) terjadi akibat defisiensi estrogen setelah menopause, sedangkan pasien ini masih aktif menstruasi.",
+        "C": "SALAH. Meskipun pasien memiliki riwayat AIHA, pada skenario tidak disebutkan secara eksplisit riwayat konsumsi obat pemicu seperti kortikosteroid jangka panjang sehingga tidak dijadikan jawaban kunci pada soal ini.",
+        "D": "BENAR. Osteoporosis senilis (involusional) ditandai oleh penurunan massa tulang dan kerapuhan arsitektur tulang (gambaran tulang porotik) yang menyebabkan fraktur kolum femoris dekstra hanya akibat trauma ringan terjatuh di kamar mandi.",
+        "E": "SALAH. Osteoartritis sekunder merupakan kerusakan sendi akibat trauma atau kelainan mekanik sendi sebelumnya, bukan penipisan massa tulang."
+      }
+    },
+    {
+      "nomor": 9,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Laki – laki 38 tahun datang ke puskesmas dengan riwayat keluhan nyeri pada jempol kaki kiri sejak tadi pagi secara tiba-tiba disertai bengkak dan merah 2 bulan yang lalu. Pasien diketahui sebelumnya menghadiri acara pesta bersama keluarganya dan banyank mengkonsumsi makanan lemak serta jeroan, udang , kepiting. Setelah melakukan pemeriksaan didapatkan keluhan sekarang sudah membaik dan asam urat 8 gr/mL kemudian dokter memberikan obat penurunun asam urat darah. Bagaimanakah mekanisme kerja dari obat tersebut? SOAL",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Menurunkan asam urat secara lokal pada daerah nyeri.",
+        "B": "Menghambat kerja enzim alkali fosfatase",
+        "C": "Menghambat kerja enzim xanthin oxidase",
+        "D": "Menghambat kerja enzim siklooksigenase 2",
+        "E": "Menghambat kerja enzim monoamine oksidase"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Diagnosis Kerja: GOUT ARTHRITIS\n\n● Hiperurisemia : Kadar asam urat serum > 6.8 mg/dl tanpa gejala \nklinis \n● Podagra : Serangan artritis gout akut yang pertama paling sering \nmengenai sendi metatarsophalangeal (MTP) 1\nArtritis gout terjadi akibat peningkatan kadar asam urat serum \natau hiperurisemia yang berlangsung kronik sehingga terjadi \ndeposisi kristal MSU di persendian.\nDEFINISI DIAGNOSIS KERJA:GOUT ARTHRITIS FASE AKUT\n\nDIAGNOSIS KERJA:\nETIOLOGI DIAGNOSIS KERJA:GOUT ARTHRITIS FASE AKUT\n\nDIAGNOSIS KERJA:\nGEJALA KLINIS DIAGNOSIS KERJA:GOUT ARTHRITIS FASE AKUT\nPerjalanan alamiah gout terdiri dair 3 fase :\n1. Hiperurisemia tanpa gejala klinis\n2. Artritis gout akut diselingi interval tanpa gejala klinis \n(fase interkritikal)\n3. Artritis gout kronis\n\nDIAGNOSIS KERJA:\nPENDEKATAN \nDIAGNOSIS\nDIAGNOSIS KERJA:\nGOUT ARTHRITIS FASE AKUT\n\nDIAGNOSIS KERJA:\nPP DIAGNOSIS KERJA:GOUT ARTHRITIS FASE AKUT\nGOUT\nPSEUDO\nGOUT\nGOUT\nPSEUDO\nGOUT\n\nDIAGNOSIS KERJA:\nDD DIAGNOSIS KERJA:GOUT ARTHRITIS FASE AKUT\n\nDIAGNOSIS KERJA:\nTERAPI DIAGNOSIS KERJA:GOUT ARTHRITIS FASE AKUT\n\nDIAGNOSIS KERJA:\nTERAPI DIAGNOSIS KERJA:GOUT ARTHRITIS FASE AKUT\n● Hiperurisemia tanpa gejala klinis\n○ Yaitu kadar asam urat serum > ",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Obat penurun asam urat bekerja secara sistemik menurunkan kadar asam urat darah, bukan bekerja lokal pada sendi yang nyeri.",
+        "B": "SALAH. Enzim alkali fosfatase berperan dalam metabolisme tulang dan sistem hepatobilier, tidak terlibat dalam jalur pembentukan asam urat.",
+        "C": "BENAR. Obat penurun asam urat lini pertama (seperti alopurinol) bekerja menghambat enzim xantin oksidase sehingga mencegah perubahan hipoxantin menjadi xantin dan xantin menjadi asam urat.",
+        "D": "SALAH. Penghambatan enzim siklooksigenase-2 (COX-2) merupakan mekanisme kerja OAINS untuk meredakan nyeri dan inflamasi akut, bukan menurunkan kadar asam urat serum.",
+        "E": "SALAH. Penghambat enzim monoamin oksidase digunakan pada terapi gangguan psikiatri atau penyakit Parkinson dan tidak memengaruhi metabolisme purin."
+      }
+    },
+    {
+      "nomor": 10,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Seorang perempuan, usia 65 tahun, dibawa ke IGD dengan keluhan nyeri hebat pada panggul kanan setelah terjatuh di WC 3 jam yang lalu. Sebelumnya pasien sering merasa nyeri pada bagian panggul dan pasien sudah tidak mens sejak 10 tahun yang lalu. Ibu pasien memiliki keluhan serupa. Pasien selama ini memiliki pola hidup sedentary activities. Pemeriksaan fisik TTV dalam batas normal, didapatkan krepitasi pada sendi panggul dextra. Pada foto didapatkan fraktur os coxae dextra. Terapi yang dapat digunakan untuk menekan aktivitas osteoklas daN merangsang osteoblas adalah?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Suplementasi kalsium",
+        "B": "Osteocalcin",
+        "C": "Alendronate",
+        "D": "Vit D",
+        "E": "Calcitriol SOAL"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "DEFINISI DIAGNOSIS KERJA:OSTEOPOROSIS\nOsteoporosis merupakan penyakit skeletal sistemik yang\nditandai dengan massa tulang rendah dan kerusakan\nmikroarsitektur jaringan tulang dengan konsekuensi\ntulang menjadi lebih rapuh dan lebih mudah fraktur.\n\nKLASIFIKASI DIAGNOSIS KERJA:OSTEOPOROSIS\n\nDIAGNOSIS KERJA:\nDalam bone remodelling, dua jenis sel yang berperan, yaitu:\n● Sel osteoblas, membentuk tulang baru (formasi tulang)\n● Sel osteoklas, merombak/menghancurkan tulang (resorpsi \ntulang)\nKetidakseimbangan kecepatan perombakan tulang oleh \nosteoklas dengan pembentukan tulang baru oleh osteoblas \ndapat menyebabkan osteoporosis.\nETIOLOGI DIAGNOSIS KERJA:OSTEOPOROSIS\n\nDIAGNOSIS KERJA:\nOsteoporosis merupakan “silent disease” karena tidak\nmemiliki tanda dan gejala kecuali jika terjadi fraktur. Fraktur\ndapat berakibat rasa nyeri, deformitas tulang, kecacatan,\nbahkan kematian.\nGEJALA KLINIS DIAGNOSIS KERJA:OSTEOPOROSIS\n\nDIAGNOSIS KERJA:\nPENDEKATAN \nDIAGNOSIS\nDIAGNOSIS KERJA:\nOSTEOPOROSIS\nClinically, osteoporosis can be diagnosed if there is a low-trauma (i.e., fragility) fracture in the \nabsence of other metabolic bone disease, independent of the BMD (T-score) value.\n\n● Osteoporosis tidak bisa ",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Suplementasi kalsium hanya menyediakan substrat mineralisasi tulang tanpa menekan aktivitas resorpsi oleh osteoklas secara langsung.",
+        "B": "SALAH. Osteokalsin adalah protein matriks tulang yang berfungsi sebagai penanda biokimia aktivitas osteoblas, bukan obat terapi osteoporosis.",
+        "C": "BENAR. Alendronat termasuk golongan bifosfonat yang menghambat aktivitas serta menginduksi apoptosis osteoklas untuk menekan resorpsi tulang sehingga keseimbangan remodeling bergeser ke arah pembentukan tulang baru oleh osteoblas.",
+        "D": "SALAH. Vitamin D berperan meningkatkan absorpsi kalsium di usus untuk mineralisasi tulang, bukan sebagai agen antiresorptif penekan osteoklas.",
+        "E": "SALAH. Kalsitriol adalah bentuk aktif vitamin D untuk homeostasis kalsium, bukan terapi lini utama penekan aktivitas osteoklas seperti bifosfonat."
+      }
+    },
+    {
+      "nomor": 11,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Seorang wanita usia 30 tahun pergi ke dokter karena mengeluh nyeri persendian di seluruh tubuh disertai sariawan yang kumat-kumatan. Dari hasil pemeriksaan fisik TTV dalam batas normal. Terdapat ruam malar di kedua pipi. Dari hasil pemeriksaan lab UL proteinuria (+++), Ur 50 mg/dl Cr 2.5 mg/dl. Apa terapi induksi yang tepat untuk pasien tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Metrotexate + steroid dosis rendah",
+        "B": "Metilprednisolon iv + steroid oral",
+        "C": "Metilprednisolon iv + siklofosfamid",
+        "D": "Dexametasone",
+        "E": "Siklosporin iv SOAL"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Diagnosis Kerja: SLE + LUPUS NEPHRITIS\n\nLupus eritematosus sistemik (systemic lupus erythematosus)\n(SLE) merupakan penyakit inflamasi autoimun kronis dengan\netiologi yang belum diketahui serta manifestasi klinis,\nperjalanan penyakit dan prognosis yang sangat beragam.\nDEFINISI DIAGNOSIS KERJA:SYSTEMIC LUPUS ERYTHEMATOSUS\n\nKRITERIA \nDIAGNOSIS\nDIAGNOSIS KERJA:\nSYSTEMIC LUPUS ERYTHEMATOSUS\nDiagnosis \nSLE jika \nterpenuhi \n4 dari 11 \nkriteria\n\nDIAGNOSIS KERJA:\nKRITERIA \nDIAGNOSIS\nDIAGNOSIS KERJA:\nSYSTEMIC LUPUS ERYTHEMATOSUS\n\nDIAGNOSIS KERJA:\nGEJALA KLINIS DIAGNOSIS KERJA:SYSTEMIC LUPUS ERYTHEMATOSUS\n\nPemeriksaan penunjang minimal yang harus dilakukan untuk diagnosis dan monitor :\n● Hemoglobin, leukosit, hitung jenis sel, laju endap darah (LED)\n● Urin rutin dan mikroskopik, protein kuantitatif 24 jam, dan bila diperlukan kreatinin urin\n● Kimia darah (ureum, kreatinin, fungsi hati, pro il lipid)\n○ Setiap 3-6 bulan bila pasien stabil\n● PT, aPTT pada sindroma antifosfolipid\n● Serologi ANA\n○ pemeriksaan hanya untuk awal diagnosis, tidak diperlukan untuk monitoring\n● anti-dsDNA, komplemen (C3,C4)\n○ Setiap 3-6 bulan pada pasien dengan penyakit ginjal aktif.\n● Foto polos thorax\nDIAGNOSIS KERJA",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Kombinasi metotreksat dan steroid dosis rendah kurang poten untuk menginduksi remisi nefritis lupus berat dan berisiko toksik pada gangguan fungsi ginjal.",
+        "B": "SALAH. Pemberian kortikosteroid saja tanpa agen sitotoksik tidak cukup efektif untuk menghentikan kerusakan glomerulus progresif pada nefritis lupus berat.",
+        "C": "BENAR. Terapi induksi standar untuk nefritis lupus berat (proteinuria +++ dengan peningkatan ureum-kreatinin) adalah kombinasi kortikosteroid dosis tinggi (metilprednisolon intravena) dengan imunosupresan siklofosfamid untuk menekan inflamasi imun secara cepat.",
+        "D": "SALAH. Deksametason tunggal bukan merupakan rejimen induksi standar untuk nefritis lupus dengan gangguan fungsi ginjal bermakna.",
+        "E": "SALAH. Siklosporin memiliki efek samping nefrotoksisitas yang dapat memperburuk fungsi ginjal pada pasien dengan kadar kreatinin yang sudah meningkat."
+      }
+    },
+    {
+      "nomor": 12,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Seorang wanita usia 56 tahun datang dengan keluhan nyeri punggung bagian bawah hilang timbul. Pasien sudah melakukan pemeriksaan di RS dan dilakukan pemeriksaan BMD, didapatkan T score -2.5, apa saran yang anda berikan ke pasien",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Menganjurkan pasien rekreasi",
+        "B": "Menganjurkan pasien berenang",
+        "C": "Menganjurkan pasien melakukan aerobik",
+        "D": "Menganjurkan pasien jalan sehat",
+        "E": "Menganjurkan pasien lari marathon SOAL"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Diagnosis Kerja: OSTEOPOROSIS\n\nDEFINISI DIAGNOSIS KERJA:OSTEOPOROSIS\nOsteoporosis merupakan penyakit skeletal sistemik yang\nditandai dengan massa tulang rendah dan kerusakan\nmikroarsitektur jaringan tulang dengan konsekuensi\ntulang menjadi lebih rapuh dan lebih mudah fraktur.\n\nKLASIFIKASI DIAGNOSIS KERJA:OSTEOPOROSIS\n\nDIAGNOSIS KERJA:\nDalam bone remodelling, dua jenis sel yang berperan, yaitu:\n● Sel osteoblas, membentuk tulang baru (formasi tulang)\n● Sel osteoklas, merombak/menghancurkan tulang (resorpsi \ntulang)\nKetidakseimbangan kecepatan perombakan tulang oleh \nosteoklas dengan pembentukan tulang baru oleh osteoblas \ndapat menyebabkan osteoporosis.\nETIOLOGI DIAGNOSIS KERJA:OSTEOPOROSIS\n\nDIAGNOSIS KERJA:\nOsteoporosis merupakan “silent disease” karena tidak\nmemiliki tanda dan gejala kecuali jika terjadi fraktur. Fraktur\ndapat berakibat rasa nyeri, deformitas tulang, kecacatan,\nbahkan kematian.\nGEJALA KLINIS DIAGNOSIS KERJA:OSTEOPOROSIS\n\nDIAGNOSIS KERJA:\nPENDEKATAN \nDIAGNOSIS\nDIAGNOSIS KERJA:\nOSTEOPOROSIS\nClinically, osteoporosis can be diagnosed if there is a low-trauma (i.e., fragility) fracture in the \nabsence of other metabolic bone disease, independent of the BMD (T-score) val",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Anjuran rekreasi bersifat umum dan tidak memberikan latihan fisik terarah untuk menjaga kekuatan otot maupun kepadatan tulang.",
+        "B": "BENAR. Berenang merupakan olahraga aerobik low-impact yang aman bagi pasien osteoporosis dengan nyeri punggung bawah karena daya apung air mengurangi beban kompresi pada tulang belakang sekaligus memperkuat otot penyangga.",
+        "C": "SALAH. Latihan aerobik berbenturan tinggi (high-impact) berisiko menimbulkan tekanan aksial berlebih yang dapat memicu fraktur kompresi vertebra.",
+        "D": "SALAH. Meskipun jalan sehat bermanfaat untuk latihan weight-bearing, pada pasien osteoporosis yang mengeluhkan nyeri punggung bawah, berenang lebih aman karena meminimalkan beban mekanik langsung pada tulang belakang.",
+        "E": "SALAH. Lari maraton memberikan hentakan mekanik berat secara berulang yang sangat berisiko menyebabkan fraktur patologis pada tulang osteoporosis."
+      }
+    },
+    {
+      "nomor": 13,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Seorang perempuan berusia 25 tahun datang ke poli penyakit dalam dengan keluhan nyeri sendi kedua tangan sejak 1 bulan. Dari hasil pemeriksaan fisik didapatkan bouchard nodule dan herbeden nodule (+), ANA test (+). Dokter memutuskan untuk memberikan DMARD. Pasien sebelumnya pernah mengalami agranulositosis. Maka obat DMARD apa yang sebaiknya dihindari?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Metotrexate",
+        "B": "Dexamethasone",
+        "C": "Siklofosfamid",
+        "D": "Sulfasalazin",
+        "E": "Siklosporin SOAL"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Diagnosis Kerja: RHEUMATOID ARTHRITIS\n\nDEFINISI DIAGNOSIS KERJA:RHEUMATOID ARTHRITIS\nArtritis Reumatoid (AR) adalah penyakit autoimun yang etiologinya belum diketahui dan ditandai \noleh sinovitis erosif yang simetris dan pada beberapa kasus disertai keterlibatan jaringan \nekstraartikular.\n\nDIAGNOSIS KERJA:\nPENDEKATAN \nDIAGNOSIS\nDIAGNOSIS KERJA:\nRHEUMATOID ARTHRITIS\nDiagnosis definitif RA jika \ndidapati skor >= 6\n● Sendi DIP, CMC I, dan MTP \nI tidak termasuk dalam \nkriteria.\n● Sendi besar adalah bahu, \nsiku, lutut, pangkal paha \ndan pergelangan kaki.\n● Sendi kecil adalah MCP, \nPIP, MTP II-V, IP ibu jari \ndan pergelangan tangan.\n● Jika RF hanya diketahui \npositif atau negatif, maka \npositif harus dianggap \nsebagai positif rendah\n\nApabila pasien AR akan mendapatkan DMARD maka perlu dilakukan pemeriksaan :\n● Darah perifer lengkap\n● LED\n● CRP\n● RF/ACPA\n● Fungsi hati dan ginjal (beberapa obat DMARD toksik terhadap hati dan ginjal)\n● Foto toraks diperlukan untuk mendeteksi ada tidaknya infeksi (TB paru), karena \nbeberapa jenis DMARD → meningkatkan kerentanan infeksi\n● Jika wanita, pastikan tidak hamil\n● Rontgen tangan dan atau kaki harus dilakukan \nDIAGNOSIS KERJA:\nPP DIAGNOSIS KERJA:RHEU",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Metotreksat umumnya memiliki profil mielosupresi terkait dosis dan defisiensi folat, bukan risiko agranulositosis khas akibat gugus sulfonamid dalam pilihan soal ini.",
+        "B": "SALAH. Deksametason merupakan kortikosteroid yang umumnya justru meningkatkan hitung neutrofil dan bukan agen DMARD penyebab agranulositosis.",
+        "C": "SALAH. Siklofosfamid merupakan agen alkilasi imunosupresan sitotoksik berat dan bukan DMARD konvensional yang khas dihindari karena riwayat agranulositosis terkait sulfonamid.",
+        "D": "BENAR. Sulfasalazin adalah DMARD yang mengandung gugus sulfonamid (sulfapiridin) dan dapat memicu reaksi efek samping hematologi berat berupa agranulositosis, sehingga harus dihindari pada pasien dengan riwayat tersebut.",
+        "E": "SALAH. Siklosporin bekerja menghambat kalsineurin dengan efek samping utama berupa nefrotoksisitas dan hipertensi, bukan agranulositosis."
+      }
+    },
+    {
+      "nomor": 14,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Pasien laki laki usia 60 tahun datang dengan keluhan nyeri pada pergelangan jempol kaki kanannya sejak 1 hari yang lalu. Pada pemeriksaan fisik didapatkan pada MTP 1 dextra teraba hangat, kemerahan dan bengkak serta terdapat benjolan. Sebelumnya pasien memiliki riwayat Hipertensi dan gagal jantung sehingga rutin meminum obat furosemid. Pemeriksaan penunjang yang tepat dilakukan pada pasien tersebut adalah..",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Leukosit darah",
+        "B": "Foto rontgen pedis",
+        "C": "Pemeriksaan kristal monosodium uric pada cairan sendi",
+        "D": "Pemeriksaan asam urat darah",
+        "E": "Pemeriksaan asam urat urine 24 jam SOAL"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Diagnosis Kerja: GOUT ARTHRITIS\n\n● Hiperurisemia : Kadar asam urat serum > 6.8 mg/dl tanpa gejala \nklinis \n● Podagra : Serangan artritis gout akut yang pertama paling sering \nmengenai sendi metatarsophalangeal (MTP) 1\nArtritis gout terjadi akibat peningkatan kadar asam urat serum \natau hiperurisemia yang berlangsung kronik sehingga terjadi \ndeposisi kristal MSU di persendian.\nDEFINISI DIAGNOSIS KERJA:GOUT ARTHRITIS FASE AKUT\n\nDIAGNOSIS KERJA:\nETIOLOGI DIAGNOSIS KERJA:GOUT ARTHRITIS FASE AKUT\n\nDIAGNOSIS KERJA:\nGEJALA KLINIS DIAGNOSIS KERJA:GOUT ARTHRITIS FASE AKUT\nPerjalanan alamiah gout terdiri dair 3 fase :\n1. Hiperurisemia tanpa gejala klinis\n2. Artritis gout akut diselingi interval tanpa gejala klinis \n(fase interkritikal)\n3. Artritis gout kronis\n\nDIAGNOSIS KERJA:\nPENDEKATAN \nDIAGNOSIS\nDIAGNOSIS KERJA:\nGOUT ARTHRITIS FASE AKUT\n\nDIAGNOSIS KERJA:\nPP DIAGNOSIS KERJA:GOUT ARTHRITIS FASE AKUT\nGOUT\nPSEUDO\nGOUT\nGOUT\nPSEUDO\nGOUT\n\nDIAGNOSIS KERJA:\nDD DIAGNOSIS KERJA:GOUT ARTHRITIS FASE AKUT\n\nDIAGNOSIS KERJA:\nTERAPI DIAGNOSIS KERJA:GOUT ARTHRITIS FASE AKUT\n\nDIAGNOSIS KERJA:\nTERAPI DIAGNOSIS KERJA:GOUT ARTHRITIS FASE AKUT\n● Hiperurisemia tanpa gejala klinis\n○ Yaitu kadar asam urat serum > ",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Pemeriksaan leukosit darah hanya menunjukkan respons inflamasi nonspesifik dan tidak dapat memastikan diagnosis artritis gout.",
+        "B": "SALAH. Foto rontgen pedis hanya dapat menunjukkan perubahan kronis seperti tofus atau erosi tulang pada tahap lanjut, bukan pemeriksaan konfirmasi pada serangan akut.",
+        "C": "BENAR. Analisis cairan sendi (artrosentesis) untuk menemukan kristal monosodium urat berbentuk jarum dengan birefringensi negatif di bawah mikroskop terpolarisasi merupakan pemeriksaan baku emas (gold standard) untuk memastikan diagnosis artritis gout.",
+        "D": "SALAH. Kadar asam urat serum dapat normal atau menurun saat terjadi serangan artritis gout akut sehingga tidak cukup untuk menegakkan diagnosis pasti.",
+        "E": "SALAH. Pemeriksaan asam urat urin 24 jam bertujuan mengevaluasi mekanisme hiperurisemia (overproduksi atau penurunan ekskresi), bukan untuk mendiagnosis serangan gout akut."
+      }
+    },
+    {
+      "nomor": 15,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Seorang laki-laki 40 tahun mengeluhkan nyeri sendi hebat di area lutut sejak 3 hari yang lalu disertai demam. Pasien menderita DM sejak 5 tahun dan tidak terkontrol. TTV TD 110/70 mmgh, RR 20x/menit HR 100x/menit dan Tax 39C. Status lokalis ditemukan lutut kiri hiperemi, edema, dan sulit digerakan. DL Leukosit 18.000. kemungkinan diagnosa pasien adalah ?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "OA genu",
+        "B": "Rheumatoid arthritis",
+        "C": "Arthritis septik genu",
+        "D": "Demam rematik",
+        "E": "Gout arthritis genu SOAL"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Diagnosis Kerja: ARTHRITIS SEPTIK GENU\n\nDEFINISI DIAGNOSIS KERJA:SEPTIC ARTHRITIS\nArtritis septik adalah infeksi bakterial yang merusak kartilago hyalin \nartikular dan menyebabkan kehilangan fungsi sendi yang ireversibel\n\nDIAGNOSIS KERJA:\nKuman penyebab yang paling banyak adalah Staphylococcus aureus disusul oleh \nStreptococcus pneumoniae, Streptococcus pyogenes\nFaktor risiko :\n● Usia ekstrim\n● Artritis rheumatoid\n● Diabetes melitus\n● Pemakaian obat imunosupresi\n● Penyakit hati, alkoholisme, penyakit hati kronik\n● Malignansi\n● Penyakit ginjal kronik\n● Memakai obat suntik \n● Hemodialisis\n● Transplantasi organ\n● Faktor lokal seperti sendi prostetik, infeksi kulit, operasi sendi, trauma sendi,osteoartritis\nETIOLOGI DIAGNOSIS KERJA:SEPTIC ARTHRITIS\n\nDIAGNOSIS KERJA:\nGEJALA KLINIS DIAGNOSIS KERJA:SEPTIC ARTHRITIS\n● Anamnesis:\n○ Gejala klasik artritis septik adalah demam yang mendadak, malaise, nyeri lokal pada \nsendi yang terinfeksi (terjadi saat istirahat maupun dengan gerakan aktif maupun \npasif), pembengkakan sendi, dan penurunan kemampuan ruang lingkup gerak sendi.\n○ Sumber bakterimia yang transien atau menetap (infeksi kulit, pneumonia, infeksi \nsaluran kemih, adanya tindakan invas",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Osteoartritis genu bersifat kronis degeneratif tanpa demam tinggi, hiperemia mencolok, maupun leukositosis sistemik berat.",
+        "B": "SALAH. Artritis reumatoid umumnya bermanifestasi sebagai poliartritis simetris kronis pada sendi-sendi kecil, bukan monoartritis akut dengan demam tinggi.",
+        "C": "BENAR. Monoartritis akut pada sendi besar (lutut) yang hiperemis, edema, dan sulit digerakkan disertai demam tinggi (39°C), leukositosis (18.000/mm³), serta faktor risiko DM tidak terkontrol sangat khas untuk artritis septik genu.",
+        "D": "SALAH. Demam rematik akut biasanya muncul sebagai poliartritis migrans pada anak atau dewasa muda pasca-faringitis streptokokus, bukan monoartritis supuratif pada penderita DM.",
+        "E": "SALAH. Artritis gout lebih sering mengenai sendi MTP-1 dan meskipun dapat memicu radang hebat, kombinasi DM tidak terkontrol, suhu 39°C, serta leukositosis tinggi pada lutut paling mengarah ke artritis septik."
+      }
+    },
+    {
+      "nomor": 16,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Wanita usia 65 tahun di bawa ke UGD setelah terjatuh dari kamar mandi pagi tadi. Pasien mengatakan tidak mampu berjalan dan mengeluh kesakitan pada daerah pinggul. Ketika dilakukan pemeriksaan rontgen, didapatkan fraktur pada daerah colum femur dextra. Pasien dikatakan sudah menopause sejak 10 tahun yang lalu. Gold standar pemeriksaan penunjang pada kasus di atas adalah....",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Rheumatoid factor",
+        "B": "DXA",
+        "C": "BMD",
+        "D": "Aspirasi cairan sendi",
+        "E": "Kalsitonin SOAL"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Diagnosis Kerja: FRAKTUR FEMUR EC OSTEOPOROSIS\n\nDEFINISI DIAGNOSIS KERJA:OSTEOPOROSIS\nOsteoporosis merupakan penyakit skeletal sistemik yang\nditandai dengan massa tulang rendah dan kerusakan\nmikroarsitektur jaringan tulang dengan konsekuensi\ntulang menjadi lebih rapuh dan lebih mudah fraktur.\n\nKLASIFIKASI DIAGNOSIS KERJA:OSTEOPOROSIS\n\nDIAGNOSIS KERJA:\nDalam bone remodelling, dua jenis sel yang berperan, yaitu:\n● Sel osteoblas, membentuk tulang baru (formasi tulang)\n● Sel osteoklas, merombak/menghancurkan tulang (resorpsi \ntulang)\nKetidakseimbangan kecepatan perombakan tulang oleh \nosteoklas dengan pembentukan tulang baru oleh osteoblas \ndapat menyebabkan osteoporosis.\nETIOLOGI DIAGNOSIS KERJA:OSTEOPOROSIS\n\nDIAGNOSIS KERJA:\nOsteoporosis merupakan “silent disease” karena tidak\nmemiliki tanda dan gejala kecuali jika terjadi fraktur. Fraktur\ndapat berakibat rasa nyeri, deformitas tulang, kecacatan,\nbahkan kematian.\nGEJALA KLINIS DIAGNOSIS KERJA:OSTEOPOROSIS\n\nDIAGNOSIS KERJA:\nPENDEKATAN \nDIAGNOSIS\nDIAGNOSIS KERJA:\nOSTEOPOROSIS\nClinically, osteoporosis can be diagnosed if there is a low-trauma (i.e., fragility) fracture in the \nabsence of other metabolic bone disease, independent of the ",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Rheumatoid factor merupakan pemeriksaan penanda autoimun untuk artritis reumatoid, bukan untuk mendiagnosis osteoporosis.",
+        "B": "BENAR. Dual-Energy X-ray Absorptiometry (DXA) merupakan modalitas pemeriksaan baku emas (gold standard) untuk mengukur kepadatan mineral tulang dan menegakkan diagnosis osteoporosis (T-score ≤ -2,5).",
+        "C": "SALAH. BMD (Bone Mineral Density) adalah nilai parameter kepadatan mineral tulang yang diukur, sedangkan nama metode pemeriksaan baku emasnya adalah DXA.",
+        "D": "SALAH. Aspirasi cairan sendi diindikasikan untuk mengevaluasi efusi sendi pada kecurigaan artritis septik atau gout, bukan pada fraktur kolum femoris osteoporosis.",
+        "E": "SALAH. Kalsitonin adalah hormon pengatur kalsium (serta agen terapi), bukan pemeriksaan penunjang diagnostik baku emas untuk osteoporosis."
+      }
+    },
+    {
+      "nomor": 17,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Seorang anak laki-laki berusia 10 tahun dibawa orang tuanya ke rumah sakit dengan keluhan bengkak pada wajah dan mata sejak 7 hari yang lalu. Bengkak terutama muncul pagi hari dan menghilang sore hari. Pada pemeriksaan fisik diperoleh kesadaran komposmentis, edema anasarka (+). Hasil pemeriksaan laboratorium darah menunjukkan ureum 20 mg/dL, kreatinin 0,6 mg/dL, urinalisis: proteinuria (+4). Apakah diagnosa yang paling mungkin ?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Gagal ginjal kronik eksaserbasi akut",
+        "B": "Acute tubular necrosis",
+        "C": "Gagal ginjal akut",
+        "D": "Sindrom nefritik akut",
+        "E": "Sindrom nefrotik SOAL"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Diagnosis Kerja: SINDROM NEFROTIK\n\nDEFINISI DIAGNOSIS KERJA:SINDROM NEFROTIK\n\nKLASIFIKASI DIAGNOSIS KERJA:SINDROM NEFROTIK\n\nEtiologi SN dibagi 3 yaitu :\n● Kongenital\n● Primer/idiopatik\n● Sekunder mengikuti penyakit sistemik, antara lain lupus \neritematosus sistemik (LES), purpura Henoch Schonlein, \ndan lain lain. Pada konsensus ini hanya akan dibicarakan \nSN idiopatik.\nDIAGNOSIS KERJA:\nETIOLOGI DIAGNOSIS KERJA:SINDROM NEFROTIK\n\nDIAGNOSIS KERJA:\nGEJALA KLINIS DIAGNOSIS KERJA:SINDROM NEFROTIK\n\nDIAGNOSIS KERJA:\nPENDEKATAN \nDIAGNOSIS\nDIAGNOSIS KERJA:\nSINDROM NEFROTIK\n\nDIAGNOSIS KERJA:\n● Urinalisis. \n○ Biakan urin hanya dilakukan bila didapatkan gejala klinis yang mengarah kepada \ninfeksi saluran kemih.\n● Protein urin kuantitatif, dapat menggunakan urin 24 jam atau rasio \nprotein/kreatinin pada urin pertama pagi hari\n● Pemeriksaan darah\n○ Darah tepi lengkap (hemoglobin, leukosit, hitung jenis leukosit, trombosit, hematokrit, \nLED)\n○ Albumin dan kolesterol serum\n○ Ureum, kreatinin serta klirens kreatinin dengan cara klasik atau dengan rumus Schwartz\n○ Kadar komplemen C3; bila dicurigai lupus eritematosus sistemik pemeriksaan ditambah \ndengan komplemen C4, ANA (anti nuclear antibody), dan",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Kadar ureum (20 mg/dL) dan kreatinin (0,6 mg/dL) pasien masih dalam batas normal sehingga menyingkirkan gagal ginjal kronik.",
+        "B": "SALAH. Nekrosis tubular akut ditandai penurunan fungsi ginjal akut dengan peningkatan ureum-kreatinin dan oliguria, bukan proteinuria masif (+4) dengan fungsi ginjal normal.",
+        "C": "SALAH. Gagal ginjal akut ditandai dengan kenaikan kreatinin serum mendadak atau oliguria yang tidak ditemukan pada kasus ini.",
+        "D": "SALAH. Sindrom nefritik akut umumnya bermanifestasi sebagai hematuria, hipertensi, dan azotemia dengan proteinuria ringan-sedang, bukan proteinuria masif (+4) dan edema anasarka.",
+        "E": "BENAR. Edema periorbita khas di pagi hari yang meluas menjadi edema anasarka disertai proteinuria masif (+4) dengan kadar ureum dan kreatinin normal merupakan gambaran klasik sindrom nefrotik."
+      }
+    },
+    {
+      "nomor": 18,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Seorang bayi usia 7 hari dirawat di RS dengan diagnosa infeksi saluran nafas dan telah diberikan ampicillin 40 mg/kgBB serta gentamicin 8 mg/KgBB selama 15 hari. Saat ini pasien dikeluhkan oliguria dengan kreatinin meningkat dan ureum 60. Diagnosis yang paling tepat untuk pasien tersebut adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Drug induced oliguria",
+        "B": "IgA nefrotik",
+        "C": "Gagal ginjal kronik",
+        "D": "Gagal ginjal akut",
+        "E": "Tubular nekrosis akut SOAL"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Diagnosis Kerja: TUBULAR NEKROSIS AKUT\n\nDEFINISI DIAGNOSIS KERJA:TUBULAR NEKROSIS AKUT\nAcute tubular necrosis (ATN) is a form of acute kidney injury (AKI)\ntypically found in hospitalized patients due to toxic or ischemic insult to\ntubular epithelium resulting in intrinsic kidney injury\n\nKLASIFIKASI DIAGNOSIS KERJA:TUBULAR NEKROSIS AKUT\n\n● Major causes :\n○ Renal hypoperfusion, most often caused by hypotension or sepsis (ischemic \nATN; most common, especially in patients in an intensive care unit)\n○ Nephrotoxins\n○ Major surgery (often due to multiple factors)\n● Other causes :\n○ Third-degree burns covering > 15% of body surface area\n○ The heme pigments myoglobin and hemoglobin (caused by either \nrhabdomyolysis or massive hemolysis)\n○ Other endogenous toxins, resulting from disorders such as tumor lysis or \nmultiple myeloma\n○ Poisons, such as ethylene glycol\n○ Herbal and folk remedie\nDIAGNOSIS KERJA:\nETIOPATOFISIOLOGI DIAGNOSIS KERJA:TUBULAR NEKROSIS AKUT\n\nDIAGNOSIS KERJA:\nETIOPATOFISIOLOGI DIAGNOSIS KERJA:TUBULAR NEKROSIS AKUT\n\nDIAGNOSIS KERJA:\n● Events such as diarrhea, vomiting, sepsis, dehydration, or bleeding that leads to tissue \nhypoxia can indicate a risk of acute tubular necro",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Istilah drug-induced oliguria hanya menggambarkan gejala klinis keluaran urin menurun, bukan diagnosis patologis kerusakan ginjal spesifik.",
+        "B": "SALAH. Nefropati IgA merupakan penyakit glomerulus yang bermanifestasi sebagai hematuria berulang, bukan cedera tubulus akut akibat paparan antibiotik nefrotoksik pada neonatus.",
+        "C": "SALAH. Gangguan ginjal terjadi secara akut selama 15 hari rawat inap akibat paparan obat sehingga tidak memenuhi kriteria gagal ginjal kronik.",
+        "D": "SALAH. Gagal ginjal akut merupakan sindrom klinis umum, sedangkan entitas patologis spesifik yang mendasari cedera ginjal intrinsik akibat gentamisin adalah nekrosis tubular akut.",
+        "E": "BENAR. Pemberian aminoglikosida (gentamisin) jangka panjang yang bersifat nefrotoksik menyebabkan kerusakan langsung pada sel epitel tubulus ginjal yang disebut nekrosis tubular akut (ATN), bermanifestasi sebagai oliguria disertai peningkatan ureum dan kreatinin."
+      }
+    },
+    {
+      "nomor": 19,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Seorang anak usia 6 tahun datang dibawa orang tuanya dengan keluhan kencing berwarna seperti teh dan buang air kecil sedikit. Pasien memiliki riwayat sakit tenggorokan serta demam 1 minggu yang lalu namun sudah berobat ke dokter. Dari hasil pemeriksaan fisik didapatkan TD 140/110 mmHg. Hasil pemeriksaan penunjang didapatkan azotemia, hematuria dan proteinuria. Pemeriksaan yang dapat dilakukan untuk mengetahui penyebab keadaan diatas ?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Biopsi ginjal",
+        "B": "Swab tenggorokan",
+        "C": "ASTO",
+        "D": "Urin lengkap",
+        "E": "Mikroskopik urin SOAL"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Diagnosis Kerja: GNAPS\n\nDEFINISI DIAGNOSIS KERJA:GNAPS\nGNAPS adalah suatu bentuk peradangan glomerulus yang secara\nhistopatologi menunjukkan proliferasi & Inflamasi glomeruli yang\ndidahului oleh infeksi group A β-hemolytic streptococci (GABHS)\ndan ditandai dengan gejala nefritik seperti hematuria, edema,\nhipertensi, oliguria yang terjadi secara akut\nSindrom nefritik akut (SNA): suatu kumpulan gejala klinik \nberupa proteinuria, hematuria, azotemia, red blood cast, \noliguria & hipertensi (PHAROH) yang terjadi secara akut\n\nKLASIFIKASI DIAGNOSIS KERJA:GNAPS\n\nDIAGNOSIS KERJA:\nBakteri streptpcoccus \nbeta hemolitikus grup \nA yang biasanya \ndidapatkan melalui \ninfeksi saluran \npernafasan / infeksi \nkulit sebelumnya\nETIOLOGI DIAGNOSIS KERJA:GNAPS\n\nDIAGNOSIS KERJA:\nGEJALA KLINIS DIAGNOSIS KERJA:GNAPS\nGEJALA \nSINDROMA \nNEFRITIK :\n1. Hematuria\n2. Hipertensi\n3. Edema \n4. Azotemia\n5. Oliguria\n\nDIAGNOSIS KERJA:\nPENDEKATAN \nDIAGNOSIS\nDIAGNOSIS KERJA:\nGNAPS\n● Secara klinis dapat ditegakkan bila ditemukan :\n○ Hematuria\n○ Hipertensi\n○ Edema\n○ Oliguria\n● Pemeriksaan tambahan\n○ ASTO meningkat\n○ C3 mneurun\n○ Urinalisis : hematuria dan proteinuria\n● Diagnosis pasti jika didapati biakan streptokokus beta ",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Biopsi ginjal bersifat invasif dan tidak diindikasikan secara rutin pada kasus GNAPS klasik anak kecuali bila perjalanan penyakit atipikal.",
+        "B": "SALAH. Kultur swab tenggorokan sering kali sudah negatif saat gejala nefritik muncul 1–2 minggu pasca-infeksi atau setelah pasien mendapat terapi sebelumnya.",
+        "C": "BENAR. Pemeriksaan titer Anti-Streptolysin O (ASTO) mendeteksi antibodi terhadap toksin Streptococcus beta-hemolitikus grup A sehingga membuktikan riwayat infeksi streptokokus sebagai penyebab GNAPS.",
+        "D": "SALAH. Urin lengkap hanya mengonfirmasi adanya hematuria dan proteinuria akibat radang glomerulus tanpa dapat mengidentifikasi etiologi streptokokus pencetusnya.",
+        "E": "SALAH. Mikroskopik urin hanya memperlihatkan sedimen eritrosit atau silinder eritrosit dan tidak menunjukkan bukti infeksi streptokokus sebelumnya."
+      }
+    },
+    {
+      "nomor": 20,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Laki-laki 30 tahun dengan keluhan lemas, sesak, dan nyeri dada memberat saat tarik nafas sejak 2 minggu yang lalu. Terdapat riwayat nyeri tenggorokan 2 minggu yang lalu, namun hanya diobati parasetamol. Dari hasil pemeriksaan fisik didapatkan TD 160/95. dari pemeriksaan laboratorium didapatkan Hb: 8,5, BUN/Cr: 1620/15. ASTO (-). Pada immunofluorensi hasil biopsy didapatkan 4-6 glomeruli sclerosis per bagian . Pada area mesangial IgA(2-3+), C3 (2+), kappa (1+0), rantai cahaya lambda (3+). Apakah diagnosa yang tepat?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "GNAPS",
+        "B": "Rapidly progressive GN",
+        "C": "Sindroma Nefritik",
+        "D": "Nefropati IgA",
+        "E": "Acute renal failure SOAL"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Diagnosis Kerja: NEFROPATI IG A\n\nDEFINISI DIAGNOSIS KERJA:NEFROPATI IG A\nAdalah nefropati yang disebabkan karena deposisi IgA di mesangium. IgA\nnefropati merupakan etiologi glomerulonefritis tersering di dunia, dan\nkarena ditemukan oleh Berger dan Hinglais pada tahun 1968, maka\npenyakit ini disebut juga sebagai Berger disease\n\nKLASIFIKASI DIAGNOSIS KERJA:NEFROPATI IG A\n\nDIAGNOSIS KERJA:\n● Genetik\n● Penyakit liver (sirosis / hepatitis B / hepatitis C)\n● Celiac disease\n● Dermatitis herpetiformis\n● Infeksi (HIV / bakteri)\nETIOLOGI DIAGNOSIS KERJA:NEFROPATI IG A\n\nDIAGNOSIS KERJA:\nGEJALA KLINIS DIAGNOSIS KERJA:NEFROPATI IG A\n\nDiagnosis definitif dapat ditegakan \ndengan biopsi ginjal. Deposisi IgA \ndan C3 di mesangial adalah temuan \ntersering. \nDIAGNOSIS KERJA:\nPP DIAGNOSIS KERJA:NEFROPATI IG A\n\nDIAGNOSIS KERJA:\nTERAPI DIAGNOSIS KERJA:NEFROPATI IG A\n● Adequate exercise and a low protein diet\n● Antiplatelet drugs \n● Antihypertensive drugs (renin-angiotensin system \ninhibitor: angiotensin receptor blocker)\n● Oral adrenocorticosteroid (prednisolone; Predonine)\n● Steroid pulse therapy\n● Tonsillectomy with steroid pulse therapy\n● Immunosuppresants\n\nSeorang perempuan berusia 62 tahun dibawa ke",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. GNAPS umumnya menunjukkan titer ASTO yang positif dan tidak memiliki dominasi deposisi IgA mesangial pada pemeriksaan imunofluoresensi.",
+        "B": "SALAH. Rapidly progressive glomerulonephritis (RPGN) secara histopatologi ditandai oleh pembentukan crescent pada mayoritas glomerulus, yang tidak disebutkan pada hasil biopsi.",
+        "C": "SALAH. Sindrom nefritik hanya menggambarkan kumpulan gejala klinis glomerulus dan belum mencerminkan kegagalan ekskresi ginjal akut yang berat.",
+        "D": "SALAH. Meskipun hasil biopsi menunjukkan deposisi IgA mesangial, kondisi klinis kegawatan pasien dengan lonjakan drastis BUN/kreatinin dalam 2 minggu serta gejala uremia berat diklasifikasikan sebagai gagal ginjal akut pada kunci soal ini.",
+        "E": "BENAR. Peningkatan ekstrem kadar BUN dan kreatinin dalam waktu singkat (2 minggu) yang disertai sindrom uremia (sesak napas, nyeri dada pleuritik, hipertensi, dan anemia) menunjukkan kondisi kegagalan fungsi ginjal akut (acute renal failure)."
+      }
+    },
+    {
+      "nomor": 21,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Laki-laki usia 48 tahun datang ke UGD dengan muntah dan sesak. Dari hasil pemeriksaan fisik didapatkan TD 170/110, HR 100x/menit, RR 32x/menit. Didapatkan edema tungkai kanan kiri, rales di kedua basal paru. Pemeriksaan laboratorium didapatkan Hb 7.2, MCV dan MCHC normal, Ur 220, Cr 38, BB = 60 kg. Dari pemeriksaan USG didapatkan ginjal tampak mengecil, densitas korteks meningkat, batas korteks dan medulla memudar. Diagnosis yang paling tepat adalah...",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "CKD st 1",
+        "B": "CKD st 2",
+        "C": "CKD st 3",
+        "D": "CKD st 4",
+        "E": "CKD st 5 SOAL"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Diagnosis Kerja: CKD ST 5\n\nDEFINISI DIAGNOSIS KERJA:CKD ST 5\n\nKLASIFIKASI DIAGNOSIS KERJA:CKD ST 5\n\nDIAGNOSIS KERJA:\nGEJALA KLINIS DIAGNOSIS KERJA:CKD ST 5\n\n● A\n○ Asidosis\n○ pH < 7\n● I\n○ Intoksikasi \n○ Methanol, lithium, salisilat\n● U\n○ Uremia \n○ Ur > 200, perikarditis, ensefalopati, disfungsi trombosit, neuropati\n● E\n○ Electrolyte imbalance\n○ K > 6.5, Na < 120 / > 155\n● O\n○ Overload \n○ Edema paru\nDIAGNOSIS KERJA:\nINDIKASI HD CITO\nDIAGNOSIS KERJA:\nCKD ST 5\n\nDIAGNOSIS KERJA:\nPP DIAGNOSIS KERJA:CKD ST 5\n\nDIAGNOSIS KERJA:\n● Kontrol tekanan darah\n○ Terapi pasien dengan TD > 140/90 dengan target TD < 140/90 untuk pasien dengan \nalbumin urin < 30mg/24 jam dan 130/80 untuk pasien dengan albumin urin \n>30mg/24 jam\n○ Obat : ACEi dan ARB\n● Batasi protein intake\n○ 0.8mg/kg/hari\n● Kontrol gula\n○ Target HbA1c < 7\n● Kontrol garam\n○ <2g/hari\n● Gaya hidup\n○ Olah raga 5x30 menit dalam 1 minggu \nTERAPI DIAGNOSIS KERJA:CKD ST 5",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. CKD stadium 1 memiliki LFG normal atau meningkat (≥90 mL/menit/1,73 m²) yang tidak sesuai dengan kadar kreatinin 38 mg/dL dan sindrom uremia berat.",
+        "B": "SALAH. CKD stadium 2 memiliki LFG 60–89 mL/menit/1,73 m² dan umumnya belum menimbulkan gejala uremia atau edema paru.",
+        "C": "SALAH. CKD stadium 3 memiliki LFG 30–59 mL/menit/1,73 m² sehingga jauh lebih tinggi dibandingkan nilai estimasi LFG pasien saat ini.",
+        "D": "SALAH. CKD stadium 4 memiliki LFG 15–29 mL/menit/1,73 m², sedangkan kadar kreatinin 38 mg/dL menghasilkan LFG jauh di bawah 15 mL/menit/1,73 m².",
+        "E": "BENAR. Kadar kreatinin 38 mg/dL (LFG <15 mL/menit/1,73 m²) disertai gejala uremia berat (muntah, sesak napas, rales paru), anemia (Hb 7,2 g/dL), dan gambaran USG ginjal mengecil dengan batas korteks-medula memudar memastikan diagnosis CKD stadium 5."
+      }
+    },
+    {
+      "nomor": 22,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Seorang anak laki-laki berusia 8 tahun dibawa orangtuanya ke UGD RS dengan keluhan utama bengkak pada kelopak mata sejak 3 hari yang lalu. Keluhan disertai bengkak pada tungkai, nyeri kepala, mata berkunang-kunang dan urin berwarna gelap. Empat minggu sebelum bengkak pasien mengalami borok bernanah yang bekasnya masih tampak hingga saat ini. Pasien baru pertama kali sakit seperti ini. Apakah pengobatan yang paling tepat?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Steroid",
+        "B": "Penicillin",
+        "C": "ACE inhibitor",
+        "D": "Antihistamin",
+        "E": "Diuretik SOAL"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Diagnosis Kerja: GNAPS\n\nDEFINISI DIAGNOSIS KERJA:GNAPS\nGNAPS adalah suatu bentuk peradangan glomerulus yang secara\nhistopatologi menunjukkan proliferasi & Inflamasi glomeruli yang\ndidahului oleh infeksi group A β-hemolytic streptococci (GABHS)\ndan ditandai dengan gejala nefritik seperti hematuria, edema,\nhipertensi, oliguria yang terjadi secara akut\nSindrom nefritik akut (SNA): suatu kumpulan gejala klinik \nberupa proteinuria, hematuria, azotemia, red blood cast, \noliguria & hipertensi (PHAROH) yang terjadi secara akut\n\nKLASIFIKASI DIAGNOSIS KERJA:GNAPS\n\nDIAGNOSIS KERJA:\nBakteri streptpcoccus \nbeta hemolitikus grup \nA yang biasanya \ndidapatkan melalui \ninfeksi saluran \npernafasan / infeksi \nkulit sebelumnya\nETIOLOGI DIAGNOSIS KERJA:GNAPS\n\nDIAGNOSIS KERJA:\nGEJALA KLINIS DIAGNOSIS KERJA:GNAPS\nGEJALA \nSINDROMA \nNEFRITIK :\n1. Hematuria\n2. Hipertensi\n3. Edema \n4. Azotemia\n5. Oliguria\n\nDIAGNOSIS KERJA:\nPENDEKATAN \nDIAGNOSIS\nDIAGNOSIS KERJA:\nGNAPS\n● Secara klinis dapat ditegakkan bila ditemukan :\n○ Hematuria\n○ Hipertensi\n○ Edema\n○ Oliguria\n● Pemeriksaan tambahan\n○ ASTO meningkat\n○ C3 mneurun\n○ Urinalisis : hematuria dan proteinuria\n● Diagnosis pasti jika didapati biakan streptokokus beta ",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Kortikosteroid tidak diindikasikan pada GNAPS karena penyakit ini umumnya sembuh sendiri dan steroid dapat memperberat hipertensi serta retensi cairan.",
+        "B": "BENAR. Pasien mengalami GNAPS yang didahului infeksi kulit streptokokus (borok bernanah), sehingga pemberian antibiotik golongan penisilin diindikasikan untuk mengeradikasi fokus infeksi Streptococcus beta-hemolitikus grup A dan memutus penularan.",
+        "C": "SALAH. Penghambat ACE tidak dianjurkan sebagai terapi awal pada fase akut GNAPS karena berisiko memicu hiperkalemia dan penurunan LFG lebih lanjut.",
+        "D": "SALAH. Antihistamin hanya berfungsi meredakan reaksi alergi atau pruritus dan tidak mengobati infeksi streptokokus maupun proses nefritis.",
+        "E": "SALAH. Diuretik hanya berperan sebagai terapi suportif untuk mengatasi edema dan kelebihan volume cairan, bukan mengeradikasi kuman penyebab GNAPS."
+      }
+    },
+    {
+      "nomor": 23,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Seorang laki-laki 22 tahun datang dengan edema pada orbita, tungkai, bengkak pada mata terutama pagi hari berkurang disore hari. TD 130/70 Edema (+), ascites (+), proteinuria ++++, tungkai bengkak. Pemeriksaan penunjang selanjutnya yang dilakukan pada pasien tersebut adalah...",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "USG abdomen",
+        "B": "Foto polos abdomen",
+        "C": "IVU/BNO",
+        "D": "Protein eshbach",
+        "E": "CT scan abdomen SOAL"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Diagnosis Kerja: SINDROM NEFROTIK\n\nDEFINISI DIAGNOSIS KERJA:SINDROM NEFROTIK\n\nKLASIFIKASI DIAGNOSIS KERJA:SINDROM NEFROTIK\n\nEtiologi SN dibagi 3 yaitu :\n● Kongenital\n● Primer/idiopatik\n● Sekunder mengikuti penyakit sistemik, antara lain lupus \neritematosus sistemik (LES), purpura Henoch Schonlein, \ndan lain lain. Pada konsensus ini hanya akan dibicarakan \nSN idiopatik.\nDIAGNOSIS KERJA:\nETIOLOGI DIAGNOSIS KERJA:SINDROM NEFROTIK\n\nDIAGNOSIS KERJA:\nGEJALA KLINIS DIAGNOSIS KERJA:SINDROM NEFROTIK\n\nDIAGNOSIS KERJA:\nPENDEKATAN \nDIAGNOSIS\nDIAGNOSIS KERJA:\nSINDROM NEFROTIK\n\nDIAGNOSIS KERJA:\n● Urinalisis. \n○ Biakan urin hanya dilakukan bila didapatkan gejala klinis yang mengarah kepada \ninfeksi saluran kemih.\n● Protein urin kuantitatif, dapat menggunakan urin 24 jam atau rasio \nprotein/kreatinin pada urin pertama pagi hari\n● Pemeriksaan darah\n○ Darah tepi lengkap (hemoglobin, leukosit, hitung jenis leukosit, trombosit, hematokrit, \nLED)\n○ Albumin dan kolesterol serum\n○ Ureum, kreatinin serta klirens kreatinin dengan cara klasik atau dengan rumus Schwartz\n○ Kadar komplemen C3; bila dicurigai lupus eritematosus sistemik pemeriksaan ditambah \ndengan komplemen C4, ANA (anti nuclear antibody), dan",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. USG abdomen hanya menilai ada tidaknya asites serta ukuran anatomis ginjal tanpa dapat mengkuantifikasi ekskresi protein urin.",
+        "B": "SALAH. Foto polos abdomen tidak memiliki peran dalam menilai kebocoran protein glomerulus pada sindrom nefrotik.",
+        "C": "SALAH. Pemeriksaan IVU/BNO menggunakan kontras intravena untuk menilai anatomi saluran kemih dan berisiko menimbulkan nefrotoksisitas.",
+        "D": "BENAR. Pemeriksaan protein Esbach (protein urin kuantitatif 24 jam) diperlukan pada pasien dengan proteinuria kualitatif (++++) dan edema khas sindrom nefrotik untuk memastikan adanya proteinuria masif (>3,5 g/24 jam).",
+        "E": "SALAH. CT scan abdomen merupakan pemeriksaan pencitraan dengan paparan radiasi dan biaya tinggi yang tidak diperlukan untuk konfirmasi sindrom nefrotik."
+      }
+    },
+    {
+      "nomor": 24,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Seorang wanita usia 69 tahun datang ke IGD rumah sakit dengan keluhan urin berwarna gelap dan tubuh terasa lemas. Dari hasil pemeriksaan fisik ditemukan peningkatan tekanan darah menjadi 200/110 mmHg, serta terdapat edema pada wajah dan kaki. Pemeriksaan laboratorium didapatkan proteinuria (++) dengan hematuria positif. Hasil pemeriksaan biokimia didapatkan kreatinin 25 mg/dL, ureum 380 mg/dL, albumin 3.5 g/dL. Berdasarkan kasus diatas pasien diduga menderita ?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Uretritis akut",
+        "B": "Pielonefritis",
+        "C": "Hipoalbuminemia",
+        "D": "Nefrolitiasis",
+        "E": "Glomerulonefritis SOAL"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Diagnosis Kerja: GLOMERULONEFRITIS\n\nDEFINISI DIAGNOSIS KERJA:GNAPS\nGNAPS adalah suatu bentuk peradangan glomerulus yang secara\nhistopatologi menunjukkan proliferasi & Inflamasi glomeruli yang\ndidahului oleh infeksi group A β-hemolytic streptococci (GABHS)\ndan ditandai dengan gejala nefritik seperti hematuria, edema,\nhipertensi, oliguria yang terjadi secara akut\nSindrom nefritik akut (SNA): suatu kumpulan gejala klinik \nberupa proteinuria, hematuria, azotemia, red blood cast, \noliguria & hipertensi (PHAROH) yang terjadi secara akut\n\nKLASIFIKASI DIAGNOSIS KERJA:GNAPS\n\nDIAGNOSIS KERJA:\nBakteri streptpcoccus \nbeta hemolitikus grup \nA yang biasanya \ndidapatkan melalui \ninfeksi saluran \npernafasan / infeksi \nkulit sebelumnya\nETIOLOGI DIAGNOSIS KERJA:GNAPS\n\nDIAGNOSIS KERJA:\nGEJALA KLINIS DIAGNOSIS KERJA:GNAPS\nGEJALA \nSINDROMA \nNEFRITIK :\n1. Hematuria\n2. Hipertensi\n3. Edema \n4. Azotemia\n5. Oliguria\n\nDIAGNOSIS KERJA:\nPENDEKATAN \nDIAGNOSIS\nDIAGNOSIS KERJA:\nGNAPS\n● Secara klinis dapat ditegakkan bila ditemukan :\n○ Hematuria\n○ Hipertensi\n○ Edema\n○ Oliguria\n● Pemeriksaan tambahan\n○ ASTO meningkat\n○ C3 mneurun\n○ Urinalisis : hematuria dan proteinuria\n● Diagnosis pasti jika didapati biakan strept",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Uretritis akut menimbulkan gejala disuria atau duh uretra tanpa menyebabkan hipertensi berat, edema wajah, maupun penurunan fungsi ginjal.",
+        "B": "SALAH. Pielonefritis ditandai demam tinggi, nyeri pinggang, dan piuria, bukan trias nefritik berupa hematuria, hipertensi berat, dan edema.",
+        "C": "SALAH. Kadar albumin serum pasien sebesar 3,5 g/dL masih berada dalam rentang normal sehingga bukan hipoalbuminemia.",
+        "D": "SALAH. Nefrolitiasis khas menimbulkan nyeri kolik pinggang dan hematuria tanpa proteinuria bermakna, edema wajah, maupun hipertensi berat akibat kelainan glomerulus.",
+        "E": "BENAR. Adanya hematuria (urin gelap), hipertensi berat (200/110 mmHg), dan edema wajah serta kaki yang disertai proteinuria (++) serta peningkatan ureum-kreatinin merupakan gambaran klinis khas glomerulonefritis."
+      }
+    },
+    {
+      "nomor": 25,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Wanita 34 tahun datang dengan keluhan nyeri saat berkemih sejak 2 hari lalu, keluhan disertai perasaan ingin berkemih terus-menerus. Dari pemeriksaan fisik didapatkan TD 120/70 mmhg, denyut nadi 90x/menit, frekuensi napas 18x/menit, suhu 37,5C. Pemeriksaan urine didapatkan lekosit esterase (+), nitrit (+), lekosit 40- 50/LPB, eritrosit 0-5/LPB. Apakah diagnose yang paling mungkin pada kasus ini?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Sistitis akut",
+        "B": "Pielonefritis akut",
+        "C": "Glomerulonefritis akut",
+        "D": "Gagal ginjal akut",
+        "E": "Glomerulonefritis pasca streptokokus SOAL"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Diagnosis Kerja: SISITITIS AKUT\n\nDEFINISI DIAGNOSIS KERJA:SISTITIS AKUT\n\nKLASIFIKASI DIAGNOSIS KERJA:PYELONEFRITIS AKUT\nDIAGNOSIS KERJA:\nSISTITIS AKUT\n\nDIAGNOSIS KERJA:\nETIOLOGI DIAGNOSIS KERJA:PYELONEFRITIS AKUT\nDIAGNOSIS KERJA:\nSISTITIS AKUT\n\nDIAGNOSIS KERJA:\nGEJALA KLINIS DIAGNOSIS KERJA:SISTITIS AKUT\n\nDIAGNOSIS KERJA:\nPENDEKATAN \nDIAGNOSIS\nDIAGNOSIS KERJA:\nSISTITIS AKUT\n\nDIAGNOSIS KERJA:\n● Urinalisis dilakukan untuk menentukan dua parameter penting : leukosit dan bakteri. Pemeriksaan\nrutin lainnya : warna, berat jenis dan pH, konsentrasi glukosa, protein, keton, darah dan bilirubin.\n● Pemeriksaan dipstick. Untuk mengetahui leukosituri, dipstik akan bereaksi dengan leucocyte esterase\n(suatu enzim yang terdapat dalam granul primer netrofil). Sedangkan untuk mengetahui bakteri,\ndipstik akan bereaksi dengan nitrit (yang merupakan hasil perubahan nitrat oleh enzym nitrate\nreductase pada bakteri)\n● Kultur urin. Untuk melihat jenis dan jumlah bakteri\n○ ≥103 cfu/mL uropatogen dalam sebuah urin sampel tengah dalam acute unkomplikata cystitis\npada wanita\n○ ≥104 cfu/mL uropathogen dalam sebuah MSU dalam acute unkomplikata pyelonephritis pada\nwanita\n○ ≥105 cfu/mL uropathogen dalam sebuah M",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Gejala iritatif saluran kemih bawah berupa disuria dan urgensi tanpa demam tinggi atau nyeri pinggang yang disertai leukosit esterase (+), nitrit (+), serta piuria (40–50/LPB) sangat khas untuk sistitis akut.",
+        "B": "SALAH. Pielonefritis akut merupakan infeksi saluran kemih atas yang umumnya disertai demam tinggi (>38°C), menggigil, dan nyeri ketok sudut kostovertebra.",
+        "C": "SALAH. Glomerulonefritis akut bermanifestasi sebagai hematuria dominan, edema, dan hipertensi, bukan keluhan disuria dengan piuria dan nitrit positif.",
+        "D": "SALAH. Gagal ginjal akut ditandai oliguria dan kenaikan mendadak kreatinin serum, bukan infeksi lokal saluran kemih bawah dengan leukosituria dan nitrit positif.",
+        "E": "SALAH. Glomerulonefritis pasca-streptokokus ditandai sindrom nefritik pasca-infeksi faring atau kulit, bukan infeksi bakteri langsung pada kandung kemih."
+      }
+    },
+    {
+      "nomor": 26,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Laki-laki 56 tahun datang ke UGD dengan keluhan sesak. Setelah dilakukan anamnesis dan pemeriksaan didapatkan diagnosa pasien gagal jantung. Setelah dilakukan pemeriksaan laboratorium ditemukan adanya peningkatan kadar ureum dan kreatinin serum dalam darah. Pasien mengatakan baru pertama kali mengalami hal seperti ini, riwayat hipertensi dan diabetes mellitus sebelumnya disangkal. Kemungkinan diagnosa sekunder pada kasus ini adalah ?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "CKD",
+        "B": "AKI ec prerenal",
+        "C": "AKI ec renal",
+        "D": "DKD",
+        "E": "AKI ec postrenal SOAL"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Diagnosis Kerja: AKI pre renal ec CHF\n\nDEFINISI DIAGNOSIS KERJA:AKI pre renal ec CHF\n\nKLASIFIKASI DIAGNOSIS KERJA:AKI pre renal ec CHF\n\nDIAGNOSIS KERJA:\nETIOLOGI DIAGNOSIS KERJA:AKI pre renal ec CHF\n\nDIAGNOSIS KERJA:\nTatalaksana penyebab utama \n● Pre renal : rehidrasi\n● Intra renal \n● Post renal : hilangkan obstruksi\nSelalu monitor TTV dan input:output\nTERAPI DIAGNOSIS KERJA:AKI pre renal ec CHF",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Penyakit ginjal kronis (CKD) berlangsung lebih dari 3 bulan dan umumnya disertai riwayat hipertensi atau diabetes melitus, sedangkan pasien ini baru pertama kali mengalami keluhan tersebut.",
+        "B": "BENAR. Gagal jantung menurunkan curah jantung sehingga perfusi ginjal berkurang dan memicu gangguan ginjal akut tipe prerenal (sindrom kardiorenal akut) dengan peningkatan ureum dan kreatinin serum.",
+        "C": "SALAH. AKI tipe renal (intrinsik) disebabkan oleh kerusakan parenkim ginjal langsung seperti nekrosis tubular akut atau glomerulonefritis, bukan sekadar hipoperfusi akibat gagal jantung.",
+        "D": "SALAH. Diabetic Kidney Disease (DKD) merupakan komplikasi mikrovaskular kronis diabetes melitus, sedangkan riwayat diabetes melitus pada pasien ini disangkal.",
+        "E": "SALAH. AKI tipe postrenal terjadi akibat obstruksi saluran kemih seperti nefrolitiasis atau pembesaran prostat, yang tidak ditemukan pada kasus ini."
+      }
+    },
+    {
+      "nomor": 27,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Seorang laki-laki usia 40 thn, datang ke UGD dengan keluhan badan lemah, mual muntah dan kencing berbusa sejak 1 bulan lalu. Dari pemeriksaan fisik didapatkan TD 150/100 mmHg, denyut nadi 98x/menit, laju pernapasan 18x/menit, dan suhu 36,3C. Pemeriksaan penunjang didapatkan azotemia renal disertai dengan proteinuria dan hematuria. Pada pemeriksaan biopsi ginjal ditemukan gambaran proliferasi sel epitel dan migrasi monosit/makrofag ke kapsul Bowman seperti gambar dibawah ini. Kemungkinan diagnosa pada kasus ini ?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Glomerulosklerosis focal segmental",
+        "B": "Sindroma nefrotik",
+        "C": "IgA nefropati",
+        "D": "Rapidly progressive glomerulonefritis",
+        "E": "Glomerulonefritis pasca streptokokus SOAL"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Diagnosis Kerja: RPGN\n\nAdalah sindroma paling agresif dari glomerulonefritis akut, yang ditandai\ndengan hilangnya fungsi ginjal (50%) dalam 3 bulan dengan pembentukan\nbulan sabit (crescent) sebanyak 50-75% pada glomerulus yang terlihat\npada biopsi ginjal. Hal ini menyebabkan RPGN sering disebut sebagai\ncrescentic GN.\nPenyakit ini memiliki progresivitas paling cepat menuju gagal ginjal akut\n(dalam beberapa hari / minggu)\nDEFINISI DIAGNOSIS KERJA:RPGN\n\nKLASIFIKASI DIAGNOSIS KERJA:RPGN\nBerdasarkan pola immunoflorescent :\n\nDIAGNOSIS KERJA:\n50% disebabkan karena penyakit yang mendasari \nseperti sindroma Goodpasture, SLE, granulomatosis \nWegener. Sedangkan sisanya idiopatik\nETIOLOGI DIAGNOSIS KERJA:RPGN\n\nDIAGNOSIS KERJA:\n● Sindroma nefritik akut\n● Hematuria mikroskopik\n● Proteinuria\n● Oliguria / anuria\n● Disertai penyakit sisemik\nGEJALA KLINIS DIAGNOSIS KERJA:RPGN\n\nDIAGNOSIS KERJA:\n● Urinalisis \n○ Hematuria\n○ Proteinurian (dapat lebih dari 3g/24jam)\n○ Silinder urin (+)\n● Peningkatan Ur/Cr\n● Analisis serum\n○ Antibodi anti GBM ⇒ RPGN tipe I\n○ ANA test (+) ⇒ SLE + RPGN tipe II\n○ ANCA test (+) ⇒ RGN tipe III\n● Biopsi ginjal\n○ Pembentukan crescent (proliferasi sel \nparietal, migrasi sel monos",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Glomerulosklerosis fokal segmental umumnya bermanifestasi sebagai sindrom nefrotik dan memperlihatkan sklerosis segmental pada biopsi tanpa gambaran proliferasi bulan sabit yang dominan.",
+        "B": "SALAH. Sindrom nefrotik ditandai oleh proteinuria masif, hipoalbuminemia, edema anasarka, dan hiperkolesterolemia tanpa hematuria maupun gambaran crescent pada kapsul Bowman.",
+        "C": "SALAH. Nefropati IgA biasanya bermanifestasi sebagai hematuria berulang pasca-infeksi saluran napas atas dengan deposit IgA di mesangium, bukan pembentukan crescent agresif.",
+        "D": "BENAR. Azotemia progresif disertai proteinuria, hematuria, hipertensi, serta biopsi ginjal yang menunjukkan proliferasi sel epitel dan migrasi monosit/makrofag ke kapsul Bowman (gambaran bulan sabit/crescent) merupakan ciri khas Rapidly Progressive Glomerulonephritis (RPGN).",
+        "E": "SALAH. Glomerulonefritis pasca-streptokokus khas terjadi pasca-infeksi faringitis atau pioderma dengan gambaran biopsi proliferasi endokapiler dan umumnya bersifat swasirna."
+      }
+    },
+    {
+      "nomor": 28,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Wanita usia 70 tahun, dibawa ke UGD karena penurunan kesadaran sejak 2 jam sebelumnya. Pasien riwayat mual muntah sudah 3 hari. Pemeriksaan fisik: GCS 345, TB 150 cm, BB 48 kg, TD 130/80, nadi 124 x/menit reguler isi kurang, RR 30 x/menit dalam, t 36C. Ronki basah di kedua lapang paru, peristaltik meningkat, turgor kurang, akral dingin, edema di kedua tungkai. Pemeriksaan laboratorium Hb 8.2; leukosit 11.000; hematokrit 52; trombosit 364.000; ureum 210; kreatinin 5.4. Diagnosa yang paling mungkin adalah:",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Ensefalopati uremikum",
+        "B": "Chronic kidney disease",
+        "C": "Acute kidney injury",
+        "D": "Acute renal failure",
+        "E": "Sindroma nefritik SOAL"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Diagnosis Kerja: ENSEFALOPATI UREMIKUM\n\nDEFINISI\n DIAGNOSIS KERJA:\nENSEFALOPATI UREMIKUM\n\nKLASIFIKASI DIAGNOSIS KERJA:ENSEFALOPATI UREMIKUM\n\nDIAGNOSIS KERJA:\nETIOLOGI DIAGNOSIS KERJA:ENSEFALOPATI UREMIKUM\n\nDIAGNOSIS KERJA:\nGEJALA KLINIS\n● Tremor is common, but other\ninvoluntary movements such as\nfasciculations, multifocal\nmyoclonus, chorea, asterixis or\nseizures are seen in patients at\nvarious times.\n● Asterixis or flapping tremor is a\ndramatic problem, with jerking\nmovements arising from lapses of\nposture holding, as of the\noutstretched hands.\nDIAGNOSIS KERJA:\nENSEFALOPATI UREMIKUM\n\nDIAGNOSIS KERJA:\n● A lumbar puncture is primarily performed\nto exclude an infectious cause of\nencephalopathy.\n● CT or MRI of the head are only indicated\nwhen focal signs are present on physical\nexamination and to exclude the presence\nof a subdural hematoma, ischemic stroke\nor hydrocephalus.\n● Electroencephalographic (EEG) are non-\nspecific but correlate with clinical\nsymptoms and, therefore, may be of\ndiagnostic value\nPP DIAGNOSIS KERJA:ENSEFALOPATI UREMIKUM\n\nDIAGNOSIS KERJA:\nTERAPI DIAGNOSIS KERJA:ENSEFALOPATI UREMIKUM",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Penurunan kesadaran mendadak disertai peningkatan berat ureum (210 mg/dL) dan kreatinin (5,4 mg/dL), pernapasan cepat dan dalam (asidosis metabolik), edema tungkai, serta anemia mengarah pada komplikasi neurologis gagal ginjal yaitu ensefalopati uremikum.",
+        "B": "SALAH. Chronic kidney disease merupakan penyakit dasar kronis yang ditandai oleh anemia (Hb 8,2 g/dL), tetapi tidak secara spesifik mendeskripsikan kondisi kegawatdaruratan penurunan kesadaran akut pasien.",
+        "C": "SALAH. Acute kidney injury menjelaskan penurunan fungsi ginjal secara akut, namun tidak merangkum manifestasi klinis utama berupa penurunan kesadaran akibat akumulasi toksin uremik.",
+        "D": "SALAH. Acute renal failure adalah istilah lama untuk AKI yang hanya merujuk pada gagal ginjal akut tanpa menjelaskan komplikasi ensefalopati yang dialami pasien.",
+        "E": "SALAH. Sindrom nefritik ditandai hematuria, hipertensi, dan edema ringan-sedang, bukan gambaran uremia berat dengan penurunan kesadaran akut."
+      }
+    },
+    {
+      "nomor": 29,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Seorang laki-laki 19 tahun, datang ke poliklinik dengan keluhan bengkak pada seluruh tubuh. Bengkak diawali pada kelopak mata dan kemudian berlanjut pada badan dan kedua tungkai. Pada pemeriksaan urine didapatkan proteinuria ++++, oval fat bodies (+). Apakah mekanisme yang menyebabkan keluhan pasien?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Malnutrisi",
+        "B": "Autoimun",
+        "C": "Hipoalbuminemia",
+        "D": "Dislipidemia",
+        "E": "Obstruktif SOAL"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Diagnosis Kerja: SINDROM NEFROTIK\n\nDEFINISI DIAGNOSIS KERJA:SINDROM NEFROTIK\n\nKLASIFIKASI DIAGNOSIS KERJA:SINDROM NEFROTIK\n\nEtiologi SN dibagi 3 yaitu :\n● Kongenital\n● Primer/idiopatik\n● Sekunder mengikuti penyakit sistemik, antara lain lupus \neritematosus sistemik (LES), purpura Henoch Schonlein, \ndan lain lain. Pada konsensus ini hanya akan dibicarakan \nSN idiopatik.\nDIAGNOSIS KERJA:\nETIOLOGI DIAGNOSIS KERJA:SINDROM NEFROTIK\n\nDIAGNOSIS KERJA:\nGEJALA KLINIS DIAGNOSIS KERJA:SINDROM NEFROTIK\n\nDIAGNOSIS KERJA:\nPENDEKATAN \nDIAGNOSIS\nDIAGNOSIS KERJA:\nSINDROM NEFROTIK\n\nDIAGNOSIS KERJA:\n● Urinalisis. \n○ Biakan urin hanya dilakukan bila didapatkan gejala klinis yang mengarah kepada \ninfeksi saluran kemih.\n● Protein urin kuantitatif, dapat menggunakan urin 24 jam atau rasio \nprotein/kreatinin pada urin pertama pagi hari\n● Pemeriksaan darah\n○ Darah tepi lengkap (hemoglobin, leukosit, hitung jenis leukosit, trombosit, hematokrit, \nLED)\n○ Albumin dan kolesterol serum\n○ Ureum, kreatinin serta klirens kreatinin dengan cara klasik atau dengan rumus Schwartz\n○ Kadar komplemen C3; bila dicurigai lupus eritematosus sistemik pemeriksaan ditambah \ndengan komplemen C4, ANA (anti nuclear antibody), dan",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Malnutrisi dapat menurunkan sintesis albumin, namun temuan proteinuria ++++ dan oval fat bodies (+) membuktikan penyebab utamanya adalah kebocoran protein melalui ginjal.",
+        "B": "SALAH. Reaksi autoimun merupakan salah satu etiologi sekunder sindrom nefrotik, bukan mekanisme langsung yang menyebabkan akumulasi cairan di jaringan interstisial.",
+        "C": "BENAR. Proteinuria masif (++++) pada sindrom nefrotik mengakibatkan kehilangan albumin berlebih melalui urin sehingga terjadi hipoalbuminemia yang menurunkan tekanan onkotik intravaskular dan memicu edema seluruh tubuh.",
+        "D": "SALAH. Dislipidemia dan lipiduria (oval fat bodies) merupakan kompensasi sekunder hati terhadap hipoalbuminemia, bukan mekanisme langsung terjadinya edema.",
+        "E": "SALAH. Mekanisme obstruktif seperti sumbatan limfatik atau vena menimbulkan edema lokal atau asimetris, bukan edema anasarka yang diawali dari kelopak mata."
+      }
+    },
+    {
+      "nomor": 30,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Laki-laki usia 60 tahun ke UGD RS keluhan buang air kecil sedikit sejak 5 hari yang lalu disertai badan lemas dan nyeri pinggang sejak 6 bulan yang lalu. Sebelumnya pasien pernah mengalami keluhan serupa dan didiagnosa dengan batu ginjal. Pemeriksaan fisik tanda vital tekanan darah 190/100 mmHg, denyut nadi 90x/m, laju pernapasan 20 x/m. Pemeriksaan laboratorium didapatkan Hb 8,9 g/dl. Pemeriksaan penunjang yang tepat untuk menegakkan diagnosa?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Globulin",
+        "B": "BUN/kreatinin",
+        "C": "Albumin",
+        "D": "Gamma GT",
+        "E": "SGOT/ SGPT SOAL"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Diagnosis Kerja: ACKD\n\nAcute kidney injury is a medical emergency characterised by a rapid\n(hours to days) fall in glomerular filtration rate. Rapidly declining renal\nfunction is therefore highly likely to be due to an acute deterioration of\nCKD, termed acute-on-chronic kidney disease\nDEFINISI DIAGNOSIS KERJA:ACKD\n\nKLASIFIKASI DIAGNOSIS KERJA:ACKD\n\nDIAGNOSIS KERJA:\nETIOLOGI DIAGNOSIS KERJA:ACKD\n\nAnamnesis :\n● Any recent acute illness\n● Symptoms suggestive of outflow obstruction such as prostate symptoms \nor abdominal pain in acute obstruction\n● A history of abdominal or pelvic malignancy causing obstruction or \nmyeloma causing intrinsic injury from heavy proteinuria\n● Systemic symptoms, such as a rash, joint or muscle pain suggesting an \nunderlying systemic disease or vasculitis\n● Current prescribed and over-the-counter medicine use or recent contrast \nradiology\n● Pre-existing conditions or a family history of renal disease\nDIAGNOSIS KERJA:\nGEJALA KLINIS DIAGNOSIS KERJA:ACKD\n\nDIAGNOSIS KERJA:\nPENDEKATAN \nDIAGNOSIS\nDIAGNOSIS KERJA:\nACKD\n\nBUN/Cr ratio \nbisa digunakan \nuntuk \nmembedakan \nAKI dan CKD\n\nDIAGNOSIS KERJA:\nTERAPI DIAGNOSIS KERJA:ACKD\n\nDEFINISI DIAGNOSIS KERJA:AKI pre renal ",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Pemeriksaan globulin serum tidak digunakan untuk menilai fungsi filtrasi maupun derajat kerusakan ginjal pada penyakit ginjal kronis atau ACKD.",
+        "B": "SALAH. Rasio BUN/kreatinin lebih sering dipakai untuk membedakan azotemia prerenal dengan intrinsik dibandingkan menilai status albuminemia maupun kebocoran protein pada kerusakan ginjal kronis.",
+        "C": "BENAR. Pemeriksaan albumin (serum maupun albumin urin) penting dilakukan pada pasien dengan dugaan penyakit ginjal kronis/ACKD untuk menilai derajat kebocoran protein glomerulus, status nutrisi, serta risiko komplikasi sindrom nefrotik.",
+        "D": "SALAH. Gamma GT (GGT) merupakan enzim penanda gangguan hepatobilier dan saluran empedu, bukan untuk mengevaluasi kelainan ginjal.",
+        "E": "SALAH. SGOT dan SGPT adalah enzim transaminase untuk menilai kerusakan parenkim hati sehingga tidak relevan untuk menegakkan diagnosis gangguan ginjal."
+      }
+    },
+    {
+      "nomor": 31,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Perempuan 22 tahun datang ke poliklinik RS dengan keluhan lemas dan nyeri sendi hilang timbul sejak 3 bulan yang lalu. Pada pemeriksaan fisik didapatkan tanda vital dalam batas normal, alopecia (+), discoid rash (+), sendi-sendi tangan bengkak. Hasil pemeriksaan laboratorium didapatkan Hb 8.3 g/dL, hematokrit 39%, eritrosit 3.1 juta/mm3, leukosit 7.000/mm3, trombosit 200.000/mm3, proteinuria (+++) Ur 100 Cr 2.4. Apakah diagnosis yang paling mungkin saat ini?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Leukimia akut",
+        "B": "Pericarditis lupus",
+        "C": "Acute cutaneous lupus",
+        "D": "Lupus nefritis",
+        "E": "Rheumatoid arthritis SOAL DIAGNOSIS KERJA:LUPUS NEPHRITIS"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Diagnosis Kerja: JAWABAN\n\nLupus eritematosus sistemik (systemic lupus erythematosus)\n(SLE) merupakan penyakit inflamasi autoimun kronis dengan\netiologi yang belum diketahui serta manifestasi klinis,\nperjalanan penyakit dan prognosis yang sangat beragam.\nDEFINISI DIAGNOSIS KERJA:SYSTEMIC LUPUS ERYTHEMATOSUS\n\nKRITERIA \nDIAGNOSIS\nDIAGNOSIS KERJA:\nSYSTEMIC LUPUS ERYTHEMATOSUS\nDiagnosis \nSLE jika \nterpenuhi \n4 dari 11 \nkriteria\n\nDIAGNOSIS KERJA:\nKRITERIA \nDIAGNOSIS\nDIAGNOSIS KERJA:\nSYSTEMIC LUPUS ERYTHEMATOSUS\n\nDIAGNOSIS KERJA:\nGEJALA KLINIS DIAGNOSIS KERJA:SYSTEMIC LUPUS ERYTHEMATOSUS\n\nPemeriksaan penunjang minimal yang harus dilakukan untuk diagnosis dan monitor :\n● Hemoglobin, leukosit, hitung jenis sel, laju endap darah (LED)\n● Urin rutin dan mikroskopik, protein kuantitatif 24 jam, dan bila diperlukan kreatinin urin\n● Kimia darah (ureum, kreatinin, fungsi hati, pro il lipid)\n○ Setiap 3-6 bulan bila pasien stabil\n● PT, aPTT pada sindroma antifosfolipid\n● Serologi ANA\n○ pemeriksaan hanya untuk awal diagnosis, tidak diperlukan untuk monitoring\n● anti-dsDNA, komplemen (C3,C4)\n○ Setiap 3-6 bulan pada pasien dengan penyakit ginjal aktif.\n● Foto polos thorax\nDIAGNOSIS KERJA:\nPP DIAGNOSIS",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Leukemia akut umumnya bermanifestasi sebagai pansitopenia atau leukositosis dengan sel blas, demam, dan perdarahan, bukan alopesia, ruam diskoid, dan proteinuria.",
+        "B": "SALAH. Perikarditis lupus ditandai nyeri dada pleuritik atau tanda efusi perikardium yang tidak ditemukan pada pemeriksaan fisik pasien ini.",
+        "C": "SALAH. Acute cutaneous lupus hanya menggambarkan manifestasi kulit akut SLE dan tidak mencakup keterlibatan ginjal berupa proteinuria (+++) serta azotemia.",
+        "D": "BENAR. Pasien memenuhi kriteria SLE (perempuan muda, artritis tangan, alopesia, discoid rash, anemia) disertai keterlibatan ginjal berupa proteinuria (+++) dan peningkatan ureum (100 mg/dL) serta kreatinin (2,4 mg/dL), sehingga diagnosisnya adalah lupus nefritis.",
+        "E": "SALAH. Rheumatoid arthritis terutama menyebabkan poliartritis simetris kronis tanpa disertai ruam diskoid, alopesia, maupun proteinuria dengan gangguan fungsi ginjal."
+      }
+    },
+    {
+      "nomor": 32,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Seorang laki-laki usia 63 tahun diantar ke UGD RS dengan keluhan sesak nafas yang makin memberat. Keluarga pasien mengaku BAK pasien sedikit sekali dan sering gatal di seluruh tubuh. Pemeriksaan fisik didapatkan TD 180/110, HR 100x/menit, RR 30x/menit, konjungtiva anemis, didapatkan edema tungkai kanan kiri, rhonki di kedua basal paru. Pemeriksaan laboratorium didapatkan Hb 6.6 g/dL, Hct 19.6%, MCV 83 fl, MCH 28.1 pg, leukosit 11.100/µL, trombosit 188.000/µL, ureum 236 mg/dL, kreatinin 14 mg/dL, Natrium 136, Kalium 5,0. Apakah diagnosa yang tepat pada pasien tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "ensefalopati uremikum",
+        "B": "chronic kidney disease",
+        "C": "chronic heart failure",
+        "D": "acute renal failure",
+        "E": "Acute on chronic kidney disease SOAL"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Diagnosis Kerja: ACKD\n\nAcute kidney injury is a medical emergency characterised by a rapid\n(hours to days) fall in glomerular filtration rate. Rapidly declining renal\nfunction is therefore highly likely to be due to an acute deterioration of\nCKD, termed acute-on-chronic kidney disease\nDEFINISI DIAGNOSIS KERJA:ACKD\n\nKLASIFIKASI DIAGNOSIS KERJA:ACKD\n\nDIAGNOSIS KERJA:\nETIOLOGI DIAGNOSIS KERJA:ACKD\n\nAnamnesis :\n● Any recent acute illness\n● Symptoms suggestive of outflow obstruction such as prostate symptoms \nor abdominal pain in acute obstruction\n● A history of abdominal or pelvic malignancy causing obstruction or \nmyeloma causing intrinsic injury from heavy proteinuria\n● Systemic symptoms, such as a rash, joint or muscle pain suggesting an \nunderlying systemic disease or vasculitis\n● Current prescribed and over-the-counter medicine use or recent contrast \nradiology\n● Pre-existing conditions or a family history of renal disease\nDIAGNOSIS KERJA:\nGEJALA KLINIS DIAGNOSIS KERJA:ACKD\n\nDIAGNOSIS KERJA:\nPENDEKATAN \nDIAGNOSIS\nDIAGNOSIS KERJA:\nACKD\n\nBUN/Cr ratio \nbisa digunakan \nuntuk \nmembedakan \nAKI dan CKD\n\nDIAGNOSIS KERJA:\nTERAPI DIAGNOSIS KERJA:ACKD",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Ensefalopati uremikum ditandai oleh penurunan kesadaran atau kelainan neurologis akibat toksin uremik, yang tidak dilaporkan pada pasien ini.",
+        "B": "SALAH. Chronic kidney disease saja tidak menggambarkan episode perburukan akut berupa sesak napas yang memberat dan oliguria mendadak.",
+        "C": "SALAH. Chronic heart failure primer tidak menjelaskan tingginya kadar ureum (236 mg/dL), kreatinin (14 mg/dL), pruritus uremikum, dan anemia berat normositik normokromik (Hb 6,6 g/dL).",
+        "D": "SALAH. Acute renal failure murni tidak menjelaskan adanya anemia normositik normokromik berat dan pruritus uremikum yang menandakan proses gagal ginjal kronis telah berlangsung lama.",
+        "E": "BENAR. Perburukan akut berupa sesak napas memberat (edema paru) dan oliguria pada pasien yang sudah memiliki tanda penyakit ginjal kronis (anemia normositik normokromik berat Hb 6,6 g/dL, pruritus, kreatinin 14 mg/dL) merupakan gambaran Acute on Chronic Kidney Disease (ACKD)."
+      }
+    },
+    {
+      "nomor": 33,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Seorang laki-laki usia 63 tahun diantar ke UGD RS dengan keluhan sesak nafas yang makin memberat. Keluarga pasien mengaku BAK pasien sedikit sekali dan sering gatal di seluruh tubuh. Pemeriksaan fisik didapatkan TD 180/110, HR 100x/menit, RR 30x/menit, konjungtiva anemis, didapatkan edema tungkai kanan kiri, rhonki di kedua basal paru. Pemeriksaan laboratorium didapatkan Hb 6.6 g/dL, Hct 19.6%, MCV 83 fl, MCH 28.1 pg, leukosit 11.100/µL, trombosit 188.000/µL, ureum 236 mg/dL, kreatinin 14 mg/dL, Natrium 136, Kalium 4,2. Tatalaksana awal yang tepat pada pasien tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Kombinasi insulin dan dextrose intravena untuk menurunkan kalium",
+        "B": "Nebulizer beta adrenergik untuk mengurangi sesak",
+        "C": "Hemodialisa untuk mengatasi sindrom uremikum",
+        "D": "Diuretik untuk mengatasi overload cairan",
+        "E": "ACE inhibitor untuk menurunkan tekanan darah SOAL"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Diagnosis Kerja: ACKD\n\nAcute kidney injury is a medical emergency characterised by a rapid\n(hours to days) fall in glomerular filtration rate. Rapidly declining renal\nfunction is therefore highly likely to be due to an acute deterioration of\nCKD, termed acute-on-chronic kidney disease\nDEFINISI DIAGNOSIS KERJA:ACKD\n\nKLASIFIKASI DIAGNOSIS KERJA:ACKD\n\nDIAGNOSIS KERJA:\nETIOLOGI DIAGNOSIS KERJA:ACKD\n\nAnamnesis :\n● Any recent acute illness\n● Symptoms suggestive of outflow obstruction such as prostate symptoms \nor abdominal pain in acute obstruction\n● A history of abdominal or pelvic malignancy causing obstruction or \nmyeloma causing intrinsic injury from heavy proteinuria\n● Systemic symptoms, such as a rash, joint or muscle pain suggesting an \nunderlying systemic disease or vasculitis\n● Current prescribed and over-the-counter medicine use or recent contrast \nradiology\n● Pre-existing conditions or a family history of renal disease\nDIAGNOSIS KERJA:\nGEJALA KLINIS DIAGNOSIS KERJA:ACKD\n\nDIAGNOSIS KERJA:\nPENDEKATAN \nDIAGNOSIS\nDIAGNOSIS KERJA:\nACKD\n\nBUN/Cr ratio \nbisa digunakan \nuntuk \nmembedakan \nAKI dan CKD\n\nDIAGNOSIS KERJA:\nTERAPI DIAGNOSIS KERJA:ACKD",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Kombinasi insulin dan dekstrosa intravena diindikasikan untuk kegawatdaruratan hiperkalemia berat, sedangkan kadar kalium pasien masih normal (4,2 mEq/L).",
+        "B": "SALAH. Nebulizer beta-adrenergik digunakan untuk mengatasi bronkospasme pada asma atau PPOK, bukan sesak akibat edema paru/overload cairan dan asidosis uremikum.",
+        "C": "BENAR. Pasien mengalami sindrom uremikum berat (ureum 236 mg/dL, kreatinin 14 mg/dL, pruritus) disertai oliguria dan overload cairan (ronki basah basal dan edema tungkai), yang merupakan indikasi mutlak dilakukannya hemodialisis segera.",
+        "D": "SALAH. Diuretik sering tidak efektif pada gagal ginjal berat dengan kreatinin 14 mg/dL serta tidak mampu mengeliminasi toksin uremik yang menumpuk.",
+        "E": "SALAH. ACE inhibitor dikontraindikasikan pada penurunan fungsi ginjal berat atau akut karena dapat menurunkan laju filtrasi glomerulus lebih lanjut dan memicu hiperkalemia."
+      }
+    },
+    {
+      "nomor": 34,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Pasien laki-laki 16 tahun, dibawa dengan keluhan bengkak seluruh tubuh. Pada awalnya pasien mengalami bengkak pada kemaluan dan buah zakar sejak 3 hari yang lalu tanpa disertai nyeri atau gangguan berkemih, kemudian saat bangun tidur keesokan harinya, pasien terlihat bengkak seluruh tubuh. Pasien mempunyai riwayat keluhan yang sama berulang 3 kali sejak pertama kali 2 tahun yang lalu, terakhir kambuh sekitar 6 bulan yang lalu. Pemeriksaan fisik didapatkan TD 100/60, denyut nadi 96x/menit, suhu 36C. Pemeriksaan laboratorium didapatkan Hb 11,7 g/dL, lekosit 5400/uL, trombosit 250.000, kolesterol total 730 mg, albumin 1,38 g/dl, ureum 36 mg/dL, kreatinin 0,8 mg/dL, proteinuria +4. Diagnosa yang tepat pada kasus ini ?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Penyakit ginjal kronis",
+        "B": "Sindroma nefrotik relaps jarang",
+        "C": "Sindroma nefrotik relaps sering",
+        "D": "Sindroma nefrotik dependen steroid",
+        "E": "Sindroma nefritik SOAL"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Diagnosis Kerja: SINDROMA NEFROTIK\n\nDEFINISI DIAGNOSIS KERJA:SINDROM NEFROTIK\n\nKLASIFIKASI DIAGNOSIS KERJA:SINDROM NEFROTIK\n\nEtiologi SN dibagi 3 yaitu :\n● Kongenital\n● Primer/idiopatik\n● Sekunder mengikuti penyakit sistemik, antara lain lupus \neritematosus sistemik (LES), purpura Henoch Schonlein, \ndan lain lain. Pada konsensus ini hanya akan dibicarakan \nSN idiopatik.\nDIAGNOSIS KERJA:\nETIOLOGI DIAGNOSIS KERJA:SINDROM NEFROTIK\n\nDIAGNOSIS KERJA:\nGEJALA KLINIS DIAGNOSIS KERJA:SINDROM NEFROTIK\n\nDIAGNOSIS KERJA:\nPENDEKATAN \nDIAGNOSIS\nDIAGNOSIS KERJA:\nSINDROM NEFROTIK\n\nDIAGNOSIS KERJA:\n● Urinalisis. \n○ Biakan urin hanya dilakukan bila didapatkan gejala klinis yang mengarah kepada \ninfeksi saluran kemih.\n● Protein urin kuantitatif, dapat menggunakan urin 24 jam atau rasio \nprotein/kreatinin pada urin pertama pagi hari\n● Pemeriksaan darah\n○ Darah tepi lengkap (hemoglobin, leukosit, hitung jenis leukosit, trombosit, hematokrit, \nLED)\n○ Albumin dan kolesterol serum\n○ Ureum, kreatinin serta klirens kreatinin dengan cara klasik atau dengan rumus Schwartz\n○ Kadar komplemen C3; bila dicurigai lupus eritematosus sistemik pemeriksaan ditambah \ndengan komplemen C4, ANA (anti nuclear antibody), da",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Penyakit ginjal kronis ditandai penurunan LFG persisten dan peningkatan ureum-kreatinin, sedangkan ureum (36 mg/dL) dan kreatinin (0,8 mg/dL) pasien dalam batas normal.",
+        "B": "SALAH. Sindrom nefrotik relaps jarang merujuk pada kekambuhan minimal setelah remisi, bukan riwayat kekambuhan berulang hingga 3 kali dalam perjalanan penyakit pasien ini.",
+        "C": "BENAR. Pasien memenuhi kriteria sindrom nefrotik (edema anasarka, proteinuria +4, hipoalbuminemia 1,38 g/dL, hiperkolesterolemia 730 mg/dL) dengan riwayat kekambuhan berulang sebanyak 3 kali sejak 2 tahun terakhir yang diklasifikasikan sebagai sindrom nefrotik relaps sering.",
+        "D": "SALAH. Sindrom nefrotik dependen steroid terjadi apabila relaps muncul saat penurunan dosis steroid atau dalam 14 hari setelah steroid dihentikan, yang riwayatnya tidak disebutkan pada kasus.",
+        "E": "SALAH. Sindrom nefritik khas ditandai hematuria, hipertensi, dan azotemia dengan proteinuria ringan-sedang, bukan tekanan darah normal disertai proteinuria +4 dan hipoalbuminemia berat."
+      }
+    },
+    {
+      "nomor": 35,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Seorang laki-laki usia 40 tahun datang dengan keluhan nyeri di ulu hati tembus ke belakang sejak 2 hari yang lalu. Pasien juga mengeluhkan mual (+) dan perut yang terasa penuh. Pasien memiliki riwayat mengkonsumsi jamu-jamuan untuk menghilangkan pegal linu. Dari pemeriksaan fisik didapatkan TD 110/80, HR 80x/menit, RR 18x/menit, Tax 36, bising usus meningkat, nyeri tekan ulu hati (+). Pengobatan yang paling tepat diberikan pada pasien adalah...",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Ranitidin",
+        "B": "Antasida",
+        "C": "Omeprazole",
+        "D": "Domperidon",
+        "E": "Sucralfat SOAL"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Diagnosis Kerja: DYSPEPSIA\n\nDispepsia merupakan rasa tidak nyaman yang berasal dari daerah\nabdomen bagian atas. Rasa tidak nyaman tersebut dapat berupa salah\nsatu atau beberapa gejala berikut yaitu: nyeri epigastrium, rasa terbakar\ndi epigastrium, rasa penuh setelah makan, cepat kenyang, rasa kembung\npada saluran cerna atas, mual, muntah, dan sendawa.\n● Untuk dispepsia fungsional, keluhan tersebut di atas harus berlangsung\nsetidaknya selama tiga bulan terakhir dengan awitan gejala enam\nbulan sebelum diagnosis ditegakkan.\nDEFINISI DIAGNOSIS KERJA:DYSPEPSIA\n\nKLASIFIKASI DIAGNOSIS KERJA:DYSPEPSIA\nDispepsia yang telah diinvestigasi terdiri dari :\n● Dispepsia organik \n○ ulkus gaster\n○ ulkus duodenum\n○ gastritis erosi\n○ Gastritis\n○ duodenitis dan proses keganasan\n● Dispepsia fungsional. \n○ Dispepsia fungsional mengacu kepada kriteria Roma III\n\nDIAGNOSIS KERJA:\nKetidakseimbangan antara faktor agresif (sekresi asam lambung, pepsin,\ndan infeksi bakteri Helicobacter pylori) dengan faktor defensif/ faktor\npelindung mukosa (produksi prostagladin, gastric mucus, bikarbonat, dan\naliran darah mukosa)\nETIOLOGI DIAGNOSIS KERJA:DYSPEPSIA\n\nDIAGNOSIS KERJA:\nGEJALA KLINIS DIAGNOSIS KERJA:DYSPEPSIA\nGeja",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Ranitidin sebagai antagonis reseptor H2 memiliki efektivitas supresi asam dan penyembuhan mukosa yang lebih lemah dibandingkan golongan PPI pada gastropati akibat jamu/OAINS.",
+        "B": "SALAH. Antasida hanya menetralkan asam lambung secara sementara tanpa menghambat sekresi asam maupun memperbaiki kerusakan mukosa lambung.",
+        "C": "BENAR. Sindrom dispepsia yang dipicu oleh konsumsi jamu (sering mengandung OAINS atau steroid) paling tepat ditatalaksana dengan Proton Pump Inhibitor (PPI) seperti omeprazole untuk menekan sekresi asam lambung secara optimal.",
+        "D": "SALAH. Domperidon merupakan prokinetik yang hanya membantu mengurangi mual dan rasa penuh, tetapi tidak mengatasi hiperasiditas dan iritasi mukosa akibat jamu.",
+        "E": "SALAH. Sukralfat berfungsi melapisi mukosa secara lokal, namun efektivitasnya sebagai terapi tunggal lebih rendah dibandingkan PPI dalam menekan produksi asam lambung."
+      }
+    },
+    {
+      "nomor": 36,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Seorang wanita usia 25 tahun datang dengan keluhan BAB cair berbau busuk disertai lendir-darah sejak 1 hari yang lalu. Pasien memiliki riwayat sering jajan sembarangan. Dari pemeriksaan fisik didapatkan TD 100/70, HR 88x/menit, RR 20x/menit, Tax 37.8, bising usus meningkat (+). Dari pemeriksaan feses didapatkan gambaran massa bulat berinti dua. Kemungkinan diagnosa yang paling tepat adalah...",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Disentri basiler",
+        "B": "Shigellosis",
+        "C": "Balantidiasis",
+        "D": "Kolera",
+        "E": "Amoebiasis SOAL"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Diagnosis Kerja: DISENTRI AMOEBA\n\nDisentri merupakan kumpulan gejala penyakit seperti diare \nberdarah, lendir dalam tinja, dan nyeri saat mengeluarkan \ntinja.\nDisentri yang diseabkan karena mikroorganisme \nBalantidium coli, dinamakan balantidiasis\nDEFINISI DIAGNOSIS KERJA:DISENTRI AMOEBA\n\nKLASIFIKASI DIAGNOSIS KERJA:DISENTRI AMOEBA\n\nDIAGNOSIS KERJA:\nShigella sp.\nETIOLOGI DIAGNOSIS KERJA:DISENTRI AMOEBA\nEntamoeba hystolitica\n\nTrophozoites memiliki macronucleus \nbaik dan micronucleus, dan keduanya \nbiasanya terlihat. macronucleus yang \nbesar dan berbentuk sosis sementara \nmicronucleus kurang menonjol.\n\nDIAGNOSIS KERJA:\nKebanyakan asimptomatik, namun jika infeksi berat, \nakan menyebabkan diare LENDIR dan DARAH, nyeri \nabdomen, kram perut.\nKomplikasi ekstraintestinal :\n● Abses hepar\n● Pneumonia\n● Perikarditis purulen\n● Amebiais otak\nGEJALA KLINIS DIAGNOSIS KERJA:DISENTRI AMOEBA\n\nDIAGNOSIS KERJA:\nDiagnosis pasti amebiasis ditentukan dengan adanya\ntrofozoit atau kista di dalam feses atau trofozoit di\ndalam pus hasil aspirasi atau dalam spesimen\njaringan.\nPP DIAGNOSIS KERJA:DISENTRI AMOEBA\n\nDIAGNOSIS KERJA:\nMetronidazol 3x500 mg \nselama 10 hari (dewasa)\nMetronidazol 15 \nmg/kgBB/hari dalam",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Disentri basiler umumnya memiliki gejala lebih akut dengan demam tinggi dan tinja berdarah tanpa bau busuk khas serta tidak memperlihatkan organisme berinti dua pada pemeriksaan feses.",
+        "B": "SALAH. Shigellosis adalah disentri basiler yang disebabkan oleh bakteri *Shigella sp.* dan tidak berbentuk massa bulat berinti dua pada mikroskopi feses.",
+        "C": "SALAH. Balantidiasis disebabkan oleh *Balantidium coli* yang memiliki ciri khas makronukleus berbentuk seperti ginjal/kacang, bukan massa bulat berinti dua.",
+        "D": "SALAH. Kolera menimbulkan diare cair masif seperti air cucian beras (*rice-water stool*) tanpa disertai darah, lendir, maupun bau busuk.",
+        "E": "BENAR. Diare berlendir dan berdarah dengan bau busuk disertai temuan feses berupa massa bulat berinti dua (kista imatur *Entamoeba histolytica*) sangat khas untuk amoebiasis (disentri amoeba)."
+      }
+    },
+    {
+      "nomor": 37,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Seorang wanita usia 25 tahun datang dengan keluhan BAB cair berbau busuk disertai lendir-darah sejak 1 hari yang lalu. Pasien memiliki riwayat sering jajan sembarangan. Dari pemeriksaan fisik didapatkan TD 100/70, HR 88x/menit, RR 20x/menit, Tax 37.8, bising usus meningkat (+). Dari pemeriksaan feses didapatkan gambaran massa bulat berinti dua. Terapi yang paling tepat adalah...",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Ciprofloxacin 2x500mg",
+        "B": "Kotrimoksasol 2x480mg",
+        "C": "Tetrasiklin 4x500mg",
+        "D": "Metronidazole 3x500mg",
+        "E": "Kotrimoksasol 2x960mg SOAL"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Diagnosis Kerja: DISENTRI AMOEBA\n\nDisentri merupakan kumpulan gejala penyakit seperti diare \nberdarah, lendir dalam tinja, dan nyeri saat mengeluarkan \ntinja.\nDEFINISI DIAGNOSIS KERJA:DISENTRI AMOEBA\n\nKLASIFIKASI DIAGNOSIS KERJA:DISENTRI AMOEBA\n\nDIAGNOSIS KERJA:\nShigella sp.\nETIOLOGI DIAGNOSIS KERJA:DISENTRI AMOEBA\nEntamoeba hystolitica\n\nDIAGNOSIS KERJA:\nKebanyakan asimptomatik, namun jika infeksi berat, \nakan menyebabkan diare LENDIR dan DARAH, nyeri \nabdomen, kram perut.\nKomplikasi ekstraintestinal :\n● Abses hepar\n● Pneumonia\n● Perikarditis purulen\n● Amebiais otak\nGEJALA KLINIS DIAGNOSIS KERJA:DISENTRI AMOEBA\n\nDIAGNOSIS KERJA:\nDiagnosis pasti amebiasis ditentukan dengan adanya\ntrofozoit atau kista di dalam feses atau trofozoit di\ndalam pus hasil aspirasi atau dalam spesimen\njaringan.\nPP DIAGNOSIS KERJA:DISENTRI AMOEBA\n\nDIAGNOSIS KERJA:\nMetronidazol 3x500 mg \nselama 10 hari (dewasa)\nMetronidazol 15 \nmg/kgBB/hari dalam 3 \ndosis, selama 10 hari (anak)\nMetronidazol 50 \nmg/kg/hari dalam 3 dosis \nselama 10 hari (anak \ndengan amebiasis hati)\nTERAPI DIAGNOSIS KERJA:DISENTRI AMOEBA\n\nTATALAKSANA DISENTRI BASILAR (SHIGELLOSIS)",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Ciprofloxacin merupakan antibiotik lini utama untuk disentri basiler akibat *Shigella*, bukan untuk infeksi protozoa *Entamoeba histolytica*.",
+        "B": "SALAH. Kotrimoksazol 2x480 mg adalah dosis yang tidak adekuat dan ditujukan untuk infeksi bakteri tertentu, bukan untuk eradikasi *Entamoeba histolytica*.",
+        "C": "SALAH. Tetrasiklin merupakan terapi pilihan untuk kolera (*Vibrio cholerae*), bukan untuk disentri amoeba.",
+        "D": "BENAR. Terapi definitif lini pertama untuk disentri amoeba (*Entamoeba histolytica*) pada orang dewasa adalah metronidazole 3 x 500 mg per hari selama 7–10 hari.",
+        "E": "SALAH. Kotrimoksazol 2x960 mg merupakan terapi alternatif infeksi bakteri seperti shigellosis atau infeksi saluran kemih, dan tidak efektif terhadap trofozoit amoeba."
+      }
+    },
+    {
+      "nomor": 38,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Seorang wanita usia 30 tahun datang dengan keluhan BAB disertai lendir dan lemak. Dari pemeriksaan fisik didapatkan TD 110/70, HR 84x/menit, RR 20x/menit, Tax 37.6, bising usus meningkat. Dari pemeriksaan feses didapatkan gambaran sebagai berikut. Terapi yang paling tepat adalah...",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Metronidazole 3x500mg",
+        "B": "Ciprofloxacin 2x500mg",
+        "C": "Levofloxacin 1x500mg",
+        "D": "Kotrimoksasol 2x480mg",
+        "E": "Amoxicillin 3x500mg SOAL"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Diagnosis Kerja: GIARDIASIS\n\nDEFINISI DIAGNOSIS KERJA:GIARDIASIS\nDiare akut yang disebabkan oleh mikroorganisme\nprotozoa berflagel, Giardia intestinalis (G. lamblia).\n\nDIAGNOSIS KERJA:\nETIOLOGI DIAGNOSIS KERJA:GIARDIASIS\nGiardia intestinal\n\nDIAGNOSIS KERJA:\nGEJALA KLINIS DIAGNOSIS KERJA:GIARDIASIS\nGejala :\n● Nyeri abdomen\n● Mual, anoreksia, muntah\n● Diare, flatus\n● Demam, menggigil\n● Sakit kepala\n● Urtikaria\n● Penurunan berat badan dan malabsorbsi\n● Pada diare kronis terjadi feses dengan lemak (steatore) diselingi sakit\nperut, nyeri ulu hati dan perut kembung. Tinja dapat berisi lendir dan\nlemak tetapi tidak mengandung darah\n\nDIAGNOSIS KERJA:\n● Darah rutin :\n○ Biasanya normal. Bisa didapati anemia dan leukositosis ringan\n● Pemeriksaan feses :\n○ Pemeriksaan standar untuk menemukan kista / trofozoit\n○ Dilakukan 3x pengumpulans ampel\n● Pemeriksaan serologis :\n○ ELISA / IF untuk mendeteksi antigen G. lamblia pada feses serum\n● Pemeriksaan cairan usus :\n○ Untuk pasien simptomatis tetapi pemeriksaan feses serial \nmenunjukkan hasil negatif.\n○ Diambil dari duodenum / jejunum\n● Biopsi usus halus\nPP DIAGNOSIS KERJA:GIARDIASIS\n\nDIAGNOSIS KERJA:\nDD DIAGNOSIS KERJA:GIARDIASIS\n\nDIAGNOSIS KERJA:\n",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Keluhan BAB berlendir dan berlemak (steatorea) akibat infeksi protozoa *Giardia intestinalis* (giardiasis) paling tepat diterapi dengan metronidazole 3 x 500 mg per hari selama 5–7 hari.",
+        "B": "SALAH. Ciprofloxacin merupakan antibiotik fluorokuinolon untuk diare bakteri invasif dan tidak efektif terhadap protozoa berflagel *Giardia intestinalis*.",
+        "C": "SALAH. Levofloxacin ditujukan untuk infeksi bakteri seperti enteritis bakterial atau infeksi saluran napas, bukan untuk eradikasi *Giardia intestinalis*.",
+        "D": "SALAH. Kotrimoksazol bukan merupakan terapi pilihan untuk giardiasis meskipun dapat digunakan pada infeksi coccidia usus tertentu.",
+        "E": "SALAH. Amoksisilin adalah antibiotik golongan beta-laktam yang tidak memiliki aktivitas terhadap protozoa *Giardia intestinalis*."
+      }
+    },
+    {
+      "nomor": 39,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Seorang laki-laki usia 32 tahun datang ke poliklinik RS dengan keluhan mual dan cepat lelah sejak 1 minggu yang lalu. Pasien memiliki riwayat sakit kuning saat usia kanak- kanak. Pada pemeriksaan fisik didapatkan konjungtiva anemis, sklera ikterik, dan hepatomegali. Dari pemeriksaan laboratorium didapatkan Hb 10g/dL, leukosit 12.000, trombosit 300.000, OT/PT 36/65 U/L, alkali- phosphatase 456 U/L, HbsAg (+), antiHBc (+), HbeAg (+), UL proteinuria (-), bilirubin urin (-). Diagnosa yang paling mungkin pada pasien adalah...",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Hepatitis B akut",
+        "B": "Hepatitis A",
+        "C": "Hepatitis B kronik",
+        "D": "Hepatitis C",
+        "E": "Fatty liver SOAL"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Diagnosis Kerja: HEPATITIS B\n\nPenyakit inflamasi pada hepar yang disebakan infeksi oleh \nvirus hepatitis B, sebuah virus DNA dari keluarga \nHepadnaviridae dengan struktur virus berbentuk sirkular \ndan terdiri dari 3200 pasang basa\nDEFINISI DIAGNOSIS KERJA:HEPATITIS B AKUT\nDIAGNOSIS KERJA:\nHEPATITIS B KRONIK\n\nDIAGNOSIS KERJA:\nPajanan virus ini akan menyebabkan dua keluaran klinis, yaitu: \n● Hepatitis akut yang kemudian sembuh secara spontan dan membentuk kekebalan terhadap \npenyakit ini\n● Berkembang menjadi kronik. Pasien yang terinfeksi VHB secara kronik bisa mengalami 4 fase :\n○ Immune tolerant\n■ kadar DNA VHB yang tinggi dengan kadar alanin aminotransferase (ALT) yang \nnormal.\n○ Immune clearance\n■ sistem imun berusaha melawan virus\n■ fluktuasi level ALT serta DNA VHB\n○ Pengidap inaktif\n■ DNA VHB yang rendah (<2000 IU/ml), ALT normal\n○ Reaktivasi\n■ DNA VHB kembali mencapai >2000 IU/ml\nGEJALA KLINIS DIAGNOSIS KERJA:HEPATITIS B AKUTDIAGNOSIS KERJA:HEPATITIS B KRONIK\n\nDIAGNOSIS KERJA:\nKRITERIA \nDIAGNOSIS\nDIAGNOSIS KERJA:\nHEPATITIS B AKUT\nDIAGNOSIS KERJA:\nHEPATITIS B KRONIK\n\nDIAGNOSIS KERJA:\nPENDEKATAN \nDIAGNOSIS\nDIAGNOSIS KERJA:\nHEPATITIS B AKUT\nJika HbeAg \n(+) : \nmorbiditas \ndan \nmo",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Hepatitis B akut biasanya ditandai oleh lonjakan transaminase sangat tinggi disertai IgM anti-HBc positif tanpa riwayat sakit kuning sejak usia kanak-kanak.",
+        "B": "SALAH. Hepatitis A hanya menyebabkan infeksi akut yang swasirna dan tidak berkaitan dengan hasil serologi HBsAg, anti-HBc, maupun HBeAg yang positif.",
+        "C": "BENAR. Riwayat sakit kuning sejak masa kanak-kanak yang disertai ikterus, hepatomegali, peningkatan ringan OT/PT, serta serologi HBsAg (+), anti-HBc (+), dan HBeAg (+) menandakan hepatitis B kronik aktif.",
+        "D": "SALAH. Diagnosis hepatitis C ditegakkan menggunakan pemeriksaan anti-HCV dan HCV RNA, bukan penanda serologi hepatitis B.",
+        "E": "SALAH. Fatty liver tidak menyebabkan hasil pemeriksaan serologi HBsAg (+), anti-HBc (+), dan HBeAg (+)."
+      }
+    },
+    {
+      "nomor": 40,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Seorang laki-laki usia 18 tahun datang ke poliklinik RS dengan keluhan mata tampak kuning dan buang air kecil berwarna seperti teh sejak 2 hari yang lalu. Keluhan didahului lemas, mual, dan muntah sejak 5 hari sebelumnya. Pada pemeriksaan fisik didapatkan TD 110/80, HR 84x/menit, RR 18x/menit, Tax 37.5, sklera ikterik, hepatomegali (+). Dari pemeriksaan laboratorium didapatkan kadar bilirubin total 4.3 mg/dL, bilirubin indirek 2.0 mg/dL, gamma GT 96 U/L, OT/PT 346/624 U/L. Pemeriksaan laboratorium lain yang dianjurkan adalah...",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Carcinoembryonic antigen",
+        "B": "Ureum dan kreatinin",
+        "C": "HbA1C",
+        "D": "Alfa feto protein",
+        "E": "Penanda hepatitis virus akut A, B, dan C SOAL"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Diagnosis Kerja: HEPATITIS VIRUS\n\nHepatitis Virus Akut adalah peradangan hati karena \ninfeksi oleh salah satu dari kelima virus hepatitis \n(virus A, B, C, D atau E)\nDEFINISI DIAGNOSIS KERJA:HEPATITIS VIRUS\n\nKLASIFIKASI DIAGNOSIS KERJA:HEPATITIS VIRUS\n\nDIAGNOSIS KERJA:\nKLASIFIKASI DIAGNOSIS KERJA:HEPATITIS VIRUS\n\nDIAGNOSIS KERJA:\nGejala berupa : \n● Penurunan nafsu makan \n● Merasa tidak enak badan\n● Mual muntah \n● Demam. \n● Nyeri sendi dan timbul biduran (gatal-gatal kulit), terutama jika penyebabnya adalah \ninfeksi oleh virus hepatitis B. \n● Urin warnanya berubah menjadi lebih gelap dan timbul kuning (jaundice). Pada saat \nini gejala lainnya menghilang dan penderita merasa lebih baik, meskipun sakit kuning \nsemakin memburuk.\n● Bisa timbul gejala dari kolestasis yang berupa tinja yang berwarna pucat dan gatal di \nseluruh tubuh. \n● Jaundice biasanya mencapai puncaknya pada minggu ke 1 – 2, kemudian menghilang \npada minggu ke 2 – 4. \nGEJALA KLINIS DIAGNOSIS KERJA:HEPATITIS VIRUS\n\nDIAGNOSIS KERJA:\nPENDEKATAN \nDIAGNOSIS\nDIAGNOSIS KERJA:\nHEPATITIS VIRUS\n\nDIAGNOSIS KERJA:\nDD DIAGNOSIS KERJA:HEPATITIS VIRUS\n● Infeksi virus Epstein-Barr\n● Cytomegalovirus\n● Campak\n● Varicella \n● Reaksi obat h",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Carcinoembryonic antigen (CEA) merupakan penanda tumor saluran cerna seperti kanker kolorektal, bukan untuk mendiagnosis etiologi hepatitis akut.",
+        "B": "SALAH. Ureum dan kreatinin hanya menilai fungsi ginjal dan tidak dapat mengidentifikasi penyebab ikterus hepatoseluler akut pada pasien ini.",
+        "C": "SALAH. HbA1C digunakan untuk mengevaluasi kontrol gula darah jangka panjang pada diabetes melitus, tidak relevan pada kecurigaan hepatitis akut.",
+        "D": "SALAH. Alfa-fetoprotein (AFP) digunakan untuk skrining karsinoma hepatoseluler pada penyakit hati kronis, bukan evaluasi awal hepatitis virus akut.",
+        "E": "BENAR. Gejala prodromal diikuti ikterus, urin seperti teh, hepatomegali, dan peningkatan bermakna SGOT/SGPT (346/624 U/L) sangat mengarah pada hepatitis virus akut sehingga perlu dikonfirmasi dengan pemeriksaan penanda hepatitis virus akut A, B, dan C."
+      }
+    },
+    {
+      "nomor": 41,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Seorang laki-laki usia 35 tahun datang ke puskesmas dengan keluhan terdapat luka di lengan bawah kanan sejak 4 hari yang lalu. Keluhan disertai demam, lemah badan dan nyeri kepala. Pasien adalah peternak kambing. Pada pemeriksaan fisik didapatkan TD 120/80, HR 80x/menit, RR 18x/menit, Tax 37.5, terdapat ulkus berwarna merah kehitaman di lengan bawah kanan. Hasil pemeriksaan dengan pewarnaan Gram didapatkan kuman streptobasil gram (+). Etiologi yang paling mungkin adalah... SOAL",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Clostridium perfringens",
+        "B": "Streptobacillus moniliformis",
+        "C": "Bacillus subtilis",
+        "D": "Streptococcus pyogenes",
+        "E": "Bacillus anthracis"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Diagnosis Kerja: ANTRAKS\n\nPenyakit Anthrax disebut juga Radang Limpa adalah penyakit yang\ndisebabkan oleh kuman Bacillus anthracis dapat menyerang semua hewan\nberdarah panas termasuk unggas dan manusia (bersifat zoonosis).\nKuman Anthrax apabila jatuh ke tanah / mengalami kekeringan ⇒\nberubah menjadi spora. Spora tahan hidup sampai 40 tahun ⇒ dapat\nmenjadi sumber penularan penyakit baik kepada manusia maupun hewan\nternak.\nDEFINISI DIAGNOSIS KERJA:ANTRAKS\n\nDIAGNOSIS KERJA:\nBacillus anthracis : \nGram-positive, rod-\nshaped bacteria\nETIOLOGI DIAGNOSIS KERJA:ANTRAKS\n\nDIAGNOSIS KERJA:\nGEJALA KLINIS DIAGNOSIS KERJA:ANTRAKS\n\nDIAGNOSIS KERJA:\nPP DIAGNOSIS KERJA:ANTRAKS\n\nDIAGNOSIS KERJA:\nTERAPI DIAGNOSIS KERJA:ANTRAKS",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. *Clostridium perfringens* merupakan bakteri anaerob penyebab gangren gas atau keracunan makanan, bukan ulkus eskar kehitaman pada peternak kambing.",
+        "B": "SALAH. *Streptobacillus moniliformis* adalah basil gram negatif pleomorfik penyebab *rat-bite fever*, bukan kuman streptobasil gram positif.",
+        "C": "SALAH. *Bacillus subtilis* umumnya merupakan bakteri saprofit lingkungan yang tidak menimbulkan gambaran klinis antraks kutaneus.",
+        "D": "SALAH. *Streptococcus pyogenes* berbentuk kokus gram positif berantai penyebab infeksi kulit piogenik seperti selulitis atau erisipelas, bukan streptobasil gram positif.",
+        "E": "BENAR. Riwayat bekerja sebagai peternak kambing, ditemukannya ulkus merah kehitaman (eskar) disertai gejala sistemik, serta gambaran mikroskopis streptobasil gram positif merupakan ciri khas antraks kutaneus akibat *Bacillus anthracis*."
+      }
+    },
+    {
+      "nomor": 42,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Seorang laki-laki usia 25 tahun dibawa ke UGD RS dengan keluhan muntah darah sejak 1 hari yang lalu. Keluhan disertai nyeri perut dan perut kembung. Pasien mengaku sering mengalami nyeri perut yang diperberat dengan makan. Pasien memiliki riwayat konsumsi obat-obatan penghilang rasa nyeri sejak 2 tahun yang lalu untuk keluhan nyeri sendi lutut. Pada pemeriksaan fisik didapatkan TD 110/70, HR 88x/menit, RR 18x/menit, Tax 36, abdomen cembung, nyeri tekan di perut kiri atas. Diagnosa yang paling tepat pada kasus di atas adalah...",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Gastritis akut",
+        "B": "Gastritis kronis",
+        "C": "Ulkus gaster",
+        "D": "Ulkus duodenum",
+        "E": "GERD SOAL"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Diagnosis Kerja: ULKUS GASTER\n\nTukak peptik (peptic ulcer disease) adalah\nlesi pada lambung atau duodenum yang\ndisebabkan oleh ketidakseimbangan antara\nfaktor agresif (sekresi asam lambung,\npepsin, dan infeksi bakteri Helicobacter\npylori) dengan faktor defensif/ faktor\npelindung mukosa (produksi prostagladin,\ngastric mucus, bikarbonat, dan aliran darah\nmukosa)\nDEFINISI DIAGNOSIS KERJA:ULKUS GASTER\n\nDIAGNOSIS KERJA:\nETIOLOGI DIAGNOSIS KERJA:ULKUS GASTER\n\nDIAGNOSIS KERJA:\nGambaran klinis utama tukak peptik : nyeri epigastrium. Nyeri biasanya\ntimbul 2 sampai 3 jam setelah makan atau pada malam hari sewaktu\nlambung kosong.\nDiagnosis tukak gaster ditegakkan berdasarkan pengamatan klinis, hasil\npemeriksaan radiologi dan endoskopi, disertai biopsi untuk\npemeriksaan histopatologi, tes CLO (Campylobacter Like Organism),\ndan biakan kuman Helicobacter pylori.\nGEJALA KLINIS DIAGNOSIS KERJA:ULKUS GASTER\n\nDIAGNOSIS KERJA:\nPP DIAGNOSIS KERJA:ULKUS GASTER\n\nDIAGNOSIS KERJA:\nTERAPI DIAGNOSIS KERJA:ULKUS GASTER",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Gastritis akut berlangsung singkat tanpa riwayat konsumsi analgesik menahun selama 2 tahun yang berkembang menjadi muntah darah.",
+        "B": "SALAH. Gastritis kronis merupakan diagnosis histopatologis peradangan mukosa kronis dan tidak khas menyebabkan hematemesis akut disertai nyeri perut kiri atas akibat OAINS.",
+        "C": "BENAR. Riwayat konsumsi obat pereda nyeri (OAINS) selama 2 tahun, nyeri tekan perut kiri atas yang diperberat oleh makanan, serta hematemesis sangat khas untuk ulkus gaster.",
+        "D": "SALAH. Pada ulkus duodenum, nyeri epigastrium biasanya justru membaik setelah makan dan kambuh beberapa jam kemudian saat lambung kosong.",
+        "E": "SALAH. GERD ditandai oleh rasa terbakar di dada (*heartburn*) dan regurgitasi asam, bukan nyeri perut kiri atas yang diperberat makan dan muntah darah akibat OAINS."
+      }
+    },
+    {
+      "nomor": 43,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Seorang laki-laki usia 25 tahun dibawa ke UGD RS dengan keluhan muntah darah sejak 1 hari yang lalu. Keluhan disertai nyeri perut dan perut kembung. Pasien mengaku sering mengalami nyeri perut yang diperberat dengan makan. Pasien memiliki riwayat konsumsi obat-obatan penghilang rasa nyeri sejak 2 tahun yang lalu untuk keluhan nyeri sendi lutut. Pada pemeriksaan fisik didapatkan TD 110/70, HR 88x/menit, RR 18x/menit, Tax 36, abdomen cembung, nyeri tekan di perut kiri atas. Terapi yang paling tepat pada kasus di atas adalah...",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Sucralfat, klorpromazin, skopolamin, repulsit",
+        "B": "Famotidin,asetaminofen, ondansentron, papaverin",
+        "C": "Sukralfat,ranitidin,antasid, paracetamol",
+        "D": "Cimetidine,metoclopramide, paracetamol, dimenhidrinat",
+        "E": "Esomeprazole, sucralfat, ranitidin, domperidon SOAL"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Diagnosis Kerja: ULKUS GASTER\n\nTukak peptik (peptic ulcer disease) adalah\nlesi pada lambung atau duodenum yang\ndisebabkan oleh ketidakseimbangan antara\nfaktor agresif (sekresi asam lambung,\npepsin, dan infeksi bakteri Helicobacter\npylori) dengan faktor defensif/ faktor\npelindung mukosa (produksi prostagladin,\ngastric mucus, bikarbonat, dan aliran darah\nmukosa)\nDEFINISI DIAGNOSIS KERJA:ULKUS GASTER\n\nDIAGNOSIS KERJA:\nETIOLOGI DIAGNOSIS KERJA:ULKUS GASTER\n\nDIAGNOSIS KERJA:\nGambaran klinis utama tukak peptik : nyeri epigastrium. Nyeri biasanya\ntimbul 2 sampai 3 jam setelah makan atau pada malam hari sewaktu\nlambung kosong.\nDiagnosis tukak gaster ditegakkan berdasarkan pengamatan klinis, hasil\npemeriksaan radiologi dan endoskopi, disertai biopsi untuk\npemeriksaan histopatologi, tes CLO (Campylobacter Like Organism),\ndan biakan kuman Helicobacter pylori.\nGEJALA KLINIS DIAGNOSIS KERJA:ULKUS GASTER\n\nDIAGNOSIS KERJA:\nPP DIAGNOSIS KERJA:ULKUS GASTER\n\nDIAGNOSIS KERJA:\nTERAPI DIAGNOSIS KERJA:ULKUS GASTER\n\nDIAGNOSIS KERJA:\n● PPI\n○ memblokir kerja enzim KH ATPase yang akan memecah KH ATP dan nantinya \nmenghasilkan energi yang digunakan untuk mengeluarkan asam dari kanalikuli serta \nparietal ke d",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Klorpromazin dan skopolamin tidak memiliki peran dalam penyembuhan ulkus gaster karena tidak menekan produksi asam lambung.",
+        "B": "SALAH. Asetaminofen dan papaverin tidak mengatasi tukak lambung, serta regimen ini tidak mengandung PPI sebagai lini utama supresi asam lambung pada ulkus akibat OAINS.",
+        "C": "SALAH. Parasetamol tidak diperlukan untuk mengobati ulkus gaster, dan kombinasi ini tidak menyertakan terapi supresi asam kuat golongan PPI.",
+        "D": "SALAH. Parasetamol dan dimenhidrinat tidak tepat untuk tata laksana ulkus gaster, sedangkan simetidin lebih inferior dibandingkan PPI dan berisiko menimbulkan interaksi obat.",
+        "E": "BENAR. Terapi komprehensif ulkus gaster yang disertai keluhan mual-muntah akibat OAINS memerlukan supresi asam lambung kuat dengan PPI (esomeprazole), pelindung mukosa (sukralfat), antagonis reseptor H2 (ranitidin), serta prokinetik/antiemetik (domperidon)."
+      }
+    }
+  ]
+}

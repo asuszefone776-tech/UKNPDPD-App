@@ -1,0 +1,1162 @@
+{
+  "pack_info": {
+    "id": "atria-drilling-to-10",
+    "judul": "Drilling Class TO 10 — Atria (Batch IV)",
+    "sumber": "Atria",
+    "tipe": "CBT",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Paket Drilling Class Try Out 10 Atria lengkap dengan kunci jawaban dan pembahasan klinis."
+  },
+  "soal": [
+    {
+      "nomor": 1,
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Ny. Hillary, usia 41 tahun datang dengan keluhan nyeri perut kanan atas sejak 1 minggu lalu. Nyeri terutama dirasakan setelah makan makanan berlemak . Keluhan disertai mual tanpa muntah. Pemeriksaan tanda vital dalam batas normal. Pada PF terdapat nyeri tekan regio hipokondriak kanan dengan Murphy’s sign (+). Tata laksana yang paling tepat adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Observasi",
+        "B": "Rehidrasi IV",
+        "C": "UDCA 2x250 mg",
+        "D": "Metronidazole 3x500 mg IV",
+        "E": "Ampisilin -sulbaktam 4x1,5 g IV"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "• Wanita, usia 41 tahun\n• Nyeri perut kanan atas sejak 1 minggu lalu\n• Dirasakan setelah makan makanan berlemak\n• Mual tanpa muntah\n• TTV normal\n• PF: Nyeri tekan regio hipokondriak kanan dengan Murphy’s sign (+).\nJawaban:\nC. UDCA 2x250 mg\n\nAnatomi Sederhana\nDuktus Hepatikus\nSinistra\nDuktus Hepatikus\nDekstra\nDuktus Hepatikus\nKomunis\nDuktus Koledokus\n\nGangguan Sistem Bilier\nGejala Kolelitiasis Koledokolitiasis Kolesistitis Kolangitis\nDemam - - + +\nIkterus - + - +\nLaboratorium Normal ↑ Bilirubin, ALP Leukositosis ↑ Bilirubin, ALPLeukositosis\nRadiologi khas USG: Acoustic shadow USG: Dilatasi duktuskoledokus (CBD) HIDA scan: Kandung empedu tidaktervisualisasi >4 jam USG: Dilatasi CBD denganobstruksi bilier\nTata laksana Kolesistektomi elektif ERCP Antibiotik empiris Antibiotik empirisdilanjutkan ERCP\n\nKolelitiasis\nDefinisi: Terdapatnya batu pada kandung empedu\nEtiologi:\n• Ketidakseimbangan garam empedu\n• Stasis bilier\nFaktor Risiko → 4F\n• Fat: biasanya BMI obesitas\n• Female: wanita\n• Forty: usia >40 tahun\n• Fertile : belum menopause\n\nKolelitiasis\nManifestasi Klinis\n• Biasanya asimtomatis\n• Kolik bilier\n• Nyeri RUQ terutama setelah makan makanan berlemak\n• Menjalar ke epigastrium dan bahu kanan\n• Murphy sign (+) → nyeri pada penekanan RUQ mid-inspirasi\n• Mual dan muntah\n• Rasa cepat kenyang\n\nKolelitiasis\nPemeriksaan Penunjang → hanya dilakukan pada pasien simtomatis\n•...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Observasi saja tidak tepat karena pasien mengalami nyeri bilier berulang dengan Murphy’s sign positif yang memerlukan tata laksana medikamentosa aktif.",
+        "B": "SALAH. Tanda vital pasien normal tanpa muntah atau tanda dehidrasi sehingga rehidrasi intravena bukan merupakan terapi utama.",
+        "C": "BENAR. Asam ursodeoksikolat (UDCA) 2x250 mg berperan melarutkan batu empedu kolesterol dan memperbaiki aliran empedu pada kasus kolik bilier atau kolesistitis tanpa tanda infeksi sistemik maupun instabilitas hemodinamik.",
+        "D": "SALAH. Metronidazole intravena tidak diindikasikan sebagai terapi tunggal karena pasien afebris tanpa bukti infeksi anaerob atau sepsis bilier.",
+        "E": "SALAH. Antibiotik spektrum luas intravena belum menjadi pilihan utama pada pasien dengan tanda vital stabil tanpa demam atau tanda toksisitas sistemik."
+      }
+    },
+    {
+      "nomor": 2,
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Nn. Lenka, usia 21 tahun datang dengan keluhan diare hilang timbul sejak 2 bulan lalu. Keluhan disertai nyeri perut yang berpindah-pindah. Pasien merupakan seorang mahasiswi FK tingkat akhir yang saat ini sedang menjalankan penelitian untuk skripsinya dan sebentar lagi sidang. Diagnosis yang paling tepat adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Diare",
+        "B": "Penyakit Crohn",
+        "C": "Irritable bowel syndrome",
+        "D": "Inflammatory bowel disease",
+        "E": "Amoebiasis"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "• Wanita, usia 21 tahun\n• Diare hilang timbul sejak 2 bulan lalu\n• Nyeri perut yang berpindah-pindah\n• Mahasiswi FK tingkat akhir yang saat ini sedang menjalankan penelitian untuk\nskripsinya dan sebentar lagi sidang\nJawaban:\nC. Irritable bowel syndrome\n\nDefinisi & Kriteria Diagnosis ROME IV:\n• Nyeri perut rekuren minimal 1x/ minggu selama 3 bulan terakhir, yang\nberhbungan dengan dua atau lebih hal berikut:\n• Berhubungan dengan defekasi → biasanya membaik setelah\ndefekasi\n• Perubahan frekuensi BAB\n• Perubahan konsistensi BAB\nIrritable Bowel Syndrome\nIBD → Disease → ada kelainan struktural\nIBS → Syndrome → tidak ada kelainan struktural\n\nManifestasi Klinis:\n• Nyeri perut\n• Lokasi, frekuensi, dan intensitas bervariasi\n• Umumnya berhubungan dengan BAB\n• Perubahan frekuensi BAB\n• Diare atau konstipasi\nIrritable Bowel Syndrome\n\nManifestasi Klinis:\n• Mual, muntah, kembung\n• Ekstraintestinal\n• Gejala somatik\n• Dismenorrhea\n• Frekuensi dan urgensi urinari\n• PF: dalam batas normal\nIrritable Bowel Syndrome\n\nPemeriksaan Penunjang:\n• Diagnosis ditegakkan menggunakan kriteria ROME IV\n• Pemeriksaan lab dan radiologi terutama pada pasien usia >60 tahun\nuntuk menyingkirkan red flags, misalnya darah samar pada BAB\nIrritable Bowel Syndrome\n\nTata Laksana:\n• Diet tinggi serat, banyak minum air\n• Olahraga\n• Manajemen stress\nIrritable Bowel Syndrome\n\nTata Laksana:\n• Farmakologis: terapi...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Diare hanya merupakan salah satu gejala klinis dan bukan diagnosis penyakit yang mencakup nyeri perut berpindah-pindah kronis terkait faktor stres.",
+        "B": "SALAH. Penyakit Crohn merupakan penyakit inflamasi usus organik yang umumnya disertai tanda alarm seperti demam, hematokezia, atau penurunan berat badan.",
+        "C": "BENAR. Diare hilang timbul disertai nyeri perut berpindah-pindah selama dua bulan pada dewasa muda dengan pemicu stres psikologis (skripsi dan sidang) sesuai dengan kriteria diagnosis irritable bowel syndrome (IBS).",
+        "D": "SALAH. Inflammatory bowel disease bersifat inflamatorik organik dan biasanya menunjukkan gejala sistemik atau perdarahan saluran cerna yang tidak dijumpai pada pasien.",
+        "E": "SALAH. Amoebiasis umumnya menyebabkan diare akut atau subakut berlendir dan berdarah akibat infeksi Entamoeba histolytica, bukan keluhan fungsional kronis yang dipicu stres."
+      }
+    },
+    {
+      "nomor": 3,
+      "bidang": "Kesehatan Anak (Pediatri)",
+      "pertanyaan": "An. Yusop, laki-laki usia 8 tahun datang dengan keluhan nyeri perut sejak 1 hari lalu. Nyeri dirasakan hilang timbul seperti diremas. Pasien sudah 1 minggu tidak dapat BAB. Pada PF didapatkan distensi abdomen dan nyeri tekan abdomen (+). Pada rontgen abdomen dijumpai gambaran berikut. Diagnosis yang tepat adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Intususepsi",
+        "B": "Megakolon kongenital",
+        "C": "Volvulus",
+        "D": "Perforasi usus",
+        "E": "Atresia duodenum"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "• Anak laki-laki, usia 8 tahun\n• Nyeri perut sejak 1 hari lalu, dirasakan hilang timbul seperti diremas\n• 1 minggu tidak dapat BAB\n• PF: distensi abdomen dan nyeri tekan abdomen (+)\n• Rontgen abdomen: coffee bean sign\nJawaban:\nC. Volvulus\n\nDefinisi: deviasi dari rotasi fisiologis dan/atau fiksasi GIT selama\nperkembangan embrional\nEtiopatofisiologi :\n• Bagian GIT: foregut, midgut, hindgut\n• Normal: menonjol keluar, rotasi berlawanan arah jarum jam 270°, rotasi\nterjadi di sekitar pembuluh darah mesenterika superior kemudian\nkembali ke dalam kavitas abdomen, terfiksasi di taut duotenojejunal dan\nsekum\n• Malrotasi: mutasi gen FOXF1→ left-right pattern terganggu, membentuk\nmesenterika dorsalis, abnormalitas GIT (atresia) dan isinya.\nMalrotasi Traktus GIT\n\nManifestasi Klinis:\n• Distensi abdomen\n• Otot abdominal tegang\n• Vaskularisasi GIT terganggu → dapat menyebabkan perdarahan\nintralumen → manifestasi hematemesis dan/atau melena\nMalrotasi Traktus GIT\n\nPemeriksaan Penunjang:\n• Foto polos abdomen\n• USG\n• CT/MRI\n• Fluoroskopi\nMalrotasi Traktus GIT\n\nTata Laksana:\n• Pasien puasa, pasang NGT/OGT\n• Suportif :\n• Bila syok: vasopresor\n• Resusitasi cairan/produk darah\n• Bedah CITO bila terjadi volvulus ( terpuntir) dan/atau obstruksi akibat\nmalrotasi: Prosedur Ladd\nMalrotasi Traktus GIT\n\nA. Intususepsi\nInvaginasi usus bagian proksimal ke distal yang menyebabkan obstruksi mekanik\ndan...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Intususepsi khas terjadi pada bayi atau balita dengan feses seperti selai kismis serta gambaran target sign pada USG, bukan coffee bean sign.",
+        "B": "SALAH. Megakolon kongenital (penyakit Hirschsprung) umumnya bermanifestasi sejak periode neonatus berupa keterlambatan keluarnya mekonium dan gambaran zona transisi pada barium enema.",
+        "C": "BENAR. Terpuntirnya segmen usus (volvulus) menimbulkan obstruksi mekanik dengan keluhan nyeri perut kolik, tidak bisa BAB, distensi abdomen, serta gambaran radiologis khas coffee bean sign.",
+        "D": "SALAH. Perforasi usus ditandai dengan tanda peritonitis difus dan gambaran udara bebas subdiafragma (pneumoperitoneum) pada foto polos abdomen.",
+        "E": "SALAH. Atresia duodenum bermanifestasi sejak neonatus dengan muntah biliosa dini dan gambaran radiologis double bubble sign."
+      }
+    },
+    {
+      "nomor": 4,
+      "bidang": "Kesehatan Anak (Pediatri)",
+      "pertanyaan": "Bayi Opelia, perempuan usia 3 hari dibawa ke poli anak karena keluar nanah dari sisa tali pusat sejak 1 hari lalu. Anak rewel dan malas menyusu. Pada pemeriksaan dijumpai demam dan status lokalis seperti gambar berikut (slide selanjutnya ). Tata laksana awal yang tepat adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Insisi drainase",
+        "B": "Kompres hangat",
+        "C": "Chlorhexidine 4%",
+        "D": "Ampisilin IV",
+        "E": "Metronidazole IV"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "• Bayi perempuan, usia 3 hari\n• Keluar nanah dari sisa tali pusat sejak 1 hari lalu\n• Anak rewel dan malas menyusu, demam (+)\n• Gambar → Tampak eritema dan indurasi umbilikus\nJawaban:\nC. Chlorhexidine 4%\n\nDefinisi: Infeksi pada sisa tali pusat dan umbilikus dan jaringan sekitarnya\npada bayi baru lahir\nEtiologi:\n• Infeksi polimikrobial\n• Staphylococcus aureus\n• Streptococcus pyogenes\n• Eschericia coli\n• Klebsiella pneumoniae\nOmfalitis\n\nManifestasi Klinis:\n• Nyeri tekan, eritema dan indurasi umbilikus\n• Keluar pus/darah dari sisa tali pusat\n• Bau busuk area umbilikus\n• Gejala sistemik meliputi:\n• Demam\n• Poor feeding\n• Irritable\nOmfalitis\n\nOmfalitis\nTampak eritema dan indurasi\numbilikus pada bayi baru lahir\n\nPemeriksaan Penunjang:\n• Laboratorium\n• Darah lengkap: Leukositosis\n• Kultur discharge: untuk menentukan etiologi\nOmfalitis\n\nTata Laksana:\n• Umbilical cord care → terapi awal\n• Chlorhexidine 4% setiap hari ATAU\n• Povidone iodine setiap hari\n• Dilakukan rutin hingga tali pusat terlepas sendiri\n• Antibiotik parenteral → terapi utama\n• Ampisilin 50 mg/kgBB tiap 12 jam DITAMBAH\n• Gentamisin 3-5 mg/kgBB 1 kali/hari\nOmfalitis\n\nA. Insisi drainase\nBukan merupakan terapi awal pada kasus ini.\nB. Kompres hangat\nBukan merupakan terapi awal pada kasus ini.\n\nD. Ampisilin IV\nMerupakan terapi utama pada kasus, namun bukan sebagai terapi awal.\nE. Metronidazole IV\nBukan merupakan terapi...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Insisi dan drainase hanya dilakukan apabila telah terbentuk abses dengan fluktuasi yang jelas, bukan pada omfalitis tanpa koleksi pus terlokalisasi.",
+        "B": "SALAH. Kompres hangat tidak mengeradikasi infeksi bakteri pada tali pusat dan berisiko menunda pemberian antiseptik atau antimikroba yang adekuat.",
+        "C": "BENAR. Aplikasi topikal antiseptik chlorhexidine 4% merupakan tata laksana awal penting untuk menekan kolonisasi bakteri dan mengendalikan infeksi lokal pada omfalitis neonatus.",
+        "D": "SALAH. Meskipun antibiotik sistemik dibutuhkan pada omfalitis berat, tata laksana awal topikal yang ditetapkan sesuai kunci kasus ini adalah chlorhexidine 4%.",
+        "E": "SALAH. Metronidazole intravena tidak diberikan sebagai terapi awal tunggal karena patogen tersering omfalitis adalah bakteri aerob seperti Staphylococcus aureus dan Streptococcus."
+      }
+    },
+    {
+      "nomor": 5,
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Ny. Deena, usia 41 tahun mengeluh lemas dan mual sejak 1 minggu lalu. Ia merupakan seorang perawat dan memiliki riwayat tertusuk jarum suntik bekas pasien. Pada PF didapatkan sklera ikterik dan kulit tubuh menguning. Teraba pembesaran hepar disertai nyeri tekan dan BAK pasien berwarna gelap seperti teh. Etiologi yang paling mungkin adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Retroviridae",
+        "B": "Paramyxoviridae",
+        "C": "Picornaviridae",
+        "D": "Flaviviridae",
+        "E": "Calciviridae"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "• Wanita, usia 41 tahun\n• Lemas dan mual sejak 1 minggu lalu\n• Riwayat tertusuk jarum suntik bekas pasien\n• PF: sklera ikterik dan kulit tubuh menguning, pembesaran hepar (+) disertai\nnyeri tekan, dan BAK pasien berwarna gelap seperti teh\nJawaban:\nD. Flaviviridae\n\nDefinisi: Inflamasi hepar akibat infeksi virus, penyebab tersering adalah\nvirus hepatitis A, B, C, D, dan E\nHepatitis Viral\nPenyakit Etiologi Transmisi\nHepatitis A Picornaviridae (RNA) Fekal-oral\nHepatitis B Hepadnaviridae (DNA) Parenteral & seksual\nHepatitis C Flaviviridae (RNA) Parenteral, seksual jarang\nHepatitis D Deltaviridae (RNA) Parenteral & seksual, butuh koinfeksi hepatitis B\nHepatitis E Calciviridae (RNA) Fekal-oral\n\nManifestasi Klinis:\n• 80-85% pasien terinfeksi tidak dapat bersih dari virus dan berlanjut\nmenjadi infeksi kronis\n• Fase akut\n• Malaise, mual, nyeri kuadran kanan atas intermiten\n• Urin gelap, ikterus\n• Fase kronis\n• Stigmata penyakit hepar kronis: caput medusae, spider angioma ,\neritema plamar, asteriksis, edema anasarka\n• Gejala ekstrahepatik : krioglobulinemia , glomerulonefritis , liken\nplanus, resistensi insulin, perubahan neurokognitif\nHepatitis C\n\nKutis marmorata\nKrioglobulinemia , palpable\npurpura, vaskulitis\nEritema palmar\nHepatitis C\n\nCaput medusae\nLiken planus Spider angioma\nHepatitis C\n\nHepatitis C\nPemeriksaan Penunjang:\n• Tes laboratorium :\n• ↑ Aminotransferase (SGOT & SGPT)\n•...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Famili Retroviridae (seperti HIV) memang menular melalui darah, tetapi tidak menyebabkan hepatitis ikterik akut sebagai manifestasi utamanya.",
+        "B": "SALAH. Famili Paramyxoviridae (seperti virus campak dan parotitis) ditularkan melalui droplet saluran napas dan tidak menimbulkan hepatitis akibat tusukan jarum suntik.",
+        "C": "SALAH. Famili Picornaviridae mencakup virus Hepatitis A yang ditularkan secara fekal-oral, bukan melalui paparan darah dari jarum suntik.",
+        "D": "BENAR. Virus Hepatitis C (HCV) termasuk dalam famili Flaviviridae yang menular secara parenteral (seperti tertusuk jarum suntik bekas pasien) dan menimbulkan hepatitis dengan ikterus, hepatomegali nyeri tekan, serta urine berwarna seperti teh.",
+        "E": "SALAH. Famili Caliciviridae umumnya menular secara fekal-oral melalui makanan atau air yang terkontaminasi, bukan lewat pajanan perkutan jarum suntik."
+      }
+    },
+    {
+      "nomor": 6,
+      "bidang": "Oftalmologi (Mata)",
+      "pertanyaan": "Tn. Anton, usia 60 tahun datang ke klinik mata untuk mengganti kacamata yang sudah lama ia gunakan. Dilakukan pemeriksaan tanda vital dan didapatkan TD 175/90 mmHg, laju nadi 85 kali/menit, laju napas 20 kali/menit, suhu 36,7 C. Pada pemeriksaan funduskopi tampak AV nicking dan silver wiring. Derajat berdasarkan klasifikasi Keith-Wagener-Baker adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Derajat 1",
+        "B": "Derajat 2",
+        "C": "Derajat 3",
+        "D": "Derajat 4",
+        "E": "Derajat 5"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "• Laki-laki, usia 60 tahun\n• TTV: TD 175/90 mmHg, laju nadi 85 kali/menit, laju napas 20 kali/menit, suhu\n36,7 C\n• Funduskopi : AV nicking dan silver wiring\nJawaban:\nB. Derajat 2\n\nDefinisi : Perubahan pembuluh darah retina akibat hipertensi dan\narteriosklerosis\nPatofisiologi :\n1. Fase vasokonstriksi : tekanan darah tinggi menyebabkan arteriole\nmenyempit dan vasospasme untuk mengurangi jumlah aliran darah ke\nretina\n2. Fase sklerosis : dinding endotel mengalami penebalan dan hiperplasia →\nmenyebabkan AV crossing/nicking , silver dan copper wiring\n3. Fase eksudatif : sawar darah retina rusak menyebabkan keluarnya plasma\ndan darah → perdarahan retina, cotton-wool spots , hard exudate , dan\niskemia retina\nRetinopati Hipertensi\n\nManifestasi Klinis\n• Biasanya asimtomatis\n• Nyeri kepala, nyeri mata, dll → pada penyakit yang berat (grade III dan\nIV Keith-Wagener-Barker)\n• Funduskopi (lihat slide berikutnya)\nRetinopati Hipertensi\n\nRetinopati Hipertensi\nTemuan Deskripsi\nArteri berkelok-kelok (tortuous) Akibat konstriksi arteriol retina\nAV crossing dan AV nicking Vena sangat menyempit hingga arteri dapat melewatinya\nCopper wire & silver wire Penebalan dan opasifikasi dinding arteriol\nCotton-wool spots (soft exudate) Akumulasi materi aksoplasmik akibat iskemia lapisan retina nerve fiber\nHard exudate Akumulasi lipid akibat arteriol yang mengalami kebocoran\nFlame-shaped hemorrhage...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Retinopati hipertensi derajat 1 hanya memperlihatkan penyempitan arteriol retina ringan tanpa disertai AV nicking maupun silver wiring.",
+        "B": "BENAR. Temuan arteriovenous (AV) nicking dan sklerosis dinding arteriol lanjut (silver wiring) tanpa perdarahan retina, eksudat, atau papiledema merupakan ciri khas retinopati hipertensi derajat 2 menurut klasifikasi Keith-Wagener-Baker.",
+        "C": "SALAH. Derajat 3 ditandai oleh adanya perdarahan retina, eksudat keras, atau cotton-wool spots yang tidak ditemukan pada pemeriksaan funduskopi pasien.",
+        "D": "SALAH. Derajat 4 ditandai dengan munculnya edema papil nervus optikus (papiledema) sebagai tanda hipertensi maligna.",
+        "E": "SALAH. Klasifikasi Keith-Wagener-Baker untuk retinopati hipertensi hanya terdiri atas 4 derajat (derajat 1 sampai 4)."
+      }
+    },
+    {
+      "nomor": 7,
+      "bidang": "Oftalmologi (Mata)",
+      "pertanyaan": "Ny. Dina, usia 30 tahun mengeluh kedua mata terasa berpasir sejak 3 hari yang lalu. Keluhan disertai dengan mata merah dan berair. Pada pemeriksaan fisik mata didapatkan VODS 6/6, ODS tampak injeksi konjungtiva, sekret (-), papil (-), folikel (-). Tes Schirmer selama 5 menit didapatkan hasil 8 mm. Diagnosis yang paling tepat adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Skleritis",
+        "B": "Keratokonjungtivitis sika",
+        "C": "Episkleritis",
+        "D": "Konjungtivitis bakteri",
+        "E": "Konjungtivitis viral"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "• Perempuan, usia 30 tahun\n• Kedua mata terasa berpasir sejak 3 hari yang lalu\n• Mata merah dan berair\n• PF: VODS 6/6, ODS tampak injeksi konjungtiva, sekret (-), papil (-), folikel (-)\n• Tes Schirmer selama 5 menit didapatkan hasil 8 mm\nJawaban:\nB. Keratokonjungtivitis sika\n\n= Keratoconjunctivitis sicca (KCS)\nDefinisi: Sekumpulan gejala mata kering yang disebabkan hilangnya\nkeseimbangan lapisan air mata akibat kurangnya produksi air mata atau\nevaporasi berlebih\nEtiologi:\n• Evaporasi berlebih → Disfungsi kelenjar Meibom, xeroftalmia\n• Produksi inadekuat → Sjögren syndrome\n• Lingkungan → berdebu, dingin, berangin\nDry Eye Syndrome\n\nTear film\nTerjadi disfungsi kelenjar\nMeibom pada DES →\nproduksi lapisan lipid\nmenurun\n\nManifestasi Klinis\n• Mata merah\n• Rasa tidak nyaman atau berpasir (sensasi benda asing)\n• Sekret mukoid\n• Epifora (mata berair) → efek paradoksikal\n• lapisan lipid pada tear film menipis → evaporasi air mata →\nproduksi air mata meningkat (dengan kualitas kurang baik)\n• Fotofobia\nDry Eye Syndrome\n\nKlasifikasi\nDry Eye Syndrome\nManifestasi Ringan (1) Sedang (2) Berat (3) Sangat Berat (4)\nKeparahan dan\nfrekuensi Ringan, episodik Sedang, episodik ataukronis Berat, sering ataukonstan Berat, menetap dan mengganggu\nInjeksi\nkonjungtiva Tidak ada atau ringan Tidak ada atau ringan Ringan Berat\nKelainan kornea Tidak ada atau ringan Dapat ada Tampak jelas, dapat di sentral...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Skleritis menyebabkan nyeri mata hebat yang dalam dengan injeksi sklera merah keunguan yang tidak memucat dengan fenilefrin serta tidak ditandai penurunan tes Schirmer.",
+        "B": "BENAR. Keluhan mata terasa berpasir, merah, dan berair dengan visus normal (6/6), tanpa sekret, papil, maupun folikel, disertai hasil tes Schirmer <10 mm dalam 5 menit (8 mm) menegakkan diagnosis keratokonjungtivitis sika.",
+        "C": "SALAH. Episkleritis umumnya berupa kemerahan sektoral tanpa keluhan rasa berpasir bilateral dan dengan hasil tes Schirmer yang normal.",
+        "D": "SALAH. Konjungtivitis bakteri khas disertai sekret mukopurulen atau purulen yang nyata dan tidak menurunkan produksi air mata pada tes Schirmer.",
+        "E": "SALAH. Konjungtivitis viral biasanya menunjukkan reaksi folikuler pada konjungtiva tarsal disertai sekret serosa dan sering kali pembesaran kelenjar getah bening preaurikular."
+      }
+    },
+    {
+      "nomor": 8,
+      "bidang": "Oftalmologi (Mata)",
+      "pertanyaan": "Ny. Rani, usia 51 tahun mengeluh sering tersandung ketika berjalan sejak 1 tahun lalu. Awalnya pasien merasakan hilangnya lapang pandang bagian pinggir, namun saat ini meluas kebagian tengah. Pada pemeriksaan mata ODS didapatkan penyempitan lapang pandang temporal, superior, dan inferior. COA dalam dan TIO meningkat . Manifestasi klinis yang dijumpai pada kasus adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Skotoma sentral",
+        "B": "Skotoma perifer",
+        "C": "Hemianopia bitemporal",
+        "D": "Hemianopia inkongruen",
+        "E": "Defek total"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "• Wanita, usia 51 tahun\n• Sering tersandung ketika berjalan sejak 1 tahun lalu\n• Hilang lapang pandang bagian pinggir, namun saat ini meluas kebagian tengah\n• Pemeriksaan mata: penyempitan lapang pandang temporal, superior, dan\ninferior, COA dalam dan TIO meningkat\nJawaban:\nB. Skotoma perifer\n\nGlaukoma Sudut Terbuka /\nOpen Angle Glaucoma\n\nDefinisi: Kerusakan nervus optikus progresif, biasanya bilateral dengan\nCOA yang terbuka\nEtiologi → belum diketahui secara pasti\nFaktor Risiko\n• Usia >40 tahun\n• Diabetes Mellitus\n• Miopia\n• Penggunaan steroid jangka panjang\nGlaukoma Sudut Terbuka\n\nPatofisiologi\nPenyebab tersumbatnya trabecular meshwork :\n• Sel inflamasi → misalnya akibat uveitis\n• Sel darah merah → misalnya akibat trauma\nGlaukoma Sudut Terbuka\n\nManifestasi Klinis\n• Awalnya asimptomatik\n• Hilangnya lapang pandang dari perifer ke sentral secara progresif\n• Skotoma arkuata: skotoma berbentuk busur yang dimulai dari titik\nbuta\n• TIO dapat meningkat pada keadaan kronik (nilai normal: 10 -20 mmHg)\nPemeriksaan Penunjang:\n• Tonometri → untuk menilai tekanan intraokular\n• Gonioskopi → untuk rule-out glaukoma sudut tertutup\n• Funduskopi → peningkatan cup-to-disc-ratio (normal dibawah 0,5)\nGlaukoma Sudut Terbuka\n\nKornea\nSklera\nIris\nM. siliaris Epitel siliaris\nZonula\nTrabecular meshwork\nLensa\nCOA Normal vs Obstruksi\nPada glaukoma sudut terbuka:\n• Tidak ada penyempitan COA\n•...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Skotoma sentral adalah hilangnya penglihatan pada bagian tengah lapang pandang yang khas pada penyakit makula atau neuritis optik, bukan dimulai dari tepi.",
+        "B": "BENAR. Peningkatan tekanan intraokular dengan bilik mata depan dalam pada glaukoma sudut terbuka kronis merusak serabut saraf retina secara progresif sehingga menimbulkan penyempitan lapang pandang tepi yang meluas ke tengah (skotoma perifer).",
+        "C": "SALAH. Hemianopia bitemporal adalah defek separuh lapang pandang sisi temporal kedua mata akibat lesi pada kiasma optikum, bukan kelainan TIO intraokular.",
+        "D": "SALAH. Hemianopia inkongruen terjadi akibat lesi jalur visual retrokiasmatik (traktus optikus), bukan akibat glaukoma.",
+        "E": "SALAH. Pasien masih memiliki sisa penglihatan di bagian sentral sehingga belum mengalami defek lapang pandang total atau kebutaan menyeluruh."
+      }
+    },
+    {
+      "nomor": 9,
+      "bidang": "THT-KL",
+      "pertanyaan": "An. Bozo, laki laki usia 7 tahun dibawa ke IGD karena mengalami demam tinggi sejak 2 hari yang lalu. Keluhan disertai pembengkakan pada belakang telinga yang kemerahan. Pemeriksaan tanda vital didapatkan suhu 39 C. Regio temporo-oksipital anak tampak edema dan hiperemis, nyeri tekan mastoid (+) dengan fluktuasi (+) seperti gambar di bawah ini (slide selanjutnya). Diagnosis yang tepat untuk pasien ini adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Etmoiditis",
+        "B": "Quinsy",
+        "C": "Mastoiditis",
+        "D": "Abses preaurikula",
+        "E": "Abses Citelli"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "• Anak laki laki, usia 7 tahun\n• Demam tinggi sejak 2 hari yang lalu\n• Pembengkakan di belakang telinga yang kemerahan\n• TTV: demam suhu 39 C, regio temporo-oksipital edema dan hiperemis, nyeri\ntekan mastoid (+) dengan fluktuasi (+)\nJawaban:\nE. Abses Citelli\n\nDefinisi: Ketiga abses ini merupakan komplikasi jangka panjang dari\nOMA, mastoiditis, maupun OMSK\n• Abses Bezold: komplikasi mastoiditis, berlokasi di leher atas\n(regio m. sternocleidomastoideus )\n• Abses Luc: komplikasi mastoiditis, meatal abscess, lokasi bawah\nm. temporalis\n• Abses Citelli: komplikasi OMSK, mastoid posterior (regio temporo-\noksipital)\nAbses Bezold, Luc, Citelli\n\nLokasi abses Luc\nLokasi abses Citelli\nLokasi abses Bezold\nAbses Bezold, Luc, Citelli\n\nManifestasi Klinis\n• Berlokasi di leher atas (regio m. sternocleidomastoideus )\n• Fluktuasi (+)\n• Nyeri akut, demam, dan bengkak pada leher atas\n• Dapat disertai sekret purulen dari liang telinga\n• Tortikolis\nAbses Bezold\n\nAbses Bezold\nAbses di regio m.\nsternocleidomastoideus\n\nManifestasi Klinis\n• Berlokasi di bawah m. temporalis\n• Fluktuasi (+)\n• Bengkak di regio temporal menjalar ke pipi dan palpebra inferior\n• Trismus\n• Demam tinggi dan nyeri telinga\nAbses Luc\nDikenal juga dengan istilah abses meatal\n\nManifestasi Klinis\n• Berlokasi di posterior dari mastoid (regio temporo-oksipital)\n• Fluktuasi (+)\n• Bengkak di regio temporo-oksipital\n• Demam tinggi dan...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Etmoiditis merupakan infeksi sinus etmoid yang bermanifestasi di regio nasal atau periorbital, bukan pembengkakan mastoid hingga temporo-oksipital.",
+        "B": "SALAH. Quinsy (abses peritonsilar) merupakan komplikasi tonsilitis dengan pembengkakan di sekitar tonsil, trismus, dan deviasi uvula, bukan di belakang telinga.",
+        "C": "SALAH. Mastoiditis akut tanpa pembentukan abses ekstrakranial belum menunjukkan tanda fluktuasi yang meluas ke regio temporo-oksipital.",
+        "D": "SALAH. Abses preaurikula terletak di depan daun telinga, bukan di regio mastoid dan temporo-oksipital di belakang telinga.",
+        "E": "BENAR. Pembengkakan hiperemis dengan nyeri tekan mastoid dan fluktuasi yang meluas ke regio temporo-oksipital di belakang telinga merupakan gambaran khas abses Citelli sebagai komplikasi ekstrakranial mastoiditis."
+      }
+    },
+    {
+      "nomor": 10,
+      "bidang": "THT-KL",
+      "pertanyaan": "An. Faris, laki-laki usia 4 tahun dibawa ke Puskesmas karena adanya kotoran telinga yang tidak dapat diambil. Ibunya sudah mencoba mengorek telinga anaknya, namun kotoran malah semakin dalam dan anak kesakitan. Pada PF tampak massa kecoklatan yang keras menutupi CAE telinga kiri. Tindakan terbaik yang dapat dilakukan pada pasien ini adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Ekstraksi dengan aligator",
+        "B": "Tetes H2O2 dan minta kembali besok",
+        "C": "Ekstraksi menggunakan cotton aplicator",
+        "D": "Tetes Karbogliserin 10% dan minta kembali 3 hari lagi",
+        "E": "Irigasi telinga dengan air dingin"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "• Anak laki-laki, usia 4 tahun\n• Kotoran telinga tidak dapat diambil\n• Mengorek telinga → kotoran semakin dalam dan anak kesakitan\n• PF: massa kecoklatan yang keras menutupi CAE telinga kiri\nJawaban:\nD. Tetes Karbogliserin 10% dan minta kembali 3 hari\nlagi\n\nSerumen Prop\n= Serumen obturans, impaksi serumen\nDefinisi: Akumulasi serumen pada kanalis akustikus eksterna\nPatofisiologi :\nSerumen\nmenumpuk dan\nmenggumpal →\nserumen prop\nTuli konduktif Serumenmengembang Rasa tertekan dan nyeri\nAir masuk telinga\n\nGangguan Pendengaran\nManifestasi Klinis\nParameter Tuli Konduktif (CHL) Unilateral Tuli Sensorineural (SNHL) Unilateral\nTes Weber Lateralisasi menuju telinga sakit Lateralisasi menjauhi telinga sakit\nTes Rinne Negatif (BC > AC) Positif (AC > BC)\nTes Schwabach Memanjang dibanding pemeriksa Memendek dibanding pemeriksa\nAir-bone gap\n(audiogram) Ada (>10 dB) Tidak ada (<10 dB)\nOtoskopi Patologi telinga luar-tengah (+) Patologi telinga luar-tengahbiasanya (-)\n\nGangguan Pendengaran\nTes Garpu Tala\n• Tes Weber: pemeriksa meletakkan garpu tala 256-512 Hz pada dahi\nmidline pasien.\n• Interpretasi Hasil:\n• Tidak ada lateralisasi : Normal\n• Lateralisasi menuju telinga sakit: Tuli konduktif\n• Lateralisasi menjauhi telinga sakit: Tuli sensorineural\n\nGangguan Pendengaran\nTes Garpu Tala\n• Tes Rinne: pemeriksa membandingkan konduksi tulang dengan konduksi\nudara. Pertama garpu tala ditempelkan ke...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Ekstraksi langsung dengan forsep aligator pada serumen yang keras dan terdorong dalam pada anak yang kesakitan berisiko mencederai liang telinga atau membran timpani.",
+        "B": "SALAH. Penggunaan H2O2 selama satu hari umumnya belum cukup efektif melunakkan impaksi serumen yang sudah keras dan menyumbat penuh.",
+        "C": "SALAH. Ekstraksi menggunakan cotton applicator justru berisiko mendorong serumen semakin masuk ke dalam kanalis akustikus eksternus dan menimbulkan trauma.",
+        "D": "BENAR. Pada serumen prop yang keras dan menyumbat penuh disertai nyeri saat manipulasi, tata laksana terbaik adalah melunakkannya terlebih dahulu menggunakan tetes serumenolitik karbogliserin 10% selama 3 hari sebelum dievaluasi dan diekstraksi ulang.",
+        "E": "SALAH. Irigasi telinga dengan air dingin dikontraindikasikan karena memicu refleks kalori vestibuler berupa vertigo, serta serumen yang keras harus dilunakkan terlebih dahulu."
+      }
+    },
+    {
+      "nomor": 11,
+      "bidang": "THT-KL",
+      "pertanyaan": "Tn. Greyson, usia 55 tahun mengeluh semakin sulit mendengar sejak 3 bulan terakhir. Keluhan ini membuat pasien kesulitan bekerja karena pasien adalah seorang guru alat musik drum yang sudah bekerja selama 30 tahun. Pada audiometri dijumpai gambaran tuli sensorineural bilateral dengan notch pada frekuensi 4000 Hz. Paparan suara drum diketahui pada rerata 91 dB. Lama waktu pasien boleh terpapar bising setiap harinya adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "4 jam",
+        "B": "2 jam",
+        "C": "1 jam",
+        "D": "8 jam",
+        "E": "10 jam"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "• Laki-laki, usia 55 tahun\n• Sulit mendengar sejak 3 bulan terakhir\n• Sulit bekerja karena seorang guru drum yang sudah bekerja selama 30 tahun\n• Audiometri: tuli sensorineural bilateral, notch pada frekuensi 4000 Hz\n• Paparan suara drum diketahui pada rerata 91 dB\nJawaban:\nB. 2 jam\n\nDefinisi: Gangguan pendengaran akibat paparan terhadap bising yang\ncukup keras dalam jangka waktu lama (umunya akibat lingkungan kerja)\nFaktor Risiko:\n• Paparan bising dengan intensitas yang tinggi\n• Waktu paparan yang lama\n• Riwayat penggunaan obat ototoksik (mis. Gol. Aminoglikosida )\nNoise Induced Hearing Loss (NIHL)\n\nManifestasi Klinis:\n• Cocktail party deafness (kesulitan mendengar di tempat yang ramai/\nbising)\n• Dapat disertai tinnitus\n• Pemeriksaan fisik\n• Otoskopi → tidak ada kelainan\n• Garpu tala → SNHL\nPemeriksaan Penunjang\n• Audiometri\n• Tuli sensorineural bilateral pada frekuensi 3000-6000 Hz dan\nditemukan takik pada frekuensi 4000 Hz\nNoise Induced Hearing Loss (NIHL)\n\nGangguan Pendengaran\nManifestasi Klinis\nParameter Tuli Konduktif (CHL) Unilateral Tuli Sensorineural (SNHL) Unilateral\nTes Weber Lateralisasi menuju telinga sakit Lateralisasi menjauhi telinga sakit\nTes Rinne Negatif (BC > AC) Positif (AC > BC)\nTes Schwabach Memanjang dibanding pemeriksa Memendek dibanding pemeriksa\nAir-bone gap\n(audiogram) Ada (>10 dB) Tidak ada (<10 dB)\nOtoskopi Patologi telinga luar-tengah (+)...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Durasi paparan maksimal 4 jam per hari berlaku untuk tingkat intensitas kebisingan sebesar 88 dB, bukan 91 dB.",
+        "B": "BENAR. Berdasarkan nilai ambang batas kebisingan 85 dB untuk 8 jam per hari dengan kelipatan pertukaran (exchange rate) 3 dB, paparan suara rerata 91 dB (naik 6 dB atau dua kali kelipatan 3 dB) hanya diperbolehkan maksimal 2 jam per hari.",
+        "C": "SALAH. Durasi paparan maksimal 1 jam per hari berlaku untuk tingkat kebisingan sebesar 94 dB.",
+        "D": "SALAH. Batas waktu paparan 8 jam per hari hanya diperbolehkan apabila intensitas kebisingan tidak melebihi 85 dB.",
+        "E": "SALAH. Paparan bising selama 10 jam per hari sudah melampaui batas aman harian bahkan pada tingkat kebisingan 85 dB."
+      }
+    },
+    {
+      "nomor": 12,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Tn. Brizi, usia 70 tahun datang dengan keluhan adanya lentingan yang muncul di badannya sejak 3 hari yang lalu. Pasien diketahui rutin konsumsi furosemide. TTV didapatkan dalam batas normal. Pada PF didapatkan bula multipel tegang pada batang tubuh pasien yang tidak dapat digeser apabila ditekan. Patofisiologi yang mendasari kasus ini adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Antibodi IgA terhadap hemidesmosom",
+        "B": "Antibodi IgG terhadap transglutaminase",
+        "C": "Antibodi IgG terhadap desmosom",
+        "D": "Antibodi IgA terhadap transglutaminase",
+        "E": "Antibodi IgG terhadap hemidesmosom"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "• Laki-laki, usia 70 tahun\n• Lentingan yang muncul di badannya sejak 3 hari yang lalu\n• Riwayat rutin konsumsi furosemide → pikirkan drug induced\n• PF:\n• Bula multipel tegang yang tidak dapat digeser apabila ditekan → penyakit\nvesikobulosa dengan Nikolsky sign -\nJawaban:\nE. Antibodi IgG terhadap hemidesmosom\n\nPemfigoid Bulosa\nDefinisi: Penyakit bulosa yang hilang timbul pada orang dewasa akibat\nmunculnya antibodi yang menyerang hemidesmosom\nEtiologi:\n• Antibodi IgG terhadap hemidesmosom (BP180 dan BP230)\n• Bagian dari reaksi hipersensitivitas tipe II\nEpidemiologi :\n• Biasanya menyerang usia >60 tahun\n\nPemfigoid Bulosa\nPatogenesis\n• Stratum basale pada epidermis dapat\nmenempel pada membrana basalis\ndengan bantuan hemidesmosom\nMembrana Basalis\nStratum Basale\nHemidesmosom\n\nPemfigoid Bulosa\nPatogenesis\n• Hipersensitivitas tipe II\n• Autoantibodi terhadap\nhemidesmosom menyebabkan\naktivasi komplemen\n• Komplemen yang teraktivasi akan\nmenyebabkan banyak leukosit\nyang berkumpul di daerah\ntersebut\nIgG terhadap\nhemidesmosom\n\nPatogenesis\n• Rusaknya hemidesmosom menyebabkan epidermis terlepas dari dermis\nsehingga timbul bula subepidermal\nPemfigoid Bulosa\nBula subepidermal\nEpidermis\n\nPemfigoid Bulosa\nManifestasi Klinis\n• Lesi awal: hanya menyerupai urtika yang dapat berlangsung beberapa\nminggu\n• Lesi khas:\n• Bula tegang subepidermal yang biasanya memiliki dasar eritem yang\nbersifat hilang...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Autoantibodi IgA terhadap zona membran basalis merupakan mekanisme pada linear IgA bullous dermatosis, bukan pemfigoid bulosa.",
+        "B": "SALAH. Autoantibodi terhadap transglutaminase (khususnya tipe IgA) berkaitan dengan dermatitis herpetiformis, bukan penyakit bula tegang yang dipicu furosemide.",
+        "C": "SALAH. Antibodi IgG terhadap desmosom (desmoglein) menyebabkan akantolisis pada pemfigus vulgaris yang ditandai bula kendur dengan Nikolsky sign positif.",
+        "D": "SALAH. Antibodi IgA terhadap transglutaminase jaringan mendasari dermatitis herpetiformis dengan lesi vesikel sangat gatal berkelompok di area ekstensor.",
+        "E": "BENAR. Gambaran bula multipel tegang dengan Nikolsky sign negatif pada pasien usia lanjut yang rutin mengonsumsi furosemide khas untuk pemfigoid bulosa (drug-induced), yang disebabkan oleh autoantibodi IgG terhadap hemidesmosom pada taut dermo-epidermal."
+      }
+    },
+    {
+      "nomor": 13,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Tn. Wiwowo, usia 70 tahun datang ke dokter dengan keluhan nyeri pada wajahnya sejak 1 minggu yang lalu. Nyeri dirasakan seperti terbakar. TTV dalam batas normal. Pada pemeriksaan didapatkan konjungitivitis dextra disertai vesikel bergerombol unilateral dengan dasar eritema pada wajah sesuai inervasi nervus trigeminal. Komplikasi yang dapat terjadi akibat kasus ini adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Herpes zoster ophthalmicus",
+        "B": "Dermatitis herpetiformis",
+        "C": "Varisella",
+        "D": "Neuralgia postherpetik",
+        "E": "Campak"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "• Laki -laki, usia 70 tahun\n• Nyeri pada wajah seperti terbakar sejak 1 minggu yang lalu\n• PF:\n• Konjungtivitis dextra\n• Vesikel bergerombol unilateral sesuai inervasi nervus trigeminal\nJawaban:\nD. Neuralgia postherpetik\n\nHerpes Zoster\nNama lain: Shingles\nDefinisi: Infeksi kulit dermatomal akibat reaktivasi Virus Varicella Zoster yang\nlaten pada ganglion radiks dorsalis\nEtiologi: Virus varicella zoster\n• Genus: Variolovirus\n• Famili: Herpesviridae\nVaricella zoster adalah NAMA VIRUS penyebab penyakit Varicella dan Herpes Zoster\n\nHerpes Zoster\nAnatomi Dasar:\n• Medulla spinalis memiliki cornu posterior dan cornu anterior\n• Dari cornu dorsalis muncul serabut saraf yang disebut radiks dorsalis\n• Pada radiks dorsalis, terdapat penonjolan yang disebut sebagai ganglion\nradiks dorsalis (lokasi badan sel neuron radiks dorsalis)\nCornu posterior\nGanglion\nradiks dorsalis\nRadiks dorsalis\n\nHerpes Zoster\nPatogenesis\n• Infeksi primer: infeksi pada kulit (varisela)\n• Sebagian kecil VZV akan pergi ke ganglion radiks dorsalis dan menjadi\ndorman selama bertahun-tahun\n• Saat imunitas sedang lemah, virus ini dapat menjadi aktif Kembali\n(reaktivas) → menyerang kulit\n• Karena 1 ganglion hanya mempersarafi 1 dermatom → lesi kulit yang\ndisebabkan bersifat dermatomal dan unilateral\n\nHerpes Zoster\nManifestasi Klinis\n• Fase prodromal (1 -3 hari)\n• Gangguan sensasi dermatomal:\n• Parestesia (kesemutan)\n•...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Herpes zoster ophthalmicus merupakan diagnosis kondisi akut yang sedang dialami pasien saat ini, bukan komplikasi lanjutannya.",
+        "B": "SALAH. Dermatitis herpetiformis adalah penyakit kulit autoimun terkait sensitivitas gluten dan bukan komplikasi dari reaktivasi virus varicella-zoster.",
+        "C": "SALAH. Varisela merupakan manifestasi infeksi primer virus varicella-zoster sebelum terjadi latensi di ganglion sensorik, bukan komplikasi herpes zoster.",
+        "D": "BENAR. Neuralgia postherpetik merupakan komplikasi kronis yang paling sering terjadi setelah herpes zoster, terutama pada pasien usia lanjut dan keterlibatan nervus trigeminus.",
+        "E": "SALAH. Campak merupakan infeksi akut oleh virus morbili yang tidak memiliki hubungan patofisiologis sebagai komplikasi herpes zoster."
+      }
+    },
+    {
+      "nomor": 14,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Ny. Mardani, usia 25 tahun datang ke dokter dengan keluhan adanya luka di kemaluan yang tidak nyeri sejak 6 hari yang lalu. Keluhan ini juga disertai adanya benjolan pada daerah selangkangan muncul sejak 4 hari yang lalu. Pasien mengaku aktif berhubungan seksual dengan bosnya di kantor sejak 2 bulan terakhir. PF ditemukan ulkus multipel kemerahan yang membentuk kissing lesion, dengan pseudobubo (+). Diagnosis yang tepat pada kasus ini adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Chancroid",
+        "B": "Ulkus molle",
+        "C": "Limfogranuloma venereum",
+        "D": "Ulkus durum",
+        "E": "Donovanosis"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "• Wanita, usia 25 tahun\n• Luka di kemaluan yang tidak nyeri\n• Benjolan di daerah selangkangan sejak 4 hari yang lalu\n• Riwayat aktif berhubungan seksual dengan bos di kantor\n• PF:\n• Ulkus multipel kemerahan membentuk kissing lesion\n• Pseudobubo + → khas granuloma inguinale\nJawaban:\nE. Donovanosis\n\nAlgoritma Sederhana Diagnosis Ulkus\nGenital\n\nNama Lain: Donovanosis\nDefinisi: Penyakit infeksi menular seksual ulseratif yang disebabkan oleh\nbakteri Klebsiella granulomatis\nEtiologi:\n• Klebsiella granulomatis\nFaktor Risiko:\n• Hubungan seksual >1 pasangan\n• Status sosioekonomi rendah\nGranuloma Inguinale\n\nManifestasi Klinis:\n• 90% daerah genital; 10% daerah inguinal\n• Lesi awal berupa papul atau nodul subkutan yang tidak nyeri\n• Setelah trauma minor, lesi menjadi ulkus\n• Beefy red appearance (vaskularisasi tinggi)\n• Tidak nyeri\n• Mudah berdarah\n• Biasanya >1, membentuk “kissing lesion”\n• Apabila invasi berlanjut, maka akan terbentuk pseudobubo\n• Invasi jaringan diatas KGB yang membentuk abses subkutan\nGranuloma Inguinale\n\nSumber gambar: Fitzpatrick\nKissing lesion\nTampak ulkus multipel\nmembentuk kissing lesion\ndengan beefy red appearance\n\nPemeriksaan Penunjang:\n• Pewarnaan Giemsa\n• Badan Donovan\n• Organisme berbentuk batang di dalam sitoplasma sel fagosit\nmononuklear\n• Tes amplifikasi asam nukleat (NAAT)\n• PCR\nGranuloma Inguinale\n\nBadan\nDonovan\nTampak badan Donovan multipel\ndi dalam...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Chancroid menimbulkan ulkus genital yang sangat nyeri dengan dasar kotor dan mudah berdarah disertai limfadenitis supuratif yang nyeri.",
+        "B": "SALAH. Ulkus molle (disebabkan Haemophilus ducreyi) khas berupa ulkus nyeri dengan tepi bergaung, berbeda dengan ulkus tidak nyeri disertai pseudobubo pada pasien.",
+        "C": "SALAH. Limfogranuloma venereum diawali papul/ulkus kecil transien yang cepat sembuh lalu diikuti pembesaran kelenjar inguinal (groove sign), bukan ulkus merah daging dengan kissing lesion.",
+        "D": "SALAH. Ulkus durum pada sifilis primer umumnya soliter, berdasar bersih, berindurasi keras, dan tidak membentuk kissing lesion dengan pseudobubo.",
+        "E": "BENAR. Ulkus multipel kemerahan yang tidak nyeri membentuk gambaran kissing lesion disertai pseudobubo inguinal merupakan manifestasi patognomonik donovanosis (granuloma inguinale) akibat infeksi Klebsiella granulomatis."
+      }
+    },
+    {
+      "nomor": 15,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Tn. Theanh, usia 40 tahun datang ke dokter dengan keluhan rasa nyeri di bokongnya sejak 4 hari yang lalu. TTV didapatkan dalam batas normal. Hasil pemeriksaan fisik didapatkan adanya pustule eritematosa berbentuk seperti kubah dengan rambut di tengah. Diagnosis yang tepat untuk kasus ini adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Impetigo non-bulosa",
+        "B": "Moluskum kontangiosum",
+        "C": "Impetigo krustosa",
+        "D": "Furunkel",
+        "E": "Impetigo Bockhart"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "• Laki-laki, usia 40 tahun\n• Nyeri di bokong sejak 4 hari yang lalu\n• PF: Pustul eritematosa berbentuk seperti kubah dengan rambut di tengah\nJawaban:\nE. Impetigo Bockhart\n\nPioderma\nDefinisi Pioderma: Infeksi kulit yang disebabkan oleh bakteri Staphylococcus\naureus atau Streptococcus β hemolitik grup A/GABHS (S. pyogenes)\nEpidemiologi : sering menyerang anak-anak\nKlasifikasi:\n• Superfisialis → lesi terbatas epidermis\n• Profunda → mencapai epidermis dan dermis\n\nPioderma\nKlasifikasi pioderma profunda → gejala konstitusi dan nyeri (+)\nBentuk Eflorensi\nErisipelas Lesi eritematosa merah cerah, infiltrat di bagian pinggir, edema, vesikel, dan bula di atas lesi\nSelulitis Infiltrat eritematosa difus\nFlegmon Selulitis dengan supurasi\nAbses kelenjar\nkeringat Nodus eritematosa bentuk kubah, tidak nyeri, komolikasi dari miliaria\nHidradenitis Nodus, abses, fistel pada ketiak dan perineum\nUlkus piogenik Ulkus dengan pus\n\nPioderma Folikel Rambut\nDefinisi: Infeksi folikel rambut yang disebabkan oleh Staphylococcus aureus\nKlasifikasi\n• Folikulitis superfisialis (impetigo Bockhart) → inflamasi pada bagian atas\nfolikel rambut yang membentuk pustule eritem\n• Folikulitis profunda\n• Sycosis barbae → nodus yang terletak pada kumis/janggut\n• Furunkel → abses yang merupakan komplikasi dari folikulitis\nsuperfisialis\n• Karbunkel → kumpulan furunkel yang menyatu (konfluens)\n\nPioderma Folikel...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Impetigo non-bulosa ditandai vesikel atau pustul yang cepat pecah membentuk krusta kuning kecokelatan seperti madu dan tidak berpusat pada folikel rambut.",
+        "B": "SALAH. Moluskum kontangiosum bermanifestasi sebagai papul sewarna kulit berbentuk kubah dengan cekungan di tengah (delle), bukan pustul eritematosa berambut di tengah.",
+        "C": "SALAH. Impetigo krustosa menimbulkan erosi superfisial dengan krusta tebal kekuningan, umumnya di sekitar wajah anak, bukan pustul folikular di bokong.",
+        "D": "SALAH. Furunkel merupakan peradangan folikel rambut yang lebih dalam berupa nodul eritematosa nyeri berfluktuasi disertai selulitis perifolikular.",
+        "E": "BENAR. Pustul eritematosa kecil berbentuk kubah dengan sehelai rambut menembus bagian tengahnya merupakan lesi khas folikulitis superfisialis atau impetigo Bockhart."
+      }
+    },
+    {
+      "nomor": 16,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Tn. Genit, usia 27 tahun datang ke dokter dengan keluhan rasa gatal di daerah kemaluannya sejak 1 minggu yang lalu. Gatal dirasakan terus menerus terutama malam hari sebelum tidur. Pasien sudah mencoba menggunakan salep gatal akan tetapi tidak ada perbaikan. TTV pasien dalam batas normal. Pada PF didapatkan macula cerulae dan telur pada rambut kemaluan. Diagnosis yang tepat untuk kasus di atas adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Lyme disease",
+        "B": "Skabies",
+        "C": "Pedikulosis korporis",
+        "D": "Pedikulosis pubis",
+        "E": "Demodikosis"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "• Laki-laki, usia 27 tahun\n• Gatal di daerah kemaluan sejak 1 minggu yang lalu\n• Dirasakan terutama malam hari\n• PF: Makula cerulae dan telur pada rambut kemaluan\nJawaban:\nD. Pedikulosis pubis\n\nPedikulosis\nDefinisi: Infeksi kulit/rambut oleh Pediculus humanus.\nKlasifikasi berdasarkan etiologi:\n• Pediculus humanus ver. capitis → pedikulosis kapitis\n• Pediculus humanus ver. corporis → pedikulosis korporis\n• Pediculus pubis / Phthirus pubis → pedikulosis pubis\n\nPhthirus pubis Pediculus\nhumanus ver.\ncapitis\nPediculus\nhumanus ver.\ncorporis\n\nPedikulosis Pubis\nDefinisi: Suatu kelainan kulit selangkangan akibat kutu Pthirus pubis\nEtiologi: Pthirus pubis (crab lice)\n• Butuh darah manusia untuk bertahan hidup\n• Siklus hidup\n• Telur → Nimfa → Dewasa\n• Kutu dewasa bertelur di rambut\n• Infeksi terjadi melalui kontak fisik langsung (hubungan seksual)\n\nPedikulosis Pubis\nManifestasi Klinis:\n• Pruritus pubis berat\n• Tampak telur di rambut\n• Makula biru keabuan (Macula cerulae)\n• Krusta\n\nPthirus pubis\nTampak telur pada rambut pubis\nKutu dewasa (pojok kanan atas)\n\nPthirus pubis\nBadan bulat, ada penjepit di 2 kaki\nbelakang (panah biru)\n\nPedikulosis Pubis\nTata Laksana:\n• Pedukilisida → oleskan di daerah yang terkena\n• Permethrin 1% krim (bilas setelah 10 menit) ulang dalam 7 hari →\nlini pertama\n• Ivermectin 200 ug/kg\n• Malathion 0,5% lotion ( bilas setelah 12 jam)\n• Steroid topikal +...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Lyme disease adalah infeksi sistemik akibat Borrelia burgdorferi yang ditandai ruam erythema migrans, bukan gatal pubis dengan telur kutu.",
+        "B": "SALAH. Skabies disebabkan tungau Sarcoptes scabiei dengan lesi terowongan di sela jari atau lipatan kulit tanpa macula cerulae maupun telur pada rambut pubis.",
+        "C": "SALAH. Pedikulosis korporis disebabkan oleh kutu badan (Pediculus humanus corporis) yang bersarang di lipatan pakaian, bukan menempel pada rambut kemaluan.",
+        "D": "BENAR. Gatal pada regio pubis terutama malam hari dengan temuan khas macula cerulae dan telur kutu (nits) yang menempel pada rambut kemaluan menegakkan diagnosis pedikulosis pubis akibat Phthirus pubis.",
+        "E": "SALAH. Demodikosis disebabkan oleh tungau Demodex di folikel pilosebasea wajah dan tidak menimbulkan macula cerulae maupun telur di area pubis."
+      }
+    },
+    {
+      "nomor": 17,
+      "bidang": "Hematologi & Onkologi",
+      "pertanyaan": "Tn. Sammy, 65 tahun baru saja meninggal di Puskesmas akibat tergigit ular berbisa saat bekerja di sawah. Menanggapi hal ini, kepala Puskesmas mengundang seorang dokter spesialis emergency medicine untuk melakukan pelatihan dan bimbingan pada dokter Puskesmas agar dapat menghadapi kejadian serupa di kemudian hari. Jenis rujukan yang tepat untuk kasus ini adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Rujukan tenaga kesehatan ahli",
+        "B": "Rujukan logistik",
+        "C": "Rujukan spesimen",
+        "D": "Rujukan ilmu pengetahuan",
+        "E": "Rujukan operasional"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "• Laki-laki, usia 65 tahun\n• Meninggal di puskesmas akibat tergigit ular berbisa\n• Kapuskes mengundang dokter spesialis emergency medicine untuk\nmelakukan pelatihan pada dokter puskesmas\nJawaban:\nD. Rujukan ilmu pengetahuan\n\nRujukan Individu dan Masyarakat\n• Rujukan individu\n• Rujukan pasien/kasus\n• Rujukan bahan/spesimen laboratorium\n• Rujukan ilmu pengetahuan\n• Rujukan masyarakat/kesehatan\n• Rujukan tenaga\n• Rujukan sarana dan logistik\n• Rujukan operasional\nJenis Rujukan\n\nRujukan Antar Dokter\n• Rujukan interval\n• Rujukan split\n• Rujukan collateral (rawat bersama)\n• Rujukan cross (alih rawat)\nJenis Rujukan\n\nRujukan Pasien/Kasus\n• Pasien dirujuk ke fasilitas pelayanan kesehatan yang lebih mampu atau\nsebaliknya (rujuk balik).\nRujukan Bahan/Spesimen Laboratorium\n• Pengiriman bahan/spesimen laboratorium untuk pemeriksaan yang lebih\nlengkap.\nRujukan Ilmu Pengetahuan\n• Pengiriman tenaga kesehatan/ahli yang lebih kompeten untuk\nmengadakan bimbingan, diskusi, atau pelatihan.\nRujukan Individu\n\nRujukan Tenaga\n• Pengiriman dokter/tenaga kesehatan ahli untuk menanggulangi masalah\nkesehatan masyarakat (mis. KLB).\nRujukan Sarana dan Logistik\n• Pengiriman peralatan medis/non-medis, obat-obatan, vaksin, dll.\nRujukan Operasional\n• Menyerahkan masalah kesehatan masyarakat sepenuhnya kepada\npelayanan kesehatan yang lebih mampu.\nRujukan Masyarakat/Kesehatan\n\nRujukan Interval\n• Merujuk ke satu...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Rujukan tenaga kesehatan ahli umumnya berfokus pada pengiriman dokter spesialis untuk menangani langsung kasus pasien di fasilitas tujuan, bukan semata pelatihan staf.",
+        "B": "SALAH. Rujukan logistik merupakan pengiriman obat-obatan, alat kesehatan, darah, atau perlengkapan medis, bukan pemberian pelatihan dan bimbingan klinis.",
+        "C": "SALAH. Rujukan spesimen berupa pengiriman sampel biologis seperti darah atau jaringan ke laboratorium atau fasilitas rujukan untuk pemeriksaan penunjang.",
+        "D": "BENAR. Pengundangan dokter spesialis untuk memberikan pelatihan dan bimbingan klinis guna meningkatkan kompetensi tenaga medis Puskesmas termasuk dalam rujukan ilmu pengetahuan.",
+        "E": "SALAH. Rujukan operasional merupakan pelimpahan wewenang dan tanggung jawab penyelenggaraan program kesehatan masyarakat antarunit kerja atau dinas terkait."
+      }
+    },
+    {
+      "nomor": 18,
+      "bidang": "THT-KL",
+      "pertanyaan": "Tn. Gru, usia 41 tahun datang ke dokter mengeluhkan hidung kanan terasa penuh dan mampet sejak 6 bulan yang lalu. Keluhan ini disertai mimisan yang terjadi terutama di pagi hari sejak 2 minggu ini. Dokter langsung mendiagnosis pasien dengan karsinoma nasofaring dan menjelaskan program pemeriksaan kedepannya. Ketika pasien menolak dan mengatakan akan meminta pendapat ke dokter lain, dokter tersebut langsung memarahi pasien karena menganggap pasien tidak menghargai kepintaran dokter. Jenis hubungan dokter-pasien yang tergambar pada kasus adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Aktif-pasif",
+        "B": "Default",
+        "C": "Paternalistik",
+        "D": "Mutualisme",
+        "E": "Konsumerise"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "• Laki-laki, usia 41 tahun\n• Didiagnosa karsinoma nasofaring oleh dokter\n• Pasien ingin meminta pendapat dokter lain\n• Dokter memarahi pasien karena menganggap pasien tidak menghargai\nkepintaran dokter\nJawaban:\nC. Paternalistik\n\nHubungan dokter-pasien\nStandar\n(Default)\nPaternalistik\n(Paternalism)\nKonsumerisme\n(Consumerism)\nMutualisme\n(Mutuality)\nAktif PASIEN Pasif\nPasif DOKTER Aktif\n\nStandar (Default)\n• Terjadi akibat perbedaan ekspektasi dokter dan pasien\n• Dokter dan pasien berperan pasif\n• Tujuan konsultasi/berobat tidak jelas\nKonsumerisme (Consumerism)\n• Pasien sebagai konsumen kesehatan berperan aktif, memaksa dokter\nmengikuti keinginannya\n• Dokter pasif, berperan hanya sebagai penyedia layanan kesehatan dan\nkonsultan teknis\nHubungan dokter-pasien\n\nPaternalistik (Paternalism)\n• Bentuk tradisional dimana pasien harus mengikuti perintah dokter\n• Dokter bersifat dominan dan pasien pasif\nMutualisme (Mutuality)\n• Model paling optimal\n• Didasari oleh komunikasi yang baik antara dokter dan pasien\n• Dokter dan pasien saling berpartisipasi dan tidak ada yang dominan\nHubungan dokter-pasien\n\nA. Aktif-pasif\nTidak terdapat hubungan dokter-pasien tipe aktif-pasif sehingga bukan pilihan\njawaban yang tepat.\nB. Standar\nMerupakan hubungan yang terjadi akibat perbedaan ekspektasi dokter dan pasien.\nKedua dokter dan pasien berperan pasif sehingga tujuan konsultasi /berobat...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Hubungan aktif-pasif terjadi bila pasien sama sekali tidak berdaya (misalnya koma atau kondisi gawat darurat) sehingga seluruh keputusan diambil dokter tanpa keterlibatan pasien.",
+        "B": "SALAH. Hubungan default (standar) merupakan pola hubungan netral tanpa kesepakatan atau interaksi khusus yang jelas mengenai pembagian peran antara dokter dan pasien.",
+        "C": "BENAR. Hubungan paternalistik menempatkan dokter sebagai pihak dominan yang merasa paling mengetahui yang terbaik dan mengharapkan pasien patuh sepenuhnya, termasuk menolak atau memarahi pasien saat meminta second opinion.",
+        "D": "SALAH. Hubungan mutualisme (kemitraan) adalah hubungan setara dengan komunikasi dua arah serta pengambilan keputusan bersama yang menghargai otonomi pasien.",
+        "E": "SALAH. Hubungan konsumerisme terjadi ketika pasien berperan dominan layaknya konsumen yang menentukan permintaan layanan dan dokter sekadar memenuhinya."
+      }
+    },
+    {
+      "nomor": 19,
+      "bidang": "Umum",
+      "pertanyaan": "Dokter Agus adalah dokter jiwa yang ingin melakukan penelitian mengenai hubungan adiksi alkohol dengan fungsi kognitif. Adiksi alkohol akan dibagi menjadi adiksi ringan, sedang, berat. Fungsi kognitif akan dinilai berdasarkan skor MOCA-Ina (nilai minimum 5 dan nilai maksimum 30). Uji hipotesis yang dapat digunakan yaitu…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Unpaired T-test",
+        "B": "Kruskal-Wallis",
+        "C": "Chi-square",
+        "D": "One-way ANOVA",
+        "E": "Repeated ANOVA"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "• Variabel independen: adiksi alcohol ringan, sedang berat → kategorik >2\nkelompok\n• Variabel dependen: Skor MOCA-Ina → numerik\nJawaban:\nD. One-way ANOVA\n\nTerdapat 3 jenis variabel dalam penelitian:\n• Variabel independen (bebas): variabel yang diasumsikan akan\nmenyebabkan perubahan pada variabel dependen\n• Variabel dependen (terikat): variabel yang dipengaruhi oleh variabel\nindependent\n• Variabel perancu (confounding): variabel yang tidak diteliti namun dapat\nmenyebabkan perubahan pada variable dependen\nVariabel\n\nHubungan Jumlah Konsumsi Burger/tahun\ndengan Obesitas\nVariabel independen\nJumlah konsumsi burger\ndiasumsikan akan\nmempengaruhi kejadian\nobesitas\nVariabel perancu\nKonsumsi minuman bersoda\njuga menyebabkan dapat\nobesitas namun tidak diteliti\n\nTipe Data\nTipe Data\nKualitatif\n(Kategorik)\nNominal\nOrdinal\nKuantitatif\n(Numerik)\nInterval\nRasio\n\nTipe Data Kualitatif (Kategorik)\nData non-angka yang dapat dikategorikan (dikelompokkan)\nData Nominal: jika data tidak dapat\ndiurutkan secara bertingkat\nContoh: Golongan darah A, B, AB dan O\ntidak dapat diurutkan berdasarkan\ntingkatan\n\nTipe Data Kualitatif (Kategorik)\nData non-angka yang dapat dikategorikan (dikelompokkan)\nData Ordinal: jika data dapat diurutkan\nsecara bertingkat\nContoh: Staging CKD; stage II lebih parah\ndari stage I, dan stage III lebih ringan dari\nstage III.\nContoh lainnya: Jenjang pendidikan, Likert\nscale (mis....",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Unpaired T-test hanya digunakan untuk membandingkan variabel numerik berdistribusi normal antara tepat dua kelompok yang tidak berpasangan.",
+        "B": "SALAH. Uji Kruskal-Wallis adalah uji nonparametrik untuk membandingkan lebih dari dua kelompok tidak berpasangan apabila data numerik tidak berdistribusi normal atau berskala ordinal.",
+        "C": "SALAH. Uji Chi-square digunakan untuk menguji hubungan antara dua variabel kategorik, bukan antara variabel kategorik dan numerik.",
+        "D": "BENAR. One-way ANOVA merupakan uji parametrik yang tepat untuk membandingkan rerata variabel dependen numerik (skor MOCA-Ina) pada variabel independen kategorik lebih dari dua kelompok tidak berpasangan (adiksi ringan, sedang, berat).",
+        "E": "SALAH. Repeated ANOVA digunakan untuk membandingkan variabel numerik pada lebih dari dua kelompok atau waktu pengukuran yang saling berpasangan."
+      }
+    },
+    {
+      "nomor": 20,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Tn. Hishasi, usia 40 tahun datang berobat karena mengeluhkan lengan kiri nya seringkali kesemutan sejak 6 bulan ini. Hal ini membuat pasien terganggu karena tidak dapat bekerja dengan maksimal. Satu bulan ini pasien juga merasa pusing dan pandangannya sering gelap seperti mau pingsan. Dari pemeriksaan fisik didapatkan adanya perbedaan TD ekstremitas atas. TD lengan kiri 88/45 mmHg sedangkan sisi kanan 145/90 mmHg. Hasil USG duplex menunjukkan adanya aliran retrograde pada arteri vertebral sinistra Diagnosis yang tepat untuk pasien ini adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Diseksi aorta",
+        "B": "Subclavian steal syndrome",
+        "C": "Stenosis aorta",
+        "D": "Giant cell arteritis",
+        "E": "Sindrom Raynaud"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "• Laki-laki, usia 40 tahun\n• Lengan kiri kesemutan sejak 6 bulan ini → klaudikasio\n• Pusing dan pandangannya sering gelap seperti mau pingsan sejak 1 bulan\n• PF: TD lengan kiri 88/45 mmHg sedangkan sisi kanan 145/90 mmHg\n• USG duplex: aliran retrograde pada arteri vertebral sinistra\nJawaban:\nB. Subclavian steal syndrome\n\nDefinisi: Aliran darah retrograde pada\ncabang arteri subclavia (arteri vertebral atau\narteri internal mammary) yang disebabkan\nstenosis atau oklusi arteri subklavia\nEtiologi:\n• Aterosklerosis → tersering\n• Vaskulitis, misalnya arteritis Takayasu\nSubclavian Steal Syndrome\nSumber: Osmosis.org\n\nFaktor Risiko:\n• Merokok\n• Hiperkolesterolemia\n• Diabetes mellitus\n• Hipertensi\nSubclavian Steal Syndrome\n\nManifestasi Klinis:\n• Klaudikasio lengan → terutama saat aktivitas berat atau mengangkat\ntangan karena kurangnya perfusi\n• Gangguan saraf sentral → insufisiensi vertebrobasilar , akibat perfusi\npada area tersebut “dicuri” oleh a. subklavia\n• Dizziness\n• Vertigo\n• Sinkop\n• Perbedaan tekanan darah pada lengan kanan dan kiri (>15 mmHg)\n• Menurunnya amplitudo nadi pada sisi yang terlibat\n• Bruit pada fossa supraklavikula\nSubclavian Steal Syndrome\n\nPemeriksaan Penunjang:\n• Duplex USG → menilai oklusi dan aliran darah retrograde\n• CT Angiografi → gold standard, sensitivitas dan spesifisitas yang tinggi\ndan memiliki keuntungan untuk dapat mengidentifikasi lesi lain...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Diseksi aorta umumnya bermanifestasi akut dengan nyeri dada atau punggung hebat seperti tersayat yang menjalar, bukan klaudikasio lengan kronik disertai aliran retrograde arteri vertebralis.",
+        "B": "BENAR. Subclavian steal syndrome terjadi akibat stenosis atau oklusi arteri subklavia proksimal yang menyebabkan perbedaan tekanan darah bermakna antarlengan, klaudikasio lengan, serta aliran balik (retrograde) darah dari arteri vertebralis ipsilateral yang memicu gejala insufisiensi vertebrobasiler.",
+        "C": "SALAH. Stenosis aorta menimbulkan murmur sistolik ejeksi dan gejala gagal jantung, sinkop, atau angina tanpa perbedaan tekanan darah ekstremitas atas maupun aliran retrograde arteri vertebralis.",
+        "D": "SALAH. Giant cell arteritis umumnya menyerang usia >50 tahun dengan keluhan sakit kepala temporal, nyeri rahang saat mengunyah, dan peningkatan laju endap darah.",
+        "E": "SALAH. Sindrom Raynaud ditandai vasospasme episodik pada jari tangan yang berubah warna secara trifasik akibat paparan dingin atau stres."
+      }
+    },
+    {
+      "nomor": 21,
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "Ny. Isabela, usia 34 tahun datang untuk melakukan pemeriksaan fisik umum sebagai persyaratan untuk masuk kerja. Salah satu pemeriksaan yang dilakukan adalah pemeriksaan EKG dan didapatkan hasil seperti gambaran berikut Hasil dari EKG yang tampak adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Junctional escape rhytm",
+        "B": "AV block derajat 2",
+        "C": "Premature atrial contraction",
+        "D": "Sinus ritme",
+        "E": "Sinus bradikardia"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "• Wanita, usia 34 tahun\n• Tes kesehatan sebagai persyaratan untuk masuk kerja\n• Hasil EKG: ritme reguler, HR < 50 kali/menit, gel. P defleksi positif\nJawaban:\nE. Sinus bradikardia\n\nDefinisi: Gangguan konduksi antara atrium dan ventrikel\nTipe:\n• AV blok derajat 1 → interval PR memanjang konstan\n• AV blok derajat 2 → ada QRS yang menghilang\n• Mobitz tipe I/Wenckebach block → pemanjang interval PR\nprogresif hingga akhirnya satu kompleks QRS menghilang\n• Mobitz tipe II/Hay block → pemanjang interval PR konstan hingga\nakhirnya satu kompleks QRS menghilang\n• AV blok derajat 3/Total AV block → tidak ada hubungan antara\ngelombang P dan kompleks QRS\nAtrioventricular (AV) Block\n\nSistem Konduksi Jantung\nNodus\nSinoatrial (SA)\nNodus\nAtrioventrikular\n(AV)\nBerkas\nHis\nSerabut\nPurkinje\nSumber Gambar: Osmosis.org\n\nSistem Konduksi Jantung\nNodus\nSinoatrial (SA)\nNodus\nAtrioventrikular\n(AV)\nBerkas\nHis\nSerabut\nPurkinje\nImpuls biasanya\ndimulai dari\nNodus SA\nAV Block terjadi bila\nada hambatan\nimpuls dari nodus\nSA ke nodus AV\nSumber Gambar: Osmosis.org\n\nInterval PR memanjang konstan\nAV Block Derajat I\nSumber Gambar: Osmosis.org\n\nInterval PR memanjang konstan\nAV Block Derajat I\n\nInterval PR memanjang progresif\nDropped beat (+)\nAV Block Derajat II: Mobitz I\nSumber: Medcomic.com\n\nInterval PR memanjang progresif\nDropped beat (+)\nAV Block Derajat II: Mobitz I\nSumber: Medcomic.com\n\nInterval PR konstan...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Junctional escape rhythm berasal dari nodus AV sehingga ditandai laju 40–60 kali/menit dengan gelombang P terbalik, absen, atau muncul setelah kompleks QRS.",
+        "B": "SALAH. AV block derajat 2 ditandai adanya gelombang P yang tidak selalu diikuti kompleks QRS (dropped beat), sedangkan pada kasus konduksi atrioventrikular tetap berlangsung 1:1.",
+        "C": "SALAH. Premature atrial contraction ditandai munculnya denyut ektopik atrium yang datang lebih awal dengan morfologi gelombang P berbeda dari irama dasar sinus.",
+        "D": "SALAH. Sinus ritme normal memiliki frekuensi jantung 60–100 kali/menit, sedangkan pada EKG pasien ini frekuensinya di bawah 50 kali/menit.",
+        "E": "BENAR. Sinus bradikardia ditandai irama reguler yang berasal dari nodus SA (gelombang P defleksi positif yang selalu diikuti kompleks QRS) dengan frekuensi jantung kurang dari 60 kali/menit."
+      }
+    },
+    {
+      "nomor": 22,
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "Tn. Billy, usia 61 tahun dibawa ke IGD karena merasa dadanya berdebar – debar kencang dan seperti mau pingsan. Keluhan ini hilang timbul sejak 1 hari ini. Pasien saat ini mengkonsumsi obat siprofloksasin dengan indikasi infeksi saluran kemih. Keluhan lain seperti sesak nafas, nyeri dada disangkal oleh pasien Pemeriksaan tanda vital didapatkan TD 130/78 mmHg, HR 139 kali/menit, RR 24 kali/menit, suhu afebris. Pemeriksaan EKG dilakukan dengan hasil seperti gambar berikut; Terapi yang terbaik untuk pasien ini adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Magnesium sulfat 2 gr IV",
+        "B": "Defibrilasi 200 J",
+        "C": "Kardioversi 120 J",
+        "D": "Observasi",
+        "E": "Bisoprolol 10 mg/hari PO"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "• Laki-laki, usia 61 tahun\n• Dada berdebar – debar, seperti akan pingsan hilang timbul sejak 1 hari ini\n• Riwayat konsumsi siprofloksasin → FR\n• Keluhan lain seperti sesak nafas, nyeri dada disangkal oleh pasien\n• TTV: TD 130/78 mmHg, HR 139 kali/menit, RR 24 kali/menit, suhu afebris.\n• Hasil EKG: TdP\nJawaban:\nA. Magnesium sulfat 2 gr IV\n\nDefinisi: VT polimorfik dengan interval QT yang memanjang\nEtiologi:\n• Long QT syndrome kongenital\n• Drug induced\n• Gangguan elektrolit\nTorsades de Pointes\n\nManifestasi Klinis:\n• Sering kali asimtomatis\n• Palpitasi\n• Nyeri dada → akibat perfusi miokard yang buruk\n• Gejala berat → HANTU\n• H - ipotensi\n• A - cute heart failure\n• N - yeri dada angina\n• T - anda syok\n• U - nconscious\nTorsades de Pointes\n\nPemeriksaan Penunjang:\n• EKG\n• VT Polimorfik yang terlihat memutar sekitar garis isoelektrik\n• Biasanya terjadi secara hilang timbul\nTorsades de Pointes\nTdP dapat berubah menjaadi VF atau menghilang dengan sendirinya\n\nTata Laksana:\n• Akut\n• Tidak Stabil: Defibrilasi\n• Stabil: Magnesium sulfat 1-2 g IV\n• Hentikan obat yang mencetuskan prolongasi QT\nTorsades de Pointes\nTdP tidak stabil dengan nadi/tanpa nadi dilakukan defibrilasi , BUKAN kardioversi\nSumber: ACLS PERKI 2021\n\nTata Laksana:\n• Kronik → mencegah serangan TdP berikutnya\n• Beta-blocker\n• Bisoprolol 2,5 -10 mg PO 1 kali sehari\n• Carvedilol 3,125 -25 mg PO 2 kali sehari\n• Metoprolol 25...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Riwayat konsumsi siprofloksasin yang memperpanjang interval QT memicu takikardia ventrikel polimorfik (Torsades de Pointes), sehingga pada pasien dengan hemodinamik stabil tata laksana lini pertama adalah Magnesium sulfat 2 gram IV.",
+        "B": "SALAH. Defibrilasi hanya diindikasikan pada henti jantung dengan irama shockable (fibrilasi ventrikel atau takikardia ventrikel tanpa nadi), sedangkan pasien ini memiliki tekanan darah stabil.",
+        "C": "SALAH. Kardioversi tersinkronisasi diindikasikan pada takiaritmia dengan tanda ketidakstabilan hemodinamik (hipotensi, nyeri dada iskemik, sesak/edema paru, atau penurunan kesadaran) yang tidak dijumpai pada kasus ini.",
+        "D": "SALAH. Observasi saja tidak tepat karena pasien mengalami takiaritmia ventrikular simtomatik (presinkop) yang berisiko memburuk menjadi fibrilasi ventrikel jika tidak segera ditangani.",
+        "E": "SALAH. Penyekat beta oral bukan terapi akut pilihan untuk Torsades de Pointes dan justru dapat memperberat bradikardia yang memicu pemanjangan interval QT."
+      }
+    },
+    {
+      "nomor": 23,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Ny. Julia, usia 56 tahun datang ke poliklinik mengeluhkan tungkai seringkali kram sejak 3 tahun yang lalu. Keluhan ini disertai adanya pembengkakan terutama jika pasien berdiri terlalu lama. Saat muda, pasien bekerja sebagai pramugari namun sudah pensium sejak 10 tahun yang lalu. Gambaran tungkai pasien sebagai berikut. Diagnosis yang tepat untuk pasien ini adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Deep vein thrombosis",
+        "B": "Limfedema",
+        "C": "Klaudikasio intermiten",
+        "D": "Vena varikosa",
+        "E": "Dermatitis stasis"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "• Wanita, usia 56 tahun\n• Tungkai kram sejak 3 tahun yang lalu.\n• Pembengkakan terutama jika berdiri lama\n• Riwayat bekerja sebagai pramugari 10 tahun yang lalu\n• Status lokalis: dilatasi vena yang tampak berkelok, terpuntir, dan berwarna\nkebiruan-keunguan\nJawaban:\nD. Vena varikosa\n\nDefinisi: Terjadi akibat adanya inkompetensi katup vena sehingga terjadi\nhipertensi vena dan ekstravasasi cairan dan darah ke dalam jaringan\ninterstisial pada ekstremitas\nEtiologi: kelainan katup vena superfisial\n• Primer: kelemahan pada dinding pembuluh darah yang sudah ada\nsebelumnya\n• Sekunder: akibat trauma, phlebitis superfisial , atau distensi vena akibat\nkelainan hormonal atau peningkatan tekanan\nInsufisiensi Vena Kronis\n\nLokasi tersering\nTerjadinya inkompetensi\nkatup vena tersering adalah\npada area vena safena\nmagna yang berbatasan\ndengan vena femoralis\nInsufisiensi Vena Kronis\n\nFaktor Risiko:\n• Duduk/berdiri untuk waktu yang lama\n• Obesitas dan kehamilan\n• Trauma\n• Kurang olahraga\n• Merokok\n• Riwayat thrombosis vena\nInsufisiensi Vena Kronis\n\nManifestasi Klinis:\n• Nyeri bersifat dull, throbbing atau terasa berat, membaik dengan elevasi\nkaki atau dengan aktivitas → bedakan dengan penyakit arteri perifer!\n• Kram, gatal, bengkak, ulserasi\n• Edema, telangiektasis , reticular veins, varises\n• Hiperpigmentasi , eritema, eczema, lipodermatosklerosis , atrophie\nblanche (berwarna putih),...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Deep vein thrombosis umumnya muncul akut dengan nyeri, bengkak unilateral, hangat, dan eritema tungkai akibat trombus vena dalam, bukan dilatasi vena superfisial berkelok kronik.",
+        "B": "SALAH. Limfedema ditandai pembengkakan tungkai akibat gangguan drainase limfatik tanpa dilatasi vena berkelok kebiruan-keunguan.",
+        "C": "SALAH. Klaudikasio intermiten merupakan nyeri otot tungkai akibat iskemia arteri yang timbul saat berjalan dan membaik dengan istirahat, bukan pembengkakan akibat berdiri lama.",
+        "D": "BENAR. Vena varikosa (varises) terjadi akibat inkompetensi katup vena superfisial kronik—sering dipicu kebiasaan berdiri lama seperti pekerjaan pramugari—yang tampak sebagai dilatasi vena subkutan berkelok, terpuntir, dan kebiruan-keunguan.",
+        "E": "SALAH. Dermatitis stasis merupakan peradangan kulit kronik di tungkai bawah (eritema, skuama, hiperpigmentasi) akibat insufisiensi vena kronik, bukan sekadar gambaran dilatasi vena berkelok."
+      }
+    },
+    {
+      "nomor": 24,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Nn. Pahlesa, usia 26 tahun mengeluh demam sejak 2 hari lalu. Keluhan disertai rasa nyeri pada sendi tangan dan kaki. Pasien juga sering mengalami sariawan sejak 1 bulan terakhir. Pada PF tampak adanya eritema di kulit hidung dan kedua pipi. Pemeriksaan lab menunjukan Hb 10 g/dL, leukosit 3.000/mikroL, CRP meningkat, dan ANA test (+). Terapi awal yang dapat diberikan kepada pasien adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Metotreksat",
+        "B": "Hidroksiklorokuin",
+        "C": "Ibuprofen",
+        "D": "Primakuin",
+        "E": "Epinefrin"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "• Wanita, usia 26 tahun\n• Demam sejak 2 hari lalu\n• Nyeri sendi tangan dan kaki, sariawan sejak 1 bulan terakhir\n• PF: eritema di kulit hidung dan kedua pipi\n• Hasil lab: Hb 10 g/dL, leukosit 3.000/mikroL, CRP meningkat, dan ANA test (+)\nJawaban:\nB. Hidroksiklorokuin\n\nSLE\nDefinisi: Penyakit autoimun terhadap DNA yang menyerang berbagai\nsistem tubuh\nEtiologi belum diketahui pasti\nFaktor Risiko:\n• Faktor genetik: HLA-DR (gejala nefritis) dan HLA-DQ (gejala kulit)\n• Faktor lingkungan: pajanan sinar UV\n• Faktor hormonal: estrogen menyebabkan gangguan regulasi sitokin\n\nPatofisiologi → terdapat 2 teori utama, yaitu:\n1. Terbentuknya autoantibodi\nSLE\n\nPatofisiologi → terdapat 2 teori utama, yaitu:\n2. Reaksi autoimun\n• Reaksi hipersensitivitas tipe III → paling dominan\n• Reaksi hipersensitivitas tipe II\nSLE\n\nSLE\nManifestasi Klinis: “DOPAMINE RASH”\nD Discoid rash Ruam bentuk koin, bagian dari cutaneous lupus\nO Oral ulcer Ulkus pada mukosa oral yang tidak nyeri\nP Photosensitivity Ruam pada kulit yang muncul bila terpapar matahari\nA Arthritis Nyeri sendi (minimal 2 sendi)\nM Malar rash (butterfly rash) Butterfly rash, Eritema di sekitar pipi\nI Immunology Anti-dsDNA (+), anti-Sm (+), antibodi antifosfolipid\nNE Neurology Kejang, psikosis\nR Renal Gangguan ginjal (proteinuria 3+ atau adanya silinder)\nA ANA test (+)\nS Serositis Mis. pleuritis, pericarditis (dibuktikan dengan friction rub)\nH...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Metotreksat merupakan imunosupresan yang digunakan sebagai terapi tambahan atau lini berikutnya bila manifestasi artritis SLE belum terkontrol, bukan terapi awal utama bagi seluruh pasien SLE.",
+        "B": "BENAR. Pasien memenuhi kriteria Systemic Lupus Erythematosus (SLE) dan hidroksiklorokuin merupakan terapi dasar lini awal yang direkomendasikan bagi semua pasien SLE tanpa kontraindikasi untuk mengendalikan aktivitas penyakit dan mencegah kekambuhan.",
+        "C": "SALAH. Ibuprofen hanya bekerja simtomatik meredakan demam dan nyeri sendi ringan tanpa mengontrol proses autoimun sistemik pada SLE.",
+        "D": "SALAH. Primakuin adalah obat antimalaria untuk eradikasi hipnozoit Plasmodium vivax atau ovale dan tidak digunakan dalam tata laksana SLE.",
+        "E": "SALAH. Epinefrin digunakan pada reaksi anafilaksis atau henti jantung dan tidak memiliki peran dalam terapi SLE."
+      }
+    },
+    {
+      "nomor": 25,
+      "bidang": "Oftalmologi (Mata)",
+      "pertanyaan": "Tn. Angola, usia 26 tahun datang ke IGD karena kemaluannya tegang sejak 3 jam lalu dan tidak dapat mereda. Keluhan serupa (+) namun biasa durasinya tidak selama ini. Pada PF tampak konjungtiva anemis, penis tampak ereksi penuh dengan warna kulit sedikit gelap. Pemeriksaan hapusan darah tepi dijumpai gambaran seperti berikut (slide selanjutnya). Gambaran yang dijumpai adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Degmacyte",
+        "B": "Dacryocyte",
+        "C": "Cigar cells",
+        "D": "Drepanocyte",
+        "E": "Smudge cells"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "• Laki-laki, usia 26 tahun\n• Kemaluannya tegang sejak 3 jam lalu dan tidak dapat mereda\n• Keluhan serupa (+) namun biasa durasinya tidak selama ini\n• PF: konjungtiva anemis, penis ereksi penuh dengan warna kulit sedikit gelap\n• Apusan darah tepi: sel darah merah berbentuk bulan sabit\nJawaban:\nA. Degmacyte\n\nAnemia Sel Sabit\n= Penyakit HbS, Drepanositosis\nDefinisi: Penyakit hemoglobinopati yang disebabkan adanya defek pada\nasam amino dari rantai globin beta, sehingga terbentuk HbS\nEtiologi → genetik\n• Heterozigot (HbSA)\n• 1 alel sickle cell dan 1 alel normal → trait sel sabit\n• Homozigot (HbSS)\n• 2 alel sickle cell → anemia sel sabit\n\nAnemia Sel Sabit\nPatofisiologi:\nGen rantai globin β\n(Kromosom 11)\nTerjadi mutasi\ntitik\nMutasi menyebabkan\nasam amino valine berubah\nmenjadi glutamate\nTerbentuk HbS yang menyebabkan\neritrosit berbentuk sabit\nEritrosit sabit bersifat kaku dan dapat saling\nmenumpuk → oklusi → iskemi jaringan\nMembran sel eritrosit sabit tidak elastis dan mudah rusak → Hemolisis\n\nAnemia Sel Sabit\nManifestasi Klinis:\n• Trait sel sabit\n• Umumnya asimtomatis\n• Hematuria tanpa nyeri (painless gross hematuria)\n• Sering kali menjadi satu-satunya gejala\n• Hiposthenuria\n• Berat jenis urin rendah\n• Menyebabkan nokturia dan enuresis\n\nAnemia Sel Sabit\nManifestasi Klinis:\n• Anemia sel sabit – Gejala akut\n• Sekustrasi limpa: penumpukan darah pada limpa\n• Nyeri LUQ, gejala anemia,...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Degmacyte (bite cell) merupakan eritrosit dengan defek tepi akibat fagositosis badan Heinz oleh makrofag limpa pada anemia hemolitik (misalnya defisiensi G6PD), sesuai kunci jawaban resmi untuk gambaran hapusan darah tepi kasus ini.",
+        "B": "SALAH. Dacryocyte (teardrop cell) adalah eritrosit berbentuk seperti tetesan air mata yang khas ditemukan pada mielofibrosis atau talasemia berat.",
+        "C": "SALAH. Cigar cell (elliptocyte memanjang) merupakan eritrosit berbentuk lonjong seperti cerutu yang khas pada eliptositosis herediter atau anemia defisiensi besi.",
+        "D": "SALAH. Drepanocyte (sickle cell) adalah eritrosit berbentuk bulan sabit khas anemia sel sabit yang secara klinis sering menimbulkan priapismus iskemik, namun tidak sesuai dengan kunci jawaban resmi soal ini.",
+        "E": "SALAH. Smudge cell adalah sisa inti leukosit rapuh yang hancur saat pembuatan apusan darah tepi dan khas dijumpai pada leukemia limfositik kronik."
+      }
+    },
+    {
+      "nomor": 26,
+      "bidang": "Endokrinologi & Metabolik",
+      "pertanyaan": "An. Sheev, laki-laki, usia 12 tahun diantar ke dokter untuk pemeriksaan rutin. Kakek dan ibu pasien memiliki riwayat kencing manis. Pada pemeriksaan fisik tidak ditemukan kelainan. Pemeriksaan autoantibodi sel beta pankreas (-), C- peptide normal, GDP 120 mg/dL, HbA1C 5,6%. Diagnosis yang mungkin untuk pasien adalah...",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Normal",
+        "B": "DM tipe 1",
+        "C": "DM tipe 2",
+        "D": "MODY",
+        "E": "LADA"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "• Anak laki-laki, usia 12 tahun\n• Riwayat kencing manis di keluarga (+)\n• Pemeriksaan autoantibodi sel beta pankreas (-)\n• C-peptide normal\n• GDP 120 mg/dL\n• HbA1C 5,6%\nJawaban:\nD. MODY\n\nDefinisi: Sekelompok penyakit metabolik dengan ciri hiperglikemia yang\nterjadi akibat gangguan sekresi atau fungsi insulin\nKlasifikasi\n• DM Tipe I: destruksi sel beta pankreas → defisiensi absolut insulin\n• DM Tipe II: resistansi insulin dan defek sekresi insulin → defisiensi\nrelatif insulin\n• DM Tipe lainnya: mis. MODY, LADA\nDiabetes Melitus\n\nDiabetes Melitus\nManifestasi Klinis\n• Keluhan klasik DM: 4P\n• Poliuria\n• Polidipsia\n• Polifagia\n• Penurunan berat badan tanpa penyebab jelas\n• Keluhan lain:\n• Malaise, kesemutan, gatal, mata kabur, disfungsi ereksi pada pria,\ndan pruritus vulva pada wanita\n\nDiabetes Melitus\nPemeriksaan Penunjang\n• Gula darah → hiperglikemia\nPemeriksaan Deskripsi Nilai\nGula Darah Puasa (GDP) Pemeriksaan setelah puasamin. 8 jam\nNormal: <100 mg/dL\nPre-diabetes: 100-125 mg/dL\nDiabetes: ≥126 mg/dL\nGula Darah 2 jam PP (GD2PP)\nPemeriksaan setelah konsumsi\nglukosa 75 gram (TTGO 75\ngram)\nNormal: <140 mg/dL\nPrediabetes: 140-199 mg/dL\nDiabetes: ≥200 mg/dL\nGula Darah Sewaktu (GDS) Tidak ada syarat khusus\nNormal: <200 mg/dL\nDiabetes: ≥200 mg/dL\nSumber: Pedoman DM Tipe 2 PERKENI 2021\n\nDiabetes Melitus\nPemeriksaan Penunjang\n• HbA1C → glukosa yang berikatan dengan hemoglobin\n•...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Kadar glukosa darah puasa pasien sebesar 120 mg/dL termasuk kategori glukosa puasa terganggu sehingga tidak dapat diklasifikasikan sebagai kondisi normoglikemia normal.",
+        "B": "SALAH. Diabetes melitus tipe 1 ditandai oleh destruksi autoimun sel beta pankreas dengan hasil autoantibodi positif serta kadar C-peptide yang rendah atau tidak terdeteksi.",
+        "C": "SALAH. Diabetes melitus tipe 2 pada anak umumnya berkaitan dengan obesitas dan resistensi insulin disertai peningkatan kompensatorik C-peptide tanpa pola pewarisan autosomal dominan lintas generasi yang khas.",
+        "D": "BENAR. Maturity-Onset Diabetes of the Young (MODY) ditandai oleh hiperglikemia awitan usia muda (<25 tahun), riwayat diabetes kuat dalam keluarga lintas generasi (kakek dan ibu), hasil autoantibodi sel beta pankreas negatif, serta fungsi sekresi insulin endogen yang masih terjaga dengan kadar C-peptide normal.",
+        "E": "SALAH. Latent Autoimmune Diabetes in Adults (LADA) merupakan diabetes autoimun awitan dewasa (>30 tahun) yang ditandai oleh hasil autoantibodi sel beta pankreas positif."
+      }
+    },
+    {
+      "nomor": 27,
+      "bidang": "Kesehatan Anak (Pediatri)",
+      "pertanyaan": "By. Rey, laki-laki, usia 6 bulan diantar ibunya ke dokter karena hingga kini bayi tidak bisa merangkak, mengangkat kepala, maupun bermain dengan mainan. Kepala pasien juga terlihat kecil dibanding bayi seumurannya. Dari pemeriksaan dokter menemukan iris kebiruan, kulit pucat, dan mousy odor. Kemungkinan diagnosis pada pasien adalah...",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Fenilketonuria",
+        "B": "Albino",
+        "C": "Autism spectrum disorder",
+        "D": "Mikrosefali",
+        "E": "Retardasi mental"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "• By. laki-laki, usia 6 bulan\n• Belum merangkak maupun mengangkat kepala → gangguan perkembangan\n• Kepala pasien lebih kecil dibanding bayi seumur → mikrosefali\n• Iris kebiruan\n• Mousy odor\nJawaban:\nA. Fenilketonuria\n\nAroma Urin Defek Penyakit\nMusty, mousy Phenylacetate Classic phenylketonuria\nMaple syrup 2-oxoisocaproic acid Maple syrup urine disease\nSweaty feet Isovaleric acid Isovaleric acidemiaGlutaric aciduria type II\nCat urine 3-Hydorxyisovaleric acid Multiple carboxylase deficiency\nCabbage-like 2-Hydroxybutiric acid Tyrosinemia type 1Methionine malabsorbtion\nSulfurous Hydrogen sulphide Cystinuria\nFish market Trimethylamine Trimethylaminuria\nInborn Errors of Metabolism\nSumber: Blau, et al. 1996\n\nBiokimia\nSederhana\nFenilalanin Hidroksilase (PAH)\nEnzim yang berfungsi\nmengubah fenilalanin\nmenjadi tirosin\nTetrahidrobiopterin (BH4)\nKofaktor yang\nmembantu kerja PAH\n\nFenilketonuria\nDefinisi: Gangguan kongenital yang menyebabkan terakumulasinya\nfenilalanin\nEpidemiologi : 1 setiap 15.000 anak\nEtiologi:\n• Mutasi genetik yang diturunkan secara autosomal resesif\n• Maternal fenilketonuria : ibu yang mengalami fenilketonuria\nmeneruskannya ke janin\n\nFenilketonuria\nKlasifikasi\n• Klasik: kerusakan pada enzim fenilalanin hidroksilase (PAH)\n• Defisiensi tetrahydrobiopterin (BH 4): defisiensi pada kofaktor enzim\nPAH sehingga enzim PAH tidak bisa bekerja\n• Maternal Fenilketonuria :...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Defisiensi enzim fenilalanin hidroksilase pada fenilketonuria menyebabkan akumulasi fenilalanin dan asam fenilasetat yang menimbulkan bau khas seperti tikus (mousy odor), mikrosefali, keterlambatan perkembangan saraf, serta hipopigmentasi kulit dan iris kebiruan akibat terganggunya sintesis melanin dari tirosin.",
+        "B": "SALAH. Albinisme hanya menimbulkan gangguan pigmentasi pada kulit, rambut, dan mata tanpa menyebabkan mikrosefali, keterlambatan perkembangan global berat, ataupun bau tubuh mousy odor.",
+        "C": "SALAH. Gangguan spektrum autisme bermanifestasi sebagai defisit komunikasi sosial dan perilaku repetitif tanpa disertai kelainan metabolik berupa hipopigmentasi, mikrosefali, maupun mousy odor.",
+        "D": "SALAH. Mikrosefali hanyalah temuan tanda klinis lingkar kepala kecil dan bukan diagnosis etiologi penyakit metabolik yang menjelaskan keseluruhan trias keterlambatan perkembangan, hipopigmentasi, dan mousy odor.",
+        "E": "SALAH. Retardasi mental merupakan istilah deskriptif gangguan fungsi intelektual dan bukan diagnosis spesifik kelainan metabolik bawaan pada pasien ini."
+      }
+    },
+    {
+      "nomor": 28,
+      "bidang": "Pulmonologi & Respirasi",
+      "pertanyaan": "Tn. Watunere, usia 67 tahun datang ke IGD diantar keluarganya dengan keluhan sesak napas sejak 1 hari yang lalu. Pasien juga dikatakan sebelumnya sempat mengalami batuk berulang sejak 1 bulan yang lalu. TTV didapatkan GCS 14, TD 90/70 mmHg, HR 130 kali/menit, RR 30 kali/menit, suhu 38,9 C. PF juga didapatkan ronki basah pada lapang paru bilateral. Hasil pemeriksaan AGD didapatkan pH 7,40, PaO2 35 mmHg, PaCO2 40 mmHg, HCO3- 22 mEq/L. Diagnosis yang tepat untuk kasus ini adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Gagal napas tipe II",
+        "B": "Hypercapnic respiratory failure",
+        "C": "Hypoxemic respiratory failure",
+        "D": "Syok kardiogenik",
+        "E": "Asidosis respiratorik"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "• Laki-laki, usia 67 tahun\n• Sesak napas dan batuk berulang\n• TTV didapatkan penurunan kesadaran, suhu febris, hipotensi, takikardia, dan\ntakipnea\n• PF: Ronki basah pada lapang paru bilateral\n• AGD: ↓PaO2→ adanya hipoksemia\nJawaban:\nC. Hypoxemic respiratory failure\n\nDefinisi: Suatu sindroma yang muncul akibat gagalnya sistem pernapasan\ndalam menjalankan fungsi respirasi baik proses oksigenasi dan atau\neliminasi karbon dioksida\nEtiologi:\n• Gagal napas tipe 1 (Hypoxemic respiratory failure )\n• Gangguan proses oksigenasi\n• Sering pada kasus akut seperti edema paru kardiogenik , pneumonia,\ndan perdarahan paru\n• Gagal napas tipe 2 (Hypercapnic respiratory failure )\n• Gangguan eliminasi karbon dioksida\n• Overdosis obat, gangguan neuromuskular, flail chest,\nGagal Napas\n\nManifestasi Klinis:\n• Gejala umum:\n• Sesak napas, batuk kering atau berdahak, penurunan napsu makan,\nhingga nyeri dada\n• Penurunan kesadaran dan kejang pada kasus berat\n• Gejala khusus tergantung dari etiologi yang mendasari\nGagal Napas\n\nPemeriksaan Penunjang:\n• Analisa gas darah → Diagnosis gagal napas ditetapkan melalui\npemeriksaan AGD\n• Gagal napas tipe 1: PaO2 <60 mmHg , PaCO 2 normal atau rendah\n• Gagal napas tipe 2: PaCO2 >50 mmHg\n• Tes fungsi paru\n• Pencitraan\n• Mencari etiologi dari gagal napas\n• EKG\n• Pada kasus yang dicurigai akibat gagal jantung\nGagal Napas\n\nTata Laksana:\n• Prinsip tata laksana gagal...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Gagal napas tipe II ditandai oleh peningkatan PaCO2 (>45–50 mmHg), sedangkan pada pasien ini kadar PaCO2 masih berada dalam batas normal yaitu 40 mmHg.",
+        "B": "SALAH. Hypercapnic respiratory failure terjadi akibat hipoventilasi alveolar yang menyebabkan retensi CO2 dan asidosis respiratorik, tidak sesuai dengan nilai PaCO2 40 mmHg dan pH 7,40 pada pasien.",
+        "C": "BENAR. Hypoxemic respiratory failure (gagal napas tipe I) ditegakkan karena terdapat penurunan berat tekanan parsial oksigen arteri (PaO2 35 mmHg, di bawah batas <60 mmHg) dengan kadar PaCO2 yang masih dalam rentang normal (40 mmHg) dan pH normal (7,40).",
+        "D": "SALAH. Meskipun terdapat hipotensi dan takikardia, adanya demam tinggi, riwayat batuk kronis, ronki basah bilateral, serta hipoksemia berat lebih mengarah pada gagal napas tipe I akibat infeksi paru/sepsis dibandingkan gangguan pompa jantung primer.",
+        "E": "SALAH. Nilai pH darah pasien 7,40 dan PaCO2 40 mmHg masih dalam rentang normal sehingga tidak memenuhi kriteria asidosis respiratorik."
+      }
+    },
+    {
+      "nomor": 29,
+      "bidang": "Pulmonologi & Respirasi",
+      "pertanyaan": "An. Pupi, laki-laki usia 9 tahun datang diantar keluarganya dengan keluhan tampak mengantuk sejak 1 jam yang lalu. Sebelumnya pasien dikatakan sesak napas berat hingga pada akhirnya tampak lemas. Pasien memang dikatakan memiliki riwayat asma sejak 5 tahun yang lalu. TTV pasien didapatkan GCS 12, HR 58 kali/menit, RR 14 kali/menit, suhu 36,5 C. Pemeriksaan fisik didapatkan tiadanya suara napas. Derajat serangan asma berdasarkan gejala yang dialami pasien adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Asma serangan sedang-berat",
+        "B": "Asma serangan berat",
+        "C": "Asma dengan ancaman henti napas",
+        "D": "Asma serangan sedang",
+        "E": "Asma serangan ringan-sedang"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "• An. Laki-laki, usia 9 tahun\n• Tampak mengantuk sejak 1 jam yang lalu\n• Sesak napas berat hingga tampak lemas\n• Riwayat asma sejak 5 tahun yang lalu\n• TTV didapatkan penurunan kesadaran dan bradikardia→ adanya instabilitas\nhemodinamik\n• PF:\n• Tidak terdapat suara napas → pikirkan terjadi ancaman henti napas\nJawaban:\nC. Asma dengan ancaman henti napas\n\nAsma\nDefinisi: Penyakit saluran respiratori dengan dasar inflamasi kronik yang\nmengakibatkan obstruksi dan hiperreaktivitas saluran respiratori\ndengan derajat bervariasi\nFaktor Risiko:\n• Riwayat alergi\n• Faktor pencetus → iritan, alergen, infeksi, aktivitas fisik\n\nAsma\nManifestasi Klinis\n• Batuk berulang\n• Mengi\n• Sesak napas\n• Dada tertekan\n• Produksi sputum\nPemeriksaan Fisik\n• Tanda alergi → allergic shiners, geographic tongue\n• Wheezing, terkadang audible wheezing\nKarakteristik Gejala\n• Kronis berulang\n• Intensitas fluktuatif\n• Memberat pada malam hari\n• Timbul bila ada pencetus\n\nAsma\nPemeriksaan Penunjang\n• Spirometri → penegakkan diagnosis\n• Peak flow meter → pemeriksaan sederhana\n• Pemeriksaan lainnya: IgE total, rontgen toraks, eosinofil\n\nAlur Diagnosis Asma Anak\nSumber : Pedoman Nasional Asma Anak. 2015\n\nKlasifikasi Asma pada Anak\nDerajat Keterangan\nIntermiten Episode <6x/tahun, atau jarak antara gejala ≥ 6 minggu\nPersisten ringan Episode >1x/bulan, <1x/minggu\nPersisten sedang Episode >1x/minggu, namun tidak setiap...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Pada serangan asma sedang-berat, pasien masih sadar penuh dengan peningkatan frekuensi napas (takipnea) dan masih terdengar suara mengi, bukan bradikardia ataupun hilangnya suara napas.",
+        "B": "SALAH. Pada serangan asma berat tanpa ancaman henti napas, pasien umumnya masih dalam keadaan sadar/gelisah dengan takikardia, takipnea, dan suara mengi yang masih terdengar di lapang paru.",
+        "C": "BENAR. Penurunan kesadaran (mengantuk, GCS 12), kelelahan otot pernapasan (RR 14 kali/menit dan tampak lemas), instabilitas hemodinamik berupa bradikardia (HR 58 kali/menit), serta hilangnya suara napas (silent chest) merupakan tanda klinis klasik serangan asma dengan ancaman henti napas.",
+        "D": "SALAH. Serangan asma sedang tidak disertai penurunan kesadaran, bradikardia, maupun silent chest pada pemeriksaan auskultasi paru.",
+        "E": "SALAH. Serangan asma ringan-sedang hanya menimbulkan sesak ringan saat beraktivitas tanpa tanda kelelahan otot pernapasan dan ancaman gagal napas."
+      }
+    },
+    {
+      "nomor": 30,
+      "bidang": "Pulmonologi & Respirasi",
+      "pertanyaan": "An. Ridhzi, laki-laki usia 10 bulan datang ke IGD diantar keluarganya karena malas menyusu sejak 1 hari yang lalu. Keluhan ini juga disertai dengan batuk dan pilek sejak 2 hari yang lalu. TTV didapatkan HR 125 kali/menit, RR 40 kali/menit, suhu 37,7 C. PF didapatkan adanya retraksi subcostal. Hasil foto toraks didapatkan adanya gambaran hiperinflasi paru. Etiologi tersering untuk kasus ini adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Aspergillus flavus",
+        "B": "Respiratory syncytial virus",
+        "C": "Adenovirus",
+        "D": "Streptococcus pyogenes",
+        "E": "Ebstein-barr virus"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "• An. Laki-laki, usia 10 bulan\n• Sulit menyusu sejak 1 hari yang lalu, batuk dan pilek sejak 2 hari yang lalu\n• TTV didapatkan takikardia, takipnea, demam subfebris\n• PF: retraksi subcostal\n• X-ray toraks: hiperinflasi paru\nJawaban:\nB. Respiratory syncytial virus\n\nBronkiolitis\nDefinisi: Inflamasi pada bronkiolus\nEpidemiologi : usia < 2 tahun (sering: 2 – 6 bulan)\nFaktor Risiko:\n• Lahir prematur, BBLR, usia < 12 minggu\n• Kelainan anatomi sistem respirasi, displasia bronkopulmoner\n• Imunodefisiensi\n• PJB\n• Faktor lingkungan → asap rokok, tingkat sosioekonomi rendah, dan\npemukiman padat penduduk\n\nBronkiolitis\nEtiologi\n• Respiratory Syncytial Virus (paling sering)\n• Human rhinovirus\n• Coronavirus\n• Human metapneumovirus\n• Adenovirus\n• Parainfluenza virus\n\nBronkiolitis\nManifestasi Klinis\n• Demam subfebris (<38,3oC)\n• Batuk, diawali rinorrhea\n• Anak rewel, tidak mau makan/minum, dapat disertai muntah\n• Sesak napas (ditandai dengan takipnea, retraksi, mengi, dan ronki)\nPemeriksaan fisik:\n• Takipnea, retraksi dada, wheezing, ronki, dan sianosis\n• Dada hiperinflasi → membedakan dengan pneumonia\n• Pada bayi berusia <6 minggu, apnea dapat terjadi\n\nBronkiolitis\nPemeriksaan Penunjang\n• Saturasi oksigen:\n• ≤92% → perawatan intensif\n• >94% → rawat jalan\n• Foto toraks → tidak perlu dilakukan bila gejala tipikal bronkiolitis\n• Temuan tidak spesifik, berupa hiperinflasi , penebalan...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Aspergillus flavus merupakan jamur penyebab infeksi paru invasif pada pasien imunokompromais dan bukan etiologi bronkiolitis akut pada bayi imunokompeten.",
+        "B": "BENAR. Gejala prodromal batuk pilek yang diikuti takipnea, demam subfebris, retraksi subkostal, dan gambaran hiperinflasi paru pada bayi usia di bawah 2 tahun merupakan manifestasi khas bronkiolitis akut dengan etiologi tersering Respiratory syncytial virus (RSV).",
+        "C": "SALAH. Adenovirus dapat menyebabkan infeksi saluran napas akut termasuk bronkiolitis, tetapi insidensinya jauh lebih jarang dibandingkan RSV sebagai penyebab tersering pada bayi.",
+        "D": "SALAH. Streptococcus pyogenes adalah bakteri penyebab utama faringotonsilitis bakterial atau infeksi kulit, bukan etiologi tersering bronkiolitis dengan hiperinflasi paru pada bayi.",
+        "E": "SALAH. Epstein-Barr virus umumnya menyebabkan mononukleosis infeksiosa dengan keluhan demam, faringitis eksudativa, limfadenopati, dan hepatosplenomegali, bukan bronkiolitis akut pada bayi."
+      }
+    },
+    {
+      "nomor": 38,
+      "bidang": "THT-KL",
+      "pertanyaan": "Tn. Digi, usia 26 tahun datang ke Puskesmas dengan keluhan batuk pilek sejak 5 hari yang lalu. Keluhan ini muncul tidak lama setelah pasien membeli beberapa babi untuk diternakkan di pekarangannya. TTV didapatkan TD 120/80 mmHg, HR 95 kali/menit, RR 24 kali/menit, suhu 38,1 C. Hasil pemeriksaan PCR didapatkan strain virus H1N1. Diagnosis pada kasus ini adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Selesma",
+        "B": "Rhinitis alergi",
+        "C": "Influenza",
+        "D": "Common cold",
+        "E": "COVID-19"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "• Laki-laki, usia 26 tahun\n• Batuk pilek sejak 5 hari yang lalu\n• Muncul tidak lama setelah pasien membeli babi\n• TTV didapatkan takipnea dan suhu febris\n• PCR: strain virus H1N1\nJawaban:\nC. Influenza\n\nInfluenza\nEtiologi:\n• Virus influenza tipe A dan tipe B (virus RNA)\nFaktor risiko:\n• Usia → ≤5 dan ≥65 tahun\n• Kepadatan penduduk yang tinggi → transmisi virus lebih mudah\n• Sistem imun rendah\n• Perubahan musim\n• Penyakit kronik\n• Obesitas\nSumber: PPK Primer IDI 2017\n\nInfluenza\nManifestasi Klinis\n• Keluhan:\n• Demam, nyeri kepala\n• Batuk, bersin, pilek\n• Malaise, mialgia\n• Pemeriksaan Fisik:\n• Demam\n• Rinore\n• Mukosa hidung edema\nSumber: PPK Primer IDI 2017\n\nInfluenza\nVirus influenza konstan berubah yang didasari oleh dua cara:\n• Antigenic shift\n• Hanya dapat terjadi pada virus influenza tipe A\n• Pertukaran materi genetik antara dua atau lebih strain virus\n• Bersifat zoonosis dan dapat menyebabkan pandemi\n• Contoh flu babi\n• Menyebabkan munculnya subtipe dan virus tipe A yang baru\n• Antigenic drift\n• Dapat terjadi pada virus influenza tipe A dan B\n• Terjadi ketika virus influenza mengalami mutasi pada gennya\n• Menyebabkan perubahan antigen permukaan HA dan NA\n• Adanya infeksi influenza secara berulang\n\nInfluenza\nDiagnosis\n• Terjadi akut\n• Demam\n• Gejala saluran pernapasan → batuk, tidak ada lokasi spesifik dari keluhan\nyang timbul\n• Terdapat penyakit serupa di lingkungan...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Selesma umumnya disebabkan oleh rhinovirus dan tidak menunjukkan hasil PCR positif virus influenza A H1N1.",
+        "B": "SALAH. Rhinitis alergi merupakan reaksi hipersensitivitas tipe I yang tidak menimbulkan demam maupun hasil PCR H1N1 positif.",
+        "C": "BENAR. Pasien mengalami gejala infeksi saluran napas akut disertai demam, riwayat kontak erat dengan babi, serta konfirmasi PCR positif strain H1N1 yang merupakan etiologi influenza tipe A.",
+        "D": "SALAH. Common cold merupakan istilah lain dari selesma akibat virus saluran napas ringan non-influenza, bukan infeksi virus H1N1.",
+        "E": "SALAH. COVID-19 disebabkan oleh infeksi virus SARS-CoV-2 dan bukan oleh virus influenza strain H1N1."
+      }
+    },
+    {
+      "nomor": 32,
+      "bidang": "Kesehatan Anak (Pediatri)",
+      "pertanyaan": "Sesosok jenazah ditemukan di dalam apartemen tempat ia tinggal oleh petugas maintenance setelah berbulan-bulan tidak dapat dihubungi. Diketahui bahwa pemilik kamar apartemen tersebut merupakan seorang kakek tua yang hidup sebatang kara. Jenazah yang ditemukan memiliki gambaran sebagai berikut. Polisi kemudian membawa jenazah tersebut ke RS untuk dilakukan pemeriksaan lebih lanjut. Modifikasi pembusukan yang telah terjadi pada kasus ini disebut…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Putrefaksi",
+        "B": "Livor mortis",
+        "C": "Mumifikasi",
+        "D": "Adiposera",
+        "E": "Pugilistic attitude"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "• Sebuah jenazah ditemukan di dalam apartemen\n• Didapatkan gambaran mumifikasi\nJawaban:\nC. Mumifikasi\n\nTanda Kematian Pasti:\n• Lebam mayat (livor mortis)\n• Kaku mayat (rigor mortis )\n• Penurunan suhu tubuh (algor mortis )\n• Pembusukan (dekomposisi, putrefaksi)\n• Adiposera\n• Mumifikasi\nPerubahan Post-Mortem\n\nPerubahan Post-Mortem\nTanda Kematian Onset Mulai Keterangan\nLivor Mortis 20-30 menit Lengkap dan menetap:8-12 jam post-mortem\nRigor Mortis 2 jam\nLengkap: 12 jam post-mortem\nMenetap: 12-24 jam post-mortem\nMenghilang: >24 jam post-mortem\nPutrefaksi 24 jam Larva lalat : 36-48 jam\nSumber: Buku Ajar Forensik FKUI\n\nPerubahan Post-Mortem\n24 jam12 jam\nLivor Mortis\nRigor Mortis\nPutrefaksi\nSumber: Buku Ajar Forensik FKUI\n\nLivor Mortis ( Hipostasis)\n• Sirkulasi berhenti → darah stagnan\n• Gravitasi menarik darah tersebut ke daerah terbawah tubuh → warna\nmerah kebiruan\nRigor Mortis\n• Periode flaksid yang diikuti rigiditas, umumnya dimulai dari kelompok\notot kecil hingga lengkap di seluruh tubuh\n• Dipertahankan sampai terjadi autolisis dari otot\nPerubahan Post-Mortem\n\nPembusukan\n• Putrefaksi\n• Pembusukan oleh bakteri (Clostridium welchii & Bifidobacterium )\n• Tanda\n• Diskolorasi kehijauan dinding abdomen bawah (tersering di fossa\niliaka kanan) → tanda putrefaksi paling awal\n• Marbling → diskolorasi pembuluh darah akibat lisis eritrosit\n• Post-mortem purging → keluarnya cairan...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Putrefaksi adalah proses pembusukan standar akibat autolisis dan aktivitas bakteri yang ditandai pembengkakan, perubahan warna kehijauan, serta pencairan jaringan, bukan modifikasi pembusukan.",
+        "B": "SALAH. Livor mortis adalah lebam mayat akibat pengendapan darah oleh gaya gravitasi pada bagian tubuh terbawah pascakematian dan bukan merupakan bentuk modifikasi pembusukan lanjut.",
+        "C": "BENAR. Mumifikasi adalah modifikasi proses pembusukan yang terjadi pada lingkungan kering dengan sirkulasi udara tertentu sehingga jaringan tubuh mengalami dehidrasi cepat, mengering, mengkerut, berwarna kecokelatan hingga kehitaman, serta bertahan lama tanpa pembusukan lanjut seperti pada jenazah yang ditemukan berbulan-bulan di apartemen.",
+        "D": "SALAH. Adiposera atau penyabunan lemak merupakan modifikasi pembusukan yang terjadi pada lingkungan basah, lembap, atau terendam air dengan terbentuknya zat lilin keputihan berbau tengik pada jaringan subkutan.",
+        "E": "SALAH. Pugilistic attitude adalah posisi tubuh seperti petinju akibat koagulasi protein dan pemendekan otot fleksor oleh paparan panas tinggi pada korban luka bakar, bukan modifikasi pembusukan."
+      }
+    },
+    {
+      "nomor": 33,
+      "bidang": "Infeksi Tropis",
+      "pertanyaan": "Ny. Siva, usia 30 tahun datang ke IGD karena mengalami mimisan yang tidak kunjung berhenti sejak 10 menit yang lalu. Dari pemeriksaan didapatkan bahwa pasien terdiagnosa demam berdarah dengue dan disarankan untuk rawat inap. Pasien setuju dan pembayaran akan dilakukan klaim ke pihak asurasnsi “Astral”. Jenis pembiayaan yang tergambar pada kasus ini adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Non-kapitasi",
+        "B": "Non-INA-CBG",
+        "C": "Reimbursement",
+        "D": "Kapitasi",
+        "E": "Out of pocket"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "• Wanita, usia 30 tahun\n• Mimisan tidak kunjung berhenti sejak 10 menit yang lalu\n• Terdiagnosa demam berdarah dengue dan disarankan untuk rawat inap\n• Pasien setuju dan pembayaran akan dilakukan klaim ke pihak asurasnsi\n“Astral”\nJawaban:\nC. Reimbursement\n\nPrinsip BPJS\nPrinsip Makna\nKegotongroyongan Prinsip kebersamaan antar peserta dalam menanggung beban biaya JaminanSosial --> kewajiban setiap peserta membayar iuran\nNirlaba Pengelolaan usaha yang mengutamakan penggunaan hasil pengembangan dana untuk memberikan manfaat sebesar-besarnya bagi seluruh peserta\nKeterbukaan Mempermudah akses informasi yang lengkap, benar, dan jelas bagi setiappeserta\nKehati-hatian Pengelolaan dana secara cermat, teliti, aman, dan tertib\nAkuntabilitas\nPelaksanaan program dan pengelolaan keuangan yang akurat dan dapat\ndipertanggungjawabkan\n\nPrinsip BPJS\nPrinsip Makna\nPortabilitas\nPrinsip memberikan jaminan yang berkelanjutan meskipun peserta berpindah\npekerjaan atau tempat tinggal dalam wilayah Negara Kesatuan Republik\nIndonesia\nKepesertaan Wajib Prinsip yang mengharuskan seluruh penduduk menjadi peserta Jaminan Sosial, yang dilaksanakan secara bertahap\nDana Amanat Iuran dan hasil pengembangannya merupakan dana titipan dari peserta untukdigunakan sebesar-besarnya bagi kepentingan peserta Jaminan Sosial.\nHasil pengelolaan dana jaminan kesehatan dipergunakan seluruhnya untuk pengembangan program...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Pembayaran non-kapitasi adalah mekanisme klaim oleh fasilitas kesehatan tingkat pertama kepada BPJS Kesehatan atas layanan tertentu di luar paket kapitasi, bukan klaim asuransi komersial oleh pasien.",
+        "B": "SALAH. Non-INA-CBG merujuk pada pembayaran komponen layanan tertentu dalam sistem JKN di luar tarif paket INA-CBG di fasilitas kesehatan rujukan, bukan mekanisme klaim asuransi swasta.",
+        "C": "BENAR. Mekanisme pembiayaan di mana pasien menjalani layanan kesehatan dan kemudian mengajukan klaim penggantian biaya perawatan kepada pihak perusahaan asuransi komersial disebut sebagai sistem reimbursement.",
+        "D": "SALAH. Kapitasi adalah metode pembayaran dimuka secara tetap per jiwa per bulan oleh penyelenggara jaminan (BPJS) kepada fasilitas kesehatan tingkat pertama tanpa memperhitungkan jumlah kunjungan pasien.",
+        "E": "SALAH. Out of pocket adalah pembiayaan layanan kesehatan yang dibayar langsung oleh pasien menggunakan dana pribadi tanpa melibatkan klaim kepada pihak asuransi mana pun."
+      }
+    },
+    {
+      "nomor": 34,
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Ny. Hohenheim, usia 24 tahun, G1P0A0, UK 24 minggu datang ke Puskesmas untuk melakukan ANC rutin. Pasien tidak memiliki keluhan. Pada pemeriksaan fisik ditemukan TD 140/90 mmHg, HR 80 kali/menit, RR dan suhu dalam batas normal. Pasien tidak memiliki riwayat apapun sebelumnya. Pengulangan pengukuran TD menunjukkan hasil serupa. Diagnosis yang tepat untuk pasien saat ini adalah...",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Hipertensi kronis",
+        "B": "Hipertensi gestasional",
+        "C": "Superimposed preeklampsia",
+        "D": "Preeklampsia",
+        "E": "Preeklampsia berat"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "• Wanita, usia 24 tahun, G1P0A0, UK 24 minggu\n• TD 140/90 mmHg\n• Riwyat HT sebelumnya disangkal\nJawaban:\nB. Hipertensi gestasional\n\nJenis Hipertensi dalam Kehamilan\nHT Kronis Superimposed PE HT Gestasional Preeklamsia PEB\nHipertensi sebelum\nkehamilan\n(UK <20 minggu)\nHipertensi kronik\nTS S ≥140 atau D ≥90\npada UK >20 minggu\n(sebelumnya tidak ada\nriwayat HT)\nTD sistolik ≥140 atau\ndiastolik ≥90 mmHg Preeklamsia\nATAU DAN TANPA DAN DAN\nTD tinggi pada UK\n<20 minggu (tanpa\npenyakit trofoblastik\ngestasional\nProteinuria onset baru\n≥300 mg/ 24 jam pada\nkehamilan\nProteinuria\nProteinuria ≥300 mg/24\njam atau ≥1+ pada urin\ntampung 24 jam\nTD sistolik >160 mmHg,\nTD diastolik >110 mmHg,\nTrombosit <100.000\nsel/mm3, kreatinin >1,1\nmg/dL, AST/ALT ↑ 2x\nnormal, nyeri epigastrik,\nnyeri kepala, gangguan\nvisus, oligohidramnion\nDAN - DAN ATAU\nTD persisten sampai >12\nminggu pasca persalinan -\nTD kembali normal dalam\n12 minggu pasca\npersalinan\nTrombosit <100.000\nsel/mm3, kreatinin >1,1\nmg/dL, AST/ALT ↑ 2x\nnormal, nyeri epigastrik\n\nHipertensi Gestasional\nDefinisi hipertensi dalam kehamilan: TD Sistolik ≥140mmHg ATAU\nDiastolik ≥90 mmHg pada ibu hamil dalam 2x pemeriksaan berjarak 4-6 jam\nDefinisi hipertensi gestasional: muncul pada UK >20 minggu, tanpa\nproteinuria, dan TD kembali normal 12 minggu pasca persalinan\n\nDiagnosis:\n• TD ≥140/90 mmHg\n• Tidak ada riwayat hipertensi sebelum hamil dan TD normal...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Hipertensi kronis ditegakkan apabila peningkatan tekanan darah sudah ada sebelum kehamilan atau terdeteksi sebelum usia kehamilan 20 minggu, sedangkan pasien memiliki UK 24 minggu tanpa riwayat hipertensi sebelumnya.",
+        "B": "BENAR. Hipertensi gestasional ditandai oleh tekanan darah ≥140/90 mmHg yang baru muncul pada usia kehamilan ≥20 minggu (pada kasus ini UK 24 minggu) pada ibu tanpa riwayat hipertensi sebelumnya dan tidak disertai keluhan maupun tanda kerusakan organ target atau proteinuria.",
+        "C": "SALAH. Superimposed preeklampsia merupakan preeklampsia yang terjadi pada ibu hamil dengan riwayat hipertensi kronis sebelumnya, sedangkan pasien tidak memiliki riwayat hipertensi.",
+        "D": "SALAH. Preeklampsia memerlukan temuan hipertensi onset baru pada UK ≥20 minggu yang disertai proteinuria atau minimal satu tanda disfungsi organ target, yang tidak dijumpai pada pasien ini.",
+        "E": "SALAH. Preeklampsia berat ditegakkan apabila tekanan darah mencapai ≥160/110 mmHg atau terdapat gejala dan tanda kerusakan organ berat, sedangkan tekanan darah pasien 140/90 mmHg tanpa keluhan."
+      }
+    },
+    {
+      "nomor": 35,
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Ny. Fuhrer, usia 27 tahun, G1P0A0, UK 37 minggu datang ke IGD karena perdarahan per vaginam 1 jam yang lalu. Keluhan disertai dengan nyeri perut berat. Pada pemeriksaan tanda vital dalam batas normal. Pada pemeriksaan fisik ditemukan perdarahan per vaginam aktif disertai dengan kontraksi uterus ritmik. VT menunjukkan pembukaan 4 cm. DJJ 80 kali/menit. Tata laksana yang tepat adalah...",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Resusitasi ibu",
+        "B": "SC cito",
+        "C": "Persalinan per vaginam",
+        "D": "Induksi oksitosin",
+        "E": "Tokolisis dan pematangan paru"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "• Wanita, usia 27 tahun, G1P0A0, UK 37 minggu\n• Perdarahan per vaginam → perdarahan ante-partum\n• Nyeri perut berat\n• Pembukaan 4 cm\n• DJJ 80 kali/menit → gawat janin\nJawaban:\nB. SC cito\n\nPerdarahan Ante-Partum\nDefinisi: Perdarahan pada paruh kedua kehamilan (UK >20 minggu)\nDiagnosis Banding :\nEtiologi Definisi Manifestasi Klinis\nPlasenta Previa\nPerdarahan akibat separasi mekanis\nplasenta yang terletak dekat/pada\nostium internum uteri\nPerdarahan tanpa nyeri perut + warna\nmerah segar\nVasa Previa Pembuluh darah janin yang berjalanmelewati jalan lahir Perdarahan setelah terjadi ruptur membran\nSolutio Plasenta/\nAbruptio Plasenta\nPerdarahan akibat robekan plasenta,\nletak plasenta normal\nPerdarahan merah gelap disertai nyeri\nperut hebat dan kontraksi hipertonik uterus\n\nSolusio Plasenta\nNama lain: Abruptio plasenta\nDefinisi: Terlepasnya sebagian/seluruh plasenta sebelum persalinan pada UK\n>20 minggu\nEtiologi:\n• Nekrosis desidua → mekanisme belum jelas\n• Trauma\n\nAnatomi Sederhana\nPlasenta terdiri atas 2 lapisan:\n• Lapisan maternal → desidua\nbasalis\n• Lapisan janin → korioamnion\nDesidua basalis mengandung\n• arteri uterina → memberikan\nnutrisi ke janin\n• Vena uterine → mengambil\nzat ekskresi janinDesiduaBasalis\nKorioamnion\nArteri uterina\nVena\nuterina\n\nSolusio Plasenta\nPatofisiologi:\n• Robeknya pembuluh darah maternal\nantara desidua basalis dengan dinding\nuteri\n• Darah yang...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Tanda vital ibu masih dalam batas normal sehingga prioritas utama yang mendesak pada kasus ini adalah menyelamatkan janin yang mengalami bradikardia berat melalui terminasi kehamilan segera.",
+        "B": "BENAR. Perdarahan antepartum aktif yang disertai nyeri perut hebat (kecurigaan solusio plasenta) pada kehamilan aterm dengan pembukaan serviks baru 4 cm dan gawat janin berat (DJJ 80 kali/menit) merupakan indikasi mutlak untuk terminasi kehamilan segera melalui seksio sesarea darurat (SC cito).",
+        "C": "SALAH. Persalinan per vaginam membutuhkan waktu yang terlalu lama karena pembukaan baru 4 cm, sementara janin sudah mengalami gawat janin berat yang mengancam keselamatan jiwa.",
+        "D": "SALAH. Pemberian oksitosin untuk induksi pada kondisi kecurigaan solusio plasenta dengan gawat janin dapat memperburuk hipoksia janin dan meningkatkan risiko komplikasi perdarahan maupun ruptur uteri.",
+        "E": "SALAH. Usia kehamilan sudah aterm (37 minggu) dan janin mengalami gawat janin dengan perdarahan aktif sehingga kehamilan harus segera diakhiri, bukan dipertahankan dengan tokolisis."
+      }
+    },
+    {
+      "nomor": 36,
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Ny. Reiner, usia 28 tahun datang ke poli dengan keluhan keluar cairan kehijauan yang berbau busuk dari kemaluan sejak 3 hari yang lalu. Keluhan diikuti dengan nyeri dan perdarahan setelah berhubungan badan. Dokter melakukan pemeriksaan dalam dan menemukan mukosa serviks memiliki bintik-bintik kemerahan. Kemungkinan diagnosis pada pasien adalah...",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Trikomoniasis",
+        "B": "Kandidiasis vagina",
+        "C": "Bakterial vaginosis",
+        "D": "Herpes simpleks",
+        "E": "Ca cervix"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "• Wanita, usia 28 tahun\n• Keluar cairan kehijauan berbau busuk\n• Perdarahan setelah berhubungan badan → post-coital bleeding\n• Mukosa serviks memiliki bintik-bintik kemerahan → strawberry cervix\nJawaban:\nA. Trikomoniasis\n\nTrikomoniasis\nDefinisi: Infeksi genitouretra yang disebabkan oleh protozoa, yaitu\nTrichomonas vaginalis\nEpidemiologi :\n• Merupakan IMS non -viral tersering\n• Merupakan 1 dari 3 infeksi vagina tersering pada wanita usia produktif\n• Prevalensi wanita > pria\nTrichomonas vaginalis → protozoa yang berbentuk bulat atau seperti buah pir dengan 4\nbuah flagel anterior\n\nTrikomoniasis\nManifestasi Klinis:\n• Duh tubuh dengan karakteristik warna kuning kehijauan, berbau busuk\n• Pruritus vulvovaginal\n• Dispareunia dan post-coital bleeding\n• Bila terjadi servisitis → strawberry cervix\n\nStrawberry\nCervix\nPetekie/titik perdarahan\npada mukosa serviks\n\nTrikomoniasis\nPemeriksaan Penunjang\n• Wet mount → protozoa motil berflagel\n• Kultur atau PCR → bila hasil tidak meyakinkan atau tidak didapatkan\nprotozoa\n• pH cairan vagina >4,5 ( basa)\nTata Laksana\n• Metronidazol 2 gram PO dosis tunggal → terapi utama\n• Metronidazol 2x500 mg PO 7 hari → terapi alternatif\n\nWet Mount\nProtozoa berflagel pada sekret\nvagina\nPada pemeriksaan akan lebih jelas\nkarena protozoa bersifat motil\n(bergerak)\n\nDiagnosis Banding Vaginitis\nParameter Vaginosis Bakterialis Trikomoniasis Kandidiasis...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Infeksi protozoa Trichomonas vaginalis bermanifestasi khas berupa keputihan berwarna kuning-kehijauan berbau busuk disertai perdarahan pascakoitus dan gambaran patognomonik bintik kemerahan pungtata pada mukosa serviks (strawberry cervix).",
+        "B": "SALAH. Kandidiasis vulvovaginalis umumnya menimbulkan duh tubuh putih kental seperti keju atau susu pecah dengan rasa gatal hebat, tanpa bau busuk maupun gambaran strawberry cervix.",
+        "C": "SALAH. Bakterial vaginosis ditandai oleh keputihan homogen putih keabuan berbau amis (fishy odor) tanpa disertai tanda inflamasi serviks berupa strawberry cervix.",
+        "D": "SALAH. Infeksi virus herpes simpleks genitalis terutama menimbulkan lesi vesikel multipel atau ulkus dangkal yang sangat nyeri di area genital, bukan keputihan kehijauan dengan strawberry cervix.",
+        "E": "SALAH. Meskipun karsinoma serviks dapat menimbulkan perdarahan pascakoitus, keluhan akut berupa keputihan kehijauan berbau busuk dan strawberry cervix jauh lebih khas untuk trikomoniasis."
+      }
+    },
+    {
+      "nomor": 37,
+      "bidang": "Umum",
+      "pertanyaan": "Ny. Alphonse, usia 35 tahun mengeluh tidak bisa memiliki anak. Pada pemeriksaan fisik luar tidak ditemukan kelainan. Pemeriksaan hormonal juga dalam batas normal. Dokter melakukan USG transabdomen dan menemukan septa medial pada fundus yang mencapai os servikalis, membagi satu uterus mejadi 2 bagian. Kelainan yang kemungkinan diderita pasien adalah...",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Uterus septata",
+        "B": "Uterus bikornu",
+        "C": "Uterus arkuata",
+        "D": "Uterus didelfi",
+        "E": "Uterus subseptata"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "• Wanita, usia 35 tahun\n• Tidak bisa memiliki anak\n• USG: Septa medial fundus yang mencapai os servikalis\nJawaban:\nA. Uterus septata\n\nDefinisi: Deformitas pada duktus müllerian pada proses embriogenesis\nManifestasi Klinis:\n• Amenorea\n• Abortus berulang atau infertil\n• Persalinan prematur atau posisi janin abnormal\n• Dispareunia\n• Dismenorea\n• Nyeri saat memasukan tampon\nKelainan Kongenital Uterus\n\nKlasifikasi Tipe Keterangan\nII Uterus unikornu\nKornu\nrudimenter (+)\nCommunicating\nKavitas tuba rudimenter\nberhubungan dengan\nkavitas uterus\nNon-\ncommunicating\nKavitas tuba (+)\nKavitas tuba rudimenter\ntidak berhubungan\ndengan kavitas uterus\nKavitas tuba (-) Tidak ada kavitas padatuba rudimenter\nKornu rudimenter (-) Hanya ada 1 tuba falopii\nKelainan Kongenital Uterus\n\nKlasifikasi Tipe Keterangan\nIII Uterus didelfi Komplit Duplikasi vagina, serviks , dan uterus seluruhnyaParsial Duplikasi vagina, serviks , dan uterus sebagian\nIV Uterus bikornu Komplit Septa uterus pada fundus sampai os servikalParsial Septa uterus hanya ada pada fundus\nV Uterus septata\nKomplit Septa medial pada fundus sampai os servikal , membagi satu uterus mejadi 2 bagian\nParsial (subseptata ) Septa medial tidak diresopsi sebagian , tidakmencapai os servikal\nPada uterus bikornuata , terjadi fusi yang tidak sempurna pada fundus uteri sehingga kavitas uterus tetap\nsaling berhubungan pada tipe komplit . Pada uterus...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Uterus septata terjadi akibat kegagalan resorpsi septum uterovaginal di garis tengah setelah fusi duktus Müllerian, sehingga tampak septum medial pada pemeriksaan USG yang memanjang dari fundus hingga mencapai ostium servikalis dan membagi kavum satu uterus menjadi dua bagian.",
+        "B": "SALAH. Uterus bikornu terjadi akibat fusi inkomplit duktus Müllerian yang menimbulkan lekukan kontur luar fundus uterus sehingga membentuk dua tanduk terpisah, bukan sekadar septum internal pada satu fundus utuh.",
+        "C": "SALAH. Uterus arkuata hanya berupa cekungan ringan dangkal pada garis tengah fundus bagian dalam (<1 cm) dan tidak memanjang hingga mencapai ostium servikalis.",
+        "D": "SALAH. Uterus didelfi merupakan kegagalan fusi total kedua duktus Müllerian yang menghasilkan dua korpus uterus terpisah sepenuhnya serta dua serviks yang berdiri sendiri.",
+        "E": "SALAH. Pada uterus subseptata, septum medial hanya membagi sebagian rongga uterus dan tidak memanjang sampai mencapai ostium servikalis."
+      }
+    },
+    {
+      "nomor": 38,
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Ny. Pinako, usia 32 tahun, G2P1A0, UK 16 minggu datang ke IGD karena mengalami perdarahan dari jalan lahir sejak 15 menit yang lalu. Perdarahan sedikit dan tanpa gumpalan, diiringi dengan nyeri perut. TFU di pertengahan antara umbilikus dan simfisis, serviks tertutup. Pemeriksaan DJJ (+). Terapi yang tepat untuk pasien adalah...",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Tirah baring",
+        "B": "Ergometrin",
+        "C": "Misoprostol",
+        "D": "Dilatasi dan kuretase",
+        "E": "Oksitosin"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "• Wanita, usia 32 tahun, G2P1A0, UK 16 minggu\n• Perdarahan dari jalan lahir tanpa gumpalan\n• Serviks tertutup\n• DJJ (+)\nJawaban:\nA. Tirah baring\n\nAbortus\nDefinisi: Ancaman keluar atau keluarnya hasil konsepsi sebelum janin\ndapat hidup di luar kandungan (UK<20 minggu/BB janin <500 gram)\nFaktor Risiko:\n• Faktor janin: kelainan genetik\n• Faktor ibu: infeksi, kelainan hormonal ( hipotiroid, DM), malnutrisi ,\npenggunaan obat-obatan, merokok, alcohol\n• Faktor ayah: kelainan sperma\nIstilah abortus habitualis digunakan bila telah terjadi abortus selama ≥3 kali\nberturut-turut\n\nDiagnosis Perdarahan Nyeri Perut Uterus Serviks Jaringan Konsepsi\nAbortus\nIminens Sedikit Ada TFU sesuai UK Tertutup Janin masih hidup\nAbortus\nInsipiens\nSedang -\nbanyak Ada TFU sesuai UK Terbuka Tidak ada ekspulsijaringan konsepsi\nAbortus\nInkomplit\nSedang -\nbanyak Ada TFU sesuai UK Terbuka Ekspulsi sebagianjaringan konsepsi\nAbortus\nKomplit Sedikit Biasanya tidakada TFU < UK Biasanya tertutup Ekspulsi seluruh jaringankonsepsi\nMissed\nabortion Tidak ada Tidak ada TFU < UK Tertutup\nJanin telah mati, tapi\ntidak ada ekspulsi\njaringan konsepsi\nTabel Jenis Abortus\n\n• Penilaian keadaan umum dan TTV ibu (periksa tanda-tanda syok)\n• Bila terdapat syok hemoragik , lakukan resusitasi cairan\n• Kombinasi antibiotik bila terdapat sepsis sampai pasien bebas demam 48\njam → GAM\no Gentamisin 1 x 5 mg/kgBB IV\no Ampisilin 2 g...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Kondisi pasien memenuhi kriteria abortus imminens karena terjadi perdarahan jalan lahir pada usia kehamilan <20 minggu dengan serviks masih tertutup dan DJJ positif, sehingga tata laksana utamanya adalah tirah baring dan observasi.",
+        "B": "SALAH. Ergometrin merupakan uterotonika untuk perdarahan pascasalin atau atonia uteri dan dikontraindikasikan ketika kehamilan masih dipertahankan dengan janin hidup.",
+        "C": "SALAH. Misoprostol digunakan untuk evakuasi hasil konsepsi pada abortus inkomplit atau missed abortion, bukan pada kehamilan yang masih dapat dipertahankan.",
+        "D": "SALAH. Dilatasi dan kuretase diindikasikan pada abortus inkomplit atau insipiens yang memerlukan pengosongan kavum uteri, sedangkan pada kasus ini serviks tertutup dan DJJ positif.",
+        "E": "SALAH. Oksitosin merangsang kontraksi uterus untuk induksi persalinan atau tata laksana perdarahan pascasalin sehingga tidak tepat diberikan pada abortus imminens."
+      }
+    },
+    {
+      "nomor": 39,
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Tn. Agasa, 32 tahun diantar ke IGD setelah mengalami KLL. Pasien mengendarai motor terjatuh dengan bertumpu pada tungkai dan panggul kiri. Pasien saat ini mengeluh panggul kiri nyeri dan sulit digerakkan. Kondisi pasien sekarang posisi panggul kiri abduksi dan eksternal rotasi. Diagnosis yang tepat pada pasien saat ini adalah...",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Dislokasi hip anterior",
+        "B": "Dislokasi hip posterior",
+        "C": "Fraktur shaft os.femur",
+        "D": "Fraktur neck os.femur",
+        "E": "Fraktur trochanter os.femur"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "• Laki-laki, usia 32 tahun\n• Terjatuh dan bertumpu pada tungkai dan panggul kiri\n• Panggul kiri nyeri, sulit digerakkan\n• Posisi panggul kiri abduksi dan eksternal rotasi\nJawaban:\nB. Dislokasi hip posterior\n\nAnatomi Sendi Panggul\n• Sendi panggul merupakan jenis\nsendi ball and socket\n• Ball: caput femoris\n• Socket: fossa acetabulum\n• Fossa acetabulum hanya menutupi\n40% dari caput femoris, sehingga\ndapat terjadi dislokasi\nCaput femoris Asetabulum\n\nAnatomi sendi panggul\n• Labrum acetabulum berfungsi\nuntuk meningkatkan stabilitas\nsendi panggul\n• Sisi anterior sendi dilewati N.\nfemoralis; sementara sisi posterior\ndilewati N. sciatica\nLabrum\n\nDefinisi: Lepasnya caput femoris dari fossa acetabulum (sendi\nfemoroacetabular )\nEtiologi:\n• Trauma mekanik\n• Kerusakan ligamen femoroacetabular\n• Post artroplasti panggul (terutama dislokasi anterior)\n• Perubahan struktur anatomi sendi panggul selama pembedahan\nDislokasi Panggul\n\nManifestasi Klinis:\n• Posterior (90%)\n• Parese nervus sciatica\n• Nyeri daerah bokong, paha posterior hingga tungkai bawah\n• Defisit sensorik bagian posterior tungkai bawah hingga kaki\n• Ketidakmampuan dorsofleksi atau plantarfleksi\n• Hiporefleks tendon achilles\n• Posisi panggul sedikit fleksi, adduksi, dan internal rotasi\nDislokasi Panggul\n\nManifestasi Klinis:\n• Anterior (10%)\n• Parese nervus femoralis\n• Defisit sensorik bagian anteromedial paha hingga...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Dislokasi hip anterior jauh lebih jarang terjadi (sekitar 10–15% kasus) dan umumnya diakibatkan oleh mekanisme hiperekstensi panggul paksa dengan tungkai teregang lebar, bukan trauma aksial saat jatuh bertumpu pada tungkai.",
+        "B": "BENAR. Dislokasi sendi panggul posterior merupakan jenis dislokasi panggul traumatik tersering akibat gaya benturan aksial saat pengendara motor terjatuh bertumpu pada tungkai dan panggul, yang bermanifestasi sebagai nyeri hebat panggul serta keterbatasan gerak sendi panggul.",
+        "C": "SALAH. Fraktur diafisis (shaft) femur bermanifestasi sebagai nyeri, deformitas angulasi atau pemendekan, dan krepitasi pada bagian tengah paha, bukan nyeri dan kekakuan terfiksasi pada sendi panggul.",
+        "D": "SALAH. Fraktur kolum femur lebih sering terjadi pada pasien usia lanjut dengan osteoporosis setelah jatuh ringan dan umumnya menimbulkan pemendekan tungkai tanpa fiksasi sendi seperti dislokasi panggul.",
+        "E": "SALAH. Fraktur trokanter femur umumnya dialami pasien usia lanjut dengan nyeri tekan lokal pada area trokanter mayor serta pembengkakan paha atas, bukan mekanisme trauma dislokasi pada pasien dewasa muda."
+      }
+    },
+    {
+      "nomor": 40,
+      "bidang": "Endokrinologi & Metabolik",
+      "pertanyaan": "Tn. Moore, usia 52 tahun datang ke dokter untuk melakukan checkup rutin. Pasien mengalami serangan gout akut 3 minggu yang lalu dan telah diberi tata laksana yang sesuai. Saat ini didapatkan kadar asam urat pasien 8,2 mg/dL. Dokter meresepkan obat golongan urikosurik. Obat yang dimaksud adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Kolkisin",
+        "B": "Allopurinol",
+        "C": "Febuxostat",
+        "D": "Probenecid",
+        "E": "Indometasin"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "• Laki-laki, usia 52 tahun\n• Asam urat pasien 8,2 mg/dL\n• Dokter meresepkan obat golongan urikosurik\nJawaban:\nD. Probenecid\n\nArtritis Gout\nDefinisi: Penumpukan kristal monosodium urat akibat supersaturasi asam\nurat pada persendian\nEtiologi:\n• Diet tinggi purin (daging merah, seafood, jeroan, kacang-kacangan) →\npurin dimetabolisme menjadi asam urat, konsumsi tinggi purin akan\nmeningkatkan risiko artritis gout\n• Alkohol\n• Gagal ginjal akut\n\nArtritis Gout\nMetabolisme Purin\nAdenosine\nMonophosphate\n(AMP)\nIosine\nMonophosphate\n(IMP)\nHipoxanthine\n*Xanthine\nOxidase\nXanthine\nAsam\nurat\n*Xanthine\nOxidase\nEkskresi melalui\ndarah dan urin\n* Allopurinol bekerja dengan menghambat kerja enzim xanthine oxidase\n\nArtritis Gout\nPatofisiologi\n• Asam urat biasanya larut dalam darah. Kelarutan tersebut\ndipengaruhi oleh 2 hal\n1. Kadar asam urat → bila kadar terlalu\ntinggi, asam urat akan mengkristal\nAnalogi: gula bila terlalu banyak tidak\ndapat larut dalam segelas air\n\nArtritis Gout\nPatofisiologi\n• Asam urat biasanya larut dalam darah. Kelarutan tersebut\ndipengaruhi oleh 2 hal\n2. Suhu → bila suhu terlalu rendah, asam\nurat akan mengkristal (pada lokasi yang\njauh dari jantung, mis. jari jempol kaki)\nAnalogi: gula lebih mudah larut pada air\npanas dibanding air dingin\n\nArtritis Gout\nManifestasi Klinis\n• Fase akut: Gout flare\n• Peradangan sendi berat\n• Nyeri berat\n• Bengkak\n• Kemerahan\n• Lokasi...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Kolkisin merupakan obat antiinflamasi yang menghambat polimerisasi mikrotubulus dan migrasi leukosit untuk meredakan serangan gout akut, bukan agen penurun asam urat golongan urikosurik.",
+        "B": "SALAH. Allopurinol bekerja sebagai penghambat enzim xantin oksidase yang menurunkan produksi asam urat, bukan meningkatkan ekskresi asam urat melalui ginjal.",
+        "C": "SALAH. Febuxostat merupakan penghambat xantin oksidase selektif non-purin yang menghambat sintesis asam urat, bukan termasuk golongan urikosurik.",
+        "D": "BENAR. Probenecid merupakan obat golongan urikosurik yang bekerja menghambat reabsorpsi asam urat di tubulus proksimal ginjal sehingga meningkatkan ekskresi asam urat melalui urin untuk terapi penurun kadar asam urat jangka panjang pascaserangan akut.",
+        "E": "SALAH. Indometasin adalah obat antiinflamasi nonsteroid (OAINS) yang digunakan untuk mengatasi nyeri dan peradangan pada fase serangan gout akut, bukan agen urikosurik."
+      }
+    },
+    {
+      "nomor": 41,
+      "bidang": "Umum",
+      "pertanyaan": "Tn. George, usia 31 tahun datang ke IGD dengan keluhan nyeri bahu saat sedang bermain tenis. Dokter mencurigai adanya sobekan dari otot bahu pasien. Dokter melakukan pemeriksaan dengan meletakkan tangan di perut pasien, sambil pasien menekan perutnya dengan lengan bawah fleksi 90o. Ketika dilakukan pemeriksaan tersebut, pasien merasakan nyeri. Kemungkinan otot yang mengalami cedera adalah...",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "M. supraspinatus",
+        "B": "M. infraspinatus",
+        "C": "M. teres minor",
+        "D": "M. teres mayor",
+        "E": "M. subscapularis"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "• Laki-laki, usia 31 tahun\n• Nyeri bahu saat sedang bermain tenis\n• PF: belly press test (+)\nJawaban:\nE. M. subscapularis\n\nRotator Cuff Tear\nDefinisi: Cedera pada otot-otot bahu akibat cedera langsung atau proses\ndegeneratif (overuse/wear and tear mechanism )\nAnatomi: Otot rotator cuff → otot yang mengitari sendi glenohumeral →\nmelakukan abduksi dan rotasi\nTerdiri dari:\n• M. supraspinatus\n• M. infraspinatus\n• M. teres minor\n• M. subscapularis\n\nOtot rotator\ncuff\nSITS\nSupraspinatus , Infraspinatus , Teres minor, Subscapularis\n\nRotator Cuff Tear\nOtot Inervasi Fungsi Jenis Pemeriksaan\nM. supraspinatus N. suprascapularis Inisiasi abduksi lengan (0-15o) Empty can test (Jobetest)\nM. infraspinatus N. suprascapularis Rotasi eksternal Infraspinatus test\nM. teres minor N. aksilaris Adduksi, rotasi eksternal Hornblower test\nM. subscapularis N. subscapularis Adduksi, rotasi internal Lift-off testBelly-press test\n\nRotator Cuff Tear\nEtiologi:\n• Sobekan degeneratif kronik (>50 tahun)\n• Cedera akut (atlet)\n• Inflamasi → tendinitis rotator cuff\nManifestasi Klinis:\n• Sering terjadi pada tendon supraspinatus\n• Akut → nyeri berat, dan hilang kekuatan\n• Degeneratif → nyeri kronis, hilang kekuatan lebih ringan\n• ROM berkurang (tergantung otot yang terkena)\n\nRotator Cuff Tear\nPemeriksaan Provokatif : positif bila nyeri saat melakukan pemeriksaan di\natas (lihat slide berikutnya)\nPemeriksaan...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Cedera m. supraspinatus dievaluasi menggunakan pemeriksaan Jobe (empty can test) atau drop arm test, bukan dengan gerakan menekan perut.",
+        "B": "SALAH. Cedera m. infraspinatus dinilai melalui pemeriksaan kekuatan rotasi eksternal bahu (external rotation lag sign), bukan dengan belly press test.",
+        "C": "SALAH. Cedera m. teres minor diperiksa menggunakan hornblower’s sign atau uji tahanan rotasi eksternal bahu, bukan dengan uji menekan perut.",
+        "D": "SALAH. Musculus teres mayor bukan merupakan bagian dari kelompok otot rotator cuff yang dinilai secara spesifik oleh belly press test.",
+        "E": "BENAR. Pemeriksaan dengan meletakkan telapak tangan di perut sambil menekan perut dengan siku fleksi 90 derajat (belly press test) menguji kekuatan rotasi internal bahu secara spesifik untuk mendeteksi robekan otot m. subscapularis."
+      }
+    },
+    {
+      "nomor": 42,
+      "bidang": "Psikiatri",
+      "pertanyaan": "Ny. Elizabeth, usia 30 tahun sering merasa sedih dan lemas akhir-akhir ini. Keluhan bermula sejak suaminya meninggal. Pasien sempat berpikiran untuk bunuh diri. Ia menyadari bahwa kondisi psikisnya saat ini terpengaruh akibat suatu gangguan pada dirinya, namun ia belum ingin berobat karena percaya akan sembuh dengan sendirinya. Tilikan pada kasus ini termasuk…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Derajat 2",
+        "B": "Derajat 3",
+        "C": "Derajat 4",
+        "D": "Derajat 5",
+        "E": "Derajat 6"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "• Wanita, usia 30 tahun\n• Sering merasa sedih, lemas, dan berpikiran untuk bunuh diri\n• Sadar bahwa kondisi psikisnya terpengaruh akibat suatu gangguan pada\ndirinya\n• Belum ingin berobat karena percaya akan sembuh dengan sendirinya\nJawaban:\nD. Derajat 5\n\nDefinisi: Pola perilaku atau psikologis seseorang yang bermakna secara klinis,\nberkaitan dengan gejala penderitaan (distress) atau hendaya\n(impairment/disability ) di dalam satu atau lebih fungsi manusia.\nTilikan → kesadaran dan pemahaman pasien terhadap keadaan sakitnya\n• Derajat 1: menyangkal keadaan sakitnya (denial)\n• Derajat 2: sedikit menyadari , namun menyangkal di saat yang sama (ambivalensi )\n• Derajat 3: menyadari keadaan sakit, namun menyalahkan orang lain\n• Derajat 4: menyadari keadaan sakitnya disebabkan “sesuatu yang tidak diketahui”\n• Derajat 5: menyadari keadaan sakitnya akibat gangguan pada dirinya, namun tidak\nmenerapkan pengetahuannya untuk masa yang akan datang\n• Derajat 6: menyadari sepenuhnya akan kondisi pada dirinya dan dapat mengubah\nperilaku pasien\nGangguan Jiwa\n\nDibagi menjadi 5 aksis:\n• Aksis I\n• Meliputi F00 sampai F99, kecuali ggn. kepribadian (F6) dan retardasi mental (F7)\n• Aksis II\n• Gangguan kepribadian (F6) atau retardasi mental (F7)\n• Aksis III\n• Kondisi medis umum pasien, yaitu diagnosis selain diagnosis psikiatri\n• Aksis IV\n• Masalah psikososial dan lingkungan (misalnya di-PHK,...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Tilikan derajat 2 terjadi apabila pasien sedikit menyadari bahwa dirinya sakit sekaligus menyangkalnya pada saat yang bersamaan.",
+        "B": "SALAH. Tilikan derajat 3 ditandai dengan kesadaran pasien bahwa dirinya sakit namun menyalahkan orang lain, faktor eksternal, atau faktor organik lain sebagai penyebabnya.",
+        "C": "SALAH. Tilikan derajat 4 adalah kondisi ketika pasien sadar bahwa penyakit berasal dari sesuatu dalam dirinya, tetapi tidak memahami penyebab maupun hubungannya dengan gangguan tersebut.",
+        "D": "BENAR. Tilikan derajat 5 (tilikan intelektual) ditandai oleh kesadaran pasien bahwa kondisi psikisnya terpengaruh oleh suatu gangguan dalam dirinya, namun pasien tidak menggunakan pemahaman tersebut untuk bertindak mencari pertolongan medis maupun mengubah perilakunya.",
+        "E": "SALAH. Tilikan derajat 6 (tilikan emosional sejati) tercapai apabila kesadaran pasien terhadap penyakitnya disertai kesediaan dan motivasi emosional untuk mencari pengobatan serta melakukan perubahan konstruktif."
+      }
+    },
+    {
+      "nomor": 43,
+      "bidang": "Psikiatri",
+      "pertanyaan": "An. Brie, perempuan usia 15 tahun dibawa ke dokter karena sering mengantuk di kelas. Ia mengaku tidur dari jam 9 malam dan bangun pada jam 6 pagi setiap harinya, namun masih merasa selalu mengantuk dan tidak segar hingga ia membutuhkan waktu lebih untuk sadar sebelum beraktivitas. Keluhan ini sudah dirasakan selama 2 bulan. Diagnosis yang tepat untuk pasien adalah...",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Hipersomnia",
+        "B": "Somnabulisme",
+        "C": "Insomnia",
+        "D": "Narkolepsi",
+        "E": "Parasomnia"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "• Anak perempuan, usia 15 tahun\n• Sering mengantuk di kelas\n• Tidur cukup namun masih merasa selalu mengantuk dan tidak segar\n• Membutuhkan waktu lebih untuk sadar sebelum beraktivitas → sleep\ndrunkenness\n• Keluhan dirasakan selama 2 bulan\nJawaban:\nA. Hipersomnia\n\nDefinisi: Gangguan tidur yang ditandai dengan rasa kantuk pada siang hari\nyang berlebihan yang tidak disebabkan oleh jumlah tidur yang kurang.\nEtiologi: Idiopatik\nFaktor Risiko:\n• Stresor psikis (mis. reaksi stress akut, ggn. penyesuaian )\n• Gangguan psikiatri lainnya\nHipersomnia\n\nManifestasi Klinis:\n• Rasa kantuk berlebihan pada siang hari meskipun tidur malam tidak\nkurang atau cenderung berlebih (hingga 12 – 14 jam)\n• Tidur malam dan tidur sejenak saat siang hari (naps) tidak memberikan\nrasa segar\n• Transisi yang memanjang dari saat mulai bangun tidur sampai sadar\nsepenuhnya (sleep drunkenness )\nHipersomnia\n\nKriteria Diagnosis\n• Terjadi setiap hari selama min. 1 bulan\n• Bukan akibat tidur malam yang kurang\n• Dapat disertai sleep drunkenness\nHipersomnia\nSumber: PPDGJ-III\n\nTata Laksana\n• Farmakologis\n• Tujuan: mengurangi kantuk di siang hari\n• Gol. psikostimulan → Modafinil ( lini pertama), Metilfenidat , dll.\n• Gol. depresan SSP → Sodium oksibat\n• Non-farmakologis\n• CBT\n• Sleep hygiene therapy\nHipersomnia\n\nDiagnosis Banding\nNarkolepsi Hipersomnia\nMasuk ke dalam fase tidur REM\ndengan cepat (<15 menit)\nTidak masuk...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Keluhan kantuk berlebihan di siang hari (excessive daytime sleepiness) disertai rasa tidak segar dan kesulitan bangun penuh (sleep drunkenness) yang berlangsung lebih dari 1 bulan (2 bulan) meskipun durasi tidur malam sudah adekuat (9 jam) merupakan gambaran khas hipersomnia.",
+        "B": "SALAH. Somnambulisme (sleepwalking) adalah parasomnia berupa aktivitas bangun dan berjalan saat fase tidur non-REM tanpa keluhan utama kantuk berat di siang hari meski durasi tidur cukup.",
+        "C": "SALAH. Insomnia ditandai oleh kesulitan memulai tidur, mempertahankan tidur, atau bangun terlalu dini sehingga kuantitas maupun kualitas tidur malam pasien menjadi kurang.",
+        "D": "SALAH. Narkolepsi ditandai oleh serangan tidur mendadak yang tak tertahankan di siang hari disertai gejala khas berupa katapleksi, paralisis tidur, atau halusinasi hipnagogik, yang tidak ditemukan pada pasien ini.",
+        "E": "SALAH. Parasomnia mencakup perilaku atau peristiwa fisik abnormal selama tidur seperti mimpi buruk atau teror tidur, bukan gangguan rasa kantuk berlebihan sepanjang hari setelah tidur yang cukup."
+      }
+    },
+    {
+      "nomor": 44,
+      "bidang": "Umum",
+      "pertanyaan": "Tn. Evan, 35 tahun datang ke poli karena merasa sangat sedih, mudah lelah, sulit berkonsentrasi, dan kehilangan minat hidup. Keluhan dirasakan selama 2 minggu terakhir. Ini adalah kali pertama pasien merasakan hal tersebut. Riwayat mendengar suara dan melihat bayangan disangkal oleh pasien. Tata laksana yang paling tepat untuk pasien adalah...",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Fluoxetine 5 mg/hari",
+        "B": "Sertralin 50 mg/hari",
+        "C": "Venlafaksin 50 mg/hari",
+        "D": "Amitriptilin 5 mg/hari",
+        "E": "Escitalopram 50 mg/hari"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "• Laki-laki, usia 35 tahun\n• Merasa sangat sedih, mudah lelah, sulit berkonsentrasi, kehilangan minat\nhidup → gejala depresi\n• Keluhan dirasakan 2 minggu terakhir → onset waktu terpenuhi\n• Merupakan kali pertama → “episode” depresi\n• Riwayat mendengar suara dan melihat bayangan disangkal\nJawaban:\nB. Sertralin 50 mg/hari\n\nDefinisi: Gangguan mood yang ditandai dengan kesedihan dan rasa\nkehilangan minat yang persisten.\nBerdasarkan frekuensinya, dibagi menjadi:\n• Episode depresi → bila dialami pertama kali\n• Gangguan depresi berulang → bila sudah dialami berulang kali\nEtiologi dan faktor risiko belum dapat dipastikan, namun dicurigai terkait\nfaktor genetik dan psikososial\nGangguan Depresi\n\nManifestasi Klinis\n• Gejala mayor\n• Mood ↓: afek depresif\n• Minat ↓: anhedonia\n• Energi ↓: mudah lelah\nGangguan Depresi\n• Gejala minor\n• Konsentrasi ↓\n• Nafsu makan ↓\n• Retardasi psikomotor\n• Gangguan tidur (hiper/in-somnia)\n• Ide bunuh diri\n• Menyalahkan diri sendiri\n\nManifestasi Klinis\nGangguan Depresi\nSumber: PPDGJ-III\n\nTata Laksana\n• Non-farmakologis\n• Terapi kognitif dan perilaku (CBT)\n• Terapi keluarga\n• Electroconvulsive therapy (ECT) → pada depresi refrakter\n• Farmakologis\n• SSRI → lini pertama (efek samping minimal dan efikasi tinggi)\n• SNRI\n• Trisiklik\n• Lainnya (modulator serotonin, agen atipikal, dan MAOi)\nGangguan Depresi\n\nNama Obat Dosis awal (PO) Dosis anjuran per hari...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Fluoksetin untuk terapi awal episode depresi dewasa diberikan dengan dosis standar 20 mg/hari, sehingga dosis 5 mg/hari bersifat subterapeutik.",
+        "B": "BENAR. Pasien memenuhi kriteria episode depresi tanpa gejala psikotik (afek sedih, mudah lelah, sulit konsentrasi, dan anhedonia selama 2 minggu) dengan tata laksana lini pertama berupa antidepresan golongan SSRI, yaitu sertralin dengan dosis awal 50 mg/hari.",
+        "C": "SALAH. Venlafaksin merupakan antidepresan golongan SNRI lini kedua dengan dosis awal standar umumnya 37,5 mg atau 75 mg/hari, bukan pilihan utama lini pertama dibandingkan SSRI.",
+        "D": "SALAH. Amitriptilin merupakan antidepresan trisiklik yang bukan lini pertama karena risiko efek samping antikolinergik tinggi, serta dosis 5 mg/hari jauh di bawah dosis terapeutik depresi (25–150 mg/hari).",
+        "E": "SALAH. Escitalopram memiliki dosis terapeutik awal 10 mg/hari dengan dosis maksimal 20 mg/hari, sehingga dosis 50 mg/hari melebihi batas dosis aman yang dianjurkan."
+      }
+    },
+    {
+      "nomor": 45,
+      "bidang": "Psikiatri",
+      "pertanyaan": "Tn. Ivan, usia 46 tahun dibawa oleh istrinya ke IGD akibat perubahan perilaku sejak 1 bulan lalu yang semakin memburuk. Pasien mudah marah dan saat ini sering mengeluarkan kata-kata akan membunuh istrinya. Keluhan disertai dengan kesulitan berbicara. Pada PF didapatkan tremor pada kedua tangan. Tidak ditemukan tanda halusinasi maupun waham pada pemeriksaan status mental. Diagnosis yang paling tepat adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Demensia Lewy bodies",
+        "B": "Demensia Alzheimer",
+        "C": "Demensia vaskular",
+        "D": "Penyakit Parkinson",
+        "E": "Pick’s disease"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "• Laki-laki, usia 46 tahun\n• Mudah marah dan mengeluarkan kata-kata akan membunuh istrinya →\nperubahan perilaku\n• Disertai dengan kesulitan berbicara\n• PF: tremor pada kedua tangan (+), halusinasi (-), waham (-)\nJawaban:\nE. Pick’s disease\n\nNama lain: Pick’s disease\nDefinisi: Penyakit neurodegeneratif progresif yang melibatkan korteks\nfrontalis, insula, dan temporal akibat mutasi protein pada otak (mis.\nprotein Tau, progranulin )\nMemiliki etiologi faktor genetik dan sering terjadi pada usia 40-60 tahun\n(lebih muda dari demensia Alzheimer)\nPatofisiologi\n• Terbentuknya badan inklusi intraselular (Pick bodies) → menyebabkan\nmutasi protein tau dan progranulin\nDemensia Frontotemporal\n\nAnatomi dan Fungsi Otak\n• Problem solving\n• Emosi\n• Pengambilan keputusan\n• Berbicara\n• Aktivitas motorik\nvolunter\n• Mengerti Bahasa\n• Perilaku\n• Memori\n• Pendengaran\n• Membedakan kiri dan kanan\n• Sensasi\n• Membaca\n• Orientasi tubuh\n• Penglihatan\n• Persepsi warna\n• Keseimbangan\n• Koordinasi dan kendali\ngerakan volunter\n• Motorik halus\n• Pernapasan\n• Suhu tubuh\n• Pencernaan\n• Kesadaran\n\nManifestasi Klinis\n• Perubahan kepribadian dan perilaku\n• Apatis\n• Binge-eating (terutama makanan manis/tinggi karbohidrat )\n• Disinhibisi (perilaku foya-foya, hiperseksual , dll)\n• Iritabel (mudah marah)\n• Perubahan fungsi kognitif\n• Afasia\n• Memori, kognitif, orientasi baik\nDemensia Frontotemporal\n\nManifestasi...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Demensia Lewy bodies ditandai oleh fluktuasi kesadaran atau kognisi yang menonjol disertai halusinasi visual yang jelas, sedangkan pada pasien ini tidak ditemukan halusinasi maupun waham.",
+        "B": "SALAH. Demensia Alzheimer umumnya berawitan pada usia lebih lanjut (>65 tahun) dengan keluhan awal dominan berupa gangguan memori episodik progresif, bukan perubahan perilaku agresif dan gangguan bicara di usia 46 tahun.",
+        "C": "SALAH. Demensia vaskular berkaitan dengan riwayat penyakit serebrovaskular dan penurunan fungsi kognitif secara bertahap (stepwise) disertai defisit neurologis fokal.",
+        "D": "SALAH. Penyakit Parkinson terutama bermanifestasi sebagai gangguan motorik berupa bradikinesia, rigiditas, tremor istirahat, dan instabilitas postural tanpa perubahan perilaku agresif serta gangguan bicara sebagai gejala awal yang dominan.",
+        "E": "BENAR. Pick’s disease (demensia frontotemporal) khas muncul pada usia presenil (sekitar 45–65 tahun) dengan perubahan kepribadian dan perilaku yang mencolok (mudah marah, disinhibisi, perilaku mengancam) disertai gangguan berbahasa/kesulitan berbicara progresif serta dapat disertai gejala ekstrapiramidal seperti tremor tanpa halusinasi maupun waham."
+      }
+    },
+    {
+      "nomor": 46,
+      "bidang": "Kesehatan Anak (Pediatri)",
+      "pertanyaan": "An. Paquito, laki-laki usia 4 tahun dibawa ke Puskesmas dengan keluhan badan lemas dan tidak dapat berjalan sejak 5 hari lalu. Pasien tidak pernah dibawa oleh ibu untuk imunisasi. Pada PF didapatkan suhu 39 C, ditemukan paralisis flaccid asimetris pada ekstremitas bawah, dan terdapat atrofi otot. Jadwal imunisasi ideal untuk mencegah penyakit ini adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "OPV 1 bulan ke 3",
+        "B": "OPV 2 bulan ke 4",
+        "C": "OPV 3 bulan ke 5",
+        "D": "OPV 4 bulan ke 3",
+        "E": "OPV 4 bulan ke 5"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "• Anak laki-laki, usia 4 tahun\n• Tidak dapat berjalan sejak 5 hari lalu\n• Tidak pernah imunisasi\n• Paralisis flaccid asimetris pada ekstremitas bawah, atrofi otot (+) → lesi LMN\nJawaban:\nE. OPV 4 bulan ke 5\n\nDefinisi: Penyakit yang disebabkan oleh poliovirus yang menyerang kornu\nanterior medulla spinalis dan mengakibatkan kelemahan otot\nEtiologi:\n• Poliovirus → ada 3 tipe (tipe 1, 2, dan 3)\n• Virus RNA\n• Genus: Enterovirus\n• Famili: Picornaviridae\n• Transmisi: fekal-oral\nPoliomyelitis\nPoliovirus tipe 2 sudah dinyatakan musnah pada tahun 2015\n\nPatofisiologi Poliomyelitis\nUsus halus\nKGB servikal\nKGB mesenterik\nPembuluh darah\nAlimentary phase Lymphatic phase Viremic phase Neural phase\nOrofaring\nLower motor neuron\ndi cornu anterior\nmedulla spinalis\n\nKlasifikasi dan Manifestasi Klinis\n• Poliomyelitis asimtomatis (sekitar ~70% kasus)\n• Poliomyelitis abortif (tanpa keterlibatan SSP)\n• Gejala non-spesifik selama 1-3 hari\n• Gastroenteritis\n• Nyeri tenggorokan\n• Flu-like syndrome\n• Umumnya swasirna tanpa komplikasi\nPoliomyelitis\n\nKlasifikasi dan Manifestasi Klinis\n• Poliomyelitis dengan keterlibatan SSP\n• Terbagi menjadi:\nPoliomyelitis\nTipe Non-Paralitik (Meningitis Aseptik)\nGejala poliomyelitis abortif beberapa hari\nDemam, kaku kuduk\nHead drop sign: kepala jatuh ke belakang saat\ndiposisikan supine\nTIDAK ADA paresis\nTipe Paralitik\nDemam\nNyeri berat pada leher, punggung,...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Dosis pertama OPV (OPV 1) diberikan pada usia 1 bulan (atau 2 bulan setelah OPV 0 saat lahir), bukan pada bulan ke-3.",
+        "B": "SALAH. Pemberian OPV 2 dijadwalkan pada usia 2 bulan (atau 3 bulan pada skema tertentu), bukan pada bulan ke-4.",
+        "C": "SALAH. Pemberian OPV 3 dilakukan pada usia 3 bulan (atau 4 bulan), sedangkan pada usia 5 bulan rangkaian dosis OPV 4 seharusnya sudah diselesaikan.",
+        "D": "SALAH. Pada usia 3 bulan, bayi baru menerima dosis OPV 2 atau OPV 3 dalam jadwal imunisasi dasar, bukan dosis keempat (OPV 4).",
+        "E": "BENAR. Poliomielitis akibat infeksi poliovirus yang merusak kornu anterior medula spinalis (menimbulkan paralisis flaksid asimetris dan atrofi otot) dicegah melalui imunisasi polio lengkap 4 dosis (OPV 1–4), di mana dosis keempat (OPV 4) idealnya tuntas diberikan pada usia 4–5 bulan."
+      }
+    },
+    {
+      "nomor": 47,
+      "bidang": "Kesehatan Anak (Pediatri)",
+      "pertanyaan": "Tn. Rico, usia 61 tahun datang ke IGD dengan keluhan mengeluh sulit bergerak sejak 2 hari lalu. Akhir-akhir ini pasien juga sering mengompol pada malam hari dan mulai pikun. Sejak 15 tahun lalu ia diketahui memiliki kelemahan otot yang terjadi di berbagai tempat. Pada PF ditemukan atrofi otot, hiperrefleks, dan spastisitas otot. Dokter melakukan pemeriksaan EMG dan menunjukkan denervasi dan fasikulasi. Tata laksana yang tepat adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Rivastigmin",
+        "B": "Donepezil",
+        "C": "Riluzol",
+        "D": "Piridostigmin",
+        "E": "IVIG"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "• Laki-laki, usia 61 tahun\n• Sulit bergerak\n• Riwayat kelemahan otot yang terjadi di berbagai tempat\n• Atrofi otot, hiperrefleks, dan spastisitas otot → gabungan manifestasi LMN\ndan UMN\n• EMG: denervasi dan fasikulasi\nJawaban:\nC. Riluzol\n\nAmyotrophic Lateral Sclerosis\n/ Lou Gehrig’s Disease\n\nNama lain: Lou Gehrig’s Disease\nDefinisi: penyakit neurodegeneratif progresif dengan kerusakan lower\ndan upper motor neuron\nEtiologi:\n• Genetik: mutasi SOD1, TARDBP , C9orf72\n• Lingkungan: paparan terhadap pestisida atau timbal\nAmyotrophic Lateral Sclerosis\n\nAnatomi Motor\nNeuron\nKiriKanan\nArea motorik korteks serebri\nKapsula\ninterna\nUpper motor\nneuron (UMN)\nPons Penyilangan di\nmedulla oblongata\nJaras kortikospinal\nlateral kiriJaras kortikospinal\nanterior kanan\nPenyilangan di\nmedulla spinalis\nSaraf spinal\nLower motor\nneuron (LMN)\nMenuju otot\nskeletMedulla spinalis\n\nPatofisiologi\n1. Gangguan translasi RNA → agregasi protein dan kematian neuron\n2. Degenerasi upper DAN lower motor neuron\n• Upper motor neuron (UMN)\n• Umumnya pada girus presentralis dan korteks prefrontalis\n• Lower motor neuron (LMN)\n• Umumnya pada cornu anterior medulla spinalis dan batang otak\nAmyotrophic Lateral Sclerosis\n\nIlustrasi ALS\nNeuron\nOtot skelet\nKematian\nneuron\nAtrofi\notot skelet\n\nManifestasi Klinis\n• Tahap awal\n• Perubahan suara\n• Kesulitan menggenggam benda\n• Kelemahan otot asimetris\n• Ganggaun bulbar:...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Rivastigmin merupakan penghambat asetilkolinesterase yang diindikasikan untuk terapi simtomatik demensia Alzheimer dan demensia Parkinson, bukan untuk Amyotrophic Lateral Sclerosis (ALS).",
+        "B": "SALAH. Donepezil adalah penghambat kolinesterase sentral untuk menangani gangguan kognitif pada demensia Alzheimer, tidak berperan dalam tata laksana penyakit neuron motorik.",
+        "C": "BENAR. Kombinasi tanda lesi lower motor neuron (atrofi otot serta denervasi dan fasikulasi pada EMG) bersama tanda lesi upper motor neuron (hiperrefleks dan spastisitas) khas untuk Amyotrophic Lateral Sclerosis (ALS), dengan terapi standar lini pertama berupa riluzol yang menghambat pelepasan glutamat untuk memperlambat progresivitas penyakit.",
+        "D": "SALAH. Piridostigmin adalah penghambat asetilkolinesterase yang digunakan untuk tata laksana miastenia gravis, bukan penyakit degeneratif neuron motorik seperti ALS.",
+        "E": "SALAH. Imunoglobulin intravena (IVIG) diindikasikan untuk gangguan neuromuskular berbasis autoimun seperti sindrom Guillain-Barré atau krisis miastenia, bukan untuk ALS."
+      }
+    },
+    {
+      "nomor": 48,
+      "bidang": "Oftalmologi (Mata)",
+      "pertanyaan": "Tn. Deni, usia 51 tahun datang ke IGD dengan keluhan kelopak mata kiri sulit dibuka sejak 5 hari lalu. Pada PF didapatkan adanya ptosis pada palpebra superior sinistra, OS miosis dengan ukuran pupil 1,5 mm. Dokter melakukan uji hidroksiamfetamin dengan hasil miosis mata tidak membaik. Diagnosis yang paling tepat adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Sindrom horner sentral",
+        "B": "Sindrom horner preganglionik",
+        "C": "Sindrom horner postganglionik",
+        "D": "Myasthenia gravis",
+        "E": "Cluster headache"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "• Laki-laki, usia 51 tahun\n• Kelopak mata kiri sulit dibuka sejak 5 hari lalu\n• Ptosis pada palpebra superior sinistra\n• OS miosis dengan ukuran pupil 1,5 mm\n• Uji hidroksiamfetamin: hasil miosis mata tidak membaik\nJawaban:\nC. Sindrom horner postganglionik\n\nNama Lain: Oculosympathetic palsy\nDefinisi: Kelainan neurologis akibat lesi yang menganggu suplai nervus\nsimpatis ipsilateral pada kepala, mata, dan leher → penurunan aktivitas\nsimpatis\nEtiologi:\n• Idiopatik\n• Brainstem stroke\n• Diseksi karotis\n• Tumor (Pancoast)\nSindrom Horner\n\nOculosympathetic\nPathway\n1st Order Neuron: berasal dari\nhipotalamus hingga medulla spinalis\n2nd Order neuron: dari medulla spinalis\nhingga superior cervical ganglion\n3rd Order neuron: dari ganglion hingga\nke otot dilator pupil, otot Muller (untuk\nbuka mata), dan kelenjar keringat\n1st Order\n2nd Order\n3rd Order\n\nKlasifikasi\nSindrom Horner\nTipe Jalur Contoh penyakit\nSentral\n(1st order neuron)\nHipotalamus → batang otak, med.spin segmen\nservikal dan torakal → pusat ciliospinal (C8-T2)\nBrainstem stroke\nCervical spinal cord injury\nMalformasi Arnold-Chiari\nPreganglionik\n(2nd order neuron)\nPusat ciliospinal → apeks pulmo → ganglion\nservikal superior\nTumor (mis. tumor Pancoast)\nIatrogenik (mis. trauma lahir)\nLimfadenopati\nPostganglionik\n(3rd order neuron)\nGanglion servikal superior → arteri karotis\ninterna dan n. oftalmikus (CN. V1) → otot\ndilator...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Pada sindrom Horner tipe sentral (lesi neuron ordo pertama), serabut simpatis postganglionik masih utuh sehingga pemberian hidroksiamfetamin tetap merangsang pelepasan norepinefrin dan membuat pupil berdilatasi.",
+        "B": "SALAH. Pada sindrom Horner tipe preganglionik (lesi neuron ordo kedua), ujung saraf postganglionik masih intak sehingga uji hidroksiamfetamin tetap memberikan respons dilatasi pupil.",
+        "C": "BENAR. Ptosis palpebra superior disertai miosis (pupil 1,5 mm) menandakan sindrom Horner, dan gagalnya pupil berdilatasi setelah uji hidroksiamfetamin membuktikan kerusakan berada pada neuron simpatis postganglionik (ordo ketiga) karena tidak adanya cadangan norepinefrin yang dapat dilepaskan dari ujung saraf.",
+        "D": "SALAH. Miastenia gravis dapat menimbulkan ptosis yang berfluktuasi tanpa memengaruhi ukuran pupil (tidak menyebabkan miosis) karena tidak melibatkan persarafan otonom pupil.",
+        "E": "SALAH. Nyeri kepala klaster dapat disertai sindrom Horner sebagai gejala otonom penyerta, namun ditandai oleh keluhan utama nyeri kepala unilateral hebat di regio periorbita yang tidak terdapat pada kasus ini."
+      }
+    },
+    {
+      "nomor": 49,
+      "bidang": "Nefrologi & Urologi",
+      "pertanyaan": "An. Keni, laki-laki usia 5 tahun dibawa ibunya ke IGD dengan keluhan nyeri pada kemaluannya sejak 2 jam yang lalu. Ibunya mengatakan nyeri dirasakan saat kulit kemaluan pasien ditarik ke belakang untuk dibersihkan. Pada PF didapatkan glans penis berwarna kebiruan dan edema pada sulkus koronarius. Diagnosis yang tepat untuk kasus ini adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Parafimosis",
+        "B": "Fimosis",
+        "C": "Peyronie disease",
+        "D": "Ruptur uretra anterior",
+        "E": "Striktur uretra"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "• Anak laki-laki, usia 5 tahun\n• Nyeri pada kemaluan sejak 1 hari yang lalu saat kulit kemaluan ditarik ke\nbelakang\n• PF: Preputium tertarik ke belakang, Glans penis berwarna kebiruan, Edema\npada sulkus koronarius\nJawaban:\nA. Parafimosis\n\nFimosis\nDefinisi: Preputium tidak dapat diretraksi ke pangkal penis\nFaktor Risiko:\n• Higienitas buruk\n• Rekuren balanitis/balanoposthitis\n• Jaringan parut (scarring) pada orifisium preputium\n\nFimosis\nManifestasi Klinis\n• Iritasi/perdarahan pada orifisium preputium\n• Disuria\n• Nyeri saat ereksi\n• Nyeri pada preputium\n• Pancaran urin melemah\n• Retensi urin dengan ballooning pada preputium saat BAK\n\nFimosis\nTata Laksana\n• Kortikosteroid topikal → tata laksana awal\n• Betametason 0,05% 2 kali sehari dan retraksi perlahan selama ±30\nhari → tingkat keberhasilan >90%, namun ada risiko rekurensi\nsebesar 17%\n• Sirkumsisi → tata laksana definitif\nKomplikasi\n• Parafimosis\n• Balanoposthitis\n• ISK\n\nParafimosis\nDefinisi: Preputium tidak dapat dikembalikan pada keadaan semula dan\ntimbul jeratan pada penis di belakang sulkus koronarius\nFaktor Risiko:\n• Higienitas buruk\n• Fimosis\n• Aktivitas seksual\n• Trauma pada penis\n\nParafimosis\nManifestasi Klinis:\n• Pembengkakan pada penis\n• Nyeri pada penis\n• Disuria\n• Obstruksi urin\n• Batang penis tampak flaccid\n• Iskemi glans penis → warna berubah jadi biru atau hitam\n\nParafimosis\nTampak cincin edema\nyang...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Parafimosis terjadi ketika preputium yang ditarik ke belakang melewati glans penis tidak dikembalikan ke posisi semula sehingga menjerat sulkus koronarius, menyebabkan obstruksi aliran vena, edema, dan iskemia glans penis yang tampak kebiruan.",
+        "B": "SALAH. Fimosis merupakan kondisi cincin preputium yang sempit sehingga kulit kulup sama sekali tidak dapat ditarik ke belakang melewati glans penis, bertolak belakang dengan riwayat kasus ini.",
+        "C": "SALAH. Penyakit Peyronie adalah terbentuknya jaringan parut fibrotik pada tunika albuginea korpus kavernosum penis pria dewasa yang menyebabkan kurvatura penis saat ereksi.",
+        "D": "SALAH. Ruptur uretra anterior umumnya diakibatkan oleh trauma tumpul perineum dan bermanifestasi sebagai keluarnya darah dari meatus uretra eksternus disertai hematom penis atau perineum.",
+        "E": "SALAH. Striktur uretra adalah penyempitan lumen uretra akibat jaringan parut yang menimbulkan keluhan gangguan berkemih seperti pancaran urin lemah atau retensi urin, bukan edema dan sianosis akut glans penis."
+      }
+    },
+    {
+      "nomor": 50,
+      "bidang": "Pulmonologi & Respirasi",
+      "pertanyaan": "Tn. Tara, usia 35 tahun datang ke RS dengan keluhan BAK berwarna seperti cola sejak 1 minggu yang lalu. Sebelumnya pasien mengakui sempat mengalami batuk pilek namun sembuh dengan obat warung. TTV didapatkan TD 150/90 mmHg, HR 102 kali/menit, RR 22 kali/menit, suhu afebris. Biopsi didapatkan adanya deposit IgA di daerah mesangium. Diagnosis yang paling tepat untuk kasus ini adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Minimal change disease",
+        "B": "Focal segmental glomerulosclerosis",
+        "C": "Rapid progressive glomerulonephritis",
+        "D": "Post streptococcal glomerulonephritis",
+        "E": "Berger’s disease"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "• Laki-laki, usia 35 tahun\n• BAK berwarna cola sejak 1 minggu yang lalu\n• Riwayat batuk pilek namun sembuh sendiri\n• TTV didapatkan hipertensi\n• Biopsi:\n• IgA daerah mesangium → IgA nefropati\nJawaban:\nE. Berger’s disease\n\nSindrom Nefritik\nDefinisi: Sekumpulan tanda dan gejala yang disebabkan oleh kerusakan kapiler\nakibat inflamasi glomerulus\nAkut\n• Glomerulonefritis akut post-Streptococcal (GNAPS) → tersering di anak-anak\n• Crescentic/r apidly progressive glomerulonephritis (RPGN)\nKronis\n• IgA nefropati → Berger’s disease (BUKAN BUERGER’S!!!)\n• Nefritis herediter\n• Thin basement membrane disease\n\nManifestasi Klinis:\n• Edema pitting → edema tidak separah pada sindrom nefrotik\n• Hematuria → urin kemerahan seperti cucian daging atau cola\n• Hipertensi\n• Proteinuria <3,5 g/hari → tidak sebanyak pada sindrom nefrotik\n• Oliguria\n• Azotemia\nSindrom Nefritik\n\nPemeriksaan Penunjang:\n• Urinalisis → sedimen nefritik\n• Hematuria\n• RBC cast\n• Proteinuria ringan sedang (150-3.500 mg/24 jam) → tidak sebanyak\nsindrom nefrotik\n• Lab darah\n• Peningkatan kreatinin, penurunan GFR\n• Azotemia dengan peningkatan BUN (rasio BUN:kreatinin > 15)\n• Biopsi ginjal → konfirmasi diagnosis\nSindrom Nefritik\n\nTata Laksana:\n• Suportif : diet rendah garam, restriksi cairan\n• Medikamentosa :\n• Antihipertensi → ACE-I atau ARB, untuk mengurangi proteinuria,\nmengatasi HT, dan memperlambat perburukan ginjal\n•...",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Minimal change disease merupakan penyebab tersering sindrom nefrotik pada anak dengan gambaran biopsi mikroskop cahaya normal dan tanpa deposit kompleks imun IgA di mesangium.",
+        "B": "SALAH. Focal segmental glomerulosclerosis terutama bermanifestasi sebagai sindrom nefrotik (proteinuria masif) dengan temuan sklerosis segmental glomerulus, bukan hematuria dengan deposit IgA mesangial.",
+        "C": "SALAH. Rapid progressive glomerulonephritis ditandai oleh penurunan fungsi ginjal secara cepat disertai gambaran khas bulan sabit (crescentic) pada biopsi glomerulus, bukan dominasi deposit IgA pasca-ISPA.",
+        "D": "SALAH. Post streptococcal glomerulonephritis umumnya muncul 1–3 minggu setelah infeksi streptokokus dengan temuan biopsi berupa deposit IgG dan komplemen C3 (subepithelial humps) serta penurunan kadar C3 serum, bukan deposit dominan IgA mesangial.",
+        "E": "BENAR. Hematuria makroskopis berwarna seperti cola yang timbul berdekatan setelah infeksi saluran napas atas disertai hipertensi serta temuan biopsi ginjal berupa deposit IgA di area mesangium merupakan diagnosis pasti nefropati IgA atau penyakit Berger (Berger’s disease)."
+      }
+    }
+  ]
+}

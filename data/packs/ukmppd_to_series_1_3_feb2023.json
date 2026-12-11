@@ -1,0 +1,656 @@
+{
+  "pack_info": {
+    "id": "ukmppd-to-series-1-3-feb2023",
+    "judul": "Kompilasi TO Series 1–3 (Februari 2023)",
+    "sumber": "Umum",
+    "tipe": "UKMPPD",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Kompilasi Try Out Series 1–3 Batch Februari 2023 lengkap dengan pembahasan dan alasan opsi A-E."
+  },
+  "soal": [
+    {
+      "nomor": 1,
+      "bidang": "Kesehatan Anak (Pediatri)",
+      "pertanyaan": "Anak, 8 tahun, datang ke poli anak dengan keluhan batuk sudah 1 minggu. Batuk diawali dengan tarikan napas yang panjang, berlangsung lama hingga anak muntah - muntah. Riwayat imunisasi tidak lengkap. Pada pemeriksaan didapatkan HR 110x/menit, RR 28x/menit, suhu 37,8°C. Tatalaksana yang tepat pada kasus ini adalah...",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Watchful waiting",
+        "B": "Finasteride",
+        "C": "Inotropik",
+        "D": "Inotropik + vasopressor",
+        "E": "Antiaritmia 4. Laki-laki, 67 tahun, datang ke poli bedah dengan keluhan sulit BAK sejak 1 minggu yang lalu. Keluhan dirasakan semakin memberat. Pasien masih bisa BAK walaupun tersendat-sendat dan harus mengejan. Dari anamnesis disimpulkan bahwa skor IPSS pasien sebesar 9. Pada pemeriksaan RT didapatkan ukuran prostat sebesar 2 buku jari, konsistensi kenyal, pool atas teraba, tidak nyeri. Hasil tes PSA pasien sebesar 2 ng/ml. Tatalaksana yang sebaiknya dilakukan pada pasien adalah…"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Berdasarkan teks soal utama, anak usia 8 tahun dengan batuk paroksismal panjang yang memicu muntah serta riwayat imunisasi tidak lengkap mengarah pada pertusis akibat Bordetella pertussis, yang tatalaksana utamanya adalah antibiotik makrolid (azitromisin atau eritromisin). Namun, pilihan jawaban A–E pada nomor ini mengalami pergeseran dari soal lain (opsi A–B berasal dari kasus BPH dengan IPSS 9 dan PSA 2 ng/mL yang tercetak di akhir opsi E, sedangkan C–E berasal dari soal syok/aritmia). Untuk skenario BPH pada teks opsi E, terapi medikamentosa seperti finasteride (opsi B) lebih tepat dibandingkan watchful waiting (untuk IPSS ≤7).",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Watchful waiting direkomendasikan pada BPH dengan gejala ringan (skor IPSS 0–7), bukan untuk pertusis maupun BPH bergejala sedang (IPSS 9).",
+        "B": "BENAR. Pada paket soal terdapat pergeseran teks sehingga opsi A–B merujuk pada skenario BPH di akhir opsi E (IPSS 9, PSA 2 ng/mL) yang memerlukan terapi medikamentosa seperti inhibitor 5-alfa reduktase (finasteride), meski untuk kasus pertusis pada soal utama tatalaksana yang tepat adalah antibiotik makrolid.",
+        "C": "SALAH. Inotropik digunakan pada syok kardiogenik atau gagal jantung dengan hipoperfusi, bukan untuk pertusis maupun BPH.",
+        "D": "SALAH. Kombinasi inotropik dan vasopresor ditujukan untuk syok berat dengan hipotensi refrakter, tidak sesuai untuk kedua skenario ini.",
+        "E": "SALAH. Antiaritmia digunakan untuk gangguan irama jantung dan tidak berperan dalam tatalaksana pertusis maupun BPH."
+      }
+    },
+    {
+      "nomor": 2,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang dokter ingin membandingkan efek penyerapan dua jenis obat dengan melihat pada specimen urin dari 100 subjek penelitian. Obat X diberikan pertama. 1 jam kemudian konsentrasinya dihitung dalam urin. Durasi washed out ob at adalah 1 minggu. Setelah 1 minggu (bersih dari obat X) 100 subjek penelitian yang sama menerima obat Y lalu 1 jam kemudian diukur konsentrasinya dalam urin. Uji statistik apa yang tepat digunakan?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "DEC 10 mg/kgBB selama 12 hari + Ivermektin 150 μg/kg dosis tunggal",
+        "B": "DEC 6 mg/kgBB selama 12 hari + Ivermektin 150 μg/kg selama 3 hari",
+        "C": "DEC 6 mg/kgBB + Albendazole 400 mg dosis tunggal",
+        "D": "DEC 6 mg/kgBB selama 10 hari + Ivermektin 150 μg/kg dosis tunggal",
+        "E": "DEC 3 x 100 mg selama 12 hari + Ivermektin 150 μg/kg dosis tunggal 14. Laki-laki, 30 tahun, datang dengan gangguan pendengaran sejak 1 bulan terakhir. Sebelumnya pasien memang sudah merasa ada yang aneh dengan pendengarannya, namun pasien belum sempat untuk berobat. Gangguan pendengaran dirasakan akhir - akhir ini semakin berat. Pada pemeriksaan otoskopi, didapatkan gambaran berikut. Apakah diagnosis yang tepat ?"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pada soal utama, perbandingan kadar obat X dan Y dalam urin pada 100 subjek yang sama setelah periode washout merupakan desain penelitian cross-over dengan data numerik berpasangan, sehingga uji statistik yang tepat adalah uji t berpasangan (atau uji Wilcoxon bila distribusi tidak normal). Akan tetapi, pilihan jawaban A–E mengalami pergeseran dan seluruhnya memuat regimen terapi filariasis (serta potongan soal THT pada opsi E). Di antara pilihan terapi filariasis yang tersedia, kombinasi DEC 6 mg/kgBB dan albendazol 400 mg dosis tunggal (opsi C) adalah regimen standar yang benar.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Dosis DEC 10 mg/kgBB disertai ivermektin bukan merupakan regimen standar terapi maupun pencegahan massal filariasis di Indonesia.",
+        "B": "SALAH. Pemberian ivermektin selama 3 hari bersama DEC bukan protokol standar tata laksana filariasis limfatik.",
+        "C": "BENAR. Meski teks soal utama membahas desain uji statistik cross-over (yang seharusnya dianalisis dengan uji t berpasangan atau Wilcoxon), di antara opsi A–E yang seluruhnya merupakan regimen filariasis, kombinasi DEC 6 mg/kgBB dan albendazol 400 mg dosis tunggal merupakan regimen standar program eliminasi filariasis (POPM).",
+        "D": "SALAH. Durasi DEC 10 hari dengan tambahan ivermektin bukan regimen baku filariasis (terapi individual menggunakan DEC 6 mg/kgBB/hari selama 12 hari).",
+        "E": "SALAH. Kombinasi DEC 3x100 mg selama 12 hari dengan ivermektin dosis tunggal tidak sesuai pedoman standar filariasis dan teks soal THT yang menempel tidak memiliki data gambar."
+      }
+    },
+    {
+      "nomor": 3,
+      "bidang": "Umum",
+      "pertanyaan": "Laki-laki, 39 tahun, datang dibawa istrinya karena sulit tidur sejak 5 hari yang lalu. Pasien diketahui memiliki riwayat sulit tidur sejak 6 tahun yang lalu, setiap hari secara rutin mengkonsumsi Diazepam 2 mg, namun sejak 5 hari ini obat tersebut tetap tidak dapat membantu pasien untuk tidur. Fenomena yang terjadi pada pasien ini adalah...",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Ruptur ligamen krusiatum posterior",
+        "B": "Ruptur ligamen kolateral lateral",
+        "C": "Cedera meniscus",
+        "D": "Ruptur ligamen kolateral medial",
+        "E": "Ruptur ligamen krusiatum anterior"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien laki-laki 39 tahun yang mengonsumsi diazepam 2 mg rutin selama 6 tahun dan kini tidak lagi mendapatkan efek hipnotik pada dosis tersebut mengalami fenomena toleransi obat, yaitu penurunan respons terhadap obat akibat pemakaian berulang (down-regulasi/desensitisasi reseptor GABA-A) sehingga dibutuhkan dosis lebih tinggi untuk mencapai efek yang sama. Pilihan jawaban A–E tidak memuat istilah farmakologi tersebut karena mengalami pergeseran dari soal ortopedi cedera lutut. Penanganan klinis pasien ini memerlukan evaluasi ulang gangguan tidur dan penghentian bertahap (tapering off) benzodiazepin agar tidak memicu gejala putus obat.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Ruptur ligamen krusiatum posterior (PCL) merupakan cedera lutut akibat benturan tibia ke arah posterior dan tidak berkaitan dengan toleransi benzodiazepin.",
+        "B": "SALAH. Ruptur ligamen kolateral lateral (LCL) terjadi akibat gaya varus pada sendi lutut dan tidak relevan dengan kasus insomnia maupun toleransi obat.",
+        "C": "SALAH. Cedera meniskus adalah kelainan ortopedi pada bantalan sendi lutut yang ditandai nyeri dan sensasi terkunci, bukan fenomena farmakologis.",
+        "D": "SALAH. Ruptur ligamen kolateral medial (MCL) disebabkan trauma valgus pada lutut dan tidak berhubungan dengan konsumsi diazepam.",
+        "E": "BENAR. Terdapat ketidaksesuaian total antara soal utama (toleransi farmakologis terhadap diazepam) dan pilihan jawaban A–E yang merupakan diagnosis cedera lutut; dari opsi cedera lutut yang tersedia, ruptur ligamen krusiatum anterior (ACL) merupakan cedera ligamen lutut tersering pada pemeriksaan laci depan/Lachman positif."
+      }
+    },
+    {
+      "nomor": 4,
+      "bidang": "Pulmonologi & Respirasi",
+      "pertanyaan": "Anak, 7 tahun, datang dibawa keluarganya ke IGD dengan penurunan kesadaran sejak 2 jam yang lalu. Sebelumnya, pasien mengalami demam sejak 5 hari yang lalu disertai lemas. Keluarga pasien mengatakan pasien sempat mengalami perdarahan pada gusi. Pada PF, didapatkan TD 70/50 mmHg, HR 120x/m cepat dan lemah, RR 25 x/m, Suhu 38,2C, akral dingin, ronki pada basal paru kanan, hepatomegali, serta tourniquet test (+). Pada pemeriksaan penunjang ditemukan Hb 12 g/dL, Ht 50%, leukosit 2.900 sel/mm3, trombo sit 15.000 sel/mm3, IgM anti dengue (+). Diagnosis yang tepat adalah...",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Pneumothoraks ventil",
+        "B": "Koreksi pemasangan breathing mask",
+        "C": "Pemberian CPAP",
+        "D": "Rawat di NICU",
+        "E": "Intubasi selang endotrakeal 28. Laki-laki, 45 tahun, mengalami kecelakaan saat mengendearai mobil. Pasien mengeluhkan nyeri dada kanan dan sesak napas. Pada pemeriksaan didapatkan TD 90/50 mmHg, HR 125x/min, RR 36x/min. Pada inspeksi didapatkan dinding dada kanan mengembang saat ekspirasi dan tertinggal saat inspirasi, bunyi napas melemah.  Diagnosis kerja pada pasien ini adalah…"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Soal utama menggambarkan anak 7 tahun dengan demam berdarah dengue yang disertai syok (TD 70/50 mmHg, nadi lemah, akral dingin), hemokonsentrasi (Ht 50%), dan trombositopenia berat (15.000/mm3), yang merupakan Sindrom Syok Dengue (DSS) dan membutuhkan resusitasi cairan kristaloid segera. Sementara itu, opsi A–E bergeser ke soal neonatologi dan trauma toraks yang tercantum di akhir opsi E. Untuk skenario trauma toraks dengan hipotensi, takipnea, suara napas melemah, dan ketertinggalan gerak dada pada teks opsi E, satu-satunya opsi diagnosis yang tersedia adalah pneumotoraks ventil (opsi A) yang memerlukan dekompresi jarum segera.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Pada teks opsi E terdapat skenario soal trauma toraks (laki-laki 45 tahun pascakecelakaan dengan syok, takipnea, sesak berat, gerak dada asimetris, dan suara napas melemah) yang paling sesuai mengarah pada diagnosis pneumotoraks ventil (tension pneumothorax) sebagai satu-satunya opsi diagnosis di antara A–E.",
+        "B": "SALAH. Koreksi pemasangan sungkup napas adalah tindakan resusitasi, bukan diagnosis kerja seperti yang ditanyakan pada skenario trauma toraks maupun DSS.",
+        "C": "SALAH. Pemberian CPAP merupakan terapi ventilasi tekanan positif pada distres napas neonatus atau edema paru, dan dikontraindikasikan bila dicurigai pneumotoraks.",
+        "D": "SALAH. Perawatan di NICU ditujukan untuk neonatus, bukan anak usia 7 tahun dengan DSS ataupun pasien dewasa trauma toraks.",
+        "E": "SALAH. Intubasi endotrakeal merupakan tindakan pengamanan jalan napas dan bukan diagnosis kerja untuk kasus DSS maupun trauma dada pada skenario yang terlampir."
+      }
+    },
+    {
+      "nomor": 5,
+      "bidang": "Oftalmologi (Mata)",
+      "pertanyaan": "Wanita, 30 tahun datang karena merasa lapang pandangnya semakin hari semakin menurun. Pasien terutama sering mengeluhkan tidak bisa melihat dengan jelas saat senja dan malam hari. Pasien saat ini juga mengenakan kacamata. Ibu pasien juga memiliki penyakit yang sama dengan pasien. Pada pemeriksaan segmen anterior tenang. Saat dilakukan pemeriksaan segmen posterior didapatkan pigmentasi berupa bone spicule pada retina peritemporal. Dalam pemeriksaan fisik didapati TD : 130/80 mmHg, HR : 67 x/menit, RR : 20 x/menit, suhu afebris. Diagnosa pasien disebut…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Irigasi dengan NaCl 0,9%",
+        "B": "Ekstraksi dengan menggunakan kapas lidi",
+        "C": "Beri salep tetrasiklin 3x/hari + steroid topical",
+        "D": "Rujuk ke dokter spesialis mata",
+        "E": "Observasi"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Wanita 30 tahun dengan rabun senja (niktalopia), penyempitan lapang pandang progresif, riwayat keluarga serupa, dan gambaran pigmen bone spicule pada retina perifer mengalami retinitis pigmentosa, suatu distrofi fotoreseptor retina herediter (terutama sel batang). Meskipun sebagian opsi A–C berasal dari soal trauma/benda asing mata, pilihan rujuk ke dokter spesialis mata (opsi D) tetap tepat secara klinis karena fasilitas layanan primer tidak memiliki modalitas diagnostik definitif maupun rehabilitasi penglihatan rendah untuk retinitis pigmentosa.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Irigasi NaCl 0,9% adalah tatalaksana awal trauma kimia mata, bukan untuk retinitis pigmentosa.",
+        "B": "SALAH. Ekstraksi dengan kapas lidi dilakukan pada korpus alienum konjungtiva atau kornea superfisial, bukan pada kelainan retina herediter.",
+        "C": "SALAH. Pemberian salep tetrasiklin dan steroid topikal digunakan untuk infeksi atau inflamasi segmen anterior mata dan tidak bermanfaat untuk degenerasi retina.",
+        "D": "BENAR. Pasien dengan retinitis pigmentosa memerlukan rujukan ke dokter spesialis mata untuk konfirmasi diagnostik (elektroretinografi, perimetri), konseling genetik, serta rehabilitasi penglihatan rendah (low vision).",
+        "E": "SALAH. Observasi saja tanpa rujukan spesialis tidak memadai karena penyakit ini bersifat progresif dan memerlukan evaluasi subspesialis retina serta alat bantu penglihatan."
+      }
+    },
+    {
+      "nomor": 6,
+      "bidang": "Oftalmologi (Mata)",
+      "pertanyaan": "Wanita, 39 tahun datang ke poli dokter umum dengan keluhan benjolan pada kelopak mata bawah kirinya sejak 3 hari lalu. Benjolan terasa nyeri saat disentuh dan terasa panas. Pada pemeriksaan mata didapati massa soliter di palpebra inferior sinistra bagian dalam disertai hiperemis (+), hangat (+), perdarahan ( -) Apa penyebab keluhan pasien daiats?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Kohort Prospektif",
+        "B": "Perdarahan Subkonjungtiva",
+        "C": "Skleritis",
+        "D": "Episkleritis",
+        "E": "Iridosiklitis 40. Seorang dokter melakukan penelitian untuk melihat penyebab gangguan penglihatan di Kecamatan Sumedang. Hasil penelitian menunjukkan bahwa katarak matur menempati posisi pertama penyebab terganggunya fungsi penglihatan dengan 65%, diikuti gangguan refraksi (miopia) sebesar 30% ditempat kedua dan degenerasi  macula serta glaukoma masing-masing 2,5%. Termasuk jenis penelitian apakah ilustrasi diatas?"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Soal utama mendeskripsikan benjolan soliter di bagian dalam kelopak mata bawah yang nyeri, hiperemis, dan hangat, yakni hordeolum internum yang umumnya disebabkan oleh infeksi bakteri Staphylococcus aureus pada kelenjar Meibom dan ditangani dengan kompres hangat serta salep antibiotik topikal. Pilihan jawaban A–E mengalami pergeseran dari soal mata merah (B–E) dan soal metodologi penelitian di akhir opsi E (opsi A). Karena ilustrasi pada opsi E menanyakan jenis penelitian dan satu-satunya opsi desain penelitian adalah A (meski secara tepat studi proporsi prevalensi tersebut merupakan studi deskriptif potong lintang), opsi A dipilih sebagai kunci paling mendekati di antara pilihan yang tersedia.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Meski teks soal utama menanyakan etiologi hordeolum internum (Staphylococcus aureus pada kelenjar Meibom), terdapat pergeseran opsi di mana hanya opsi A (Kohort Prospektif) yang merupakan jenis desain penelitian untuk skenario studi gangguan penglihatan di akhir opsi E (meskipun secara metodologis ilustrasi proporsi tersebut lebih tepat disebut studi deskriptif/potong lintang).",
+        "B": "SALAH. Perdarahan subkonjungtiva ditandai bercak merah berbatas tegas pada sklera tanpa nyeri atau benjolan kelopak mata, sehingga bukan penyebab hordeolum maupun jenis penelitian.",
+        "C": "SALAH. Skleritis adalah peradangan berat pada sklera yang menimbulkan nyeri mata dalam dan hiperemis difus berwarna keunguan, tidak sesuai dengan benjolan palpebra maupun desain studi.",
+        "D": "SALAH. Episkleritis merupakan peradangan jaringan episklera yang bersifat ringan dan sektoral pada bola mata, bukan kelainan kelopak mata maupun jenis penelitian.",
+        "E": "SALAH. Iridosiklitis (uveitis anterior) adalah peradangan iris dan badan siliar dengan keluhan mata merah, nyeri, fotofobia, dan penurunan visus, bukan etiologi hordeolum maupun desain studi."
+      }
+    },
+    {
+      "nomor": 7,
+      "bidang": "Pulmonologi & Respirasi",
+      "pertanyaan": "Laki-laki, 49 tahun datang ke IGD dengan keluhan nyeri hebat pada area lipat paha kiri sejak 2 jam yang lalu. Pasien mengaku pada daerah tersebut sebelumnya terdapat benjolan yang membesar setiap BAB namun mengecil bila pasien berbaring. Sejak 2 hari yang lalu benjolan tersebut tidak dapat mengecil. Pada pemeriksaan fisi k ditemukan benjolan yang berjalan sejajar dengan ligamentum inguinalis sinistra, bising usus tidak terdengar pada area tersebut serta rasa nyeri hebat pada penekanan. Apakah tata laksana yang tepat pada kasus ini?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Fibrokista",
+        "B": "FAM",
+        "C": "Phylloides",
+        "D": "Ca mammae",
+        "E": "Ductal carcinoma in situ (DCIS) 47. Wanita, 35 tahun, datang ke dokter umum dengan keluhan di leher terdapat benjolan yang dirasakan semakin membesar. Nyeri atau kemerahan di sangkal. Pasien memiliki riwayat batuk selama 3 minggu yang tidak kunjung sembuh disertai dengan demam sejak 1 minggu terakhir. Dari status dermatologis di leher kanan anterior terdapat benjolan multipel, berkonfluensi, terfiksir di jaringan sekitar kulit,  konsitensi"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pada soal utama, benjolan lipat paha sejajar ligamentum inguinale yang tidak dapat direduksi, disertai nyeri tekan hebat dan hilangnya bising usus menunjukkan hernia inguinalis sinistra strangulata akibat jepitan cincin hernia yang menyebabkan iskemia/nekrosis usus. Tatalaksana definitifnya adalah laparotomi/herniotomi dan herniorafi darurat setelah stabilisasi cairan serta antibiotik profilaksis. Pilihan jawaban A–E tidak sesuai karena mengalami pergeseran dari soal tumor payudara dan lanjutan soal skrofuloderma pada opsi E.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Fibrokista (perubahan fibrokistik payudara) merupakan kelainan jinak payudara terkait fluktuasi hormonal, bukan tatalaksana hernia inguinalis strangulata ataupun diagnosis skrofuloderma.",
+        "B": "SALAH. Fibroadenoma mammae (FAM) adalah tumor jinak payudara yang kenyal dan mobil pada wanita muda, tidak relevan dengan hernia strangulata.",
+        "C": "SALAH. Tumor filoides adalah neoplasma fibroepitelial payudara yang tumbuh cepat, tidak berkaitan dengan kasus hernia maupun benjolan leher.",
+        "D": "SALAH. Karsinoma mammae merupakan keganasan payudara dan bukan tatalaksana kasus hernia inguinalis strangulata pada soal utama.",
+        "E": "BENAR. Terdapat ketidaksesuaian antara soal utama (hernia inguinalis sinistra strangulata yang memerlukan herniotomi/herniorafi emergensi) dengan opsi A–E yang seluruhnya adalah diagnosis kelainan payudara; opsi E dipilih sebagai penanda dari deretan opsi kelainan payudara yang tersisa sementara teks lanjutan soal skrofuloderma menempel di akhir opsi."
+      }
+    },
+    {
+      "nomor": 8,
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "bervariasi, dan keluar cairan kental seperti nanah, jembatan jaringan (+). Etiologi dan tatalaksana yang tepat untuk pasien ini adalah ...",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Visum parsial",
+        "B": "Visum psikiatri",
+        "C": "Visum lanjutan",
+        "D": "Visum definitive",
+        "E": "Visum traumatologi"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Lanjutan skenario dari nomor sebelumnya menggambarkan benjolan leher multipel yang berkonfluensi, terfiksir, mengeluarkan pus kental, serta membentuk jembatan jaringan (skin bridge) pada pasien dengan riwayat batuk kronik 3 minggu, yang khas untuk skrofuloderma. Kelainan ini disebabkan oleh infeksi Mycobacterium tuberculosis yang menjalar dari kelenjar getah bening (limfadenitis TB) ke kulit, dengan tatalaksana utama berupa Obat Anti Tuberkulosis (OAT) kategori 1 (2HRZE/4HR). Seluruh pilihan A–E mengalami pergeseran ke topik kedokteran forensik (jenis Visum et Repertum).",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Visum et repertum parsial tidak dikenal dalam klasifikasi standar kedokteran forensik Indonesia dan tidak menjawab etiologi maupun terapi skrofuloderma.",
+        "B": "SALAH. Visum et repertum psikiatri dibuat oleh dokter spesialis jiwa untuk menilai kecakapan hukum atau kondisi kejiwaan seseorang, bukan untuk infeksi tuberkulosis kulit.",
+        "C": "SALAH. Visum lanjutan diberikan setelah korban menjalani perawatan lebih lanjut bila kondisi awal belum selesai, tidak berkaitan dengan skrofuloderma.",
+        "D": "SALAH. Visum definitif adalah visum yang dibuat setelah kondisi luka atau perawatan korban dinyatakan sembuh atau berakhir, bukan tatalaksana benjolan leher.",
+        "E": "BENAR. Soal utama merupakan lanjutan kasus skrofuloderma (tuberkulosis kutis akibat Mycobacterium tuberculosis yang diterapi dengan OAT), sedangkan seluruh opsi A–E bergeser dari soal kedokteran forensik mengenai jenis Visum et Repertum (VeR); di antara opsi VeR yang tersedia, visum definitif atau traumatologi tidak berhubungan dengan soal ini sehingga opsi E ditandai dengan catatan ketidaksesuaian data."
+      }
+    },
+    {
+      "nomor": 9,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Wanita, 27 tahun datang ke klinik dengan keluhan terdapat luka -luka kecil di daerah kemaluan yang nyeri sejak 3 hari yang lalu. Keluhan disertai dengan rasa menggigil dan nyeri kepala. Pasien aktif secara seksual dan baru baru ini memiliki pasangan yang baru. Pada pemeriksaan tanda vital ditemukan TD 110/70 mmHg, HR 89 kali/menit, RR 21 kali/menit, suhu 38C. Pada pemeriksaan fisik ditemukan limfadenopati inguinale bilateral yang nyeri bila ditekan serta ulkus -ulkus berdiameter 1 -2 cm tanpa krusta. Pada pemeriksaan penunjang dari ulkus tersebut didapatkan gambaran sel datia berinti banyak. Apakah pemeriksaan penunjang yang dilakukan oleh dokter tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Infeksi Rhinovirus",
+        "B": "Infeksi Human Herpes Virus",
+        "C": "Infeksi Varicella Zoster Virus",
+        "D": "Infeksi Epstein-Barr Virus",
+        "E": "Infeksi Respiratory Syncytial Virus 61. Wanita, 40 tahun, datang dengan keluhan benjolan di leher yang dirasakan sejak 2 bulan yang lalu. Keluhan disertai dengan demam yang hilang timbul, sering merasa lemas"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Wanita 27 tahun dengan ulkus genital multipel yang nyeri disertai gejala sistemik, limfadenopati inguinal nyeri, serta temuan sel datia berinti banyak (multinucleated giant cells) mengalami herpes genitalis akibat infeksi Herpes Simplex Virus (bagian dari famili Human Herpes Virus). Pemeriksaan penunjang yang menghasilkan gambaran sel datia tersebut adalah tes Tzanck, sedangkan tatalaksana utamanya adalah asiklovir oral. Di antara opsi etiologi virus yang tersedia pada nomor ini, infeksi Human Herpes Virus (opsi B) paling sesuai dengan patogen penyebab kasus.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Infeksi Rhinovirus merupakan penyebab tersering selesma (common cold) pada saluran napas atas dan tidak menimbulkan ulkus genital.",
+        "B": "BENAR. Meski teks soal utama menanyakan nama pemeriksaan penunjang (uji Tzanck yang memperlihatkan sel datia berinti banyak), penyebab keluhan ulkus genital nyeri tanpa krusta pada kasus ini adalah infeksi Human Herpes Virus (Herpes Simplex Virus tipe 1/2), yang cocok dengan opsi B.",
+        "C": "SALAH. Varicella Zoster Virus menyebabkan cacar air dan herpes zoster dengan lesi vesikel sesuai dermatom, bukan ulkus genital berulang pascakontak seksual.",
+        "D": "SALAH. Epstein-Barr Virus (HHV-4) terutama menyebabkan mononukleosis infeksiosa dengan faringitis, limfadenopati servikal, dan splenomegali.",
+        "E": "SALAH. Respiratory Syncytial Virus menyebabkan infeksi saluran pernapasan bawah (bronkiolitis) pada bayi/anak, tidak berkaitan dengan ulkus genital."
+      }
+    },
+    {
+      "nomor": 10,
+      "bidang": "Umum",
+      "pertanyaan": "dan merasa semakin gemuk. Pada PF, didapatkan TTV dalam batas normal. Pada pemeriksaan p alpasi, didapatkan benjolan difus pada leher yang ikut bergerak saat menelan. Dilakukan pemeriksaan histopatologis, ditemukan sel -sel Askanazy. Diagnosis yang paling tepat adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Gentamisin",
+        "B": "Ampisilin",
+        "C": "Levofloksasin",
+        "D": "Ceftriaxone",
+        "E": "Kanamisin 64. Laki-laki, 50 tahun, datang ke RS SOS dibawa oleh keluarganya karena gangguan bicara. Keluhan dirasakan sejak 1 hari SMRS. Pasien juga mengeluhkan lemas pada tungkai sisi sebelah kiri sejak 30 menit SMRS. Pada pemeriksa an fisik didapatkan kesadaran compos mentis, tanda-tanda vital TD: 150/90 mmHg, HR: 100 x/menit, RR: 19 x/menit, suhu afebris. Pada pemeriksaan neurologis didapati kekuatan motorik ekstremitas kiri menurun dibandingkan ekstremitas kanan. Saat diperiksa ole h dokter mengenai masalah gangguan bicara, dokter mendiagnosis pasien mengalami Afasia"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Lanjutan skenario dari nomor sebelumnya menunjukkan pembesaran kelenjar tiroid difus yang bergerak saat menelan disertai gejala hipotiroid (lemas, berat badan meningkat) dan temuan histopatologi sel Askanazy (sel Hürthle), yang khas untuk tiroiditis Hashimoto. Kondisi ini merupakan penyakit autoimun yang merusak folikel tiroid sehingga memerlukan terapi substitusi hormon levotiroksin. Pilihan jawaban A–E tidak relevan karena mengalami pergeseran ke daftar antibiotik.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Gentamisin adalah antibiotik aminoglikosida untuk infeksi bakteri gram negatif berat, bukan untuk tiroiditis autoimun Hashimoto.",
+        "B": "SALAH. Ampisilin merupakan antibiotik golongan penisilin dan tidak digunakan dalam tata laksana kelainan autoimun kelenjar tiroid.",
+        "C": "SALAH. Levofloksasin adalah antibiotik fluorokuinolon respirasi yang tidak berhubungan dengan diagnosis tiroiditis Hashimoto maupun histopatologi sel Askanazy.",
+        "D": "SALAH. Ceftriaxone merupakan sefalosporin generasi ketiga untuk infeksi bakteri sistemik, bukan diagnosis maupun terapi tiroiditis Hashimoto.",
+        "E": "BENAR. Soal utama berfokus pada diagnosis tiroiditis Hashimoto (sel Askanazy/Hurthle pada pembesaran tiroid difus dan gejala hipotiroid), sedangkan seluruh opsi A–E bergeser dari soal pilihan antibiotik (serta awal soal stroke pada opsi E); karena tidak ada opsi diagnosis tiroiditis yang tersedia, opsi E ditandai dengan catatan ketidaksesuaian data."
+      }
+    },
+    {
+      "nomor": 11,
+      "bidang": "Umum",
+      "pertanyaan": "Broca karena sumbatan pembuluh darah otak. Pernyataan dibawah yang tepat mengenai gangguan bicara pasien ini adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Kejadian nyaris cedera",
+        "B": "Kejadian potensial cedera",
+        "C": "Kejadian sentinel",
+        "D": "Kejadian tidak cedera",
+        "E": "Kejadian tidak diharapkan 67. Wanita, 47 tahun datang dengan keluhan merasakan sensasi yang meneakan pada kemaluannya sejak 3 hari yang lalu. Pasien mengaku keluhan seakan duduk di atas bola. Pada pemeriksaan fisik ditemukan benjolan yang membesar saat mengejan di canalis"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Lanjutan kasus stroke iskemik pada soal utama menunjukkan kelemahan ekstremitas kiri disertai afasia Broca akibat oklusi pembuluh darah otak pada area Broca (girus frontalis inferior). Afasia Broca (afasia motorik/ekspresif) ditandai kesulitan memproduksi kata secara lancar (bicara terbata-bata), sementara pemahaman bahasa lisan dan tulisan pasien umumnya tetap baik. Seluruh pilihan A–E mengalami pergeseran ke daftar insiden keselamatan pasien sehingga tidak sesuai dengan pertanyaan neurologi tersebut.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Kejadian nyaris cedera (KNC) adalah insiden keselamatan pasien yang belum sampai terpapar ke pasien, tidak berkaitan dengan afasia Broca.",
+        "B": "SALAH. Kejadian potensial cedera (KPC) merupakan kondisi yang berpotensi menimbulkan cedera sebelum terjadi insiden, bukan gangguan bicara akibat stroke.",
+        "C": "SALAH. Kejadian sentinel adalah insiden keselamatan pasien yang mengakibatkan kematian, cedera permanen, atau cedera berat, bukan karakteristik afasia Broca.",
+        "D": "SALAH. Kejadian tidak cedera (KTC) terjadi ketika insiden sudah terpapar ke pasien tetapi tidak menimbulkan cedera, tidak relevan dengan kasus neurologis ini.",
+        "E": "BENAR. Soal utama menanyakan karakteristik afasia Broca akibat stroke iskemik (gangguan kelancaran berbicara/ekspresif dengan pemahaman bahasa masih baik), sementara seluruh opsi A–E mengalami pergeseran ke klasifikasi insiden keselamatan pasien (dan soal prolaps pada akhir opsi E)."
+      }
+    },
+    {
+      "nomor": 12,
+      "bidang": "THT-KL",
+      "pertanyaan": "vaginalis. Di temukan dinding posterior distal vagina mengalami penurunan. Tidak ditemukan adanya peristalsis. Apakah diagnosis yang paling mungkin pada pasien ini?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Neuritis vestibular",
+        "B": "Perilimfe fistula",
+        "C": "Labirintitis",
+        "D": "MRI tanpa kontras",
+        "E": "MRI dengan kontras 70. Laki-laki, 20 tahun, datang dengan keluhan pusing berputar yang memberat sejak kemarin. Pusing tidak dipengaruhi perubahan posisi, dikatakan seperti isi ruangan berputar. Pasien mengatakan bahwa keluhan disertai dengan telinga berdenging dan penurunan pendengaran pada telinga kiri. Pasien sebelumnya mengalami batuk pilek namun dikatakan telah sembuh dengan sendirinya . Diagnosis yang tepat pada kasus adalah…"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Soal utama merupakan kelanjutan kasus wanita 47 tahun dengan benjolan dinding posterior distal vagina yang membesar saat mengejan tanpa peristalsis, yakni rektokel (prolaps dinding vagina posterior akibat kelemahan fasia rektovaginal). Sementara itu, opsi A–E bergeser ke topik THT dengan skenario lengkap pasien 20 tahun di akhir opsi E. Pada skenario opsi E, keluhan vertigo mendadak yang tidak dipengaruhi posisi disertai tinitus, penurunan pendengaran telinga kiri, dan riwayat ISPA sebelumnya mengarah pada labirintitis (opsi C).",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Neuritis vestibular menimbulkan vertigo akut berat berkepanjangan tanpa disertai tinitus ataupun penurunan pendengaran.",
+        "B": "SALAH. Fistula perilimfe umumnya dipicu barotrauma atau trauma kepala/telinga yang menyebabkan kebocoran cairan labirin dan vertigo saat perubahan tekanan.",
+        "C": "BENAR. Pada teks opsi E terdapat kasus laki-laki 20 tahun dengan vertigo non-posisional disertai tinitus dan penurunan pendengaran unilateral pasca-ISPA (batuk pilek), yang merupakan gambaran khas labirintitis (inflamasi koklea dan sistem vestibular).",
+        "D": "SALAH. MRI tanpa kontras merupakan modalitas pencitraan radiologis dan bukan diagnosis untuk vertigo maupun kasus prolaps vagina.",
+        "E": "SALAH. MRI dengan kontras adalah pemeriksaan penunjang radiologis untuk evaluasi lesi intrakranial/kanalis auditorius interna, bukan diagnosis kerja pada kedua skenario."
+      }
+    },
+    {
+      "nomor": 13,
+      "bidang": "Nefrologi & Urologi",
+      "pertanyaan": "disarankan rutin mengonsumsi obat yang bernama neostigmine. Kemungkinan diagnosis yang tepat adalah...",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Biopsi prostat",
+        "B": "Uroflowmetri",
+        "C": "CT scan abdomen",
+        "D": "Glomerulonefritis kronis",
+        "E": "Pyelonefritis akut komplikata 77. Laki-laki, 68 tahun, datang dengan keluhan sulit tidur sejak 6 bulan lalu. Setelah digali lebih dalam, penyebab sulit tidur pasien adalah sering terbangun untuk BAK, namun hanya keluar sedikit. Riwayat penyakit lain disangkal. Pada pemeriksaan didapatkan TD 140/90 mmHg, HR 78x/menit, RR 18x/menit, suhu 36,8°C. Pada PF colok dubur didapatkan prostat membesar dengan konsistensikenyal. Hasil lab didapatkan dalam batas normal, kecuali kolesterol total 243 mg/dl dan kreatinin 2,4 mg/dl. Pemeriksaan penunjang yang perlu dilakukan untuk melihat komplikasi pasien ini adalah…"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Potongan soal utama mengenai pasien yang rutin mengonsumsi neostigmin merujuk pada miastenia gravis, suatu penyakit autoimun taut neuromuskular yang ditangani dengan inhibitor asetilkolinesterase. Adapun opsi A–E bergeser ke soal urologi dengan teks lengkap kasus BPH pada opsi E (nokturia, prostat membesar kenyal, dan kreatinin meningkat menjadi 2,4 mg/dL). Untuk menilai komplikasi obstruksi saluran kemih atas (seperti hidronefrosis akibat retensi kronik) di antara pilihan yang tersedia, pencitraan abdomen melalui CT scan abdomen (opsi C) adalah yang paling sesuai.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Biopsi prostat diindikasikan bila dicurigai karsinoma prostat (misalnya teraba nodul keras berbenjol pada colok dubur atau PSA meningkat bermakna), bukan untuk menilai komplikasi gagal ginjal pascarenal.",
+        "B": "SALAH. Uroflowmetri menilai laju aliran pancaran urin untuk mengevaluasi derajat obstruksi saluran kemih bawah (LUTS), bukan untuk menilai komplikasi kenaikan kreatinin pada ginjal.",
+        "C": "BENAR. Pada skenario BPH yang tercantum di opsi E (laki-laki 68 tahun dengan nokturia, pembesaran prostat kenyal, dan peningkatan kreatinin 2,4 mg/dL), pemeriksaan pencitraan saluran kemih atas seperti CT scan abdomen (atau USG ginjal-buli) diperlukan di antara opsi A–C untuk menilai komplikasi uropati obstruktif/hidronefrosis.",
+        "D": "SALAH. Glomerulonefritis kronis merupakan diagnosis penyakit parenkim ginjal primer, bukan pemeriksaan penunjang untuk komplikasi BPH.",
+        "E": "SALAH. Pielonefritis akut komplikata adalah diagnosis infeksi saluran kemih atas, bukan pemeriksaan penunjang untuk evaluasi komplikasi obstruksi prostat."
+      }
+    },
+    {
+      "nomor": 14,
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "Laki-laki, 51 tahun, didiagnosis hipertensi untuk pertama kalinya. Dokter puskesmas akan memilih obat antihipertensi yang sesuai untuk pasien. Sebelum memberikan obat, dokter mencoba mencari adanya penyakit komorbid sehingga pemilihan obat dapat disesuaikan. Dokter menemukan adanya komorbid pada pasien ini, namun di sisi lain sang dokter lega kare na pada komorbid kasus ini, seluruh antihipertensi lini pertama tetap dapat diberikan. Kasus komorbid pada pasien ini adalah…",
+      "gambar_soal": "data/images/d_toseries_feb23_p26_15.webp",
+      "opsi": {
+        "A": "Aspirin 320 mg PO",
+        "B": "Nitrogliserin 5 mcg/menit IV",
+        "C": "Streptokinase 1,5 juta IU IV",
+        "D": "Percutaneous Coronary Intervention",
+        "E": "Oksigen 4 lpm via nasal canule"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien laki-laki 51 tahun yang baru didiagnosis hipertensi dengan komorbid yang masih memungkinkan pemberian seluruh golongan antihipertensi lini pertama (ACEi/ARB, CCB, atau tiazid) biasanya merujuk pada komorbid tanpa kontraindikasi/indikasi memaksa tertentu, misalnya dislipidemia atau obesitas (dibandingkan CKD, gagal jantung, atau asma/blok AV yang membatasi kelas tertentu). Seluruh pilihan jawaban A–E mengalami pergeseran dari kasus tatalaksana sindrom koroner akut (SKA/STEMI).",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Aspirin 320 mg PO merupakan terapi antiplatelet awal pada sindrom koroner akut (SKA), bukan jenis penyakit komorbid pada pasien hipertensi.",
+        "B": "SALAH. Nitrogliserin intravena digunakan sebagai vasodilator antiangina/antiiskemia pada SKA atau edema paru, bukan komorbid hipertensi.",
+        "C": "SALAH. Streptokinase adalah agen fibrinolitik untuk reperfusi STEMI bila PCI tidak tersedia, tidak relevan dengan pertanyaan komorbid hipertensi.",
+        "D": "SALAH. Percutaneous Coronary Intervention (PCI) merupakan tindakan revaskularisasi koroner primer pada STEMI, bukan komorbid hipertensi.",
+        "E": "BENAR. Soal utama menanyakan kondisi komorbid pasien hipertensi di mana seluruh antihipertensi lini pertama (ACEi/ARB, CCB, diuretik tiazid) tetap dapat diberikan (seperti dislipidemia/tanpa indikasi memaksa khusus), sedangkan seluruh opsi A–E bergeser ke tatalaksana sindrom koroner akut (STEMI)."
+      }
+    },
+    {
+      "nomor": 15,
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "Wanita, 51 tahun, mengalami diare dan lemas sejak 2 hari lalu. Otot-otot tangan terasa kaku dan sulit digerakkan. Suami pasien mengatakan istrinya rutin minum obat darah tinggi dari apotek merek sartan dan opril. Dokter melakukan pemeriksaan kadar elektrolit, didapatkan kadar Kalium 6,0 mEq/l. Gambaran EKG yang sesuai pada pasien ini adalah...",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Azitromisin 1x500 mg PO",
+        "B": "Ampisilin/Sulbaktam 3x2 g IV",
+        "C": "Doksisiklin 2x100 mg PO",
+        "D": "Melakukan foto thoraks untuk mengonfirmasi hasil BTA",
+        "E": "Alih OAT kategori 2 90. Wanita, 45 tahun, datang dengan keluhan batuk berdahak kehijauan serta demam sejak 4 hari lalu. Pasien juga merasa agak sesak. Pasien sudah mencoba minum Amoksisilin tapi belum ada perbaikan. Pada pemeriksaan didapatkan TD 100/70 mmHg, HR 90x/menit, RR 28x/menit, suhu38,3°C. Pada PF didapatkan ronkhi basah halus di kedua lapang paru. Tatalaksana yang tepat pada kasus ini adalah…"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pada soal utama, pasien pengguna kombinasi sartan (ARB) dan opril (ACEi) yang mengalami diare, kelemahan otot, dan hiperkalemia berat (kalium 6,0 mEq/L) akan menunjukkan gambaran EKG khas berupa gelombang T tinggi dan runcing (tall peaked T wave) serta pemendekan interval QT akibat gangguan repolarisasi miokard. Namun, opsi A–E bergeser ke kasus infeksi respirasi dengan skenario pneumonia komuniti di akhir opsi E. Untuk kasus CAP rawat jalan yang gagal membaik setelah pemberian amoksisilin pada opsi E, antibiotik makrolid seperti azitromisin 1x500 mg PO (opsi A) adalah pilihan yang tepat.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Pada skenario pneumonia komuniti (CAP) yang tercantum di akhir opsi E (wanita 45 tahun dengan batuk dahak hijau, demam, ronkhi basah halus bilateral, skor CURB-65 nol/rawat jalan yang tidak membaik dengan amoksisilin), penggantian atau penambahan golongan makrolid seperti azitromisin 1x500 mg PO merupakan tatalaksana rawat jalan yang tepat.",
+        "B": "SALAH. Ampisilin/sulbaktam intravena umumnya diberikan pada pneumonia rawat inap, sedangkan pasien ini masih layak rawat jalan (TD 100/70, RR 28, usia 45 tahun).",
+        "C": "SALAH. Doksisiklin dapat menjadi alternatif pada CAP rawat jalan tanpa komorbid, namun makrolid (azitromisin) merupakan pilihan yang lebih diutamakan setelah kegagalan terapi beta-laktam.",
+        "D": "SALAH. Foto toraks tidak digunakan untuk menggantikan konfirmasi BTA dan tidak menjawab terapi empiris pneumonia bakterial akut yang memburuk pasca-amoksisilin.",
+        "E": "SALAH. Alih ke OAT kategori 2 ditujukan untuk kasus tuberkulosis kambuh atau putus obat dengan riwayat OAT sebelumnya, bukan pneumonia akut 4 hari."
+      }
+    },
+    {
+      "nomor": 16,
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Wanita, 24 tahun datang ke klinik dengan keluhan nyeri perut dan nyeri saat berkemih sejak 3 hari lalu. Pasien memiliki riwayat infeksi saluran kemih berulang yang sembuh dengan antibiotik. Pasien aktif berhubungan seksual tanpa pengaman. 1 minggu yang lalu pasien merasakan nyeri saat berhubungan. Paada pemeriksaan tanda vital didapatkan TD 110/70 mmHg, HR 86 kali/menit, RR 20 kali/menit, suhu 38,2C. Pada PF ditemukan nyeri tekan adneksa dan nyeri goyang serviks. Terdapat duh tubuh purulen pada vagina. Tes plano (-). Apakah tata laksana yang paling tepat pada kasus ini?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Defisiensi GnRH",
+        "B": "Jaringan parut tuba fallopi",
+        "C": "Tumor otot polos myometrium",
+        "D": "Kurangnya cadangan ovum",
+        "E": "Jaringan endometrium ektopik 112. Wanita, 24 tahun, G1P0A0, UK 39 minggu dirujuk dari Puskesmas dengan mulas dan ketuban pecah sejak 3 jam lalu. Pasien merasakan mulas setiap 3-5 menit. 3 hari terakhir pasien mengalami rasa terbakar pada area kemaluan disertai dengan rasa"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Wanita 24 tahun dengan nyeri perut bawah, demam, duh vagina purulen, nyeri tekan adneksa, nyeri goyang serviks, serta tes kehamilan negatif mengalami penyakit radang panggul (Pelvic Inflammatory Disease/PID). Tatalaksana utama PID rawat jalan adalah kombinasi seftriakson 250–500 mg IM dosis tunggal ditambah doksisiklin 2x100 mg PO dan metronidazol 2x500 mg PO selama 14 hari. Pilihan jawaban A–E mengalami pergeseran ke soal etiologi infertilitas dan lanjutan kasus herpes genital pada kehamilan.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Defisiensi GnRH menyebabkan hipogonadisme hipogonadotropik dan amenore primer/sekunder, bukan tatalaksana penyakit radang panggul (PID).",
+        "B": "SALAH. Jaringan parut tuba falopi merupakan komplikasi jangka panjang dari PID yang menyebabkan infertilitas atau kehamilan ektopik, bukan tatalaksana akut PID.",
+        "C": "SALAH. Tumor otot polos miometrium adalah mioma uteri (leiomioma), yang tidak berkaitan dengan penatalaksanaan infeksi panggul akut.",
+        "D": "SALAH. Kurangnya cadangan ovum merupakan penyebab infertilitas terkait usia atau insufisiensi ovarium, bukan terapi PID.",
+        "E": "BENAR. Soal utama mendeskripsikan penyakit radang panggul/PID (nyeri adneksa, nyeri goyang serviks, duh purulen, demam, plano negatif) yang tatalaksananya adalah kombinasi antibiotik spektrum luas (seftriakson IM + doksisiklin + metronidazol), sementara opsi A–E bergeser ke etiologi infertilitas/ginekologi (dan lanjutan soal herpes kehamilan pada opsi E)."
+      }
+    },
+    {
+      "nomor": 17,
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "gatal yang hebat. Pasien memiliki riwayat herpes genital pada usia 16 tahun yang diterapi dengan asiklovir. Pada pemeriksaan genital ditemukan vesikel berkelompok dengan dasar eritem pada regio vulva. Pada pemeriksaan pelvis ditemukan ketuban sudah pecah dengan dilatasi serviks 3 cm. Apakah tata laksana lanjutan yang tepat pada kasus ini?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Spermisida",
+        "B": "Trikomoniasis",
+        "C": "Leukorrhea fisiologis",
+        "D": "Benda asing vagina",
+        "E": "Candidiasis vagina 115. Wanita, 28 tahun, post-partum 3 minggu yang lalu datang ke RS untuk evaluasi post-partum. Riwayat kehamilan dan persalinan baik. 2 hari setelah melahirkan pasien menderita endometritis postpartum dan diterapi dengan klindamisin dan gentamisin. Bayi tidak ASI eksklusif karen a kedua payudara pasien sempat bengkak dan nyeri 2 minggu yang lalu. Setelah rutin dikompres, pasien saat ini ingin rutin menyusui lagi. Pada pemeriksaan fisik tidak ditemukan kelainan. Pasien bermaksud untuk mengikuti program kontrasepsi. Apakah metode kontrasepsi yang paling tepat pada kasus ini?"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Lanjutan skenario ibu hamil 39 minggu dengan ketuban pecah, dilatasi serviks 3 cm, dan adanya vesikel berkelompok berdasar eritem di vulva menunjukkan reaktivasi herpes genital aktif saat intrapartum. Untuk mencegah penularan vertikal virus herpes simpleks ke neonatus melalui jalan lahir, tatalaksana lanjutan yang tepat adalah terminasi kehamilan melalui seksio sesarea (SC) disertai pemberian asiklovir. Pilihan jawaban A–E tidak sesuai karena mengalami pergeseran ke soal keputihan dan kontrasepsi pascapersalinan.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Spermisida merupakan kontrasepsi barier kimiawi dengan angka kegagalan relatif tinggi dan tidak direkomendasikan sebagai metode utama untuk ibu menyusui maupun untuk persalinan dengan herpes aktif.",
+        "B": "SALAH. Trikomoniasis adalah infeksi vagina akibat Trichomonas vaginalis (duh kuning kehijauan berbusa, strawberry cervix), bukan tata laksana herpes intrapartum maupun kontrasepsi.",
+        "C": "SALAH. Leukorea fisiologis adalah keputihan normal akibat pengaruh hormonal dan bukan tatalaksana herpes genital pada persalinan.",
+        "D": "SALAH. Benda asing vagina merupakan diagnosis banding keputihan berbau terutama pada anak-anak, bukan terapi persalinan herpes genital.",
+        "E": "BENAR. Soal utama adalah lanjutan kasus ibu hamil aterm dengan ketuban pecah, pembukaan 3 cm, dan lesi vesikel herpes genital aktif yang seharusnya ditangani dengan seksio sesarea (SC) serta asiklovir untuk mencegah herpes neonatal; namun seluruh opsi A–E bergeser ke topik kontrasepsi/keputihan (opsi A milik soal kontrasepsi post-partum di akhir opsi E, sedangkan B–E milik soal fluor albus)."
+      }
+    },
+    {
+      "nomor": 18,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Pasien merupakan anggota tim voli di sekolahnya namun jarang berganti pakaian seusai latihan. Pada pemeriksaan dengan lampu Wood’s, didapatkan warna coral red. Diagnosis yang tepat adalah...",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Karsinoma sel skuamosa",
+        "B": "Karsinoma sel basal",
+        "C": "Melanoma maligna",
+        "D": "Nevus",
+        "E": "Veruka vulgaris 125. Anak, 17 tahun, datang dengan keluhan gatal pada pergelangan kaki kanan sejak 6 bulan ter akhir. Keluhan seringkali dirasakan saat pasien tidak beraktivitas. Akhir - akhir ini pasien sedang banyak pikiran karena harus menyeimbangkan ujian -ujian sekolah dan aktivitas kompetisi voli regional yang sedang diikutinya. Pada pemeriksaan fisik, didapatka n KU: baik, HR: 72x/menit, RR: 18x/menit, S: 36,6°C, pada pemeriksaan dermatologis, tampak plak hiperpigmentasi dengan likenifikasi. Diagnosis yang tepat adalah..."
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Atlet voli yang jarang berganti pakaian basah dan menunjukkan fluoresensi warna merah bata (coral red) pada pemeriksaan lampu Wood mengalami eritrasma. Kelainan ini disebabkan oleh infeksi bakteri Corynebacterium minutissimum yang memproduksi porfirin di lipatan kulit lembap, dan ditangani dengan antibiotik makrolid (eritromisin oral atau klindamisin topikal). Seluruh pilihan A–E mengalami pergeseran ke daftar tumor kulit serta potongan soal liken simpleks kronis pada opsi E.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Karsinoma sel skuamosa adalah keganasan kulit dari keratinosit epidermis yang bermanifestasi sebagai plak/nodul hiperkeratotik mudah berdarah, tidak berfluoresensi coral red pada lampu Wood.",
+        "B": "SALAH. Karsinoma sel basal adalah tumor ganas kulit yang paling sering di wajah dengan tampilan nodul mengkilap (pearly) dan telangiektasia, bukan eritrasma.",
+        "C": "SALAH. Melanoma maligna adalah keganasan melanosit dengan lesi hiperpigmentasi asimetris (kriteria ABCDE), bukan infeksi kulit superfisial.",
+        "D": "SALAH. Nevus adalah tumor jinak melanositik (tahi lalat) dan tidak memberikan pendaran warna coral red pada pemeriksaan lampu Wood.",
+        "E": "BENAR. Soal utama menggambarkan eritrasma akibat Corynebacterium minutissimum (khas fluoresensi coral red pada lampu Wood dan diterapi dengan eritromisin/klindamisin), sedangkan seluruh opsi A–E bergeser ke soal tumor kulit (dan skenario neurodermatitis di akhir opsi E)."
+      }
+    },
+    {
+      "nomor": 19,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "makula eritematosa soliter, anestesi (+), pada abdomen pasien. Diagnosis yang tepat adalah...",
+      "gambar_soal": "data/images/d_toseries_feb23_p40_20.webp",
+      "opsi": {
+        "A": "Pthirus pubis",
+        "B": "Pediculosis capitis",
+        "C": "Scabies",
+        "D": "Paedrus",
+        "E": "Blattella 132. Wanita, 30 tahun, datang dengan keluhan gatal pada daerah kemaluan. Ia juga menyadari adanya bercak hitam kemerahan pada celana dalam saat tidur. Pada pemeriksaan fisik, tampak gambaran seperti di bawah ini: Terapi yang tepat adalah..."
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Potongan soal utama mengenai makula eritematosa soliter dengan anestesi positif di abdomen merujuk pada Morbus Hansen (kusta) tipe pausibasiler (PB) akibat Mycobacterium leprae yang diterapi dengan MDT-PB (rifampisin dan dapson). Sementara itu, opsi A–E bergeser ke daftar ektoparasit dengan skenario gatal area pubis dan bercak hitam kemerahan pada celana dalam di akhir opsi E. Untuk kasus pedikulosis pubis tersebut, agen penyebabnya adalah Pthirus pubis (opsi A) dengan terapi lini pertama permetrin 1%.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Meski teks soal utama menggambarkan morbus hansen tipe pausibasiler/tuberkuloid (makula eritematosa soliter dengan anestesi), opsi A–E merujuk pada kasus gatal kemaluan dengan bercak hitam kecokelatan di celana dalam pada teks opsi E, di mana Pthirus pubis merupakan ektoparasit penyebabnya (meskipun pertanyaan di akhir opsi E menanyakan terapi seperti permetrin 1%).",
+        "B": "SALAH. Pediculus humanus capitis menginfeksi kulit kepala dan rambut kepala, bukan daerah pubis maupun penyebab lesi morbus hansen.",
+        "C": "SALAH. Skabies disebabkan oleh tungau Sarcoptes scabiei dengan predileksi sela jari, pergelangan tangan, dan lipatan tubuh, disertai terowongan (kanalikuli), bukan bercak hitam pubis.",
+        "D": "SALAH. Paederus (serangga tomcat) menyebabkan dermatitis kontak iritan linear akibat toksin paederin, bukan infeksi menahun di area pubis.",
+        "E": "SALAH. Blattella adalah genus kecoa yang bukan merupakan ektoparasit penyebab pedikulosis pubis ataupun morbus hansen."
+      }
+    },
+    {
+      "nomor": 20,
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Anak, 8 tahun, dibawa oleh orang tuanya ke tempat praktik Anda dengan keluhan sulit berkonsentrasi, mudah lelah, dan lesu selama 1 tahun. Dari pemeriksaan fisik didapatkan TD; 120/80 mmHg, Nadi: 100 kpm, Respirasi: 18 kpm, Suhu: 36,9C. Dari pemeriksaan fisik didapatkan konjunctiva pucat (+), sklera ikterik (+), hepatomegali (+), dan splenomegali (+). Pemeriksaan laboratorium didapatkan Hb: 8 g/dL, MCV: 70 fL, MCH 27 pg. Pemeriksaan penunjang apakah yang sesuai untuk menegakkan diagnosis di atas?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Pravastatin",
+        "B": "Kadar kalsium meningkat dan kadar fosfat meningkat",
+        "C": "Kadar hormon tiroid rendah dan pemendekan interval QT",
+        "D": "Kadar paratiroid rendah dan pemendekan interval QT",
+        "E": "Kadar kalsium rendah dan pemanjangan interval QT 138. Laki-laki, 62 tahun, datang berobat ke tempat praktik anda. Pasien memiliki riwayat penyakit kolesterol sejak 5 tahun yang lalu, namun tidak rutin berobat. Hasil pemeriksaan laboratorium didapatkan Kolesterol Total 320 mg/dl, LDL 110 mg/dL, HDL 40 mg/mL, dan TG 310 mg/mL. Obatobatan dibawah ini tepat diberikan untuk kondisi pasien, kecuali..."
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Anak usia 8 tahun dengan gejala anemia kronik, konjungtiva pucat, sklera ikterik, hepatosplenomegali, dan anemia mikrositik (Hb 8 g/dL, MCV 70 fL) mengarah pada diagnosis talasemia akibat gangguan sintesis rantai globin hemoglobin. Pemeriksaan penunjang baku emas untuk menegakkan diagnosis talasemia adalah elektroforesis hemoglobin (Hb electrophoresis). Pilihan jawaban A–E mengalami pergeseran dari soal hipoparatiroidisme (opsi B–E) dan soal dislipidemia pada opsi E (opsi A).",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Pravastatin merupakan obat penurun lipid golongan statin untuk hiperkolesterolemia pada skenario di opsi E, bukan pemeriksaan penunjang talasemia.",
+        "B": "SALAH. Kadar kalsium dan fosfat yang sama-sama meningkat tidak khas untuk hipoparatiroidisme ataupun untuk menegakkan diagnosis talasemia.",
+        "C": "SALAH. Kadar hormon tiroid rendah (hipotiroidisme) menyebabkan pemanjangan interval QT dan bradikardia, bukan pemendekan interval QT maupun penunjang talasemia.",
+        "D": "SALAH. Kadar paratiroid rendah memicu hipokalsemia yang ditandai pemanjangan interval QT pada EKG, bukan pemendekan interval QT.",
+        "E": "BENAR. Soal utama menggambarkan anak 8 tahun dengan talasemia (anemia mikrositik hipokromik, sklera ikterik, hepatosplenomegali) yang memerlukan elektroforesis Hb; sementara itu, di antara opsi A–E yang bergeser dari soal hipoparatiroidisme dan dislipidemia, opsi E (kadar kalsium rendah dan pemanjangan interval QT) merupakan pernyataan medis yang benar untuk hipoparatiroidisme pascatiroidektomi."
+      }
+    },
+    {
+      "nomor": 21,
+      "bidang": "Pulmonologi & Respirasi",
+      "pertanyaan": "Wanita 30 tahun datang dengan keluhan nyeri kepala sejak 3 minggu yang lalu. Nyeri terasa seper ti terikat di seluruh kepala. Tidak disertai mual dan muntah, serta tidak dipengaruhi aktivitas. Pemeriksaan fisik dan pemeriksaan neurologis dalam keadaan normal. Patofisiologi terjadinya kasus pada pasien tersebut adalah...",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Asma attack berat",
+        "B": "Pneumonia",
+        "C": "PPOK eksaserbasi akut",
+        "D": "Asma persisten berat",
+        "E": "Pemberian aspirin 145. Wanita, 30 tahun di antar ke UGD karena penurunan kesadaran. Sebelumnya pasien sesak nafas dan mengi sejak 1 hari yang lalu. Riwayat alergi (+). Pasien telah diberikan obat semprot namun tidak membaik. Pemeriksaan fisik TD 90/60mmHg, HR 60 x/m, RR 30x/m. bibir tampak sianosis. Pemeriksaan paru suara nafas menurun, wheezing -/- ronkhi -/-. Apa diagnosis yang paling tepat?"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Soal utama mendeskripsikan nyeri kepala tipe tegang (Tension-Type Headache/TTH) berupa nyeri terikat bilateral tanpa mual/muntah dan tidak diperberat aktivitas, yang patofisiologinya melibatkan kontraksi/ketegangan otot perikranial serta sensitisasi jalur nyeri miofasial. Adapun opsi A–E bergeser ke soal kegawatdaruratan respirasi yang tercetak di akhir opsi E. Pada skenario wanita 30 tahun dengan penurunan kesadaran, sianosis, hipotensi, takipnea, dan silent chest (wheezing menghilang akibat obstruksi jalan napas sangat berat), diagnosis yang tepat adalah serangan asma berat (opsi A).",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Pada skenario yang terlampir di akhir opsi E (wanita 30 tahun dengan riwayat alergi dan asma, tidak membaik dengan bronkodilator semprot, mengalami sianosis, takipnea RR 30x/menit, penurunan kesadaran, hipotensi, dan suara napas melemah tanpa mengi/silent chest), diagnosis yang tepat adalah serangan asma berat yang mengancam jiwa (asma attack berat/status asmatikus).",
+        "B": "SALAH. Pneumonia ditandai demam, batuk produktif, dan suara napas ronkhi atau konsolidasi, bukan serangan mengi akut pasca-alergi dengan silent chest.",
+        "C": "SALAH. PPOK eksaserbasi akut umumnya terjadi pada pasien usia lanjut dengan riwayat merokok kronik jangka panjang, bukan wanita 30 tahun dengan riwayat alergi.",
+        "D": "SALAH. Asma persisten berat merupakan klasifikasi derajat berat asma kronik jangka panjang untuk menentukan terapi kontrol, bukan diagnosis kegawatdaruratan akut di UGD.",
+        "E": "SALAH. Pemberian aspirin merupakan tindakan farmakologis (bahkan dapat memicu eksaserbasi asma pada pasien sensitif aspirin) dan bukan merupakan diagnosis penyakit."
+      }
+    },
+    {
+      "nomor": 22,
+      "bidang": "Endokrinologi & Metabolik",
+      "pertanyaan": "Perempuan, 38 tahun datang ke IGD dengan keluhan nyeri seluruh perut sejak 2 jam yang lalu. Pasien mengaku selama ini sering mengalami nyeri ulu hati, namun nyeri berkurang setelah pasien makan. Pemeriksaan tanda vital TD 100/70 mmHg, nadi 110 x/I, RR 26 x /I, suhu 37,5C. Dari pemeriksaan fisik abdomen didapatkan chestboard phenomenon. Tampak gambaran cupola sign dan rigler sign dari pemeriksaan foto polos abdomen. Apa diagnosis pasien?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Hiperosmolas hiperglikemik state",
+        "B": "Ketoasidosis Diabetikum",
+        "C": "Anemia defisiensi vitamin B12",
+        "D": "Anemia defisiensi besi",
+        "E": "Anemia defisiensi vitamin B9 4. Perempuan, 50 tahun, datang ke UGD dengan keluhan sesak nafas berat. Hal ini sudah dialami sejak seminggu lalu dan memberat hari ini. Dari hasil anamnesis pasien sering m erasa lelah, sesak nafas, berkeringat, serta mudah haus sejak 3 hari yang lalu. Pasien mempunyai riwayat diabetes mellitus sejak 4 tahun lalu dan tidak mengkonsumsi obat secara rutin. Pasien juga tidak menjaga pola makan dan gaya hidup. Setelah dilakukan pemeriksaan lebih lanjut, diketahui bahwa pasien mengalami komplikasi akut akibat riwayat penyakitnya. Komplikasi yang mungkin dialami oleh pasien tersebut adalah…."
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pada soal utama, pasien perempuan 38 tahun dengan riwayat nyeri ulu hati yang membaik setelah makan (ulkus duodenum) kini mengalami peritonitis generalisata (nyeri seluruh perut, chessboard phenomenon) serta tanda pneumoperitoneum (cupola sign dan Rigler sign) akibat perforasi ulkus peptikum, yang memerlukan laparotomi emergensi. Sementara itu, opsi A–E bergeser ke soal komplikasi akut DM pada teks opsi E. Pada skenario wanita 50 tahun dengan DM tidak rutin berobat yang datang dengan sesak napas berat dan poliuria/polidipsia akut, diagnosisnya adalah Ketoasidosis Diabetikum (opsi B).",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Keadaan hiperglikemik hiperosmolar (HHS) umumnya ditandai hiperglikemia sangat berat dan dehidrasi tanpa ketoasidosis bermakna sehingga tidak menimbulkan sesak napas asidosis (Kussmaul).",
+        "B": "BENAR. Pada teks soal yang terlampir di akhir opsi E (perempuan 50 tahun dengan riwayat DM tidak terkontrol yang mengalami sesak napas berat, kelelahan, berkeringat, dan mudah haus sejak 3 hari), komplikasi akut yang paling sesuai adalah Ketoasidosis Diabetikum (KAD) yang memicu pernapasan Kussmaul akibat asidosis metabolik.",
+        "C": "SALAH. Anemia defisiensi vitamin B12 adalah gangguan hematologis kronik dengan gambaran makrositik dan gejala neurologis, bukan komplikasi akut diabetes melitus.",
+        "D": "SALAH. Anemia defisiensi besi menimbulkan gejala pucat dan lemas secara kronik akibat penurunan cadangan besi, bukan komplikasi akut DM.",
+        "E": "SALAH. Anemia defisiensi asam folat (vitamin B9) merupakan kelainan hematologis makrositik yang tidak termasuk komplikasi metabolik akut diabetes melitus."
+      }
+    },
+    {
+      "nomor": 23,
+      "bidang": "Oftalmologi (Mata)",
+      "pertanyaan": "Laki-laki, 55 tahun, datang ke IGD dengan keluhan sesak nafas yang dialami sudah sejak 1 jam yang lalu dan tidak berkurang dengan istirahat. Pasien sebelumnya memiliki riwayat penyakit hipertensi 6 tahun ini. Pemeriksaan fisik TD 180/100 mmHg, HR 120 x/m RR 30x/m, Suhu 37 C. Pemeriksaan paru didapatkan ronkhi basah basal dikedua lapang paru (+/+). Penyebab ronkhi yang mungkin pada pasien ini?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Serum iron ↓ ferritin ↓ TIBC ↓",
+        "B": "Serum iron ↓ ferritin ↓ TIBC ↑",
+        "C": "Brugia timori",
+        "D": "Culex",
+        "E": "Tsetse 11. Anak, 8 tahun, datang dibawa ibunya karena pucat yang diketahui sejak 2 minggu yang lalu. Pasien juga mengatakan susah untu k konsentrasi di sekolah sehingga gurunya menegur orangtua agar anaknya dapat belajar dengan serius. Hasil pemeriksaan menunjukkan BB 18 kg disertai konjungtiva anemis, atrofi papil lidah, dan kulit pucat. Pemeriksaan darah didapatkan Hb 7,3 g/dl. Hasil pemeriksaan lanjutan yang diharapkan adalah..."
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Soal utama menggambarkan pria 55 tahun dengan krisis hipertensi (TD 180/100 mmHg), sesak napas mendadak, dan ronkhi basah basal bilateral akibat edema paru akut kardiogenik, di mana peningkatan tekanan hidrostatik kapiler paru memicu transudasi cairan ke alveoli. Sementara itu, opsi A–E bergeser ke kasus anemia pada akhir opsi E. Pada skenario anak 8 tahun dengan konjungtiva anemis, atrofi papil lidah, dan Hb 7,3 g/dL akibat anemia defisiensi besi, profil besi yang diharapkan adalah serum iron menurun, feritin menurun, dan TIBC meningkat (opsi B).",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Penurunan TIBC disertai penurunan besi serum dan feritin rendah lebih mengarah pada anemia penyakit kronik (meski feritin biasanya normal/meningkat), bukan anemia defisiensi besi.",
+        "B": "BENAR. Pada skenario anak 8 tahun yang tercantum di akhir opsi E (pucat, sulit berkonsentrasi, konjungtiva anemis, atrofi papil lidah, Hb 7,3 g/dL), diagnosisnya adalah anemia defisiensi besi dengan profil laboratorium khas berupa penurunan besi serum (SI ↓), penurunan cadangan besi (feritin ↓), dan peningkatan kompensatorik TIBC (TIBC ↑).",
+        "C": "SALAH. Brugia timori adalah cacing penyebab filariasis limfatik di Indonesia bagian timur, tidak berkaitan dengan anemia atrofi papil lidah ataupun edema paru.",
+        "D": "SALAH. Culex merupakan genus nyamuk vektor beberapa penyakit seperti filariasis atau ensefalitis Jepang, bukan hasil pemeriksaan anemia defisiensi besi.",
+        "E": "SALAH. Lalat Tsetse (Glossina) merupakan vektor penyakit tidur Afrika (tripanosomiasis), tidak relevan dengan kedua kasus klinis pada nomor ini."
+      }
+    },
+    {
+      "nomor": 24,
+      "bidang": "THT-KL",
+      "pertanyaan": "fisik didapatkan hypotonia (+), gambaran dull face, hidung lebar dan rata, lidah menjulur keluar, pucat, serta terdapat hernia umbilikalis. Jenis dan jumlah skoring yang tepat pada kasus ini adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Insisi drainase",
+        "B": "Marsupialisasi",
+        "C": "Laminektomi",
+        "D": "Fine needle aspiration biopsi",
+        "E": "Eksisi"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Gambaran klinis berupa hipotonia, wajah khas (dull face), hidung lebar dan datar, makroglosia (lidah menjulur), pucat, serta hernia umbilikalis sangat khas untuk hipotiroid kongenital akibat defisiensi hormon tiroid sejak lahir. Penilaian klinisnya menggunakan Skor Hipotiroid Kongenital Quebec (Skor Quebec ≥ 4 menunjukkan kecurigaan tinggi sehingga perlu pemeriksaan kadar TSH/FT4 serum dan pemberian levotiroksin sedini mungkin untuk mencegah retardasi mental). Pilihan jawaban A–E tidak sesuai karena mengalami pergeseran ke daftar tindakan bedah.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Insisi drainase merupakan tindakan bedah untuk mengeluarkan pus pada abses (seperti abses Bartholin atau abses kutis), bukan jenis skoring hipotiroid kongenital.",
+        "B": "SALAH. Marsupialisasi adalah prosedur bedah untuk membentuk kantung drainase permanen pada kista (misalnya kista Bartholin atau ranula), tidak terkait skoring hipotiroid.",
+        "C": "SALAH. Laminektomi adalah tindakan bedah dekompresi tulang belakang untuk stenosis spinal atau herniasi nukleus pulposus, bukan metode penilaian klinis neonatus.",
+        "D": "SALAH. Biopsi aspirasi jarum halus (FNAB) merupakan prosedur diagnostik sitologi pada massa/nodul (seperti nodul tiroid atau limfadenopati), bukan jenis skoring klinis.",
+        "E": "BENAR. Soal utama menanyakan jenis dan batas skor klinis untuk hipotiroid kongenital (yaitu Skor Quebec dengan nilai >4 mengarah kuat pada hipotiroid kongenital yang memerlukan konfirmasi TSH dan FT4 serta terapi dini levotiroksin), sementara seluruh opsi A–E mengalami pergeseran ke daftar tindakan bedah/biopsi."
+      }
+    },
+    {
+      "nomor": 25,
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Laki-laki, 70 tahun, datang diantar anaknya dengan keluhan sering pergi keluar rumah dan sering tidak ingat jalan pulang. Pasien mengaku tidak pernah diberi makan selama seharian oleh anaknya, padahal menurut anaknya selalu diberikan makan. Riwayat penyakit sebelumnya tidak ad a. Dari hasil pemeriksaan fisik tidak didapatkan kelainan apapun. Apakah kemungkinan diagnosis pada pasien di atas?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Ruptur mengenai sfingter ani interna",
+        "B": "Ruptur hanya di mukosa vagina",
+        "C": "Ruptur hingga mukosa rectum",
+        "D": "Drug induced parkinsonism",
+        "E": "Extrapyramidal syndrome 42. Perempuan, 36 tahun, P3A0 baru saja melahirkan 2 jam yang lalu dan sekkarang pasien mengalami perdarahan yang tidak berhenti disertai nyeri disekitar kemaluan. Bayi lahir dengan persalinan pervaginam, bayi lahir lebih bulan, berat bayi 4200 gram. Pasien memiliki riwayat diabetes mellitus namun jarang meminum obat. Saat melakukan pemeriksaan genitalia, pasien dinyatakan mengalami rupture perineum grade IIIC. Apa yang dimaksud dengan kondisi dari hal tersebut?"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Batang soal utama menggambarkan lansia 70 tahun dengan gangguan memori progresif, disorientasi tempat (sering lupa jalan pulang), dan waham curiga tanpa defisit fokal pada pemeriksaan fisik, yang mengarah ke demensia (penyakit Alzheimer) dengan terapi inhibitor asetilkolinesterase. Namun, bidang soal dan opsi jawaban A–C merujuk pada soal nomor 42 yang tersemat di opsi E mengenai ruptur perineum grade IIIC pascapersalinan bayi makrosomia pada ibu diabetes melitus, di mana grade IIIC didefinisikan sebagai robekan yang mengenai sfingter ani interna sehingga memerlukan penjahitan lapis demi lapis oleh spesialis.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Opsi ini menjawab pertanyaan mengenai ruptur perineum grade IIIC pada soal nomor 42 yang tersemat dalam opsi E, yaitu robekan perineum yang telah melibatkan sfingter ani eksterna hingga sfingter ani interna (meski batang soal utama mengenai demensia).",
+        "B": "SALAH. Robekan yang hanya mengenai mukosa vagina dan kulit perineum termasuk ruptur perineum grade I, bukan grade IIIC.",
+        "C": "SALAH. Robekan yang meluas hingga mukosa rektum diklasifikasikan sebagai ruptur perineum grade IV, bukan grade IIIC.",
+        "D": "SALAH. Drug-induced parkinsonism merupakan efek samping ekstrapiramidal akibat obat antagonis dopamin dan tidak menjelaskan klasifikasi ruptur perineum grade IIIC maupun demensia primer pada soal utama.",
+        "E": "SALAH. Opsi ini merupakan gabungan sindrom ekstrapiramidal dan teks soal obstetri nomor 42 mengenai ruptur perineum grade IIIC, bukan diagnosis demensia pada batang soal utama."
+      }
+    },
+    {
+      "nomor": 26,
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "diperlukan untuk mencapainya adalah 12 jam. Yang dilakukan selanjutnya adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Rupture meniscus",
+        "B": "Rupture tendon achiles",
+        "C": "Rupture ACL",
+        "D": "Hernia inguinalis lateralis strangulate",
+        "E": "Hernia umbilicalis 54. Laki-laki,18 tahun datang ke IGD RS dengan keluhan nyeri lutut kanan bagian dalam, lutut terasa seperti terkunci. Sebelumnya pasien terjatuh saat bermain bola. Hasil pemeriksaan fisik didapatkan nyeri tekan di lutut sebelah medial, apley test (+), mc murray (+). Apakah kemungkinan diagnosis pada pasien?"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Penggalan batang soal utama (lanjutan kasus fraktur femur terbuka dengan syok TD 80/60 mmHg dan waktu rujuk ke ortopedi 12 jam) menuntut resusitasi cairan, antibiotik profilaksis, analgesik, serta debridemen dan stabilisasi awal oleh dokter bedah umum sebelum dirujuk. Namun, seluruh opsi A–C dan teks soal nomor 54 yang tersemat di opsi E membahas cedera lutut kanan medial yang terasa terkunci dengan tes Apley dan McMurray positif, yang merupakan tanda khas ruptur meniskus dengan tata laksana awal RICE hingga rekonstruksi/menisektomi artroskopi.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Opsi ini tepat menjawab soal nomor 54 yang tersemat dalam opsi E mengenai nyeri lutut sisi medial yang terasa terkunci dengan tes Apley dan McMurray positif, yaitu ruptur meniskus (meski batang soal utama merupakan lanjutan kasus rujukan fraktur femur terbuka).",
+        "B": "SALAH. Ruptur tendon Achilles bermanifestasi sebagai nyeri pergelangan kaki posterior dengan tes Thompson positif dan ketidakmampuan plantar fleksi, bukan gejala lutut terkunci atau rujukan fraktur femur.",
+        "C": "SALAH. Ruptur ACL menimbulkan instabilitas anterior lutut dengan tes Lachman dan anterior drawer positif, bukan nyeri tekan medial dengan tes McMurray positif.",
+        "D": "SALAH. Hernia inguinalis lateralis strangulata adalah benjolan lipat paha dengan nyeri hebat dan tanda iskemia usus, tidak berhubungan dengan cedera lutut maupun fraktur femur terbuka.",
+        "E": "SALAH. Opsi ini merupakan gabungan hernia umbilikalis dan teks soal nomor 54 mengenai cedera lutut medial saat bermain bola, bukan langkah tata laksana fraktur femur terbuka pada soal utama."
+      }
+    },
+    {
+      "nomor": 27,
+      "bidang": "Endokrinologi & Metabolik",
+      "pertanyaan": "Wanita, 28 tahun, dibawa oleh keluarganya ke Instalasi Gawat Darurat RS dengan penurunan kesadaran sejak 2 jam yang lalu. Pasien sudah 3 hari tidak makan dan insulin habis. Pasien merupakan penderita DM. Pada pemeriksaan fisik didapatkan RR 40x/menit, cepat dan dalam, napas bau aseton. Pada pemeriksaan laboratorium didapatkan GDS 400 mg/dl, serum aseton positif, ph darah 7,1, kadar K 3,3 dan Na 129. Apa kondisi yang dialami oleh pasien tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Alkalosis metabolic",
+        "B": "Alkalosis respiratorik",
+        "C": "Asidosis metabolic",
+        "D": "Sindroma nefrotik resisten steroid",
+        "E": "Sindroma nefritik 68. Wanita, 45 tahun, ke igd dengan sesak nafas. Kesadaran menurun disertai muntah hebat. Pada pemeriksaan didapatkan RR 28 x/menit, HR 100 x/ menit, TD 90/60 mmHg. Pada pemeriksaan lab didapatkan hb 13.5 g/dl, leukosit 100.000, PH 7.31, PCO2 26, HCO3- 10. Diagnosis?"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien DM yang menghentikan insulin mengalami penurunan kesadaran, pernapasan Kussmaul (RR 40x/menit, cepat dan dalam) berbau aseton, hiperglikemia (GDS 400 mg/dL), ketonemia positif, dan pH darah 7,1 yang merupakan gambaran khas ketoasidosis diabetikum (KAD) dengan asidosis metabolik. Kondisi ini disebabkan oleh defisiensi insulin sehingga terjadi lipolisis masif dan akumulasi badan keton asam dalam sirkulasi. Tata laksana utama meliputi rehidrasi NaCl 0,9%, koreksi kalium terlebih dahulu karena kadar K 3,3 mEq/L, diikuti pemberian insulin reguler intravena.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Alkalosis metabolik ditandai oleh peningkatan pH darah di atas 7,45 serta peningkatan kadar bikarbonat, berlawanan dengan pH 7,1 pada pasien ini.",
+        "B": "SALAH. Alkalosis respiratorik terjadi akibat hiperventilasi primer dengan pH meningkat dan PaCO2 rendah, sedangkan hiperventilasi Kussmaul di sini bersifat kompensasi sekunder.",
+        "C": "BENAR. Defisiensi insulin absolut memicu lipolisis dan ketogenesis sehingga terjadi ketoasidosis diabetikum (KAD) dengan asidosis metabolik berat (pH 7,1), napas Kussmaul berbau aseton, dan aseton serum positif.",
+        "D": "SALAH. Sindrom nefrotik resisten steroid bermanifestasi sebagai edema anasarka, proteinuria masif, dan hipoalbuminemia, bukan koma ketoasidosis diabetikum.",
+        "E": "SALAH. Sindrom nefritik ditandai oleh hematuria, hipertensi, dan edema ringan akibat inflamasi glomerulus, tidak sesuai dengan gambaran KAD pasien ini."
+      }
+    },
+    {
+      "nomor": 28,
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Wanita 42 tahun mengeluh nyeri perut kanan atas, kadang disertai mual, urine berwarna kecoklatan dan feses berwarna dempul. Pasien tidak mengeluhkan demam. Pada pemeriksaan fisik, tanda vital dalam batas normal, sklera ikterik, nyeri tekan perut kanan atas (+). Pada pemeriksaan laboratorium didapatkan peningkatan kolesterol dan bilirubin direk, serta urobilinogen (+). Apakah diagnosis pasien?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Rabeprazol 2x20 mg, amoksisilin 2x500 mg, klaritromisin 2x500 mg, 10 -14 hari",
+        "B": "Rabeprazol 2x20 mg, metronidazol 3x500 mg , klaritromisin 2x500 mg, 10 - 14 hari",
+        "C": "Rabeprazol 2x20 mg, amoksisilin 2x1000 mg, klaritromisin 2x500 mg, 10-14 hari",
+        "D": "Rabeprazol 2x20 mg, levofloksasin 2x500 mg, klaritromisin 2x500 mg, 10-14 hari",
+        "E": "Curling ulcer 147. Wanita 26 tahun datang dengan keluhan nyeri ulu hati sejak 3 jam yang lalu. Riwayat keluhan berulang, namun memberat dalam 3 hari terakhir. Kesadaran CM, TTV dalam batas normal, nyeri tekan epigastrium (+). Hasil pemeriksaan urea breath test (+). Apa terapi lini pertama kasus ini?"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Batang soal utama menggambarkan wanita 42 tahun dengan nyeri perut kanan atas, sklera ikterik, urine kecoklatan, feses dempul, tanpa demam, serta peningkatan bilirubin direk dan kolesterol, yang mengarah pada ikterus obstruktif akibat koledokolitiasis dengan tata laksana ekstraksi batu via ERCP dan kolesistektomi. Namun, seluruh opsi A–D merujuk pada soal nomor 147 yang tersemat di opsi E mengenai gastritis/ulkus terkait Helicobacter pylori (urea breath test positif), di mana terapi eradikasi lini pertamanya adalah triple therapy berupa rabeprazol 2x20 mg, amoksisilin 2x1000 mg, dan klaritromisin 2x500 mg selama 10–14 hari.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Dosis amoksisilin pada terapi eradikasi Helicobacter pylori adalah 2x1000 mg, bukan 2x500 mg sebagaimana tertulis pada opsi ini.",
+        "B": "SALAH. Regimen berbasis metronidazol 3x500 mg dan klaritromisin umumnya digunakan sebagai alternatif bagi pasien dengan alergi penisilin, bukan lini pertama standar pada kasus tanpa riwayat alergi.",
+        "C": "BENAR. Opsi ini merupakan terapi eradikasi lini pertama infeksi Helicobacter pylori pada soal nomor 147 yang tersemat di opsi E (uji napas urea positif), yaitu kombinasi PPI (rabeprazol 2x20 mg), amoksisilin 2x1000 mg, dan klaritromisin 2x500 mg selama 10–14 hari (meski batang soal utama mengenai koledokolitiasis).",
+        "D": "SALAH. Regimen berbasis levofloksasin merupakan terapi lini kedua (salvage therapy) setelah kegagalan eradikasi lini pertama, bukan pilihan awal.",
+        "E": "SALAH. Opsi ini merupakan gabungan diagnosis ulkus Curling dan teks soal nomor 147 mengenai dispepsia dengan uji napas urea positif yang menanyakan terapi lini pertama."
+      }
+    }
+  ]
+}

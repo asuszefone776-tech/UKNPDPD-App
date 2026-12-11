@@ -1,0 +1,1139 @@
+{
+  "pack_info": {
+    "id": "vosmed-stase-kulit",
+    "judul": "Stase Dermatovenerologi (Kulit) — VOSMED",
+    "sumber": "VOSMED",
+    "tipe": "Stase",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Paket fokus Stase Kulit & Kelamin VOSMED lengkap dengan kunci jawaban dan pembahasan."
+  },
+  "soal": [
+    {
+      "nomor": 1,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang wanita 32 tahun datang dengan keluhan muncul plenting-plenting di bibir kanan sejak 3 hari yang lalu. Pasien mengeluh plenting tersebut terasa perih dan seperti terbakar. 3 bulan yang lalu pasien juga pernah mengalami hal serupa. Pada pemeriksaan fisik ditemukan vesikel bergerombol di ujung bibir kanan. Apakah terapi yang dapat diberikan pada pasien tsb?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Acyclovir 5x800mg selama 5 hari",
+        "B": "Acyclovir 5x200mg selama 7 hari",
+        "C": "Acyclovir 5x200mg selama 10 hari",
+        "D": "Acyclovir 5x200mg selama 5 hari",
+        "E": "Acyclovir 3x400mg selama 7 hari SOAL"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Diagnosis Kerja: Herpes Simpleks Rekuren (tipe 1)\n\n● Infeksi akut yang disebabkan oleh virus herpes simpleks (HSV), tipe 1 maupun tipe 2.\n● HSV tipe 1 memiliki predileksi pada pinggang ke atas, terutama area mulut dan \nhidung, sementara HSV tipe 2 memiliki predileksi pada genital.\n● HSV tipe 1 dapat terjadi mulai usia kanak-kanak, sementara HSV tipe 2 umumnya \nterjadi pada usia reproduksi\n● Penularan terjadi secara kontak kulit langsung\nETIOLOGI DIAGNOSIS KERJA:Herpes Simpleks Rekuren (tipe 1)\nHSV tipe 1 HSV tipe 2\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I\n\nInfeksi herpes simpleks terbagi menjadi 3 tahap\n1. Infeksi primer → lebih lama dan lebih berat (+/- 3 minggu), \ndisertai gejala sistemik (demam, malaise)\n2. Laten → tidak ada gejala klinis, tapi HSV inaktif dapat ditemukan \npada ganglion dorsalis\n3. Infeksi rekuren → HSV inaktif menjadi aktif karena suatu pencetus \n(demam, infeksi, stress, dll); gejala klinis lebih ringan (7-10 hari). \nSering ditemukan prodromal lokal berupa panas, gatal, nyeri → \nmenjadi vesikel\nTAHAP INFEKSI DIAGNOSIS KERJA:Herpes Simpleks Rekuren (tipe 1)",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Dosis 5x800 mg umumnya digunakan untuk infeksi Varicella-Zoster Virus (herpes zoster/varisela dewasa), sehingga terlalu tinggi untuk herpes simpleks rekuren.",
+        "B": "SALAH. Durasi pemberian 7 hari ditujukan untuk infeksi herpes simpleks episode primer, bukan untuk episode rekuren seperti pada kasus ini.",
+        "C": "SALAH. Durasi 7–10 hari merupakan rejimen untuk herpes simpleks episode pertama/primer agar mencegah komplikasi, bukan episode rekuren.",
+        "D": "BENAR. Pasien mengalami herpes simpleks tipe 1 rekuren (vesikel bergerombol di bibir disertai riwayat berulang) yang diterapi dengan asiklovir oral 5x200 mg/hari selama 5 hari.",
+        "E": "SALAH. Dosis alternatif asiklovir 3x400 mg/hari untuk herpes simpleks rekuren diberikan selama 5 hari, bukan 7 hari yang merupakan durasi episode primer."
+      }
+    },
+    {
+      "nomor": 2,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang anak 4 th dibawa ibunya ke poliklinik dengan keluhan muncul bintil-bintil kecil berwarna seperti kulit normal yang menyebar di seluruh badan. Ibu mengatakan sebelumnya pasien demam tinggi 40oC, lemah, nyeri kepala dan nyeri tenggorokan 3 hari lalu. Pada pemeriksaan ditemukan papul homogen di area wajah, extremitas, palmo-plantar dan sedikit di trunkus. Permukaan papul membentuk kubah dengan umbilikasi. Apakah etiologi dari kasus tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "HHV tipe 2",
+        "B": "Pox virus",
+        "C": "HSV tipe 1",
+        "D": "HPV tipe 6 dan 11",
+        "E": "VZV SOAL"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Diagnosis Kerja: Moluskum kontagiosum\n\n● Penyakit infeksi kulit akibat virus pox / molluscum contagiosum virus (MCV)\n● Terutama menyerang anak-anak (MCV 1), kadang dewasa (MCV 2)\n● Faktor risiko : immunocompromised\n● Tergolong penyakit menular seksual\n● Penularan secara kontak langsung\nPENDAHULUAN DIAGNOSIS KERJA:Moluskum kontagiosum\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia, Fitzpatrick 8th ed\n\n● Predileksi\n○ Wajah\n○ Leher\n○ Ketiak\n○ Badan\n○ Ekstremitas (jarang di telapak \ntangan/kaki)\n○ Pubis & genitalia eksterna \n(dewasa)\nMANIFESTASI DIAGNOSIS KERJA:Moluskum kontagiosum\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia, Fitzpatrick 8th ed\n● Efloresensi\n○ Papul berbentuk bulat mirip \nkubah, berukuran milier-lentikular, \nwarna putih berkilat seperti lilin, \nditengahnya terdapat lekukan \n(umbilikasi/dele), jika dipijat akan \nkeluar massa putih seperti nasi\n○ Umumnya tanpa inflamasi\n\nMANIFESTASI DIAGNOSIS KERJA:Moluskum kontagiosum\nFitzpatrick 8th ed, Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan Kesehatan Primer Edisi I\n\n● Histopatologi\n○ Badan moluskum yang mengandung partikel virus (Henderson Paterson \nbodies)\nPP DIAGNOSIS KERJA:Molus",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. HHV tipe 2 (HSV-2) menyebabkan herpes genitalis berupa vesikel atau ulkus bergerombol di atas dasar eritematosa, bukan papul berbentuk kubah berumbilikasi.",
+        "B": "BENAR. Lesi khas berupa papul sewarna kulit berbentuk kubah (dome-shaped) dengan cekungan di tengah (umbilikasi/delle) merupakan ciri moluskum kontagiosum yang disebabkan oleh Molluscum Contagiosum Virus dari famili Poxviridae.",
+        "C": "SALAH. HSV tipe 1 umumnya menyebabkan herpes orolabialis berupa vesikel bergerombol di sekitar mulut yang terasa perih dan terbakar.",
+        "D": "SALAH. HPV tipe 6 dan 11 merupakan penyebab kondiloma akuminata dengan lesi papulomatosa menyerupai bunga kol di area anogenital, bukan papul berumbilikasi.",
+        "E": "SALAH. Varicella Zoster Virus (VZV) menyebabkan varisela dengan lesi polimorfik (vesikel tetesan embun, pustul, krusta) atau herpes zoster yang mengikuti dermatom."
+      }
+    },
+    {
+      "nomor": 3,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang anak usia 5 th dibawa ibunya berobat ke poli umum PKM dengan keluhan demam sejak 5 hari ini, batuk, pilek dan mata merah berair disertai muncul bercak merah di badan yang bermula di area belakang kepala. Pada pemeriksaan fisik tampak sakit sedang, sesak nafas, N 120x.m, RR 30x/m, suhu badan 38,5oC. Pada pemeriksaan dermatologis ditemukan ruam makulopapular eritematosa generalisata, serta ditemukan bercak putih di mulut area buccal. Apakah diagnosis pasien tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Variola",
+        "B": "Varicella",
+        "C": "Hand Foot and Mouth Disease",
+        "D": "Morbili",
+        "E": "Rubella SOAL"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Diagnosis Kerja: Morbili\n\n● Nama lain : measles, campak, rubeola\n● Etiologi : virus Measles, virus RNA genus Morbilivirus, famili Paramyxoviridae\n● Penularan : droplet, sangat infeksius\n● Pencegahan : imunisasi campak (usia 9 bulan)\nPENDAHULUAN DIAGNOSIS KERJA:Morbili\nPanduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan Kesehatan Primer Edisi I\n\n● Anamnesis\n○ Gejala prodromal (demam, malaise, 3C - Cough, Coryza, Conjungtivitis)\n○ Demam hari ke-4 → muncul lesi makula dan papula eritem, mulai dari \nperbatasan dahi dan rambut, belakang telinga, menyebar secara sentrifugal ke \nbadan, hingga ke ekstremitas (hari-3)\n○ Riw. imunisasi campak (-)\nMANIFESTASI DIAGNOSIS KERJA:Morbili\nPanduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan Kesehatan Primer Edisi I, \nAndrew’s Disease of the Skin 11th ed\n\n● PF\n○ Demam\n○ Gejala pathogomonik → Koplik spot : bercak \nputih pada mukosa bukal \n○ Ruam : makulopapular eritema, tidak gatal\n○ Hari-3, ruam mulai menghilang dengan urutan \nsesuai urutan muncul, sisa warna coklat atau \ndeskuamasi ringan, hari ke-7 hilang total\nMANIFESTASI DIAGNOSIS KERJA:Morbili\nPanduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan Kesehatan Primer Edisi I, \nAndrew",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Variola ditandai ruam vesikulopustular monomorfik sentrifugal tanpa bercak Koplik maupun sindrom prodromal khas campak.",
+        "B": "SALAH. Varisela menimbulkan lesi polimorfik sentripetal (vesikel, pustul, krusta) tanpa bercak Koplik pada mukosa bukal.",
+        "C": "SALAH. Hand, Foot, and Mouth Disease (HFMD) bermanifestasi sebagai vesikel di telapak tangan dan kaki disertai ulkus mulut, tanpa ruam makulopapular dari belakang kepala.",
+        "D": "BENAR. Demam dengan gejala prodromal 3C (cough, coryza, conjunctivitis), ruam makulopapular eritematosa yang berawal dari belakang kepala/garis rambut lalu menyebar generalisata, serta bercak putih di mukosa bukal (bercak Koplik) merupakan tanda khas morbili (campak).",
+        "E": "SALAH. Rubella memiliki gejala prodromal lebih ringan tanpa bercak Koplik serta ditandai pembesaran kelenjar getah bening retroaurikular/suboksipital yang menonjol."
+      }
+    },
+    {
+      "nomor": 4,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang anak 6 tahun datang dengan keluhan muncul plenting-plenting diseluruh tubuhnya terutama didada dan punggungnya. Sebelumnya pasien mengeluh batuk, pilek, dan disertai demam. Pada pemeriksaan fisik ditemukan BP 90/60, HR 111x, RR23x, Tax 38, BB20kg. status lokalis kulit ditemukan lesi polimorfik yang tersebar generalisata. Apakah terapi yang tepat diberikan pada pasien?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Acyclovir 4x400mg selama 5 hari",
+        "B": "Acyclovir 3x400mg selama 7 hari",
+        "C": "Acyclovir 4x400mg selama 7 hari",
+        "D": "Acyclovir 4x400mg selama 15 hari",
+        "E": "Acyclovir 5x400mg selama 7 hari SOAL"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Diagnosis Kerja: Varicella\n\n● Varicella : Infeksi primer dari Varicella Zoster Virus (VZV)\n● Reaktivasi virus akan menimbulkan penyakit herpes zoster\n● Nama lain : cacar air, chicken pox\n● Penularan melalui udara (air-borne) dan kontak langsung\n● Faktor risiko : anak-anak, riw. Kontak dengan penderita varicella, imunodefisiensi\n● Individu paling infeksius 5 hari sebelum ruam kulit muncul hingga 5 hari setelah \nruam kulit hilang\nPENDAHULUAN DIAGNOSIS KERJA:Varicella\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I\n\n● Anamnesis :\n○ Gejala prodromal : demam, malaise, nyeri kepala (2-3 hari)\n○ Disusul munculnya lesi kulit yang gatal (papul eritem yang berkembang cepat \nmenjadi vesikel, vesikel keruh, kemudian pecah meninggalkan daerah erosi).\n● PF\n○ Lesi polimorfik (papul eritema, vesikel “teardrop” dikelilingi tepi eritema, \nvesikel keruh → pecah, erosi, krusta)\n○ Penyebaran lesi secara sentrifugal \n○ Lesi juga dapat timbul di mukosa berupa ulkus dangkal 2-3 mm\nMANIFESTASI DIAGNOSIS KERJA:Varicella \nPanduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan Kesehatan Primer Edisi I, Andre",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Durasi terapi selama 5 hari lebih singkat daripada rejimen standar asiklovir oral 7 hari pada tatalaksana varisela.",
+        "B": "SALAH. Frekuensi pemberian 3 kali sehari belum mencukupi karena asiklovir oral untuk varisela anak diberikan 4 kali sehari dengan dosis 20 mg/kgBB/kali.",
+        "C": "BENAR. Pasien mengalami varisela (lesi polimorfik dominan di dada dan punggung) dengan berat badan 20 kg sehingga dosis asiklovir anak adalah 20 mg/kgBB/kali (400 mg) diberikan 4 kali sehari selama 7 hari.",
+        "D": "SALAH. Durasi 15 hari terlalu lama dan tidak diperlukan untuk kasus varisela akut tanpa komplikasi pada anak imunokompeten.",
+        "E": "SALAH. Frekuensi pemberian 5 kali sehari (dengan dosis 800 mg) ditujukan untuk varisela dewasa atau herpes zoster, sedangkan dosis anak adalah 4 kali sehari."
+      }
+    },
+    {
+      "nomor": 5,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang wanita usia 45 tahun datang dengan keluhan nyeri pada kaki kanan saat berjalan. Keluhan tersebut dirasakan sejak 7 hari yang lalu. Pada pemeriksaan fisik ditemukan papul yang teraba keras, berwarna kuning, ditengahnya terdapat suatu bintik. Apakah diagnosa pada kasus tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Veruka vulgaris",
+        "B": "Veruka plantaris",
+        "C": "Veruka plana juvenilis",
+        "D": "Clavus",
+        "E": "Moluskum kontagiosum SOAL"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Diagnosis Kerja: Klavus\n\n● Klavus adalah kelainan kulit berupa kiperkeratosis berbatas tegas, tidak merata, \ntampaknya seperti kerucut terbalik, dengan alas di permukaan kulit dan \npuncaknya ada di dermis\n● Sinonim : mata ikan\n● Etiopatogenesis : gesekan/tekanan berulang dalam waktu lama\nPENDAHULUAN DIAGNOSIS KERJA:Klavus\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I, Andrew’s Disease of the Skin 11th ed, Fitzpatrick 8th ed\n\n● Gejala klinis :\n○ Klavus lunak → klavus keras yang mengalami \nmaserasi, rentan infeksi bakteri dan jamur\n○ Klavus keras → seperti kerucut atau paku \nyang menghujam, hiperkeratosis tidak \nmerata, di bagian tengah seolah-olah \nterdapat inti. Puncak lesi dapat mengenai \nserabut saraf sehingga terasa nyeri \n● Predileksi : persendian metatarsal-falangeal, jari \nkaki, plantar pedis\nMANIFESTASI DIAGNOSIS KERJA:Klavus\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I, Andrew’s Disease of the Skin 11th ed, Fitzpatrick 8th ed\n\n● DD : Kalus → hiperkeratosis merata\n● Terapi\n",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Veruka vulgaris bermanifestasi sebagai papul atau plak hiperkeratotik dengan permukaan kasar berjonjot (verukosa) dan bintik hitam multipel, bukan inti keratin tunggal kekuningan.",
+        "B": "SALAH. Veruka plantaris memutus garis sidik kulit (dermatoglifik), memiliki permukaan verukosa dengan bintik hitam multipel, dan lebih nyeri bila dijepit dari samping.",
+        "C": "SALAH. Veruka plana juvenilis berupa papul datar berukuran kecil dan halus di wajah atau punggung tangan anak maupun dewasa muda.",
+        "D": "BENAR. Papul hiperkeratotik teraba keras berwarna kekuningan dengan inti sentral (bintik) di telapak kaki yang nyeri saat berjalan merupakan gambaran khas klavus (mata ikan) akibat gesekan atau tekanan berulang.",
+        "E": "SALAH. Moluskum kontagiosum berupa papul sewarna kulit berbentuk kubah dengan umbilikasi sentral yang umumnya tidak nyeri."
+      }
+    },
+    {
+      "nomor": 6,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki berusia 35 tahun datang dengan keluhan muncul luka di kemaluannya. Keluhan tersebut dirasakan sejak 5 hari yang lalu. Pasien seorang supir truk. Pada pemeriksaan fisik ditemukan ulkus bergerombol dengan dasar eritema. Apakah etiologi terjadinya kasus tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "HPV tipe 2 dan 4",
+        "B": "HSV tipe 2",
+        "C": "Pox virus",
+        "D": "VZV",
+        "E": "HSV tipe 1 SOAL"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Diagnosis Kerja: Herpes Simpleks (tipe 2)\n\n● Infeksi akut yang disebabkan oleh virus herpes simpleks (HSV), tipe 1 maupun tipe 2.\n● HSV tipe 1 memiliki predileksi pada area pinggang ke atas, terutama mulut dan \nhidung, sementara HSV tipe 2 memiliki predileksi pada genital.\n● HSV tipe 1 dapat terjadi mulai usia kanak-kanak, sementara HSV tipe 2 umumnya \nterjadi pada usia reproduksi\n● Penularan terjadi secara kontak kulit langsung\nETIOLOGI DIAGNOSIS KERJA:Herpes Simpleks (tipe 2)\nHSV tipe 1 HSV tipe 2\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I\n\nInfeksi herpes simpleks terbagi menjadi 3 tahap\n1. Infeksi primer → lebih lama dan lebih berat (+/- 3 minggu), \ndisertai gejala sistemik (demam, malaise)\n2. Laten → tidak ada gejala klinis, tapi HSV inaktif dapat ditemukan \npada ganglion dorsalis\n3. Infeksi rekuren → HSV inaktif menjadi aktif karena suatu pencetus \n(demam, infeksi, stress, dll); gejala klinis lebih ringan (7-10 hari). \nSering ditemukan prodromal lokal berupa panas, gatal, nyeri → \nmenjadi vesikel\nTAHAP INFEKSI DIAGNOSIS KERJA:Herpes Simpleks (tipe 2)\nIlmu Penyakit Kulit dan",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. HPV tipe 2 dan 4 menyebabkan veruka vulgaris (kutil biasa) di kulit non-genital, bukan ulkus bergerombol pada kemaluan.",
+        "B": "BENAR. Ulkus bergerombol dengan dasar eritematosa pada genitalia serta faktor risiko hubungan seksual berisiko mengarah pada herpes genitalis yang paling sering disebabkan oleh Herpes Simplex Virus tipe 2 (HSV-2).",
+        "C": "SALAH. Poxvirus (Molluscum Contagiosum Virus) menimbulkan papul berbentuk kubah berumbilikasi sewarna kulit tanpa nyeri, bukan ulkus bergerombol.",
+        "D": "SALAH. VZV menyebabkan varisela dengan lesi polimorfik generalisata atau herpes zoster dengan vesikel bergerombol unilateral sesuai dermatom.",
+        "E": "SALAH. Meskipun HSV tipe 1 dapat menginfeksi area genital melalui kontak orogenital, predileksi utama infeksi HSV-1 adalah area pinggang ke atas sedangkan herpes genitalis tersering disebabkan HSV-2."
+      }
+    },
+    {
+      "nomor": 7,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki berusia 30 tahun datang dengan keluhan terdapat benjolan di bagian perutnya. Benjolan tersebut sewarna dengan kulitnya. Pasien memiliki riwayat hubungan seks bukan dengan pasangannya. Pada pemeriksaan fisik didapatkan TTV dalam batas normal dan pada status lokalis didapatkan papul dengan umbilikasi. Apakah diagnosa pada kasus tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Variola",
+        "B": "Moluskum kontagiosum",
+        "C": "Veruka vulgaris",
+        "D": "varicella",
+        "E": "Veruka plana juvenilis SOAL"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Diagnosis Kerja: Moluskukm kontagiosum\n\n● Penyakit infeksi kulit akibat virus pox / molluscum contagiosum virus (MCV)\n● Terutama menyerang anak-anak (MCV 1), kadang dewasa (MCV 2)\n● Faktor risiko : immunocompromised\n● Tergolong penyakit menular seksual\n● Penularan secara kontak langsung\nPENDAHULUAN DIAGNOSIS KERJA:Moluskum kontagiosum\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia, Fitzpatrick 8th ed\n\n● Predileksi\n○ Wajah\n○ Leher\n○ Ketiak\n○ Badan\n○ Ekstremitas (jarang di telapak \ntangan/kaki)\n○ Pubis & genitalia eksterna \n(dewasa)\nMANIFESTASI DIAGNOSIS KERJA:Moluskum kontagiosum\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia, Fitzpatrick 8th ed\n● Efloresensi\n○ Papul berbentuk bulat mirip \nkubah, berukuran milier-lentikular, \nwarna putih berkilat seperti lilin, \nditengahnya terdapat lekukan \n(umbilikasi/dele), jika dipijat akan \nkeluar massa putih seperti nasi\n○ Umumnya tanpa inflamasi\n\nMANIFESTASI DIAGNOSIS KERJA:Moluskum kontagiosum\nFitzpatrick 8th ed, Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan Kesehatan Primer Edisi I\n\n● Histopatologi\n○ Badan moluskum yang mengandung partikel virus (Henderson Paterson \nbodies)\nPP DIAGNOSIS KERJA:Molu",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Variola ditandai gejala sistemik berat dengan ruam vesikulopustular monomorfik generalisata dan saat ini telah tereradikasi.",
+        "B": "BENAR. Papul sewarna kulit dengan umbilikasi di bagian tengah (delle) pada area abdomen orang dewasa dengan riwayat hubungan seksual di luar pasangan merupakan gambaran khas moluskum kontagiosum akibat infeksi poxvirus.",
+        "C": "SALAH. Veruka vulgaris berupa papul atau nodul hiperkeratotik dengan permukaan kasar berjonjot tanpa cekungan umbilikasi di tengah.",
+        "D": "SALAH. Varisela menampilkan lesi polimorfik (papul, vesikel tetesan embun, pustul, krusta) yang gatal dan disertai demam, bukan papul sewarna kulit berumbilikasi.",
+        "E": "SALAH. Veruka plana juvenilis berbentuk papul datar halus tanpa umbilikasi dan paling sering ditemukan di area wajah atau dorsum manus."
+      }
+    },
+    {
+      "nomor": 8,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Wanita usia 70 tahun datang dengan keluhan muncul bintil-bintil berisi cairan di pinggang sebelah kanan sejak 3 hari yang lalu, pasien mengeluh terasa nyeri dan seperti terbakar pada pinggang sebelah kanannya. Pada pemeriksaan fisik didapatkan ttv dbn. Status lokalis didapatkan vesikel bergerombol sesuai dermatom thorakal 10. Apakah terapi yang dapat diberikan pada kasus tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Acyclovir 3x400mg selama 5 hari",
+        "B": "Acyclovir 5x800mg selama 7 hari",
+        "C": "Acyclovir 5x800mg selama 5 hari",
+        "D": "Acyclovir 5x200mg selama 7 hari",
+        "E": "Acyclovir 3x400mg selama 7 hari SOAL"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Diagnosis Kerja: Herpes zoster\n\n● Reaktivasi infeksi varicella zoster virus (VZV) yang dorman pada ganglion sensorik\n● Umumnya menyerang dewasa dan lansia atau pasien imunodefisiensi\n● Patogenesis : infeksi primer → varicella → virus menetap seumur hidup pada \nganglion sensorik → reaktivasi (umumnya pada keadaan imunosupresi) → herpes \nzoster\n● Predileksi tersering : ganglion T1-L2, N. Trigeminal cabang oftalmik (N V1)\n● Karakteristik khas : lesi UNILATERAL dan mengikuti DERMATOM\nPENDAHULUAN DIAGNOSIS KERJA:Herpes zoster\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I, Andrew’s Disease of the Skin 11th ed, Fitzpatrick 8th ed\n\n● Anamnesis\n○ Gejala prodromal sistemik : demam, malaise\n○ Gejala prodromal lokal berupa nyeri/panas/gatal di tempat lesi (sebelum lesi \nmuncul) → kulit kemerahan → vesikel berkelompok → pecah\n● PF\n○ Eflorensi kulit : vesikel berkelompok dengan dasar eritema terletak unilateral \nsepanjang distribusi dermatom saraf spinal atau kranial, dapat mengenai lebih \ndari 1 dermatom secara bersamaan, jarang bilateral\nMANIFESTASI DIAGNOSIS KERJA:Herpes zoster\nIlmu Penyakit ",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Dosis asiklovir 3x400 mg selama 5 hari merupakan rejimen untuk herpes simpleks rekuren sehingga tidak adekuat untuk mengatasi infeksi VZV.",
+        "B": "BENAR. Vesikel bergerombol unilateral sesuai dermatom torakal 10 yang disertai nyeri terbakar pada pasien lansia merupakan herpes zoster, dengan terapi antivirus standar berupa asiklovir oral 5x800 mg/hari selama 7 hari.",
+        "C": "SALAH. Durasi pemberian 5 hari terlalu singkat untuk herpes zoster karena durasi standar asiklovir adalah 7 hari.",
+        "D": "SALAH. Dosis 5x200 mg selama 7 hari merupakan rejimen untuk herpes simpleks episode primer dan terlalu rendah untuk replikasi Varicella Zoster Virus.",
+        "E": "SALAH. Rejimen asiklovir 3x400 mg/hari diperuntukkan bagi infeksi herpes simpleks, bukan dosis adekuat untuk herpes zoster."
+      }
+    },
+    {
+      "nomor": 9,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang wanita 30 tahun G2P1-1Ab0 datang dengan keluhan muncul benjolan dikemaluannya sejak 2 minggu yang lalu. Pasien merasa benjolan tersebut tidak nyeri. Suami pasien seorang supir truk yang jarang pulang ke rumah. Pada pemeriksaan fisik ditemukan papul pendikulated (berbentuk seperti bunga kol). Apakah terapi yang dapat diberikan pada pasien?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "TCA 80-90%",
+        "B": "Asam salisilat 20-40%",
+        "C": "Tingtura podofilin",
+        "D": "TCA 50%",
+        "E": "AgNO3 25% SOAL"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Diagnosis Kerja: Kondiloma akuminata\n\n● Definisi : infeksi menular seksual oleh human papilloma virus risiko rendah\n● Epidemologi : dewasa usia reproduktif, laki = perempuan\n● Transmisi : kontak kulit langsung\n● Etiologi : HPV tipe 6 & 11 (paling sering)\n● Pada pasien hamil, perkembangan penyakit lebih cepat\nPENDAHULUAN DIAGNOSIS KERJA:Kondiloma akuminata\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n\n● Eflorensi kulit : benjolan/massa bertangkai, warna kemerahan/kehitaman, \npermukaan berjonjot (seperti bunga kol)\n● Predileksi : wanita : daerah vulva, introitus vagina, portio uteri; pria : perineum \ndan sekitar anus, sulkus koronarius, glans penis, muara uretra eksterna, korpus \npenis\nMANIFESTASI DIAGNOSIS KERJA:Kondiloma akuminata\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n\n● Veruka vulgaris : vegetasi tidak bertangkai, kering, warna abu-abu atau sama \ndengan warna kulit\n● Kondiloma lata : sifilis stadium II, plak erosif, pewarnaan Gram : banyak \nspirochaeta pallidum\n● Karsinoma sel skuamosa : vegetasi seperti kembang kol, mudah berdarah, berbau\nDD DIAGNOSIS KERJA:Kondiloma akuminata\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesi",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Konsentrasi TCA 80–90% bersifat terlalu kaustik sehingga berisiko tinggi menimbulkan iritasi berat hingga ulserasi mukosa dibandingkan konsentrasi 50% pada kasus kehamilan ini.",
+        "B": "SALAH. Asam salisilat topikal tidak digunakan untuk kondiloma akuminata pada mukosa genital karena bersifat sangat iritatif.",
+        "C": "SALAH. Tingtura podofilin bersifat teratogenik dan dapat memicu kematian janin sehingga dikontraindikasikan mutlak pada kehamilan.",
+        "D": "BENAR. Papul bertangkai menyerupai bunga kol pada genitalia merupakan kondiloma akuminata (HPV tipe 6 dan 11), dan pada wanita hamil pilihan terapi topikal yang aman karena tidak terabsorpsi sistemik adalah asam trikloroasetat (TCA) 50%.",
+        "E": "SALAH. Perak nitrat (AgNO3) 25% berfungsi sebagai agen kauterisasi untuk jaringan granulasi atau epistaksis, bukan terapi pilihan standar kondiloma akuminata pada kehamilan."
+      }
+    },
+    {
+      "nomor": 10,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki usia 50 tahun datang dengan keluhan muncul bintil bintil berisi cairan ditelinga sebelah kiri. Pasien juga mengeluh 3 hari ini sering merasakan pusing berputar dan juga telinga berdenging. Selain itu pasien juga merasakan susah untuk menggerakan bibir sebelah kiri. Pada pemeriksaan fisik status dermatologis ditemukan vesikel bergerombol di telinga luar kiri pasien. Apakah diagnosis kasus tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Herpes simplek",
+        "B": "Bells palsy",
+        "C": "Ramsayhunt sindrom",
+        "D": "Herpes zoster ophtalmicus",
+        "E": "Varicella SOAL"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Diagnosis Kerja: Ramsay Hunt syndrom\n\n● Reaktivasi infeksi varicella zoster virus (VZV) yang dorman pada ganglion sensorik\n● Umumnya menyerang dewasa dan lansia atau pasien imunodefisiensi\n● Patogenesis : infeksi primer → varicella → virus menetap seumur hidup pada \nganglion sensorik → reaktivasi (umumnya pada keadaan imunosupresi) → herpes \nzoster\n● Predileksi tersering : ganglion T1-L2, N. Trigeminal cabang oftalmik (N V1)\n● Karakteristik khas : lesi UNILATERAL dan mengikuti DERMATOM\nPENDAHULUAN DIAGNOSIS KERJA:Herpes zoster\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I, Andrew’s Disease of the Skin 11th ed, Fitzpatrick 8th ed\n\n● Anamnesis\n○ Gejala prodromal sistemik : demam, malaise\n○ Gejala prodromal lokal berupa nyeri/panas/gatal di tempat lesi (sebelum \nlesi muncul) → kulit kemerahan → vesikel berkelompok → pecah\n● PF\n○ Eflorensi kulit : vesikel berkelompok dengan dasar eritema terletak \nunilateral sepanjang distribusi dermatom saraf spinal atau kranial, dapat \nmengenai lebih dari 1 dermatom secara bersamaan, jarang bilateral\nMANIFESTASI DIAGNOSIS KERJA:Herpes zoster\nIlmu Pen",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Herpes simpleks tidak menyerang ganglion genikulatum maupun saraf kranialis VII dan VIII sehingga tidak menimbulkan paresis wajah, vertigo, dan tinitus.",
+        "B": "SALAH. Bell's palsy menyebabkan paralisis N. VII perifer idiopatik tanpa disertai vesikel herpetiformis di telinga maupun gejala vestibulokoklear (N. VIII).",
+        "C": "BENAR. Vesikel bergerombol pada telinga luar kiri disertai paresis N. VII perifer (sulit menggerakkan bibir kiri) dan gejala gangguan N. VIII (vertigo dan tinitus) merupakan trias klasik sindrom Ramsay Hunt akibat reaktivasi VZV di ganglion genikulatum.",
+        "D": "SALAH. Herpes zoster oftalmikus terjadi akibat reaktivasi VZV pada cabang oftalmikus nervus trigeminus (N. V1) dengan lesi di dahi, kelopak mata atas, dan ujung hidung.",
+        "E": "SALAH. Varisela merupakan infeksi primer VZV dengan ruam polimorfik tersebar generalisata, bukan reaktivasi lokal pada telinga dan saraf kranialis."
+      }
+    },
+    {
+      "nomor": 11,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang anak usia 5 tahun datang diantar ibunya ke praktek dokter pribadi dengan keluhan timbul keropeng di wajahnya 5 hari ini. Keluhan disertai rasa gatal namun tidak didapatkan demam pada pasien. Dari pemeriksaan fisik tanda vital dalam batas normal, di area sekitar hidung dan mulut didapatkan lesi berupa vesikel dan krusta multiple berwarna kuning keemasan seperti tetes madu dengan dasar eritema. Apakah hasil pemeriksaan penunjang yang mungkin didapatkan dari kasus tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Keratinocyte ballooning",
+        "B": "Bakteri berbentuk bulat berjajar seperti rantai berwana biru keunguan",
+        "C": "Bakteri berbentuk bulat menggerombol warna biru keunguan",
+        "D": "Diplococcus bacteria",
+        "E": "Pseudohifa SOAL"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Diagnosis Kerja: Impetigo krustosa\n\n● Infeksi kluit oleh kuman Staphylococcus, Streptococcus, atau keduanya. Tersering \nStaphylococcus aureus dan Streptococcus beta hemolitikus\n● Faktor risiko\n○ Hygene buruk\n○ Imun << (kurang gizi, anemia, penyakit kronik, DM)\n○ Telah ada penyakit kulit lain\n● Klasifikasi\n○ Primer → infeksi pada kulit sehat\n○ Sekunder → infeksi pada kulit yang didahului penyakit kulit lainnya\nPENDAHULUAN DIAGNOSIS KERJA:Pioderma\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n\nJENIS DIAGNOSIS KERJA:Pioderma\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n\n● Impetigo : pioderma superficialis (terbatas \nepidermis)\n● Klasifikasi\n○ Impetigo krustosa\n○ Impetigo bulosa\n○ Impetigo neonatorum (varian impetigo \nbulosa)\nPENDAHULUAN DIAGNOSIS KERJA:Impetigo \nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia, Fitzpatrick 8th ed\n\n● Sinonim : impetigo kontagiosa\n● Etiologi : Streptococcus beta hemolitikus\n● Manifestasi\n○ KU baik\n○ Predileksi wajah, sekitar mulut & hidung\n○ Efloresensi : eritema dan vesikel yang \ncepat pecah → krusta tebal warna \nkuning seperti madu, jika krusta dilepas \ntampak daerah erosi di bawahnya\nIMPETIGO \nKRUSTOSA",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Keratinocyte ballooning (degenerasi balon keratinosit) merupakan temuan sitologi infeksi virus herpes (HSV atau VZV) pada tes Tzanck, bukan pioderma bakterial.",
+        "B": "BENAR. Vesikel dan krusta kuning keemasan seperti tetes madu (honey-colored crust) di sekitar hidung dan mulut khas untuk impetigo krustosa yang tersering disebabkan oleh Streptococcus beta-hemolitikus grup A (kokus Gram-positif berbentuk bulat berjajar seperti rantai berwarna biru keunguan).",
+        "C": "SALAH. Bakteri bulat Gram-positif yang bergerombol seperti buah anggur adalah Staphylococcus, yang lebih dominan ditemukan pada impetigo bulosa.",
+        "D": "SALAH. Bakteri diplokokus (seperti Neisseria gonorrhoeae atau Streptococcus pneumoniae) bukan penyebab umum impetigo krustosa pada wajah anak.",
+        "E": "SALAH. Pseudohifa pada pemeriksaan KOH merupakan gambaran khas infeksi jamur Candida (kandidiasis), bukan impetigo bakterial."
+      }
+    },
+    {
+      "nomor": 12,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang anak usia 7 tahun dibawa oleh orang tuanya ke puskesmas dengan keluhan timbul beberapa gelembung di area tangan dan kakinya sejak 4 hari terakhir. Dari pemeriksaan fisik tanda- tanda vital dalam batas normal, didapatkan lesi berupa vesikel dan bula dengan dinding kendur berisi cairan serosa, sebagian sudah pecah dan meninggalkan skuama anular dengan bagian tengah eritem (kolaret) berwarna kecoklatan. Apakah diagnosis kasus tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Impetigo krustosa",
+        "B": "Impetigo bulosa",
+        "C": "Herpes simplex",
+        "D": "Varicella",
+        "E": "Hand foot and mouth disease SOAL"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Diagnosis Kerja: Impetigo bulosa\n\n● Infeksi kluit oleh kuman Staphylococcus, Streptococcus, atau keduanya. Tersering \nStaphylococcus aureus dan Streptococcus beta hemolitikus\n● Faktor risiko\n○ Hygene buruk\n○ Imun << (kurang gizi, anemia, penyakit kronik, DM)\n○ Telah ada penyakit kulit lain\n● Klasifikasi\n○ Primer → infeksi pada kulit sehat\n○ Sekunder → infeksi pada kulit yang didahului penyakit kulit lainnya\nPENDAHULUAN DIAGNOSIS KERJA:Pioderma\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n\nJENIS DIAGNOSIS KERJA:Pioderma\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n\n● Impetigo : pioderma superficialis (terbatas \nepidermis)\n● Klasifikasi\n○ Impetigo krustosa\n○ Impetigo bulosa\n○ Impetigo neonatorum (varian impetigo \nbulosa)\nPENDAHULUAN DIAGNOSIS KERJA:Impetigo \nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia, Fitzpatrick 8th ed\n\n● Sinonim : impetigo vesiko-bulosa, cacar \nmonyet\n● Etiologi : Staphylococcus aureus\n● Manifestasi\n○ KU baik\n○ Predileksi ketiak, dada, punggung\n○ Efloresensi : eritema, bula, bula hipopion \nyang cepat pecah, meninggalkan koleret \ndan dasar eritematosa\n○ Nikolski sign (-)\nIMPETIGO \nBULOSA\nDIAGNOSIS KERJA:\nImpeti",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Impetigo krustosa ditandai oleh krusta tebal kuning keemasan seperti madu tanpa bula kendur maupun tepi skuama kolaret.",
+        "B": "BENAR. Vesikel dan bula berdinding kendur berisi cairan serosa yang pecah meninggalkan eritema di bagian tengah dengan tepi skuama anular (kolaret) merupakan gambaran patognomonik impetigo bulosa akibat toksin eksfoliatif Staphylococcus aureus.",
+        "C": "SALAH. Herpes simpleks menimbulkan vesikel kecil bergerombol di atas dasar eritematosa pada area orolabial atau genital, bukan bula kendur dengan kolaret.",
+        "D": "SALAH. Varisela bermanifestasi sebagai lesi polimorfik generalisata sentripetal yang disertai demam, bukan bula kendur yang meninggalkan kolaret kecokelatan.",
+        "E": "SALAH. Hand, Foot, and Mouth Disease ditandai vesikel kecil di telapak tangan, telapak kaki, serta ulkus oral, tanpa bula besar kendur bertepi kolaret."
+      }
+    },
+    {
+      "nomor": 13,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki usia 20 tahun datang ke puskesmas dengan keluhan koreng pada kaki sejak 2 hari yang lalu. 1 minggu yang lalu, timbul bintil kemerahan yang berubah menjadi bisul kemudian pecah mengeluarkan nanah. Dari pemeriksaan status dermatologikus regio dorsum pedis sinistra tampak ulkus dangkal dengan krusta tebal berwarna kuning keabuan. Apakah tatalaksana yang tepat untuk kasus pasien ini ?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "kompres dengan sol. permanganas kalikus 1: 5000",
+        "B": "kompres dengan sol. Ringer Asetat",
+        "C": "kompres dengan sol. Ringer Lactate",
+        "D": "Neomycin cream",
+        "E": "Clindamycin cream SOAL"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Diagnosis Kerja: Ektima\n\n● Infeksi kluit oleh kuman Staphylococcus, Streptococcus, atau keduanya. Tersering \nStaphylococcus aureus dan Streptococcus beta hemolitikus\n● Faktor risiko\n○ Hygene buruk\n○ Imun << (kurang gizi, anemia, penyakit kronik, DM)\n○ Telah ada penyakit kulit lain\n● Klasifikasi\n○ Primer → infeksi pada kulit sehat\n○ Sekunder → infeksi pada kulit yang didahului penyakit kulit lainnya\nPENDAHULUAN DIAGNOSIS KERJA:Pioderma\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n\nJENIS DIAGNOSIS KERJA:Pioderma\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n\n● Infeksi kulit yang ditandai dengan krusta tebal yang kemudian menjadi ulkus\n● Etiologi : S. aureus/Streptococcus grup A\n● Faktor risiko\n○ Impetigo yang tidak diobati\n○ Hygene buruk\n○ Immunocompromised\n○ Diabetes\nPENDAHULUAN DIAGNOSIS KERJA:Ektima\nAndrew’s Disease of the Skin 11th ed, Fitzpatrick 8th ed\n\n● Predileksi : ekstremitas bawah/daerah yang sering \ntrauma\n● Efloresensi :\n○ Vesikel/vesikopustule → krusta tebal warna \nkuning keabuan, bila dilepaskan akan \nmeninggalkan ulkus dengan tepi yang meninggi \n(“punched out”)\n● Penyembuhan luka lama \nMANIFESTASI DIAGNOSIS KERJA:Ektima\nAndrew’s Dise",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Ulkus dangkal yang tertutup krusta tebal kuning keabuan pada tungkai bawah merupakan ektima, sehingga langkah tatalaksana awal yang tepat adalah kompres terbuka dengan larutan permanganas kalikus (PK) 1:5000 untuk melunakkan dan mengangkat krusta sebelum pemberian antibiotik.",
+        "B": "SALAH. Larutan Ringer Asetat adalah cairan kristaloid intravena untuk resusitasi cairan, bukan larutan antiseptik topikal untuk kompres lesi ektima.",
+        "C": "SALAH. Larutan Ringer Laktat merupakan cairan infus intravena, bukan cairan antiseptik untuk melunakkan krusta pada pioderma.",
+        "D": "SALAH. Krim neomisin tidak dapat menembus krusta tebal ektima tanpa kompres terlebih dahulu serta berisiko tinggi menimbulkan dermatitis kontak alergi.",
+        "E": "SALAH. Krim klindamisin topikal umumnya diindikasikan untuk akne vulgaris dan tidak efektif menembus krusta tebal ektima tanpa debridement atau kompres terbuka."
+      }
+    },
+    {
+      "nomor": 14,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang pasien laki-laki usia 25 tahun datang ke poli kulit dengan keluhan timbul bintik- bintik kemerahan disertai rasa gatal di sekitar dagu. Keluhan dirasakan 1 minggu ini. Pasien diketahui sering meminjam alat cukur temannya. Dari pemeriksaan fisik didapatkan beberapa papul dan pustule dome-shaped dengan rambut di tengahnya. Apakah mikroorganisme tersering yang menjadi penyebab kasus diatas?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Streptococcus",
+        "B": "Microsporum",
+        "C": "Epidermophyton",
+        "D": "Staphylococcus",
+        "E": "Pediculus humanus varian capitis SOAL"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Diagnosis Kerja: Folikulitis\n\n● Infeksi kluit oleh kuman Staphylococcus, Streptococcus, atau keduanya. Tersering \nStaphylococcus aureus dan Streptococcus beta hemolitikus\n● Faktor risiko\n○ Hygene buruk\n○ Imun << (kurang gizi, anemia, penyakit kronik, DM)\n○ Telah ada penyakit kulit lain\n● Klasifikasi\n○ Primer → infeksi pada kulit sehat\n○ Sekunder → infeksi pada kulit yang didahului penyakit kulit lainnya\nPENDAHULUAN DIAGNOSIS KERJA:Pioderma\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n\nJENIS DIAGNOSIS KERJA:Pioderma\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n\n● Definisi : radang folikel rambut\n● Faktor risiko : trauma\n● Etiologi tersering : staphylococcus aureus\n● Klasifikasi :\n○ Superfisialis (impetigo bockhart) : terbatas epidermis\n○ Profunda : sampai ke subkutan\nPENDAHULUAN DIAGNOSIS KERJA:Folikulitis superficial\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I\n\n● Folikulitis superficial\n○ Pustul kecil, mudah pecah, “dome-\nshaped”, ditengahnya terdapat \nrambut\n○ Predileksi : kulit kepala (anak-\nanak) dan area jenggot\nMANIFESTASI DIAGNOSIS KERJA:",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Streptococcus lebih dominan menyebabkan pioderma superfisial maupun dermis difus seperti impetigo krustosa, ektima, dan erisipelas daripada folikulitis.",
+        "B": "SALAH. Microsporum adalah jamur dermatofita penyebab tinea kapitis atau tinea korporis yang memberikan gambaran plak berskuama dengan penyembuhan sentral.",
+        "C": "SALAH. Epidermophyton merupakan dermatofita yang menyerang kulit tidak berambut dan kuku (seperti tinea kruris), bukan penyebab pustul folikular berambut.",
+        "D": "BENAR. Papul dan pustul berbentuk kubah dengan rambut di bagian tengahnya di area dagu yang berhubungan dengan pemakaian alat cukur menunjukkan folikulitis, dengan mikroorganisme penyebab tersering adalah Staphylococcus aureus.",
+        "E": "SALAH. Pediculus humanus varian capitis adalah ektoparasit penyebab pedikulosis kapitis di kulit kepala yang ditandai temuan kutu atau telur pada rambut."
+      }
+    },
+    {
+      "nomor": 15,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki usia 30 tahun datang dengan keluhan timbul benjolan di ketiak. Keluhan dirasakan 5 hari ini disertai nyeri dan gatal. Dari pemeriksaan fisik didapatkan nodul eritematosa diameter 1 cm dengan punctate diatasnya. Apakah diagnosis yang tepat berdasarkan kasus tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Folikulitis",
+        "B": "Furunkel",
+        "C": "Karbunkel",
+        "D": "Hidradenitis supuratif",
+        "E": "Limfadenitis SOAL"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Diagnosis Kerja: Hidradenitis supurativa\n\n● Nama lain : akne inversa\n● Definisi : peradangan kronis dan supuratif pada kelenjar apokrin\n● Etiologi : Streptococcus viridans, Staphylococcus aureus\n● Faktor risiko :\n○ Usia pubertas - dewasa muda; wanita > pria\n○ Obesitas\n○ Merokok\n○ Banyak keringat\n○ Pemakaian deodoran\n○ Mencukur rambut ketiak\nPENDAHULUAN DIAGNOSIS KERJA:Hidradenitis Supurativa\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I\n\n● Anamnesis\n○ gatal , eritema, hiperhidrosis lokal → nyeri → membengkak → melunak → \nkeluar nanah\n● PF\n○ Efloresensi : nodus dengan tanda peradangan akut (tahap awal) → abses → \nfistula\n○ Predileksi : axila, lipat paha, gluteal, perineum, payudara\nMANIFESTASI DIAGNOSIS KERJA:Hidradenitis Supurativa\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I\n\n● MENURUT HURLEY\n○ Tahap 1 : lesi soliter/multipel, ditandai pembentukan abses tanpa saluran sinus \natau jaringan parut\n○ Tahap 2 : lesi soliter/multipel dengan abses berulang + saluran sinus dan \njaringan p",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Folikulitis hanya berupa papul atau pustul kecil superfisial pada muara folikel rambut tanpa membentuk nodul dalam di area kelenjar apokrin.",
+        "B": "SALAH. Furunkel adalah radang akut satu folikel rambut dan jaringan perifolikular yang lebih sering terjadi di area berambut dengan gesekan mekanik seperti bokong atau leher, sedangkan nodul pada kelenjar apokrin aksila mengarah ke hidradenitis supurativa.",
+        "C": "SALAH. Karbunkel merupakan gabungan beberapa furunkel membentuk massa besar dengan beberapa lubang atau punctate multipel yang mengeluarkan nanah.",
+        "D": "BENAR. Nodul eritematosa nyeri di regio aksila (lokasi predileksi kelenjar apokrin) disertai punctate di atasnya merupakan gambaran khas hidradenitis supurativa (akne inversa).",
+        "E": "SALAH. Limfadenitis aksila berupa pembesaran kelenjar getah bening di bawah kulit tanpa disertai lesi kutaneus primer atau punctate pada permukaannya."
+      }
+    },
+    {
+      "nomor": 16,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang wanita usia 50 tahun datang ke poli umum dengan keluhan muncul benjolan disekitar pantat sejak 5 hari terakhir disertai nyeri dan badan terasa lemah. Pasien juga mengalami demam sejak 3 hari lalu. Pada pemeriksaan fisik lokalis regio gluteus ditemukan massa dengan diameter 4 cm, nyeri (+), teraba lunak, fluktuatif dengan punctate multiple warna kuning. Apakah terapi pada kasus ini?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "ekstirpasi",
+        "B": "eksisi drainase",
+        "C": "insisi drainase",
+        "D": "antibiotik topikal",
+        "E": "antibiotik sistemik SOAL"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Diagnosis Kerja: Karbunkel\n\n● Infeksi kluit oleh kuman Staphylococcus, Streptococcus, atau keduanya. Tersering \nStaphylococcus aureus dan Streptococcus beta hemolitikus\n● Faktor risiko\n○ Hygene buruk\n○ Imun << (kurang gizi, anemia, penyakit kronik, DM)\n○ Telah ada penyakit kulit lain\n● Klasifikasi\n○ Primer → infeksi pada kulit sehat\n○ Sekunder → infeksi pada kulit yang didahului penyakit kulit lainnya\nPENDAHULUAN DIAGNOSIS KERJA:Pioderma\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n\nJENIS DIAGNOSIS KERJA:Pioderma\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n\n● Definisi\n○ Furunkel : radang folikel rambut dan sekitarnya\n○ Furunkulosis : furunkel >1, terpisah\n○ Karbunkel : furunkel >1 dan menyatu\n● Etiologi : staphylococcus aureus\n● Faktor risiko\n○ DM\n○ Immunocompromised\nPENDAHULUAN DIAGNOSIS KERJA:Karbunkel\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I, Fitzpatrick 8th ed\nFurunkel\nKarbunkel\n\n● Furunkel\n○ Efloresensi : papul, vesikel, pustul \ndengan eritema jaringan sekitar\n○ Predileksi : area berambut\nMANIFESTASI DIAGNOSIS KERJA:Karbunkel\nIlmu Peny",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Ekstirpasi merupakan pengangkatan utuh massa berkapsul seperti kista atau tumor jinak dan tidak dilakukan pada abses infeksi akut.",
+        "B": "SALAH. Eksisi luas bukan prosedur standar untuk karbunkel atau abses akut karena tidak perlu membuang jaringan sekitar secara berlebihan.",
+        "C": "BENAR. Massa eritematosa nyeri berdiameter 4 cm yang sudah lunak, fluktuatif, dan memiliki punctate multipel kuning menunjukkan karbunkel yang telah mengalami supurasi/abses sehingga tatalaksana utamanya adalah insisi dan drainase (disertai antibiotik sistemik).",
+        "D": "SALAH. Antibiotik topikal tidak mampu berpenetrasi ke dalam rongga pus yang dalam pada karbunkel yang sudah berfluktuasi.",
+        "E": "SALAH. Antibiotik sistemik diperlukan sebagai terapi adjuvan, namun tidak cukup sebagai terapi tunggal tanpa tindakan insisi drainase bila abses sudah fluktuatif."
+      }
+    },
+    {
+      "nomor": 17,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang bayi laki-laki usia 2 hari yang dirawat di ruang perinatologi mengalami lepuh- lepuh di kulit disertai demam, kulit kemerahan, dan tampak rewel. Pemeriksaan tanda vital didapatkan HR 160x/menit, RR 42x/menit, suhu aksila 38,5°C. Pada pemeriksaan fisik didapatkan multiple patch eritema disertai bula yang tersebar generalisata, nikolsky sign (+). Apakah diagnosis dari kasus tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Steven Johsons Syndrome",
+        "B": "Staphylococcal Scalded Skin Syndrome",
+        "C": "Kawasaki disease",
+        "D": "Toxic Epidermal Necrolysis",
+        "E": "Septic shock SOAL"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Diagnosis Kerja: Staphylococcal scalded skin syndrome\n\n● Infeksi kluit oleh kuman Staphylococcus, Streptococcus, atau keduanya. Tersering \nStaphylococcus aureus dan Streptococcus beta hemolitikus\n● Faktor risiko\n○ Hygene buruk\n○ Imun << (kurang gizi, anemia, penyakit kronik, DM)\n○ Telah ada penyakit kulit lain\n● Klasifikasi\n○ Primer → infeksi pada kulit sehat\n○ Sekunder → infeksi pada kulit yang didahului penyakit kulit lainnya\nPENDAHULUAN DIAGNOSIS KERJA:Pioderma\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n\nJENIS DIAGNOSIS KERJA:Pioderma\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n\n● Sinonim : dermatitis eksfoliativa neonatorum\n● Definisi : infeksi kulit oleh Stapylococcus aureus (grup II faga 52, 55, 71) dengan \nciri khas terdapat epidermolisis\n● Umumnya menyerang anak usia <5 th, pria > wanita\n● Patogenesis : sumber infeksi adalah dari mata, THT → eksotoksin bakteri \n(eksfoliatin) beredar dalam tubuh → ekskresi melalui ginjal; pada anak, fungsi \nginjal belum sempurna sehingga eksfoliatin menetap dan merusak epidermis\nPENDAHULUAN DIAGNOSIS KERJA:Staphylococcal scalded skin syndrome\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesi",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Sindrom Stevens-Johnson umumnya dipicu oleh paparan obat dengan keterlibatan berat mukosa (mulut, mata, genital) serta pengelupasan epidermis <10% luas permukaan tubuh, sangat jarang pada neonatus usia 2 hari.",
+        "B": "BENAR. Neonatus usia 2 hari dengan demam, patch eritema generalisata disertai bula kendur, dan tanda Nikolsky positif merupakan manifestasi khas Staphylococcal Scalded Skin Syndrome (SSSS) akibat toksin eksfoliatif Staphylococcus aureus.",
+        "C": "SALAH. Penyakit Kawasaki ditandai demam >=5 hari dengan konjungtivitis bilateral, lidah stroberi, ruam polimorfik non-bulosa, dan limfadenopati servikal, tanpa bula dengan Nikolsky positif.",
+        "D": "SALAH. Toxic Epidermal Necrolysis (TEN) merupakan reaksi hipersensitivitas obat berat dengan pelepasan epidermis >30% dan keterlibatan mukosa multipel yang berat, bukan sindrom toksin stafilokokus pada bayi baru lahir.",
+        "E": "SALAH. Syok septik merupakan kondisi kegawatan hemodinamik berupa hipotensi dan hipoperfusi organ, bukan diagnosis sindrom lepuh epidermal dengan Nikolsky positif."
+      }
+    },
+    {
+      "nomor": 18,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang wanita berusia 25 tahun datang dengan keluhan gatal pada daerah lipatan paha sejak 8 hari yang lalu. Pasien mengatakan bahwa warna kulitnya menjadi kemerahan. Dari pemeriksaan status dermatologis didapatkan adanya makula eritema dengan skuama halus diatasnya. Pemeriksaan KOH menunjukkan hasil negatif. Pemeriksaan dengan lampu wood diperoleh warna merah bata. Apakah etiologi tersering yang menyebabkan kasus diatas adalah?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Corynebacterium diphteriae",
+        "B": "Mycobacterium atipik",
+        "C": "Candida albicans",
+        "D": "Corynebacterium minutissimum",
+        "E": "Kytococcus sedentarius SOAL"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Diagnosis Kerja: Eritrasma\n\n● Definisi : penyakit bakteri kronik pada stratum korneum\n● Etiologi : Corynebacterium minutissimum\n● Faktor risiko\n○ Diabetes mellitus\n○ Iklim tropis\n○ Maserasi kulit\n○ Obesitas\n○ Hygene buruk\nPENDAHULUAN DIAGNOSIS KERJA:Eritrasma\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I\n\n● Eflorensi : eritema luas batas tegas dengan \nskuama halus dan kadang erosif. Dapat \ndisertai likenifikasi dan hiperpigmentasi\n● Predileksi : lipatan tubuh (lipat paha, \nskrotum, aksila, intergluteal)\n● Pemeriksaan khusus \n○ Lampu wood → merah bata (coral pink)\n○ Pewarnaan Gram dari kerokan kulit → \nbakteri Gram positif bentuk batang\nMANIFESTASI DIAGNOSIS KERJA:Eritrasma\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I\n\n● Pitiriasis versikolor → predileksi tidak terbatas pada lipatan tubuh, lampu wood \nberwarna kuning keemasan\n● Tineo krkuris → lesi polisiklik dengan central healing\n● Dermatitis seboroik → skuama berminyak, predileksi pada daerah dada, punggung\n● Dermatitis kontak →",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Corynebacterium diphtheriae menyebabkan infeksi difteri saluran napas atau ulkus kulit berpsedomembran, bukan makula eritema lipatan paha berfluoresensi merah bata.",
+        "B": "SALAH. Mikobakterium atipikal menimbulkan lesi granulomatosa kronis pada kulit dan bukan penyebab bercak eritematosa intertriginosa dengan fluoresensi merah bata.",
+        "C": "SALAH. Candida albicans menyebabkan kandidiasis kutis dengan lesi satelit, hasil KOH positif berupa pseudohifa, dan tidak memberikan fluoresensi merah bata pada lampu Wood.",
+        "D": "BENAR. Makula eritematosa dengan skuama halus di lipatan paha, hasil KOH negatif, serta fluoresensi merah bata (coral red) di bawah lampu Wood akibat produksi porfirin merupakan karakteristik eritrasma yang disebabkan oleh Corynebacterium minutissimum.",
+        "E": "SALAH. Kytococcus sedentarius adalah bakteri penyebab pitted keratolysis pada telapak kaki yang ditandai lubang-lubang dangkal dan bau kaki menyengat."
+      }
+    },
+    {
+      "nomor": 19,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang wanita 65 tahun datang ke poliklinik dengan keluhan merah dan bengkak pada punggung kaki kanan sejak 1 minggu yang lalu. Pasien memiliki riwayat Diabetes Mellitus. Pada pemeriksaan didapatkan patch eritematous di dorsum pedis dextra, batas tegas. Pada perabaan lesi teraba hangat dan terdapat nyeri tekan. Pemeriksaan penunjang didapatkan hasil leukositosis. Apakah terapi yang tepat diberikan untuk kasus tersebut ?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Mupirocin 2% cream",
+        "B": "Kloksasilin 4x500mg po selama 7 hari",
+        "C": "Asam fusidat 2% cream",
+        "D": "Erythromycin 4x250mg po selama 5 hari",
+        "E": "Injeksi Procain penicillin 2x600.000 unit selama 5 hari SOAL"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Diagnosis Kerja: Erisipelas\n\n● Definisi : infeksi bakteri akut yang melibatkan dermis atas dengan tanda khas \nmeluas ke limfatik kutaneus superficial\n● Etiologi : streptococcus grup A (erisipelas pada wajah), streptococcus non grup A \n(pada tungkai bawah)\n● Predileksi 85% di tungkai bawah\n● Faktor risiko :\n○ Penderita DM\n○ Hygene buruk\n○ Gizi kurang\n○ Gangguan saluran limfatik\nPENDAHULUAN DIAGNOSIS KERJA:Erisipelas\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I\n\n● Anamnesis\n○ Gejala konstitusi (demam, malaise)\n○ Lesi kulit yang gatal, terbakar, nyeri, bengkak\n○ Riw. trauma kulit (+)\n● PF\n○ Efloresensi : eritema berwarna merah cerah, batas tegas, tepi meninggi, \ndengan tanda radang akut. Dapat disertai edema, vesikel, dan bula. \nPermukaan lesi seperti kulit jeruk\n○ Predileksi : kaki, tangan, dan wajah\n● PP\n○ Darah lengkap → leukositosis\nMANIFESTASI DIAGNOSIS KERJA:Erisipelas\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I\n\nMANIFESTASI DIAGNOSIS KERJA:Erisipelas\nPanduan Praktik Klinis b",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Krim mupirosin hanya efektif untuk infeksi kulit superfisial seperti impetigo dan tidak dapat menjangkau infeksi dermis atas serta limfatik pada erisipelas.",
+        "B": "SALAH. Kloksasilin merupakan penisilin anti-stafilokokus, sedangkan erisipelas terutama disebabkan oleh Streptococcus beta-hemolitikus yang lebih tepat diterapi dengan preparat penisilin.",
+        "C": "SALAH. Krim asam fusidat topikal tidak memadai untuk erisipelas yang melibatkan jaringan dermis superfisial dan pembuluh limfatik sehingga memerlukan terapi antibiotik sistemik.",
+        "D": "SALAH. Eritromisin oral merupakan alternatif bagi pasien yang alergi penisilin (dengan dosis lazim dewasa 4x500 mg selama 7–10 hari), bukan terapi lini pertama pada pasien tanpa riwayat alergi penisilin.",
+        "E": "BENAR. Patch eritematosa berbatas tegas yang hangat, nyeri tekan, disertai leukositosis pada penderita diabetes melitus mengarah pada erisipelas (infeksi dermis superfisial dan limfatik oleh Streptococcus), yang terapi lini pertamanya adalah antibiotik penisilin sistemik seperti injeksi Prokain Penisilin 2x600.000 unit selama 5 hari."
+      }
+    },
+    {
+      "nomor": 20,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki berusia 40 tahun datang ke poli kulit untuk kontrol rutin. Pasien sedang dalam tahap akhir pengobatan suatu penyakit yang diawali dengan benjolan berisi cairan yang kemudian pecah dan menimbulkan luka memanjang. Pasien mengaku sebelumnya mengalami batuk 3 minggu disertai demam ringan dan keringat malam hari. Dari pemeriksaan fisik didapatkan beberapa ulkus bewarna kemerahan, memanjang dengan permukaan tampak jaringan kaseosa, sikatrik (+), skin bridge (+). Apakah yang tidak termasuk kriteria penyembuhan pada kasus tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Fistula dan ulkus menutup",
+        "B": "Kelenjar getah bening mengecil, diameter <1cm, konsistensi keras",
+        "C": "Sikatriks eritematosa menjadi tidak merah lagi",
+        "D": "LED meningkat",
+        "E": "LED menurun SOAL"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Diagnosis Kerja: Skrofuloderma\n\nKLASIFIKASI DIAGNOSIS KERJA:Skrofuloderma\nPanduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan Kesehatan Primer Edisi I,\n\n● Definisi : bentuk reaktivasi infeksi TB akibat penjalaran perkontinuitatum dari \norgan bawah kulit yang membentuk abses dingin dan melibatkan kulit di atasnya \n→ pecah membentuk sinus\n● Etiologi : Mycobacterium tuberculosis dan Mycobacterium atipik\nPENDAHULUAN DIAGNOSIS KERJA:Skrofuloderma\nPanduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan Kesehatan Primer Edisi I,\n\n● Anamnesis\n○ Pembesaran KGB (awal tidak nyeri) → menjadi abses → pecah menjadi fistel → \nmeluas menjadi ulkus\n● PF\n○ Efloresensi : pembesaran KGB tanpa radang akut dengan konsistensi \nbervariasi, periadenitis, abses, fistel multipel, ulkus, sikatrik memanjang dan \ntidak teratur, serta jembatan kulit (skin bridge)\n○ Predileksi : leher, ketiak, lipat paha\n● PP\n○ Pemeriksaan sputum BTA\n○ Kultur bakteri\n○ Histopatologi\nMANIFESTASI DIAGNOSIS KERJA:Skrofuloderma\nPanduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan Kesehatan Primer Edisi I,\n\nMANIFESTASI DIAGNOSIS KERJA:Skrofuloderma\nPanduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan Kesehatan Primer",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Menutupnya seluruh fistula dan ulkus merupakan salah satu kriteria klinis utama penyembuhan pada skrofuloderma.",
+        "B": "SALAH. Mengecilnya kelenjar getah bening hingga berdiameter <1 cm dengan konsistensi keras termasuk dalam kriteria penyembuhan skrofuloderma.",
+        "C": "SALAH. Sikatriks eritematosa yang memudar menjadi tidak merah lagi menandakan meredanya inflamasi aktif dan termasuk kriteria penyembuhan.",
+        "D": "BENAR. Pada skrofuloderma yang sembuh, respons inflamasi mereda sehingga laju endap darah (LED) akan menurun menuju nilai normal; oleh sebab itu, LED meningkat bukan termasuk kriteria penyembuhan.",
+        "E": "SALAH. Penurunan LED hingga normal merupakan parameter laboratorium yang termasuk dalam kriteria penyembuhan skrofuloderma."
+      }
+    },
+    {
+      "nomor": 21,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki usia 35 tahun datang ke poliklinik dengan keluhan bercak putih bersisik halus di tangan bawah kanan. Awalnya terasa gatal dan sejak 1 bulan yang lalu menjadi baal. Pada pemeriksaan fisik didapatkan apanya lesi tunggal, hipopigmentasi, dengan diameter 6 cm disertai rasa baal pada ruam. Ujung jari kelingking dan jari manis juga dikeluhkan terasa kaku saat digerakkan. Apakah terapi yang dapat diberikan pada pasien tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Dapson 100 mg",
+        "B": "Dapson 100 mg setiap hari dan rifampisin 600 mg pada hari pertama",
+        "C": "Dapson 100 mg, rifampisin 600 mg, klofazimin 300 mg pada hari pertama dan klofazimin 50 mg, dapson 100 mg hari ke-2 sampai ke-28",
+        "D": "Rifampisin 450 mg, Dapson 50 mg, Klofazimin 50 mg",
+        "E": "Rifampisin 600 mg, Ofloksasin 400 mg, dan Minosiklin 100 mg dosis tunggal SOAL"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Diagnosis Kerja: Lepra Pausibasiler\n\n● Sinonim : morbus hansen, kusta\n● Definisi : infeksi menular kronik yang disebabkan oleh Mycobacterium leprae \n(bakteri tahan asam dan obligat intraseluler)\n● Transmisi : kontak erat lama dan terus menerus (>1 bulan)\n● Inkubasi rata-rata 2.5 tahun\n● Faktor risiko\n○ Sosial ekonomi rendah\n○ Kontak lama dengan pasien yang didiagnosis lepra (anggota keluarga)\n○ Imunokompromais\n○ Tinggal di daerah endemik lepra\nPENDAHULUAN DIAGNOSIS KERJA:Lepra\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I\n\nTRIAS DIAGNOSIS KERJA:Lepra\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I\n\nKLASIFIKASI WHO DIAGNOSIS KERJA:Lepra\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I\n\nKLASIFIKASI \nRidley & Jopling\nDIAGNOSIS KERJA:\nLepra\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I\n\n● A",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Lesi tunggal hipopigmentasi dengan anestesia disertai kekakuan jari IV–V (keterlibatan satu batang saraf ulnaris) merupakan lepra tipe pausibasiler (PB), dengan terapi harian rutin dalam rejimen MDT PB berupa dapson 100 mg/hari (didampingi rifampisin 600 mg setiap bulan pada hari pertama selama 6 bulan).",
+        "B": "SALAH. Regimen MDT pausibasiler tidak cukup diberikan dengan rifampisin 600 mg hanya pada hari pertama saja, melainkan harus diulang setiap bulan pada hari pertama selama 6 bulan bersama dapson 100 mg setiap hari.",
+        "C": "SALAH. Penambahan klofazimin merupakan rejimen MDT untuk lepra multibasiler (MB), sedangkan pasien hanya memiliki 1 lesi kulit dan 1 keterlibatan saraf tepi (tipe pausibasiler).",
+        "D": "SALAH. Dosis rifampisin 450 mg, dapson 50 mg, dan klofazimin 50 mg merupakan rejimen MDT multibasiler untuk kelompok usia anak (10–14 tahun), bukan untuk pasien dewasa 35 tahun tipe pausibasiler.",
+        "E": "SALAH. Regimen ROM (Rifampisin, Ofloksasin, Minosiklin) dosis tunggal hanya diindikasikan pada lesi tunggal tanpa adanya keterlibatan atau gangguan saraf tepi, sedangkan pasien ini sudah mengalami gangguan saraf ulnaris."
+      }
+    },
+    {
+      "nomor": 22,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang perempuan usia 40 tahun sedang menjalani pengobatan lepra sejak 7 bulan terakhir. Saat ini pasien mengeluh muncul benjolan-benjolan disertai kemerahan, teraba lunak dan nyeri pada lengan dan tungkai. Pasien juga mengeluh adanya nyeri sendi dan demam. Apakah kondisi yang dialami pasien tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Reaksi lepra tipe 1",
+        "B": "Drug eruption",
+        "C": "Immunobullous disorder",
+        "D": "Reaksi lepra tipe 2",
+        "E": "Demam reumatik SOAL"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Diagnosis Kerja: Lepra\n\n● Sinonim : morbus hansen, kusta\n● Definisi : infeksi menular kronik yang disebabkan oleh Mycobacterium leprae \n(bakteri tahan asam dan obligat intraseluler)\n● Transmisi : kontak erat lama dan terus menerus (>1 bulan)\n● Inkubasi rata-rata 2.5 tahun\n● Faktor risiko\n○ Sosial ekonomi rendah\n○ Kontak lama dengan pasien yang didiagnosis lepra (anggota keluarga)\n○ Imunokompromais\n○ Tinggal di daerah endemik lepra\nPENDAHULUAN DIAGNOSIS KERJA:Lepra\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I\n\n● Sinonim : morbus hansen, kusta\n● Definisi : infeksi menular kronik yang disebabkan oleh Mycobacterium leprae \n(bakteri tahan asam dan obligat intraseluler)\n● Transmisi : kontak erat lama dan terus menerus (>1 bulan)\n● Inkubasi rata-rata 2.5 tahun\n● Faktor risiko\n○ Sosial ekonomi rendah\n○ Kontak lama dengan pasien yang didiagnosis lepra (anggota keluarga)\n○ Imunokompromais\n○ Tinggal di daerah endemik lepra\nPENDAHULUAN DIAGNOSIS KERJA:Lepra\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Prim",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Reaksi lepra tipe 1 (reaksi reversal) ditandai peradangan akut pada lesi kulit yang sudah ada sebelumnya dan neuritis, tanpa munculnya nodul eritematosa baru yang nyeri disertai gejala sistemik berat.",
+        "B": "SALAH. Erupsi obat tidak khas bermanifestasi sebagai nodul eritematosa subkutan yang lunak dan nyeri di ekstremitas disertai demam serta artralgia setelah 7 bulan terapi MDT.",
+        "C": "SALAH. Kelainan imunobulosa bermanifestasi sebagai lepuh (vesikel atau bula) akibat proses autoimun pada kulit/mukosa, bukan nodul eritematosa nyeri.",
+        "D": "BENAR. Munculnya nodul-nodul eritematosa lunak dan nyeri di lengan serta tungkai disertai demam dan nyeri sendi selama menjalani pengobatan kusta merupakan gambaran khas reaksi lepra tipe 2 atau Eritema Nodosum Leprosum (ENL).",
+        "E": "SALAH. Demam reumatik merupakan komplikasi pascainfeksi Streptococcus beta-hemolitikus grup A dengan nodul subkutan tidak nyeri, bukan nodul eritematosa nyeri pada pasien kusta dalam terapi MDT."
+      }
+    },
+    {
+      "nomor": 23,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki usia 36 tahun datang dengan keluhan luka pada kemaluan sejak 5 hari yang lalu. 1 bulan sebelumnya pasien pernah berhubungan dengan PSK. Pada pemeriksaan fisik didapatkan adanya ulkus tunggal, tepi teratur, dasar bersih, dan tidak terasa nyeri, teraba padat, tanda radang (-), dasar lesi hiperemis berisi serum, nyeri (-). Apakah terapi yang paling tepat pada kasus tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Inj. Prokain Penicilline 2,4 jt single dose",
+        "B": "Inj. Prokain Penicilline 4,8 jt single dose",
+        "C": "Inj. Penicilline G Benzatine 2,4 jt single dose",
+        "D": "Inj. Penicilline G Benzatine 2,4 jt selama 10 hari",
+        "E": "Inj. Prokain Penicilline 0,6 jt single dose SOAL"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Diagnosis Kerja: Sifilis stadium I (ulkus durum)\n\n● Sifilis : infeksi Treponema pallidum (bakteri spirochaeta)\n● Kronik dan bersifat sistemik\n● Klasifikasi WHO\n○ Stadium dini menular (Stadium I, II, rekuren, laten dini)\n○ Stadium lanjut tidak menular (stadium III, laten lanjut)\nDEFINISI DIAGNOSIS KERJA:Sifilis\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia;\n\n● Sifilis primer/stadium I\n○ Masa tunas 2-4 minggu\n○ Ulkus durum → diawali papul lentikular yang \ncepat erosi dan menjadi ulkus → bulat \nsoliter, dasarnya bersih, diatasnya hanya \ntampak serum, dinding tidak bergaung, kulit \nsekitar tidak ada tanda radang akut. Indolen \ndan teraba indurasi. Ulkus TIDAK NYERI\n○ Predileksi : genitalia eksterna\nKLASIFIKASI DIAGNOSIS KERJA:Sifilis\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia;\n\n● Sifilis sekunder/ stadium II\n○ 6-8 minggu setelah sifilis primer\n○ Gejala sistemik (+) → mukosa, KGB, mata, hepar, tulang, dan saraf\n○ Condiloma lata (di anus)\n○ Copper penny rash (di telapak tangan dan kaki)\n○ Bubo → pembesaran KGB\nKLASIFIKASI DIAGNOSIS KERJA:Sifilis\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia;\nCondiloma lata Copper penny rash\n\n● Sifilis",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Prokain penisilin memiliki kerja lebih singkat sehingga pada sifilis primer tidak boleh diberikan dosis tunggal 2,4 juta IU, melainkan injeksi harian selama 10 hari.",
+        "B": "SALAH. Injeksi prokain penisilin 4,8 juta IU dosis tunggal bukan regimen terapi standar untuk sifilis stadium primer.",
+        "C": "BENAR. Ulkus tunggal, tepi teratur, dasar bersih, tidak nyeri, dan teraba padat (ulkus durum) merupakan manifestasi sifilis stadium I dengan terapi lini pertama berupa injeksi Benzatin Penisilin G 2,4 juta IU intramuskular dosis tunggal.",
+        "D": "SALAH. Benzatin Penisilin G merupakan sediaan kerja panjang sehingga pada sifilis primer cukup diberikan dosis tunggal, bukan disuntikkan setiap hari selama 10 hari.",
+        "E": "SALAH. Injeksi prokain penisilin 600.000 IU harus diberikan setiap hari selama 10 hari berturut-turut untuk mengeradikasi Treponema pallidum pada sifilis primer, tidak cukup dosis tunggal."
+      }
+    },
+    {
+      "nomor": 24,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki usia 35 tahun memeriksakan diri ke puskesmas karena muncul bintik- bintik kemerahan di hampir seluruh tubuh. Dari anamnesis diketahui bahwa pasien memiliki riwayat berganti-ganti pasangan seksual. Pada 2 bulan sebelumnya diketahui pasien juga mengeluh muncul luka di penisnya dan tidak terasa nyeri. Apakah diagnosis yang paling mungkin pada pasien ini ?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Sifilis primer",
+        "B": "Sifilis sekunder",
+        "C": "Sifilis tersier",
+        "D": "Sifilis laten dini",
+        "E": "Sifilis laten lanjut SOAL"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Diagnosis Kerja: Sifilis sekunder\n\n● Sifilis : infeksi Treponema pallidum (bakteri spirochaeta)\n● Kronik dan bersifat sistemik\n● Klasifikasi WHO\n○ Stadium dini menular (Stadium I, II, rekuren, laten dini)\n○ Stadium lanjut tidak menular (stadium III, laten lanjut)\nDEFINISI DIAGNOSIS KERJA:Sifilis\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia;\n\n● Sifilis primer/stadium I\n○ Masa tunas 2-4 minggu\n○ Ulkus durum → diawali papul lentikular yang \ncepat erosi dan menjadi ulkus → bulat \nsoliter, dasarnya bersih, diatasnya hanya \ntampak serum, dinding tidak bergaung, kulit \nsekitar tidak ada tanda radang akut. Indolen \ndan teraba indurasi. Ulkus TIDAK NYERI\n○ Predileksi : genitalia eksterna\nKLASIFIKASI DIAGNOSIS KERJA:Sifilis\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia;\n\n● Sifilis sekunder/ stadium II\n○ 6-8 minggu setelah sifilis primer\n○ Gejala sistemik (+) → mukosa, KGB, mata, hepar, tulang, dan saraf\n○ Condiloma lata (di anus)\n○ Copper penny rash (di telapak tangan dan kaki)\n○ Bubo → pembesaran KGB\nKLASIFIKASI DIAGNOSIS KERJA:Sifilis\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia;\nCondiloma lata Copper penny rash\n\n● Sifilis tersier/ stadi",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Sifilis primer hanya bermanifestasi sebagai ulkus durum lokal di tempat masuknya kuman dan limfadenopati regional, tanpa ruam kemerahan menyeluruh di tubuh.",
+        "B": "BENAR. Munculnya bintik-bintik kemerahan generalisata (roseola sifilitika) sekitar 2 bulan setelah riwayat ulkus genital tidak nyeri (ulkus durum) merupakan gambaran klasik sifilis stadium sekunder akibat penyebaran hematogen Treponema pallidum.",
+        "C": "SALAH. Sifilis tersier muncul bertahun-tahun kemudian pada infeksi yang tidak diobati dalam bentuk guma, neurosifilis, atau sifilis kardiovaskular.",
+        "D": "SALAH. Sifilis laten dini adalah fase asimtomatik tanpa adanya ruam atau lesi klinis aktif pada kulit maupun mukosa dalam 1–2 tahun pertama infeksi.",
+        "E": "SALAH. Sifilis laten lanjut merupakan fase tanpa gejala klinis aktif yang terjadi setelah lebih dari 1–2 tahun sejak infeksi awal."
+      }
+    },
+    {
+      "nomor": 25,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki usia 28 tahun datang ke praktik dokter dengan keluhan gatal di selangkangan sejak 2 bulan yang lalu. Pasien dikenal sangat menyukai olahraga dan sangat sering bepergian/travelling. Hasil pemeriksan menunjukkan adanya makula eritema, tepian lesi tampak aktif, dan adanya skuama halus di sentral lesi. Apakah diagnosis pasien tersebut ?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Candidiasis cutis",
+        "B": "Tinea nigra",
+        "C": "Tinea cruris",
+        "D": "Tinea imbrikata",
+        "E": "Tinea incognito SOAL"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Diagnosis Kerja: Tinea cruris\n\nPENDAHULUAN DIAGNOSIS KERJA:Dermatofitosis \nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n● Kelainan kulit akibat infeksi jamur dermatofita yang mencerna keratin\n● Etiologi : Trichophyton sp., Microsporum sp., Epidermophyton sp.\n● Penularan melalui kontak langsung\n● Faktor risiko\n○ Lingkungan lembap dan panas\n○ Imunodefisiensi\n○ Obesitas\n○ DM\n○ Hygene buruk\n● Bentuk lesi secara umum : polisiklik dengan tepi lesi aktif dan central healing \ndisertai skuama halus di tengahnya\n\nKLASIFIKASI DIAGNOSIS KERJA:Dermatofitosis \nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n\n● Efloresensi : makula eritema berbatas \ntegas dengan tepi aktif; pada lesi \nkronik dapat ditemui makula \nhiperpigmentasi. Dapat disertai \neksoriasi dan infeksi sekunder akibat \ngarukan\n● Predileksi : lipat paha, genital, \nbokong, perineum, perut bagian \nbawah\nMANIFESTASI DIAGNOSIS KERJA:Tinea kruris\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia, Fitzpatrick 8th ed\n\n● Pemeriksaan langsung\n○ Sediaan\ni. Kerokan kulit → rambut yang kelainan dicabut, \nkulit di daerah tersebut di kerok\nii. Kuku\niii. Rambut\n○ Bahan\ni. KOH 10% → sediaan rambut\nii. K",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Kandidiasis kutis intertriginosa umumnya tampak sebagai plak eritematosa basah dengan lesi satelit papulopustular di sekitarnya, bukan tepi aktif dengan penyembuhan sentral.",
+        "B": "SALAH. Tinea nigra berupa makula hiperpigmentasi kecokelatan hingga kehitaman tidak gatal dan tidak berskuama yang tersering muncul di telapak tangan atau kaki.",
+        "C": "BENAR. Makula eritematosa gatal di selangkangan dengan tepi lesi yang lebih aktif serta skuama halus di tengah lesi (central healing) pada pasien yang sering berkeringat/berolahraga merupakan gambaran khas tinea kruris akibat infeksi jamur dermatofita.",
+        "D": "SALAH. Tinea imbrikata menampilkan skuama tebal tersusun konsentris berlapis-lapis seperti susunan genting akibat Trichophyton concentricum, bukan lesi inguinal bertepi aktif biasa.",
+        "E": "SALAH. Tinea inkognito adalah infeksi dermatofita yang gambaran tepi aktif dan penyembuhan sentralnya menjadi tersamar/atipikal akibat penggunaan kortikosteroid."
+      }
+    },
+    {
+      "nomor": 26,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang perempuan berusia 30 tahun datang dengan keluhan gatal pada sela jari tangan kanan sejak 2 minggu yang lalu dan semakin lama semakin memberat. Pada pemeriksaan didapatkan lesi eritema disertai skuama. Pada pemeriksaan penunjang KOH didapatkan gambaran double contour hifa. Apakah media kultur yang dapat dilakukan untuk menegakkan diagnosis tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Thayer-Martin media",
+        "B": "Modified Thayer-Martin",
+        "C": "Subouraud dextrose agar",
+        "D": "Chocolate agar",
+        "E": "Triptic soy agar SOAL"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Diagnosis Kerja: Dermatofitosis\n\nPENDAHULUAN DIAGNOSIS KERJA:Dermatofitosis \nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n● Kelainan kulit akibat infeksi jamur dermatofita yang mencerna keratin\n● Etiologi : Trichophyton sp., Microsporum sp., Epidermophyton sp.\n● Penularan melalui kontak langsung\n● Faktor risiko\n○ Lingkungan lembap dan panas\n○ Imunodefisiensi\n○ Obesitas\n○ DM\n○ Hygene buruk\n● Bentuk lesi secara umum : polisiklik dengan tepi lesi aktif dan central healing \ndisertai skuama halus di tengahnya\n\nKLASIFIKASI DIAGNOSIS KERJA:Dermatofitosis \nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n\n● Efloresensi : skuama kering difus, garis \ntangan makin tegas, dapat disertai \nvesikel, pustul, dan eksfoliasi\n● Predileksi : ventral manus; bila \nterdapat di dorsal disebut tinea \ncorporis\n● Umumnya berasosiasi dengan tinea \npedis dan onikomikosis\nMANIFESTASI DIAGNOSIS KERJA:Tinea manus\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia, Fitzpatrick 8th ed\n\n● Pemeriksaan langsung\n○ Sediaan\ni. Kerokan kulit → rambut yang kelainan dicabut, \nkulit di daerah tersebut di kerok\nii. Kuku\niii. Rambut\n○ Bahan\ni. KOH 10% → sediaan rambut\nii. KOH 20% → s",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Media Thayer-Martin merupakan agar selektif untuk isolasi bakteri Neisseria gonorrhoeae dan Neisseria meningitidis, bukan jamur.",
+        "B": "SALAH. Modified Thayer-Martin digunakan untuk kultur bakteri Neisseria patogen dengan tambahan antibiotik penghambat flora normal, bukan untuk dermatofita.",
+        "C": "BENAR. Sabouraud dextrose agar (SDA) merupakan media kultur standar ber-pH asam yang digunakan untuk menumbuhkan jamur dermatofita penyebab tinea manuum dengan temuan KOH hifa berkontur ganda.",
+        "D": "SALAH. Chocolate agar adalah media kaya nutrien untuk menumbuhkan bakteri fastidious seperti Haemophilus influenzae dan Neisseria, bukan untuk kultur jamur.",
+        "E": "SALAH. Tryptic soy agar merupakan media pertumbuhan bakteri umum non-selektif, bukan media standar untuk identifikasi dermatofita."
+      }
+    },
+    {
+      "nomor": 27,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang anak laki-laki usia 17 tahun datang ke dokter dengan keluhan terdapat sisik putih keabuan di kulit kepala sejak sekitar 1 bulan yang lalu, disertai gatal, rambut rapuh dan mudah patah. Pada pemeriksaan dermatologis di dapatkan lesi eritema minimal, skuama halus (+), putih keabuan, xerosis area vertex (+). Apakah tatalaksana yang dapat diberikan pada kasus tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Ketokonazol tablet 200 mg/hari",
+        "B": "Griseofulvin tablet 500 mg/hari",
+        "C": "Krim mikonazol 2%",
+        "D": "Krim nistatin",
+        "E": "Krim ketokonazol 2% SOAL"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Diagnosis Kerja: Grey patch ring worm\n\nPENDAHULUAN DIAGNOSIS KERJA:Dermatofitosis \nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n● Kelainan kulit akibat infeksi jamur dermatofita yang mencerna keratin\n● Etiologi : Trichophyton sp., Microsporum sp., Epidermophyton sp.\n● Penularan melalui kontak langsung\n● Faktor risiko\n○ Lingkungan lembap dan panas\n○ Imunodefisiensi\n○ Obesitas\n○ DM\n○ Hygene buruk\n● Bentuk lesi secara umum : polisiklik dengan tepi lesi aktif dan central healing \ndisertai skuama halus di tengahnya\n\nKLASIFIKASI DIAGNOSIS KERJA:Dermatofitosis \nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n\n● Kelainan kulit dan rambut kepala yang diebabkan oleh dermatofita\n● Kelainan dapat berupa lesi bersisik, kemerahan, alopesia atau yang lebih berat \n(kerion)\n● Jenis-jenis :\n○ Grey patch ringworm\n○ Kerion\n○ Black dot ringworm\n○ Tinea favosa\nDEFINISI DIAGNOSIS KERJA:Tinea kapitis\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I, Andrew’s Disease of the Skin 11th ed, Fitzpatrick 8th ed\n\n● Sering pada anak-anak\n● Etiologi : Microsporum\n● Efloresensi : papul",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Ketokonazol oral tidak direkomendasikan sebagai lini pertama tinea kapitis karena efektivitasnya lebih rendah dan memiliki risiko hepatotoksisitas.",
+        "B": "BENAR. Tinea kapitis tipe grey patch ringworm melibatkan infeksi hingga ke folikel rambut sehingga memerlukan antijamur sistemik, dengan griseofulvin oral 500 mg/hari sebagai terapi lini pertama.",
+        "C": "SALAH. Krim mikonazol 2% hanya bersifat topikal sehingga tidak mampu menembus batang dan folikel rambut secara adekuat untuk mengeradikasi tinea kapitis.",
+        "D": "SALAH. Nistatin topikal hanya efektif terhadap spesies Candida dan tidak aktif terhadap jamur dermatofita penyebab tinea kapitis.",
+        "E": "SALAH. Krim ketokonazol 2% tidak dapat menjangkau infeksi di dalam folikel rambut sehingga tidak efektif sebagai terapi tunggal tinea kapitis."
+      }
+    },
+    {
+      "nomor": 28,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang perempuan usia 25 tahun dating ke dokter dengan keluhan muncul bercak kemerahan di sekitar wajah sejak 2 minggu yang lalu. Bercak tersebut tampak merah dan terasa gatal. Pada pemeriksaan fisik didapatkan adanya makula eritema, multiple di bagian wajah, dengan tepi yang meninggi dan tertutup skuama halus. Pemeriksaan KOH (+) adanya hifa panjang dan bersepta. Apakah diagnosis pasien tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Tinea korporis",
+        "B": "Dermatitis atopic",
+        "C": "Tinea fasialis",
+        "D": "Morbus Hansen",
+        "E": "Kandidasis kutis SOAL"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Diagnosis Kerja: Tinea fascialis\n\nPENDAHULUAN DIAGNOSIS KERJA:Dermatofitosis \nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n● Kelainan kulit akibat infeksi jamur dermatofita yang mencerna keratin\n● Etiologi : Trichophyton sp., Microsporum sp., Epidermophyton sp.\n● Penularan melalui kontak langsung\n● Faktor risiko\n○ Lingkungan lembap dan panas\n○ Imunodefisiensi\n○ Obesitas\n○ DM\n○ Hygene buruk\n● Bentuk lesi secara umum : polisiklik dengan tepi lesi aktif dan central healing \ndisertai skuama halus di tengahnya\n\nKLASIFIKASI DIAGNOSIS KERJA:Dermatofitosis \nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n\n● Infeksi dermatofita pada wajah; \ntermasuk sinonim tinea korporis\n● Efloresensi : polisiklik dengan tepi lesi \naktif dan central healing disertai \nskuama halus di tengahnya; lesi \nbersifat fotosensitif (mirip SLE)\nMANFESTASI DIAGNOSIS KERJA:Tinea fasialis\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I, Andrew’s Disease of the Skin 11th ed, Fitzpatrick 8th ed\n\n● Pemeriksaan langsung\n○ Sediaan\ni. Kerokan kulit → rambut yang kelainan dicabut, \nkulit di daerah",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Tinea korporis merupakan infeksi dermatofita pada kulit tidak berambut (glabrous skin) di area badan atau ekstremitas, bukan pada wajah.",
+        "B": "SALAH. Dermatitis atopik merupakan penyakit inflamasi kulit kronik non-infeksius yang tidak memberikan gambaran hifa panjang bersepta pada pemeriksaan KOH.",
+        "C": "BENAR. Tinea fasialis adalah infeksi dermatofita pada area wajah yang khas bermanifestasi sebagai makula eritema dengan tepi aktif meninggi, skuama halus, dan temuan KOH berupa hifa panjang bersepta.",
+        "D": "SALAH. Morbus Hansen ditandai makula hipopigmentasi atau eritematosa dengan gangguan sensibilitas (hipoestesi/anestesi) dan penebalan saraf tepi, bukan gatal dengan KOH hifa positif.",
+        "E": "SALAH. Kandidiasis kutis umumnya terjadi di area lipatan kulit dengan lesi satelit serta temuan mikroskopis KOH berupa pseudohifa dan blastospora."
+      }
+    },
+    {
+      "nomor": 29,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki usia 25 tahun datang ke puskesmas dengan keluhan gatal pada bagian dagu. Pada pemeriksaan didapatkan adanya lesi polimorfik berupa papul dan pustul dengan gambaran eritema di sekitarnya. Pasien juga mengeluhkan gatal pada sekitar lesi. 2 minggu yang lalu pasien sudah pernah berobat dan diberi antibiotik. Namun, keluhan belum membaik. Riwayat alergi (-). Apakah diagnosis pasien tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Tinea barbae",
+        "B": "Acne vulgaris",
+        "C": "Dermatitis alergi",
+        "D": "Tinea fasialis",
+        "E": "Folikulitis SOAL"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Diagnosis Kerja: Tinea barbae\n\nPENDAHULUAN DIAGNOSIS KERJA:Dermatofitosis \nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n● Kelainan kulit akibat infeksi jamur dermatofita yang mencerna keratin\n● Etiologi : Trichophyton sp., Microsporum sp., Epidermophyton sp.\n● Penularan melalui kontak langsung\n● Faktor risiko\n○ Lingkungan lembap dan panas\n○ Imunodefisiensi\n○ Obesitas\n○ DM\n○ Hygene buruk\n● Bentuk lesi secara umum : polisiklik dengan tepi lesi aktif dan central healing \ndisertai skuama halus di tengahnya\n\nKLASIFIKASI DIAGNOSIS KERJA:Dermatofitosis \nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n\n● Infeksi dermatofita pada area jenggot /kumis\n● Tipe : \nA. Superficial\ni. Makula eritema dengan tepi aktif \ndisertai papul perifolikuler dan pustul, \nalopesia ireversibel\nB. Inflammatory \ni. Perifolikuler pustul yang berkoalesen \nmembentuk abses → sinus → scarring \n→ alopesia\nMANFESTASI DIAGNOSIS KERJA:Tinea barbae\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Fitzpatrick 8th ed\n\n● Pemeriksaan langsung\n○ Sediaan\ni. Kerokan kulit → rambut yang kelainan dicabut, \nkulit di daerah tersebut di kerok\nii. Kuku\niii. Rambut\n○ Bahan\ni. KOH 10% → sedi",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Tinea barbae merupakan infeksi dermatofita pada area janggut dan dagu pria yang kerap menyerupai folikulitis berupa papul dan pustul eritematosa gatal serta tidak membaik dengan antibiotik.",
+        "B": "SALAH. Akne vulgaris umumnya ditandai oleh komedo terbuka atau tertutup pada area seboroik wajah serta merespons terapi akne, bukan keluhan dominan gatal terlokalisasi di dagu.",
+        "C": "SALAH. Dermatitis alergi umumnya berupa plak eritema dengan vesikel atau papul gatal tanpa dominasi lesi pustul folikular di area janggut.",
+        "D": "SALAH. Tinea fasialis merujuk pada infeksi dermatofita pada kulit wajah tidak berambut, sedangkan infeksi pada area dagu dan janggut pria diklasifikasikan sebagai tinea barbae.",
+        "E": "SALAH. Folikulitis bakterial biasanya menunjukkan perbaikan klinis setelah pemberian antibiotik dan tidak didominasi keluhan gatal persisten pascaterapi antibiotik."
+      }
+    },
+    {
+      "nomor": 30,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Ny. A berusia 20 tahun dengan obesitas, datang ke poli kulit karena mengeluh gatal-gatal di daerah sela-sela paha. Pasien sering mengenakan jeans ketat meskipun cuaca panas dan lembab. Pemeriksaan fisik menunjukkan beberapa plak annular dengan skuama di atasnya dan sentral healing pada paha bagian dalam. Pada pemeriksaan KOH menunjukkan hifa sejati dengan Arsthospora. Apakah terapi yang tepat yang diberikan kepada pasien?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Terbinafin 250mg/hari selama 2 minggu",
+        "B": "Ketokonazol 100mg/hari selama 1 minggu",
+        "C": "Itrakonazol 100mg/hari selama 4 minggu",
+        "D": "Griseofulvin 250 mg/hari selama 4 minggu",
+        "E": "Selenium sulfida 2.5% SOAL"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Diagnosis Kerja: Tinea kruris\n\nPENDAHULUAN DIAGNOSIS KERJA:Dermatofitosis \nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n● Kelainan kulit akibat infeksi jamur dermatofita yang mencerna keratin\n● Etiologi : Trichophyton sp., Microsporum sp., Epidermophyton sp.\n● Penularan melalui kontak langsung\n● Faktor risiko\n○ Lingkungan lembap dan panas\n○ Imunodefisiensi\n○ Obesitas\n○ DM\n○ Hygene buruk\n● Bentuk lesi secara umum : polisiklik dengan tepi lesi aktif dan central healing \ndisertai skuama halus di tengahnya\n\nKLASIFIKASI DIAGNOSIS KERJA:Dermatofitosis \nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n\n● Efloresensi : makula eritema berbatas \ntegas dengan tepi aktif; pada lesi \nkronik dapat ditemui makula \nhiperpigmentasi. Dapat disertai \neksoriasi dan infeksi sekunder akibat \ngarukan\n● Predileksi : lipat paha, genital, \nbokong, perineum, perut bagian \nbawah\nMANIFESTASI DIAGNOSIS KERJA:Tinea kruris\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia, Fitzpatrick 8th ed\n\n● Pemeriksaan langsung\n○ Sediaan\ni. Kerokan kulit → rambut yang kelainan dicabut, \nkulit di daerah tersebut di kerok\nii. Kuku\niii. Rambut\n○ Bahan\ni. KOH 10% → sediaan rambut\nii. K",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Terbinafin oral 250 mg/hari selama 2 minggu merupakan terapi sistemik lini pertama untuk tinea kruris pada pasien dengan faktor risiko seperti obesitas dan lesi yang luas.",
+        "B": "SALAH. Dosis ketokonazol oral untuk dermatofitosis umumnya 200 mg/hari selama 2–4 minggu dan tidak dianjurkan sebagai pilihan utama karena risiko hepatotoksisitas.",
+        "C": "SALAH. Itrakonazol untuk tinea kruris umumnya diberikan dengan dosis 100 mg/hari selama 2 minggu atau 200 mg/hari selama 1 minggu, sehingga pemberian 4 minggu terlalu lama.",
+        "D": "SALAH. Dosis griseofulvin dewasa adalah 500 mg/hari dan bukan merupakan terapi pilihan utama untuk tinea kruris dibandingkan terbinafin.",
+        "E": "SALAH. Selenium sulfida 2,5% merupakan terapi topikal untuk pitiriasis versikolor atau dermatitis seboroik, bukan untuk tinea kruris."
+      }
+    },
+    {
+      "nomor": 31,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Ny. K, 40 tahun datang dengan keluhan muncul ruam di kaki kirinya. Keluhan tersebut telah berlangsung sejak 2 minggu lalu hingga sekarang. Keluhan tersebut muncul sejak dia mulai berjalan di sekitar rumahnya tanpa alas kaki. Kakinya gatal dan telah menyebabkannya terus-menerus menggaruk daerah yang terkena. Pemeriksaan fisik menunjukkan eritema, sisik, dan maserasi pada kaki kirinya. Ada temuan serupa di tangan kanannya. Apakah diagnosis yang di alami pada kaki kiri pasien ?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "DKA",
+        "B": "Candidiasis intertriginosa",
+        "C": "DKI",
+        "D": "Athlete’s foot",
+        "E": "Psoriasis SOAL"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Diagnosis Kerja: Tinea pedis\n\nPENDAHULUAN DIAGNOSIS KERJA:Dermatofitosis \nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n● Kelainan kulit akibat infeksi jamur dermatofita yang mencerna keratin\n● Etiologi : Trichophyton sp., Microsporum sp., Epidermophyton sp.\n● Penularan melalui kontak langsung\n● Faktor risiko\n○ Lingkungan lembap dan panas\n○ Imunodefisiensi\n○ Obesitas\n○ DM\n○ Hygene buruk\n● Bentuk lesi secara umum : polisiklik dengan tepi lesi aktif dan central healing \ndisertai skuama halus di tengahnya\n\nKLASIFIKASI DIAGNOSIS KERJA:Dermatofitosis \nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n\n● Sinonim : athlete’s foot, ringworm of the foot, kutu air\n● Dermatofitosis pada kaki, terutama di sela jari dan telapak kaki\n● Faktor risiko :\n○ Bersepatu tertutup + hygene kaki buruk\n○ Pekerja dengan kaki yang selalu basah\nPENDAHULUAN DIAGNOSIS KERJA:Athlete’s foot\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia;\n\n● Moccasin foot\n○ Predileksi : pada seluruh kaki\n○ Efloresensi : Kulit menebal, bersisik, tepi lesi \ntampak eritema, papul, vesikel\n● Bentuk interdigitalis\n○ Predileksi : paling sering di antara jari 4 dan \n5\n○ Efloresensi : fisura y",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Dermatitis kontak alergi dipicu reaksi hipersensitivitas tipe IV terhadap alergen spesifik, bukan akibat kebiasaan berjalan tanpa alas kaki dengan maserasi interdigital khas jamur.",
+        "B": "SALAH. Kandidiasis intertriginosa lebih sering mengenai lipatan tubuh besar dengan lesi basah kemerahan dan lesi satelit korimbiformis, bukan keluhan khas pascaberjalan tanpa alas kaki seperti athlete's foot.",
+        "C": "SALAH. Dermatitis kontak iritan timbul akibat paparan langsung bahan iritan pada kulit dan tidak khas menular melalui lantai atau tanah saat berjalan tanpa alas kaki.",
+        "D": "BENAR. Athlete's foot (tinea pedis) adalah infeksi dermatofita pada kulit kaki akibat kontak langsung saat berjalan tanpa alas kaki, yang ditandai eritema, skuama, dan maserasi pada kaki.",
+        "E": "SALAH. Psoriasis bermanifestasi sebagai plak eritematosa berbatas tegas dengan skuama tebal berlapis keperakan pada daerah ekstensor, bukan maserasi kaki akibat berjalan tanpa alas kaki."
+      }
+    },
+    {
+      "nomor": 32,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Tn K, 36 th datang berobat dengan keluhan gatal di punggung sejak 1 bulan ini. Pasien mengeluh gatal semakin mengganggu saat siang hari. Hasil pemeriksaan status lokalis ditemukan lesi menyebar, annular, konsentris, dan berskuama. Apakah diagnosis pada pasien tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Trichopyton gypseum",
+        "B": "Pitiriasis Versicolor",
+        "C": "Tinea Imbricata",
+        "D": "Tinea corporis",
+        "E": "Pitiriasis Rosea SOAL"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Diagnosis Kerja: Tinea imbricata\n\nPENDAHULUAN DIAGNOSIS KERJA:Dermatofitosis \nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n● Kelainan kulit akibat infeksi jamur dermatofita yang mencerna keratin\n● Etiologi : Trichophyton sp., Microsporum sp., Epidermophyton sp.\n● Penularan melalui kontak langsung\n● Faktor risiko\n○ Lingkungan lembap dan panas\n○ Imunodefisiensi\n○ Obesitas\n○ DM\n○ Hygene buruk\n● Bentuk lesi secara umum : polisiklik dengan tepi lesi aktif dan central healing \ndisertai skuama halus di tengahnya\n\nKLASIFIKASI DIAGNOSIS KERJA:Dermatofitosis \nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n\n● Definisi : tinea korporis yang disebabkan oleh \nTrichophyton concentricum\n● Keluhan : awal penderita akan merasa gatal, \nlama-lama tidak gatal\n● Efloresensi : papul coklat yang perlahan \nmembesar → stratum korneum di tengahnya \nterlepas dan melebar → proses yang sama \nmulai dari tengah sehingga memberikan \ngambaran lingkaran-lingkaran skuama yang \nkonsentris\nMANIFESTASI DIAGNOSIS KERJA:Tinea imbrikata\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia;\n\nTATALAKSANA DIAGNOSIS KERJA:Tinea kruris\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universi",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Trichophyton gypseum adalah nama spesies jamur penyebab dermatofitosis (sinonim lama T. mentagrophytes), bukan nama diagnosis klinis penyakit.",
+        "B": "SALAH. Pitiriasis versikolor ditandai makula hipopigmentasi atau hiperpigmentasi dengan skuama halus, bukan lesi plak anular yang tersusun konsentris.",
+        "C": "BENAR. Tinea imbrikata adalah infeksi dermatofitosis kronis oleh Trichophyton concentricum yang memberikan gambaran patognomonik berupa plak anular berskuama tersusun konsentris berlapis-lapis.",
+        "D": "SALAH. Tinea korporis umumnya berupa lesi anular atau polisiklik dengan tepi aktif dan penyembuhan sentral, tanpa pola cincin konsentris berlapis seperti pada tinea imbrikata.",
+        "E": "SALAH. Pitiriasis rosea ditandai lesi awal herald patch yang diikuti makula/plak oval berskuama kolaret mengikuti lipatan kulit (pola pohon cemara terbalik)."
+      }
+    },
+    {
+      "nomor": 33,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "TN. H, 25 tahun mengeluh gatal-gatal terutama saat berkeringat. Pada pemeriksaan terdapat makula hipopigmentasi berskuama halus di leher, bahu dan punggung bentuknya macam-macam apabila digaruk akan bersisik, Pemeriksaan dengan KOH 10% terdapat hifa yang pendek, Apakah diagnosis pada pasien tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Tinea capitis",
+        "B": "Pitiriasis versicolor",
+        "C": "Ptiriasis rosea",
+        "D": "Psoriasis vulgaris",
+        "E": "Tinea korporis SOAL"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Diagnosis Kerja: Pitiriasis versikolor\n\n● Infeksi mikosis superficial e.c. Malassezia furfur\n● Epidemiologi : daerah lembap dan suhu hangat\n● Faktor risiko\n○ Dewasa muda\n○ Cuaca panas dan lembap\n○ imunodefisiensi\nPENDAHULUAN DIAGNOSIS KERJA:Pitiriasis versikolor\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I\n\n● Anamnesis\n○ Bercak putih pada kulit, gatal terutama saat \nberkeringat\n○ Faktor hygene (sering berkeringat, tidak ganti \nbaju)\n● Eflorensi\n○ Makula hipopigmentasi atau warna-warni, \nberskuama halus, bentuk bulat atau tidak \nberaturan dengan batas tegas.Skuama seperti \nsisik dan kadang tampak dengan menggores \nkulit (finger nail sign)\n○ Predileksi : dada atas, lengan, leher, perut, kaki, \nketiak, lipat paha\nMANIFESTASI DIAGNOSIS KERJA:Pitiriasis versikolor\nPanduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan Kesehatan Primer Edisi I, Fitzpatrick 8th ed\n\n● Lampu wood : fluoresensi kuning keemasan\n● KOH : hifa pendek + spora bulat berkelompok (spaghetti and meatball \nappearance)\nPP DIAGNOSIS KERJA:Pitiriasis versikolor\nPanduan Praktik Klinis bagi Dokter di Fasilitas Pelayana",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Tinea kapitis menyerang kulit kepala dan batang rambut dengan gambaran KOH berupa hifa panjang bersepta, bukan makula hipopigmentasi di badan dengan hifa pendek.",
+        "B": "BENAR. Pitiriasis versikolor disebabkan oleh Malassezia furfur yang menimbulkan makula hipopigmentasi berskuama halus di leher, bahu, dan punggung, terasa gatal saat berkeringat, serta menunjukkan hifa pendek pada KOH 10%.",
+        "C": "SALAH. Pitiriasis rosea bermanifestasi sebagai plak eritematosa berskuama kolaret tanpa temuan hifa pendek pada pemeriksaan KOH.",
+        "D": "SALAH. Psoriasis vulgaris adalah kelainan inflamasi autoimun berupa plak eritema berskuama tebal keperakan pada area ekstensor tanpa keterlibatan jamur pada KOH.",
+        "E": "SALAH. Tinea korporis menampilkan lesi anular dengan tepi aktif dan central healing serta gambaran KOH berupa hifa panjang bersepta, bukan hifa pendek."
+      }
+    },
+    {
+      "nomor": 34,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "TN A, berumur 24 tahun menderita HIV dengan riwayat pengobatan yang tidak teratur, datang dengan keluhan odinofagia. Setelah dilakukan pemeriksaan didapatkan bercak putih oropharynx, bila di gores akan berdarah. Apakah gambaran yang akan terlihat saat di lakukan pemeriksaan KOH?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Hifa pendek dengan athrospora",
+        "B": "Hifa panjang spora bergerombol",
+        "C": "Pseudohifa",
+        "D": "Hifa panjang bersepta dengan atrospora",
+        "E": "Hifa panjang bersepta dengan budding yeast SOAL"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Diagnosis Kerja: Kandidiasis mukokutan (oral thrush)\n\n● Nama lain : moniliasis\n● Candida merupakan ragi kecil, berbentuk ovoid dan berdinding tipis.\n● Dapat dijumpai dalam 3 bentuk : blastospora, pseudohifa, dan hifa.\n● Merupakan organisme komensal\n● Penyebab infeksi tersering manusia : C. albicans\n● Faktor risiko :\n○ Imunosupresan (AIDS, DM, steroid jangka panjang, antibiotik spektrum luas, \nkemoterapi)\n○ Kelembapan\n○ Gigi palsu\nPENDAHULUAN DIAGNOSIS KERJA:Kandidiasis mukokutan (oral thrush)\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I, Andrew’s Disease of the Skin 11th ed, Fitzpatrick 8th ed\n\nKLASIFIKASI DIAGNOSIS KERJA:Kandidiasis mukokutan (oral thrush)\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia;\n\nAnamnesis : rasa panas/tidak nyaman pada \nmulut, odinofagia, pengecapan menurun, rasa \nmetal\nEflorensi : pseudomembran putih diskret yang \nkemudian dapat berkonfluens. Bila \npseudomembran diangkat akan tampak dasar \neritema di bawahnya. \nPredileksi : mukosa bukal, lidah, palatum, dan \ngingiva\nMANIFESTASI DIAGNOSIS KERJA:Kandidiasis mukokutan (oral thrush)\nFitzpatr",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Hifa pendek bersama spora bergerombol (bukan artrospora) adalah gambaran khas Malassezia furfur pada pitiriasis versikolor.",
+        "B": "SALAH. Hifa pendek dengan spora bergerombol merupakan ciri khas pitiriasis versikolor, bukan kandidiasis oral.",
+        "C": "BENAR. Kandidiasis oral (oral thrush) pada pasien HIV dengan bercak putih orofaring yang mudah berdarah saat digores disebabkan oleh Candida albicans yang pada pemeriksaan KOH tampak sebagai pseudohifa dan sel ragi bertunas.",
+        "D": "SALAH. Hifa panjang bersepta dengan artrospora merupakan gambaran mikroskopis khas infeksi jamur dermatofita.",
+        "E": "SALAH. Hifa panjang bersepta merupakan karakteristik dermatofita, sedangkan Candida membentuk pseudohifa (tanpa septa sejati yang panjang) bersama budding yeast."
+      }
+    },
+    {
+      "nomor": 35,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang Wanita berusia 25 tahun datang dengan keluhan gatal pada daerah lipatan payudara sejak 8 hari yang lalu. Pasien mengatakan bahwa warna kulitnya menjadi kemerahan. Status Dermatologis didapatkan adanya makula eritema dengan disekitarnya terdapat lesi eritema multiple tersusun korimbiformis. KOH (+). Pemeriksaan dengan lampu wood tidak berpendar. Apakah diagnosis yang paling mungkin adalah?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Tinea Corporis",
+        "B": "Eritrasma",
+        "C": "Candidiasi Kutis",
+        "D": "Candidiasis Intertriginosa",
+        "E": "Erisipelas SOAL"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Diagnosis Kerja: Kandidiasis intertriginosa\n\n● Nama lain : moniliasis\n● Candida merupakan ragi kecil, berbentuk ovoid dan berdinding tipis.\n● Dapat dijumpai dalam 3 bentuk : blastospora, pseudohifa, dan hifa.\n● Merupakan organisme komensal\n● Penyebab infeksi tersering manusia : C. albicans\n● Faktor risiko :\n○ Imunosupresan (AIDS, DM, steroid jangka panjang, antibiotik spektrum luas, \nkemoterapi)\n○ Kelembapan\n○ Gigi palsu\nPENDAHULUAN DIAGNOSIS KERJA:Kandidiasis Intertriginosa\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I, Andrew’s Disease of the Skin 11th ed, Fitzpatrick 8th ed\n\nKLASIFIKASI DIAGNOSIS KERJA:Kandidiasis Intertriginosa\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia;\n\nEflorensi : bercak berbatas tegas, bersiisk, \nbasah, eritematosa, dikelilingi oleh satelit \nberupa vesikel & pustul, bila pecah \nmeninggalkan daerah erosif (susunan \nkorimbiformis)\nPredileksi : lipatan kulit (ketiak, lipat paha, \nintergluteal, lipat payudara, sela jari \ntangan/kaki, glans penis, umbilikus\nMANIFESTASI DIAGNOSIS KERJA:Kandidiasis Intertriginosa\nFitzpatrick 8th ed; Ilmu Penyak",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Tinea korporis khas memiliki tepi aktif polisiklik dengan central healing, bukan plak eritema basah di lipatan payudara dengan lesi satelit korimbiformis.",
+        "B": "SALAH. Eritrasma disebabkan oleh Corynebacterium minutissimum yang pada pemeriksaan lampu Wood memberikan fluoresensi merah bata (coral red), bukan negatif.",
+        "C": "SALAH. Kandidiasis kutis adalah istilah umum untuk infeksi Candida pada kulit, sedangkan bentuk yang secara spesifik mengenai daerah lipatan seperti inframammae disebut kandidiasis intertriginosa.",
+        "D": "BENAR. Kandidiasis intertriginosa khas terjadi di lipatan kulit lembap seperti lipatan payudara, ditandai makula eritema yang dikelilingi lesi satelit tersusun korimbiformis, KOH positif, dan tidak berpendar pada lampu Wood.",
+        "E": "SALAH. Erisipelas adalah infeksi bakteri akut dermis yang tampak sebagai plak eritema berbatas tegas, edema, hangat, nyeri, dan disertai demam."
+      }
+    },
+    {
+      "nomor": 36,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang pria berusia 66 tahun datang ke dokter pelayanan primer dengan keluhan lesi di dalam mulut. Dia tidak yakin kapan gejalanya dimulai, tetapi dia menyangkal trauma pada mukosa mulutnya. Dia merokok 1 bungkus rokok per hari selama 45 tahun terakhir dan minum alkohol. Pemeriksaan fisik didapatkan plak putih di mukosa mulut yang sulit dilepaskan. Dokter menyarankan untuk dirujuk untuk dilakukan biopsi. Apakah diagnosis pasien tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Eritroplakia",
+        "B": "Oral Trush",
+        "C": "Leukoplakia",
+        "D": "Stomatitis Angularis",
+        "E": "Ceilitis angularis SOAL"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "● Leukoplakia : penebalan epitel mukosa mulut yang berasosiasi dengan keganasan\n● Leukoplakia terjadi pada 2-4 % populasi → 20-50% terbukti ganas saat dibiopsi \ndan 5-18% dinyatakan sebagai hiperkeratosis jinak\n● Eritroplakia : leukoplakia yang kehilangan lapisan keratin tebalnya sehingga \ntampak kemerahan\n● Leukoplakia dan eritroplakia sering ditemukan bersamaan → erythroleukoplakia\n● Faktor risiko\n○ Merokok\n○ Alkohol\n○ Laki-laki \nPENDAHULUAN DIAGNOSIS KERJA:Leukoplakia\nFitzpatrick 8th ed\n\n● Efloresensi : plak putih yang sulit diangkat, homogen ataupun inhomogen, tidak \nnyeri. Dapat disertai fisur, nodul, area eritema, dan permukaan yang kasar.\n● Predileksi : seluruh area mukosa mulut (lidah, mukosa bukal, labial, palatum, dll)\nMANIFESTASI DIAGNOSIS KERJA:Leukoplakia\nFitzpatrick 8th ed\n● Kondisi yang berpotensi keganasan\n○ Usia lanjut\n○ Wanita\n○ Bukan perokok\n○ Ukuran besar\n○ Lokasi (ventral lidah, dasar mulut, \npalatum mole)\n○ Erythroleukoplakia\n○ Morfologi inhomogen\n\n● Oral thrush → plak putih, dapat diangkat, meninggalkan daerah erosif, KOH (+) \npesudohifa dan blastospora, berasosiasi dengan imunokompromais serta oral \nhygene yang buruk.\nDD DIAGNOSIS KERJA:Leukoplakia\nFitzpatri",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Eritroplakia bermanifestasi sebagai plak atau makula kemerahan pada mukosa mulut akibat hilangnya lapisan keratin, bukan plak putih.",
+        "B": "SALAH. Oral thrush berupa plak pseudomembran putih yang mudah dilepaskan saat dikerok dan meninggalkan dasar eritematosa yang berdarah.",
+        "C": "BENAR. Leukoplakia adalah lesi prakanker mukosa mulut yang sangat berhubungan dengan kebiasaan merokok berat dan konsumsi alkohol, berupa plak putih yang tidak dapat dikerok/dilepaskan dan memerlukan biopsi.",
+        "D": "SALAH. Stomatitis angularis adalah peradangan dan fisura pada sudut bibir, bukan plak putih menetap pada mukosa rongga mulut.",
+        "E": "SALAH. Keilitis angularis merupakan lesi eritema atau fisura di komisura bibir akibat infeksi Candida atau defisiensi nutrisi, bukan plak putih intraoral."
+      }
+    },
+    {
+      "nomor": 37,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Ny P. berusia 30 tahun datang ke dokter kulit untuk ruam putih di kukunya. Pasien melaporkan bahwa dia memiliki riwayat tinea pedis dan tinea manum dan berpikir bahwa ini mungkin berhubungan. Pada pemeriksaan fisik, jari kirinya yang keempat dan kelima memiliki perubahan warna kuku yang tipis, putih, dan seperti bubuk. Apakah terapi yang diberikan untuk pasien ?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Tablet Griseovulfin 500 mg/hari selama 4 minggu",
+        "B": "Tablet Ketoconazol 150 mg/hari selama 3 minggu",
+        "C": "Selenium Sulfida sampoo sampai lesi hilang",
+        "D": "Tablet terbinafine 250 mg /hari selama 12 minggu",
+        "E": "Tablet albendazole 400 mg selama 3 hari SOAL"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Diagnosis Kerja: Tinea unguium\n\nPENDAHULUAN DIAGNOSIS KERJA:Dermatofitosis \nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n● Kelainan kulit akibat infeksi jamur dermatofita yang mencerna keratin\n● Etiologi : Trichophyton sp., Microsporum sp., Epidermophyton sp.\n● Penularan melalui kontak langsung\n● Faktor risiko\n○ Lingkungan lembap dan panas\n○ Imunodefisiensi\n○ Obesitas\n○ DM\n○ Hygene buruk\n● Bentuk lesi secara umum : polisiklik dengan tepi lesi aktif dan central healing \ndisertai skuama halus di tengahnya\n\nKLASIFIKASI DIAGNOSIS KERJA:Dermatofitosis \nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n\n● Moccasin foot\n○ Predileksi : pada seluruh kaki\n○ Efloresensi : Kulit menebal, bersisik, tepi lesi \ntampak eritema, papul, vesikel\n● Bentuk interdigitalis\n○ Predileksi : paling sering di antara jari 4 dan \n5\n○ Efloresensi : fisura yang dilingkari sisik halus\nMANIFESTASI DIAGNOSIS KERJA:Tinea Unguium\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia;\n\n● Pemeriksaan langsung\n○ Sediaan\ni. Kerokan kulit → rambut yang kelainan dicabut, \nkulit di daerah tersebut di kerok\nii. Kuku\niii. Rambut\n○ Bahan\ni. KOH 10% → sediaan rambut\nii. KOH 20% → sediaan k",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Griseofulvin membutuhkan durasi pengobatan sangat lama (6–12 bulan) untuk tinea unguium dengan angka kesembuhan lebih rendah dibanding terbinafin.",
+        "B": "SALAH. Ketokonazol oral tidak direkomendasikan untuk terapi jangka panjang tinea unguium karena efektivitas yang lebih rendah dan risiko hepatotoksisitas berat.",
+        "C": "SALAH. Sampo selenium sulfida hanya bekerja secara topikal untuk pitiriasis versikolor atau ketombe dan tidak dapat menembus lempeng kuku.",
+        "D": "BENAR. Terbinafin tablet 250 mg/hari selama 12 minggu (atau 6 minggu untuk kuku tangan) merupakan terapi sistemik lini pertama tinea unguium karena penetrasi ke kuku yang baik dan tingkat kesembuhan tertinggi.",
+        "E": "SALAH. Albendazol merupakan obat antihelmintik untuk infeksi cacing dan tidak memiliki efek antijamur terhadap dermatofita penyebab tinea unguium."
+      }
+    },
+    {
+      "nomor": 38,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Tn. R, umur 45 tahun datang dengan keluhan terdapat bercak merah di lengan kiri, bercak dirasakan gatal terutama saat berkeringat dan basah. Pasien sebelumnya sudah mendapat terapi hidrokortison dari apotek tetapi bercak tidak menghilang namun semakin bertambah. Apa penanganan yang tepat pada kasus di atas?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Diobati dengan pemberian antibiotik topikal",
+        "B": "Menjaga kelembapan kulit",
+        "C": "Menggunakan pelindung kulit dari sinar matahari",
+        "D": "Stop Penggunaan steroid",
+        "E": "Menjaga kebersihan kulit SOAL"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Diagnosis Kerja: Tinea inkognito\n\n● Dermatofitosis yang diobati dengan \nkortikosteroid\n● Efloresensi : gambaran khas tinea (lesi \npolisiklik berbatas tegas dengan tepi \naktif dan central healing) hilang karena \nefek anti inflamasi dari kortikosteroid.\n● Lesi yang awalnya berbatas tegas \nmenjadi kabur dan meluas\nDEFINISI DIAGNOSIS KERJA:Tinea inkognito\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia\n\nIlmu Kesehatan Kulit dan Kelamin\nSOAL NOMOR:",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Antibiotik topikal tidak efektif karena keluhan pasien merupakan infeksi jamur dermatofita yang termodifikasi oleh steroid, bukan infeksi bakteri.",
+        "B": "SALAH. Menjaga kelembapan kulit justru berisiko memperburuk pertumbuhan jamur dermatofita yang menyukai lingkungan lembap.",
+        "C": "SALAH. Penggunaan pelindung sinar matahari tidak berperan dalam mengatasi infeksi dermatofitosis yang meluas akibat kortikosteroid.",
+        "D": "BENAR. Pada tinea inkognito akibat pemakaian kortikosteroid topikal (hidrokortison), penanganan awal paling penting adalah menghentikan penggunaan steroid agar imunitas lokal pulih, lalu diberikan terapi antijamur.",
+        "E": "SALAH. Menjaga kebersihan kulit hanya bersifat suportif dan tidak akan menyembuhkan tinea inkognito selama pemakaian kortikosteroid tidak dihentikan."
+      }
+    },
+    {
+      "nomor": 39,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang pria berusia 66 tahun datang ke dokter pelayanan primer dengan keluhan lesi di dalam mulut. Pemeriksaan fisik didapatkan plak kemerahan homogen dengan permukaan halus. Pada pemeriksaan HistoPA ditemukan gambaran yang sesuai dengan kasus Squamous Cell Ca. Apakah diagnosis pasien tersebut adalah",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Eritroplakia",
+        "B": "Oral Trush",
+        "C": "Leukoplakia",
+        "D": "Stomatitis Angularis",
+        "E": "Ceilitis angularis SOAL"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Diagnosis Kerja: Eritroplakia\n\n● Eritroplakia : makula eritema pada mukosa mulut yang tidak bisa dikatagorikan \nsebagai kelainan yang disebabkan oleh inflamasi, vaskular, atau trauma\n● Leukoplakia dan eritroplakia sering ditemukan bersamaan → erythroleukoplakia\n● Mayoritas eritroplakia menunjukkan gambaran karsinoma sel skuamosa atau \nkarsinoma in situ pada saat biopsi (lesi pre-kanker)\n● Faktor risiko\n○ Merokok\n○ Alkohol\n○ Middle-aged \nPENDAHULUAN DIAGNOSIS KERJA:Eritroplakia\nFitzpatrick 8th ed\n\n● Efloresensi : makula eritema soliter, batas tegas, permukaan licin dan homogen, \ndiameter kurang lebih 1.5-4 cm, asimptomatik, pada perabaan lembut dan seperti \nbeludru, bila ada indurasi → curiga keganasan\n● Predileksi : palatum durum, dasar mulut, mukosa bukal\nMANIFESTASI DIAGNOSIS KERJA:Eritroplakia\nFitzpatrick 8th ed\n\n● Biopsi periodik untuk memantau progresivitas perubahan sel\n● Eksisi (masih kontroversial)\n○ Pada daerah yang memiliki risiko tinggi transformasi keganasan (ventral lidah, \ndasar mulut, palatum mole) → eksisi\n○ Lesi rekuren → eksisi beberapa mm dari lesi\n● Stop merokok dan alkohol\nTATALAKSANA DIAGNOSIS KERJA:Leukoplakia\nFitzpatrick 8th ed\n\nIlmu Kesehatan Kulit dan Kela",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Eritroplakia merupakan lesi prakanker mukosa mulut berupa makula atau plak kemerahan homogen berpermukaan halus yang memiliki potensi keganasan tinggi menjadi karsinoma sel skuamosa pada pemeriksaan histopatologi.",
+        "B": "SALAH. Oral thrush ditandai plak putih seperti kepala susu yang dapat dikerok, bukan plak kemerahan homogen dengan gambaran karsinoma sel skuamosa.",
+        "C": "SALAH. Leukoplakia bermanifestasi sebagai plak berwarna putih yang sulit dilepaskan, bukan plak kemerahan homogen.",
+        "D": "SALAH. Stomatitis angularis berupa peradangan dan fisura pada sudut bibir, bukan plak kemerahan homogen intraoral.",
+        "E": "SALAH. Keilitis angularis adalah lesi inflamasi di sudut bibir akibat infeksi lokal atau defisiensi nutrisi, bukan lesi plak merah homogen prakanker di mukosa mulut."
+      }
+    },
+    {
+      "nomor": 40,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Anak laki-laki, datang dengan keluhan gatal-gatal diseluruh badan, dirasakan terutama pada malam hari. Ditemukan di sela jari tangan luka bekas garukan yang membuat pasien susah untuk menulis. Teman-temanya dipondok juga mengalami hal yang sama. Adik pasien yang baru berusia 1.5 bulan tertular gatal yang sama seperti kakaknya. Gatal muncul terutama di tangan dan gentalia adiknya. Apa obat yang dpat diberikan untuk adik anak tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Permetrine 5 %",
+        "B": "Permetrine 1 %",
+        "C": "Sulfur Presipitatum 5%",
+        "D": "Sullfur Presipitatum 1 %",
+        "E": "Benzil benzoat 5% SOAL"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Diagnosis Kerja: Skabies\n\n● Infeksi dan sensitisasi terhadap Sarcoptes scabei var hominis dan produknya\n● Sarcoptes scabei merupakan tungau kecil, translusen. Tungau hidup pada stratum \nkorneum, menggali terowongan sambil meletakkan telurnya\n● Faktor risiko :\n○ Sosial ekonomi rendah\n○ Hygene buruk\n○ Promiskuitas \n● Transmisi\n○ Kontak langsung (kulit-kulit)\n○ Kontak tidak langsung (melalui benda, misalnya handuk, kasur)\nPENDAHULUAN DIAGNOSIS KERJA:Skabies\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia;\n\n● Diagnosis skabies ditegakkan dengan menemukan 2 dari 4 tanda kardinal berikut :\n○ Pruritus nokturna\n○ Menyerang manusia secara kelompok\n○ Ada terowongan (kunikulus) warna putih keabuan dan diujung terowongan \nditemukan papul atau vesikel. Predileksi : sela jari tangan, pergelangan tangan, \nsiku, lipat ketiak depan, areola mammae, umbilikus, bokong, genital eksterna.\n○ Menemukan tungau\nMANIFESTASI DIAGNOSIS KERJA:Skabies\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia;\n\n● Obat topikal\n○ Sulfur presipitatum 4-20% (salap/krim)\n■ Tidak efektif untuk stadium telur → penggunaan 3 hari; aman untuk anak < 2 th\n○ Benzil benzoat 20-25% (emulsi)\n■ Efektif untuk ",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Permetrin 5% merupakan lini pertama skabies untuk anak usia ≥2 bulan dan dewasa, namun dikontraindikasikan pada bayi berusia di bawah 2 bulan.",
+        "B": "SALAH. Permetrin 1% adalah sediaan untuk pengobatan pedikulosis kapitis, bukan terapi skabies.",
+        "C": "BENAR. Pada bayi berusia di bawah 2 bulan (1,5 bulan) yang tertular skabies, pilihan terapi paling aman adalah sulfur presipitatum 5% (rentang aman 4–10%) karena tidak menimbulkan toksisitas sistemik pada neonatus/bayi muda.",
+        "D": "SALAH. Konsentrasi sulfur presipitatum 1% berada di bawah kadar terapeutik efektif skabisida (umumnya digunakan konsentrasi 4–10%).",
+        "E": "SALAH. Benzil benzoat bersifat sangat iritatif bagi kulit sensitif bayi dan dikontraindikasikan untuk anak berusia di bawah 2 tahun."
+      }
+    },
+    {
+      "nomor": 41,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang siswa SMA, datang ke poliklinik, setelah mengikuti kegiatan perkemahan menyambut hari pramuka. Siswa tersebut mengeluh pada kulit belakang leher terasa gatal, pedih, dan terdapat bekas luka di tengkuk. Pada pemeriksaan fisik didapatkan Pemeriksaan fisis didapatkan papul-papul eritema ditengah tampak bintik nekrosis. Apakah diagnosis yang paling tepat ?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Dermatitis Atopi",
+        "B": "Cutaneus larva migrans",
+        "C": "Dermatitis Insect Bite",
+        "D": "Dermatitis Kontak Iritan",
+        "E": "Dermatitis Venenata SOAL"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Diagnosis Kerja: Dermatitis insect bite\n\n● Tungiasis disebabkan oleh Tunga penetrans \n(sand-flea, jigger) yang hidup di daerah \ntropis.\n● Tungau betina mempenetrasi kulit manusia \nuntuk meletakkan telur\n● Predileksi : kaki, subungual, atau permukaan \ntubuh yang berkontak dengan tanah\n● Efloresensi : papul eritem solter atau \nmultipel yang membesar dalam seminggu → \npapul menjadi putih kekuningan dan nyeri\nMANIFESTASI DIAGNOSIS KERJA:Tungiasis (insect bite)\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I, Andrew’s Disease of the Skin 11th ed, Fitzpatrick 8th ed\n\n● Eksisi papul\n● Membunuh tungau dewasa dengan cryotherapy atau agen topikal\n● Profilaksis tetanus\n● Antibiotik bila disertai infeksi sekunder\nTATALAKSANA DIAGNOSIS KERJA:Tungiasis (insect bite)\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I, Andrew’s Disease of the Skin 11th ed, Fitzpatrick 8th ed\n\nIlmu Kesehatan Kulit dan Kelamin\nSOAL NOMOR:",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Dermatitis atopik bersifat kronik residif dengan riwayat atopi dan predileksi lipatan fleksural, bukan lesi akut pascaperkemahan dengan bintik nekrosis sentral.",
+        "B": "SALAH. Cutaneous larva migrans menampilkan lesi eritematosa berkelok-kelok (serpiginosa) yang menjalar di kulit akibat migrasi larva cacing tambang.",
+        "C": "BENAR. Dermatitis insect bite (gigitan serangga) sering timbul setelah kegiatan alam terbuka seperti berkemah, ditandai papul-papul eritematosa gatal dan pedih dengan titik gigitan atau bintik nekrosis (punctum) di bagian tengahnya.",
+        "D": "SALAH. Dermatitis kontak iritan menimbulkan eritema atau vesikel yang menyebar sesuai area kontak bahan iritan tanpa gambaran bintik nekrosis gigitan di tengah papul.",
+        "E": "SALAH. Dermatitis venenata (akibat racun Paederus) khas membentuk lesi linear atau kissing lesion yang terasa panas terbakar dengan pustul/vesikel, bukan papul dengan bintik nekrosis sentral."
+      }
+    },
+    {
+      "nomor": 42,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang pria 24 tahun, bekerja di Bekasi sebagai operator alat berat. Istrinya tinggal di Tegal bersama kedua orang tuanya dan anaknya yang masih kecil. Ia datang ke poliklinik dengan keluhan gatal dialat kelamin. Pasien mengeluh terdapat bercak darah dicelana dalamnya. Riwayat pasien kemarin menginap di motel bersama PSK. Pemeriksaan fisik didapatkan kulit kemerahan bekas garukan terutama didaerah genital yang berambut. Apakah diagnosis yang paling tepat ?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Herpes Simpleks",
+        "B": "Pedikulosis pubis",
+        "C": "Sifilis",
+        "D": "Folikulitis",
+        "E": "Pedikulosis corporis SOAL"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Diagnosis Kerja: Pedikulosis pubis\n\nKLASIFIKASI DIAGNOSIS KERJA:Pedikulosis \nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia;\n\n● Infeksi rambut genital manusia oleh Phytirus pubis\n● Faktor risiko\n○ Dewasa usia reproduktif\n○ Multipartner seksual\n○ Hygene buruk\n○ Anak-anak; predileksi pada alis dan bulu mata (ditularkan oleh orang tua)\nPENDAHULUAN DIAGNOSIS KERJA:Pedikulosis pubis \nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I\n\n● Anamnesis\n○ Gatal pada area kemaluan, dapat meluas hingga perut\n○ Tanda patogomonik : black dot (bercak darah hitam pada celana dalam, terutama \nsaat bangun tidur)\n● PF\n○ Bercak abu-abu atau kebiruan (makula serulae) pada daerah pubis.\n○ Pembengkakan KGB sekitar\n○ Menemukan kutu/telur pada rambut pubis\nMANIFESTASI DIAGNOSIS KERJA:Pedikulosis pubis\nNB : gatal timbul karena ekskreta dan liur kutu saat menghisap darah\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia;Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I\n\nMANIFESTASI DIAGNOSIS KERJA:Pedikulosis pubis\nFitzpatrick 8th ed\n\n● Edukasi hygene (",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Herpes simpleks genital bermanifestasi sebagai vesikel berkelompok di atas dasar eritema yang nyeri dan pecah menjadi ulkus dangkal, bukan gatal dengan bercak darah di celana dalam.",
+        "B": "BENAR. Pedikulosis pubis akibat Pthirus pubis menular melalui kontak seksual (riwayat dengan PSK) dan ditandai gatal hebat pada rambut pubis serta bercak darah pada celana dalam akibat gigitan kutu.",
+        "C": "SALAH. Sifilis primer khas berupa ulkus durum soliter tidak nyeri dengan dasar bersih dan tepi keras, bukan keluhan gatal di rambut kemaluan.",
+        "D": "SALAH. Folikulitis berupa papul atau pustul yang berpusat pada folikel rambut tanpa riwayat khas bercak darah di celana dalam akibat gigitan parasit.",
+        "E": "SALAH. Pedikulosis korporis menyerang area badan yang tertutup pakaian seperti leher, bahu, dan ketiak, bukan rambut daerah genitalia."
+      }
+    },
+    {
+      "nomor": 43,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang Bayi berusia 6 bulan dibawa ke Puskesmas oleh ibunya dengan ruam merah ditungkai bawah setelah beberapa hari diberikan MPASI yaitu bubur susu yang mengandung susu sapi. Riwayat kakaknya alergi susu sapi dan memiliki asma dan ibu menderita rhinitis alergi. Ruam merah tidak sampai mulut. Apakah diagnosis pasien tersebut ?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Erisipelas",
+        "B": "Dermatitis atopik",
+        "C": "Ptiriasis versikolor",
+        "D": "TEN",
+        "E": "SSSS SOAL"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Diagnosis Kerja: Dermatitis atopi\n\n● Definisi : peradangan kulit berulang dan kronis dengan disertai gatal yang sering \nberhubungan dengan peningkatan IgE serum. Predileksi berbeda-beda \nberdasarkan usia\n● Umumnya terjadi selama bayi dan anak-anak\n● Faktor risiko :\n○ Riwayat atopi keluarga\n○ Wanita\n○ Faktor lingkungan, sosio-ekonomi, pendidikan\n○ Sensitif terhadap wol, bulu hewan\nPENDAHULUAN DIAGNOSIS KERJA:Dermatitis atopi\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I\n\n● Anamnesis\n○ Keluhan : gatal hilang timbul sepanjang hari, umumnya berat pada malam hari\n○ Riwayat cemas, frustasi, agresif, tertekan\n○ Pemicu : makanan (telur, susu, kacang), tungau debu rumah, ISPA\n● PF\n○ Tanda patognomonis kulit penderita DA\ni. Kering\nii. Pucat\niii. Jari tangan teraba dingin\niv. Papul, likenifikasi, eritema, erosi, eksoriasi, eksudasi, krusta pada predileksi\nMANIFESTASI DIAGNOSIS KERJA:Dermatitis atopi\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I\n\nPREDILEKSI DIAGNOSIS KERJA:Dermatitis atopi\nIlm",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Erisipelas merupakan infeksi bakteri akut dermis dengan plak eritema hangat, nyeri, berbatas tegas, dan demam, tanpa kaitan dengan alergi susu sapi atau riwayat atopi keluarga.",
+        "B": "BENAR. Dermatitis atopik infantil sering dipicu oleh alergen makanan (seperti susu sapi pada MPASI) pada bayi dengan riwayat atopi keluarga yang kuat (asma, rinitis alergi, alergi susu sapi), bermanifestasi sebagai ruam eritematosa pada ekstremitas atau wajah.",
+        "C": "SALAH. Pitiriasis versikolor disebabkan jamur Malassezia furfur dengan makula hipopigmentasi berskuama halus di tubuh bagian atas, bukan reaksi hipersensitivitas makanan pada bayi.",
+        "D": "SALAH. Toxic epidermal necrolysis (TEN) adalah reaksi alergi obat berat yang disertai nekrolisis epidermis luas (>30% luas permukaan tubuh) dan keterlibatan mukosa mulut.",
+        "E": "SALAH. Staphylococcal scalded skin syndrome (SSSS) disebabkan eksotoksin S. aureus yang memicu kulit eritema nyeri tekan, bula mudah pecah, tanda Nikolsky positif, dan pengelupasan kulit luas."
+      }
+    },
+    {
+      "nomor": 44,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki 25 tahun baru saja bertunangan 1 bulan yang lalu. Sejak 3 hari yang lalu merasa gatal dan panas di jari manis pasien. Panas di rasakan di area cincin berbahan emas putih yang biasa dikenakan. Lesi kulit yang tampak berupa makula eritema difus, papul diskret merata sepanjang area sekitar cincin. Apakah diagnosis pada pasien tersebut ?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Dermatitis Numularis",
+        "B": "Dermatitis Kontak iritan",
+        "C": "Dermatitis Kontak alergi",
+        "D": "Dermatitis Atopi",
+        "E": "Dermatitis Venenata SOAL"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Diagnosis Kerja: Dermatitis kontak alergi\n\n● Definisi : reaksi peradangan kulit imunologik karena reaksi hipersensitivitas, \ndidahului oleh proses sensitisasi oleh alergen (umumnya berlangsung 2-3 minggu) \n→ fase sensitisasi\n● Bila terpapar alergen yang sama, akan timbul lesi kulit dalam 24-48 jam → fase \nelisitasi\n● Faktor risiko\n○ Individu yang telah tersensitisasi dan terpapar alergen serupa\n○ Riwayat atopi keluarga (+)\nPENDAHULUAN DIAGNOSIS KERJA:Dermatitis kontak alergi\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I\n\n● Etiologi yang sering\n○ Tangan dan lengan → jam tangan (nikel), deodoran, latex pada sarung tangan\n○ Wajah → bahan kosmetik, bingkai kacamata (nikel), lipstik, cat rambut\n○ Telinga → anting, alat bantu dengar, gagang telepon, cat rambut\n○ Leher → kalung, parfum\n○ Badan → bahan tekstil, kancing logam, karet\n○ Genital → kondom, pembalut\n○ Tungkai bawah → dompet, tekstil, sepatu/sandal\nPENDAHULUAN DIAGNOSIS KERJA:Dermatitis kontak alergi\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehata",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Dermatitis numularis berupa plak eritema berbentuk koin (coin-shaped) yang biasanya muncul di ekstremitas dan tidak berkaitan dengan pemakaian cincin logam.",
+        "B": "SALAH. Dermatitis kontak iritan terjadi secara langsung tanpa fase sensitisasi dan bukan merupakan mekanisme alergi tertunda terhadap logam nikel pada cincin emas putih.",
+        "C": "BENAR. Dermatitis kontak alergi merupakan reaksi hipersensitivitas tipe IV yang didahului fase sensitisasi (sekitar 2–3 minggu sejak memakai cincin emas putih/nikel) sebelum memicu makula eritema dan papul gatal tepat di area kontak cincin.",
+        "D": "SALAH. Dermatitis atopik merupakan penyakit inflamasi kronik rekuren dengan predisposisi genetik atopi, bukan reaksi lokal akibat kontak perhiasan logam.",
+        "E": "SALAH. Dermatitis venenata adalah dermatitis kontak iritan akut akibat toksin kumbang Paederus dengan lesi khas linear atau kissing lesion."
+      }
+    },
+    {
+      "nomor": 45,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang perempuan 23 thn datang ke poliklinik dg keluhan gatal pada jari telunjuk dan jempolnya. Pasien bekerja di pabrik textil bertugas menempelkan label pada kain dengan lem. Pasien tidak menggunakan sarung tangan saat menepelkan label. Pada pemfis pada kedua jari telunjuk dan jempol pasien tampak lesi distribusi lateral, plakat dengan effloresensi polimorfik: plak eritem, papul2 eritem, vesikel, skuama dan erosi tdk berbatas tegas. Apakah diagnosis yang paling tepat ?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Dermatitis numularis",
+        "B": "Dermatitis kontak alergi",
+        "C": "Dermatitis atopi",
+        "D": "Dermatitis seboroik",
+        "E": "Dermatitis kontak iritan SOAL"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Diagnosis Kerja: Dermatitis kontak iritan\n\n● Reaksi peradangan kulit non-\nimunologik secara langsung TANPA \nsensitisasi, dapat terjadi pada SEMUA \norang\n● Etiologi : semua bahan yang bersifat \niritan\n○ Bahan pelarut/zat kimia\n○ Deterjen\n○ Asam/basa\nPENDAHULUAN DIAGNOSIS KERJA:Dermatitis kontak iritan\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I\n● Faktor risiko\n○ Pekerjaan\n○ Durasi kontak dengan zat iritan\n○ Oklusi, gesekan, trauma fisik\n○ Suhu dan kelembapan\n○ Riwayat dermatitis atopik\n\n● Anamnesis\n○ Riwayat pekerjaan, jenis zat\n○ Keluhan dapat bervariasi (iritan kuat → gejala akut, iritan lemah → gejala \nkronis)\n○ Gejala umum : bercak kemerahan disertai gatal/pedih/panas pada daerah \nyang kontak dengan iritan\n● Pada DKI akut pasien masih dapat mengingat zat penyebab\n● Pada DKI kronik manifestasi kurang khas, sulit dibedakan dengan DK alergi → \nperlu uji tempel\nMANIFESTASI DIAGNOSIS KERJA:Dermatitis kontak iritan\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I\n\nKLASIFIKASI DIAGNOSIS",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Dermatitis numularis ditandai plak eritematosa berbentuk bulat seperti koin yang berbatas tegas, bukan lesi tidak berbatas tegas pada jari akibat paparan lem.",
+        "B": "SALAH. Dermatitis kontak alergi umumnya berbatas tegas dan dimediasi sensitisasi imunologik, sedangkan kasus ini menunjukkan paparan langsung bahan kimia iritan (lem tanpa sarung tangan) dengan lesi tidak berbatas tegas.",
+        "C": "SALAH. Dermatitis atopik berhubungan dengan riwayat atopi dan predileksi khas di lipatan fleksural, bukan terlokalisasi di jari pekerja akibat kontak lem.",
+        "D": "SALAH. Dermatitis seboroik memiliki predileksi di area kaya kelenjar sebasea seperti kulit kepala, wajah tengah, dan dada, bukan pada jari tangan.",
+        "E": "BENAR. Dermatitis kontak iritan terjadi akibat efek toksik langsung bahan kimia iritan (lem kain tanpa alat pelindung sarung tangan) pada jari telunjuk dan ibu jari, menghasilkan efloresensi polimorfik yang tidak berbatas tegas."
+      }
+    },
+    {
+      "nomor": 46,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang mahasiswa, berusia 21 thn yang sedang KKN dipuncak Bogor datang ke poliklinik dgn keluhan gatal pada leher dan ketiak. Pasien merasakan keluhan ini sejak tinggal dikantor kelurahan. Pasien menyatakan bahwa pasien tidur menggunakan kasur kapuk yang ada digudang kelurahan. Pada pemfis pada leher dan ketiak pasien tampak papul- papul eritama dan ekskoriasi bekas garukan. Apakah diagnosis yang paling tepat ?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Dermatitis venenata",
+        "B": "Dermatitis kontak alergi",
+        "C": "Dermatitis insect bite",
+        "D": "Pedikulosis kapitis",
+        "E": "Pedikulosis coporis SOAL"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "● Infeksi kulit/rambut manusia oleh Pediculus hummanus var corporis/var capitis.\n● Pediculus adalah parasit obligat yang harus menghisap darah manusia untuk \nbertahan hidup\n● Siklus hidup : telur - larva - nimfa - dewasa\n● Faktor risiko\n○ Anak-anak\n○ Tempat tinggal padat (asrama, pesantren, panti asuhan)\n○ Hygene\n○ Bertukar alat pribadi (sisir, handuk, topi, bantal)\nPENDAHULUAN DIAGNOSIS KERJA:Pedikulosis \nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia;\n\nKLASIFIKASI DIAGNOSIS KERJA:Pedikulosis \nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia;\n\n● Anamnesis\n○ Gatal pada tubuh terutama di lipatan pakaian (ketiak, leher)\n○ Faktor risiko : hygene buruk (pakaian tidak dicuci, kasur tidak dijemur), daerah \nberiklim dingin\n● PF\n○ Bekas garukan berupa ekskoriasi s.d. Infeksi sekunder dengan pembesaran \nKGB\n○ Kutu tidak menempel pada manusia, hanya transien menghisap darah, \nkemudian kembali ke serat pakaian\nMANIFESTASI DIAGNOSIS KERJA:Pedikulosis corporis\nNB : gatal timbul karena ekskreta dan liur kutu saat menghisap darah\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia;\n\n● Edukasi hygene (pakaian dicuci air panas, disetrika, kasur dijemur)\n● Pe",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Dermatitis venenata disebabkan toksin serangga Paederus yang menimbulkan lesi vesikopustul linear atau kissing lesion dengan rasa perih terbakar.",
+        "B": "SALAH. Dermatitis kontak alergi umumnya memberikan lesi eritema berbatas tegas sesuai area kontak alergen tertentu, tidak khas berpredileksi di lipatan leher dan ketiak akibat kasur gudang.",
+        "C": "SALAH. Dermatitis insect bite biasanya berupa papul eritema dengan punctum sentral pada bagian kulit terbuka, bukan predileksi di leher dan ketiak terkait kasur dan pakaian.",
+        "D": "SALAH. Pedikulosis kapitis menginfestasi kulit kepala dan batang rambut kepala dengan ditemukannya telur kutu pada rambut kepala.",
+        "E": "BENAR. Pedikulosis korporis (Pediculus humanus var. corporis) menular melalui kasur atau pakaian yang tidak higienis (seperti kasur kapuk gudang), menimbulkan rasa gatal, papul eritema, dan ekskoriasi di area lipatan pakaian seperti leher dan ketiak."
+      }
+    },
+    {
+      "nomor": 47,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang anak laki-laki, berusia 11 tahun, pulang dari pondok, mengeluh gatal pada kepala. Pada kepala ditemukan banyak bentukan abu-abu mengkilat yang menempel dirambut. Beberapa teman pasien dipondok juga mengalami keluhan yang sama. Apakah obat yang paling tepat ?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Permetrin Lotio 1 %",
+        "B": "Permetrin Lotio 5 %",
+        "C": "Malation Spray 3 %",
+        "D": "Malation Spray 5 %",
+        "E": "Gameksan Krim 3 % SOAL"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Diagnosis Kerja: Pedikulosis capitis\n\n● Infeksi kulit/rambut manusia oleh Pediculus hummanus var corporis/var capitis\n● Pediculus adalah parasit obligat yang harus menghisap darah manusia untuk \nbertahan hidup\n● Siklus hidup : telur - larva - nimfa - dewasa\n● Faktor risiko\n○ Anak-anak\n○ Tempat tinggal padat (asrama, pesantren, panti asuhan)\n○ Hygene\n○ Bertukar alat pribadi (sisir, handuk, topi, bantal)\nPENDAHULUAN DIAGNOSIS KERJA:Pedikulosis \nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I\n\nKLASIFIKASI DIAGNOSIS KERJA:Pedikulosis \nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia;\n\n● Anamnesis\n○ Gatal terutama daerah oksiput dan temporal, dapat meluas → garukan → \nekskoriasi, infeksi sekunder; kepala berbau busuk (e.c. pus)\n● PF\n○ Menemukan kutu/telur di kepala pasien\n○ Telur berwarna abu-abu dan berkilat\nMANIFESTASI DIAGNOSIS KERJA:Pedikulosis kapitis\nNB : gatal timbul karena ekskreta dan liur kutu saat menghisap darah\nIlmu Penyakit Kulit dan Kelamin edisi 6, Universitas Indonesia; Panduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan \nKesehatan Primer Edisi I\n\n● Ed",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Permetrin losion 1% merupakan terapi topikal lini pertama untuk pedikulosis kapitis (ditandai gatal kepala dan telur kutu abu-abu mengkilat pada batang rambut) dengan cara dioleskan selama 10 menit lalu dibilas.",
+        "B": "SALAH. Permetrin 5% merupakan sediaan krim/losion untuk terapi skabies di seluruh tubuh, bukan untuk pedikulosis kapitis.",
+        "C": "SALAH. Sediaan standar malation untuk pedikulosis kapitis adalah losion 0,5%, bukan bentuk semprotan 3%.",
+        "D": "SALAH. Malation 5% bukan merupakan konsentrasi terapi yang digunakan untuk pedikulosis kapitis (konsentrasi terapeutik adalah 0,5%).",
+        "E": "SALAH. Gameksan (lindan) sediaannya adalah 1% (bukan krim 3%) dan kini tidak lagi direkomendasikan sebagai lini pertama karena risiko neurotoksisitas."
+      }
+    },
+    {
+      "nomor": 48,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Saat kamu PPT di NTT, seorang perempuan datang dibawa oleh kepala desa dengan mobil pick up ke puskesmas tempat bekerja. Kaki pasien tersebut sudah sebesar batang pohon pisang. Ia mengeluh kakinya sudah mulai membesar sejak bebarapa tahun terakhir. Menurut keluarga pasien ini sebabkan karena guna-guna. Dari pemeriksaan fisik didapatkan kedua kaki bengkak, dengan kulit yang mengeras. Apakah diagnosis apa yang paling tepat?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Cutaneus larva migrans",
+        "B": "Filariasis",
+        "C": "Schistosomiasis",
+        "D": "Loa - Loa",
+        "E": "Ancylostoma duodenale SOAL"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Diagnosis Kerja: Filariasis\n\n● Definisi : infeksi tropis kronik \noleh filaria cacing Wucheria \nbancrofti, Brugia malayi, dan \nBrugia timori\n● Vektor adalah nyamuk\n● Sinonim : kaki gajah/ \nelephantiasis\nPENDAHULUAN DIAGNOSIS KERJA:Filariasis \nPanduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan Kesehatan Primer Edisi I, Andrew’s Disease of the Skin 11th ed, \nFitzpatrick 8th ed, https://www.cdc.gov/dpdx/lymphaticfilariasis/index.html\n\n1. Masa prepaten\nMasuknya larva infektif hingga terjadinya mikrofilaremia (sekitar 37 bulan). \nNamun ada individu yang tidak menjadi mikrofilaremik\n1. Masa inkubasi\nMasuknya larva infektif hingga terjadi gejala klinis (6-16 bulan)\n1. Gejala klinik akut\nLimfadenitis, limfangitis, demam, malaise. KGB yang terkena biasanya unilateral. \nPasien dapat amikrofilaremiik ataupun mikrofilaremik.\n1. Gejala kronik\nTerjadi 10-15 th setelah serangan akut pertama. Mikrofilaria jarang ditemukan \npada stadium ini\nPERJALANAN \nPENYAKIT\nDIAGNOSIS KERJA:\nFilariasis \nPanduan Praktik Klinis bagi Dokter di Fasilitas Pelayanan Kesehatan Primer Edisi I\n\n● Gejala akut :\n○ Demam berulang selama 3-5 hari. \n○ Pembengkakan KGB inguinal, axila disertai eritem (limfadenitis)\n○ Inf",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Cutaneous larva migrans hanya menimbulkan lesi kulit eritematosa berkelok-kelok yang gatal di epidermis akibat larva cacing tambang hewan, bukan pembesaran tungkai kronik.",
+        "B": "BENAR. Filariasis limfatik (kaki gajah/elefantiasis) endemis di wilayah NTT dan disebabkan oleh cacing filaria yang menyumbat sistem limfatik, menyebabkan pembengkakan tungkai kronik progresif disertai penebalan dan pengerasan kulit.",
+        "C": "SALAH. Skistosomiasis umumnya bermanifestasi sebagai kelainan hepatosplenik atau urogenital serta dermatitis akut (swimmer's itch), bukan elefantiasis tungkai.",
+        "D": "SALAH. Loiasis (Loa loa) menyebabkan pembengkakan subkutan sementara (Calabar swelling) dan migrasi cacing di subkonjungtiva mata, tidak menimbulkan kaki gajah kronik.",
+        "E": "SALAH. Ancylostoma duodenale adalah cacing tambang saluran cerna yang menyebabkan anemia defisiensi besi dan keluhan gastrointestinal, bukan limfedema tungkai."
+      }
+    },
+    {
+      "nomor": 49,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki 49 th mengeluhkan munculnya bercak garis-garis putih di lidah dan pipi bagian dalam sejak 1 bulan yang lalu. Bercak putih terasa nyeri dan tidak nyaman. Pasien rutin mengkonsumsi steroid karena penyakit autoimun yang dideritanya. Pada pemeriksaan KOH (-). Pasien dulu seorang perokok berat namun sudah berhenti 10 tahun lalu. Riwayat DM tidak ada. Apa diagnosis kasus tersebut ?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Leukoplakia",
+        "B": "Liken planus oral",
+        "C": "Karsinoma sel skuamosa",
+        "D": "Kandidiasis pseudomembran",
+        "E": "Reccurent Aphtous stomatitis SOAL"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Diagnosis Kerja: Liken planus oral\n\n● Penyakit inflamasi yang menyerang kulit (fleksor), mukosa, dan folikel rambut\n● Epidemiologi : tersering pada 40-70 th\n● Patogomonik lesi primer pada liken planus (LP): papul kecil warna merah kebiruan, \nbentuk poligonal, berskuama\n● Terbagi berdasarkan bentuk morfologi\n○ Hipertrofik → plak verukosa warna merah coklat / ungu, di daerah tulang \nkering\n○ Folikular → papul seperti duri pada kulit, mukosa, dan kulit kepala\n○ Vesikular dan bulosa → vesikel dan bula tempat bekas LP\n○ Erosif dan ulseratif → pada mukosa (paling sering oral)\n○ Atrofi → jarang\nPENDAHULUAN DIAGNOSIS KERJA:Liken planus \nAndrew’s Disease of the Skin 11th ed, Fitzpatrick 8th ed\n\n● Liken planus-like eruption\n○ Secara klinis dan histologi tidak bisa dibedakan dengan LP\n○ Pencetus : emas, streptomisin, tetrasiklin, arsen, merkur, yodida, quinakrin, \ndan klorokuin\nPENDAHULUAN DIAGNOSIS KERJA:Liken planus \nAndrew’s Disease of the Skin 11th ed, Fitzpatrick 8th ed\n\nMANIFESTASI DIAGNOSIS KERJA:Liken planus oral \nAndrew’s Disease of the Skin 11th ed, Fitzpatrick 8th ed\n● Jenis\n○ Retikular (23%) → jarang simptomatik, kecuali melibatkan lidah\n○ Eritematous (37%)\n○ Ulcerative (40%) → ny",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Leukoplakia bermanifestasi sebagai plak putih tebal yang tidak nyeri dan berkaitan erat dengan kebiasaan merokok aktif, bukan garis-garis putih retikular yang nyeri pada pasien autoimun.",
+        "B": "BENAR. Liken planus oral merupakan penyakit inflamasi kronik dimediasi imun yang berkaitan dengan kondisi autoimun, khas berupa lesi garis-garis putih retikular (Wickham's striae) yang nyeri pada lidah dan mukosa bukal dengan hasil KOH negatif.",
+        "C": "SALAH. Karsinoma sel skuamosa oral umumnya tampak sebagai ulkus kronik atau massa indurasi yang mudah berdarah dan destruktif, bukan garis-garis putih bilateral di lidah dan pipi dalam.",
+        "D": "SALAH. Kandidiasis pseudomembran ditandai plak putih yang dapat dikerok meninggalkan dasar eritema berdarah serta memberikan hasil KOH positif (pseudohifa dan blastospora).",
+        "E": "SALAH. Recurrent aphthous stomatitis bermanifestasi sebagai ulkus dangkal berbentuk bulat/oval dengan dasar kekuningan dan halo eritematosa yang nyeri, bukan bercak garis-garis putih."
+      }
+    }
+  ]
+}

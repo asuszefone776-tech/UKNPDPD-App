@@ -1,0 +1,34 @@
+{
+  "pack_info": {
+    "id": "template-soal-ukmppd",
+    "judul": "Template Contoh Soal UKMPPD",
+    "tipe": "Custom",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Template standar format soal UKMPPD untuk diisi sendiri atau dihasilkan melalui prompt AI."
+  },
+  "soal": [
+    {
+      "nomor": 1,
+      "bidang": "Ilmu Penyakit Dalam",
+      "pertanyaan": "Seorang laki-laki usia 48 tahun datang ke Poliklinik Penyakit Dalam dengan keluhan sering merasa haus (polidipsia), sering kencing terutama malam hari (poliuria), dan nafsu makan bertambah namun berat badan turun 5 kg dalam 1 bulan terakhir. Pada pemeriksaan fisik didapatkan TB 165 cm, BB 78 kg, IMT 28.6 kg/m2, TD 130/80 mmHg. Pemeriksaan laboratorium menunjukkan Gula Darah Sewaktu (GDS) 245 mg/dL dan HbA1c 8.2%. Tatalaksana farmakologis lini pertama yang paling tepat untuk pasien tersebut menurut pedoman PERKENI adalah?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Metformin oral 500 mg dimulai dari dosis rendah",
+        "B": "Glibenklamid 5 mg sebelum makan pagi",
+        "C": "Insulin Glargine 10 unit malam hari",
+        "D": "Akarbosa 50 mg bersama suapan pertama",
+        "E": "Pioglitazon 15 mg satu kali sehari"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Berdasarkan Konsensus Pengelolaan dan Pencegahan Diabetes Melitus Tipe 2 di Indonesia (PERKENI), tatalaksana lini pertama pada pasien DM tipe 2 tanpa kontraindikasi (misal gangguan fungsi ginjal berat atau gangguan hepar berat) adalah modifikasi gaya hidup sehat ditambah pemberian obat antihiperglikemik oral golongan biguanid, yaitu Metformin. Metformin bekerja meningkatkan sensitivitas insulin di perifer dan menekan glukoneogenesis hepatik.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Metformin adalah obat lini pertama standar rekomendasi PERKENI untuk DM tipe 2 karena efikasi tinggi, aman terhadap berat badan, dan tidak menyebabkan hipoglikemia bila monoterapi.",
+        "B": "SALAH. Sulfonilurea (Glibenklamid) bukan pilihan lini pertama rutin karena risiko hipoglikemia lebih tinggi dan kenaikan berat badan.",
+        "C": "SALAH. Terapi insulin basal biasanya diinisiasi jika HbA1c saat diagnosis > 9% dengan gejala dekompensasi metabolik berat atau gagal kombinasi obat oral.",
+        "D": "SALAH. Akarbosa (penghambat alfa-glukosidase) lebih ditargetkan untuk hiperglikemia post-prandial dan bukan monoterapi lini 1 pilihan utama.",
+        "E": "SALAH. Tiazolidindion (Pioglitazon) bukan lini pertama dan memiliki efek samping retensi cairan."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1070 @@
+{
+  "pack_info": {
+    "id": "vosmed-stase-tht",
+    "judul": "Stase THT-KL — VOSMED",
+    "sumber": "VOSMED",
+    "tipe": "Stase",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Paket fokus Stase THT-KL VOSMED lengkap dengan kunci jawaban dan pembahasan."
+  },
+  "soal": [
+    {
+      "nomor": 1,
+      "bidang": "THT-KL",
+      "pertanyaan": "Anak laki-laki 8th datang ke poliklinik dengan keluhan tidur mengorok sejak setahun yang lalu. Pada pemeriksaan fisik didapati pembesaran tonsil T3-T3 tidak hiperemis, kripta melebar, dan detritus(+). Pemeriksaan fisik mana yg memperlihatkan adanya tonsilitis kronis?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Detritus",
+        "B": "Tidur mengorok",
+        "C": "Tidak hiperemis",
+        "D": "Pembesaran tonsil",
+        "E": "Kripta melebar SOAL"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "● Tonsilitis adalah peradangan tonsil yang merupakan bagian dari Cincin Waldeyer. \nDEFINISI Tonsilitis \nIDisease of ear, nose and throat textbook Jaypee, Buku ajar ilmu kesehatan telinga hidung tenggorok kepala leher edisi ketujuh, A; PMW. Immunology of the\nTonsils [Internet]. Immunology today. U.S. National Library of Medicine; 1998 [cited 2020Jul3]. Available from: https://pubmed.ncbi.nlm.nih.gov/9745205/\n● Cincin Waldeyer:\n1. Tonsil faringeal (adenoid)\n2. Tonsil palatina (tonsil faucial)\n3. Tonsil lingual (tonsil pangkal lidah)\n4. Tonsil tuba Eustachius / tubal /lateral band \ndinding faring / Gerlach’s tonsil)\n\n● Tonsilitis akut folikular/supurativa: infeksi menyebar hingga ke kripta dan kripta terisi \ndengan material purulen.\n● Tonsilitis akut membranosa: adanya membran diatas permukaan tonsil karena pada kripta \ntimbul titik kuning dari pus yang menyatu. Membran mudah di hapus dengan swab.\n● Tonsilitis superfisial: merupakan bagian dari faringitis generalisata, sering oleh virus.\nKLASIFIKASI Tonsilitis \nICurrent diagnosis & treatment otolaryngology head and neck surgery 3rd edition, Buku ajar ilmu kesehatan telinga hidung tenggorok kepala leher edisi ketujuh\nTonsilitis Akut To",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Detritus dapat ditemukan baik pada tonsilitis akut folikularis maupun tonsilitis kronis sehingga bukan tanda spesifik proses kronis.",
+        "B": "SALAH. Tidur mengorok merupakan gejala anamnesis akibat sumbatan jalan napas atas, bukan temuan pemeriksaan fisik khas tonsilitis kronis.",
+        "C": "SALAH. Mukosa tonsil yang tidak hiperemis hanya menunjukkan tidak adanya inflamasi akut aktif saat pemeriksaan, bukan penanda khas tonsilitis kronis.",
+        "D": "SALAH. Pembesaran tonsil T3-T3 juga dapat dijumpai pada tonsilitis akut atau hipertrofi limfoid fisiologis anak tanpa proses kronis.",
+        "E": "BENAR. Kripta yang melebar merupakan tanda khas pada pemeriksaan fisik tonsilitis kronis yang terbentuk akibat proses inflamasi berulang dan destruksi parenkim tonsil."
+      }
+    },
+    {
+      "nomor": 2,
+      "bidang": "THT-KL",
+      "pertanyaan": "Seorang laki-laki usia 26 tahun mengeluh sering pilek, nyeri tekan di pipi dan dahi sejak 3 bulan ini. Sekret yang keluar berwarna hijau kental. Pemeriksaan penunjang yang tepat?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Nasoendoskopi, roentgen waters",
+        "B": "Nasoendoskopi, komputer tomografi",
+        "C": "Komputer tomografi, roentgen waters",
+        "D": "Komputer tomografi, nasoendoskopi",
+        "E": "Roentgen waters, rontgen Caldwell SOAL"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "DEFINISI DIAGNOSA KERJA:Rhinosinusitis\n● Rhinosinusitis adalah inflamasi hidung dan paranasal sinus.\n● Adanya gangguan klirens mukosiliar dan patensi ostium sinus.\n● Semua terlibat bila ada peradangan pada hidung maka oleh Rhinology \n& Paranasal Sinus Committee 1997, memilih menggunakan \nrhinosinusitis (RS) dibandingkan dengan sinusitis, walaupun \nsebelumnya, kedua diagnosis ini dipisah.\nIDisease of ear, nose and throat textbook, Jaypee\n\nANATOMI SINUS DIAGNOSA KERJA:Rhinosinusitis\nIDisease of ear, nose and throat textbook Jaypee, Sobotta atlas of human anatomy 15th edition\n1. Sinus maxillaris\n2. Sinus ethmoidal\n3. Sinus frontal\n4. Sinus sphenoidal\n⇒ Multi sinusitis: melibatkan > 1 sinus.\n⇒ Pansinusitis: melibatkan semua sinus.\n⇒ Sinus yang sering terlibat: \nmaxillaris & ethmoid.\n\nKLASIFIKASI DIAGNOSA KERJA:Rhinosinusitis\nRhinosinusitis\nAkut: < 12 minggu Kronis: > 12 minggu\nIDisease of ear, nose and throat textbook, Jaypee\n⇒ Pernah sembuh total, bertahan > 7 hari = rhinosinusitis rekuren.\n1. Rhinosinusitis akut (durasi < 4 minggu): viral & bakterial.\n2. Rhinosinusitis subakut (durasi 4-12 minggu).\n3. Rhinosinusitis kronik (>12 minggu).\na. Dengan polip\nb. Tanpa polip\n4. Rhinosinusiti",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Foto polos Waters memiliki sensitivitas dan akurasi yang rendah untuk mengevaluasi kompleks ostiomeatal serta sinus etmoidalis dan frontalis pada rhinosinusitis kronik.",
+        "B": "BENAR. Nasoendoskopi merupakan pemeriksaan awal untuk menilai langsung meatus media dan kompleks ostiomeatal, yang dilanjutkan dengan CT scan sinus paranasal sebagai baku emas pencitraan rhinosinusitis kronik.",
+        "C": "SALAH. Foto polos Waters tidak lagi menjadi pasangan pemeriksaan utama apabila pemeriksaan CT scan sinus paranasal telah tersedia.",
+        "D": "SALAH. Urutan pemeriksaan penunjang yang tepat pada rhinosinusitis kronik dimulai dari nasoendoskopi terlebih dahulu sebelum dilakukan pencitraan CT scan.",
+        "E": "SALAH. Foto polos Waters dan Caldwell merupakan radiografi konvensional dengan detail anatomis terbatas dibandingkan nasoendoskopi dan CT scan."
+      }
+    },
+    {
+      "nomor": 3,
+      "bidang": "THT-KL",
+      "pertanyaan": "Anak 3 tahun datang dibawa ibunya karena memasukkan manik-manik ke dalam hidung. Pada pemeriksaan rinoskopi anterior didapatkan sekret mukoid dan benda bulat berwarna biru mengkilap. Alat apakah yang sebaiknya digunakan untuk ekstraksi?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Klem lurus panjang",
+        "B": "Pinset hidung",
+        "C": "Pinset anatomis",
+        "D": "Suction",
+        "E": "Ekstraktor hook SOAL"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "DEFINISI\n● Adanya benda asing pada hidung, sering terjadi pada anak-anak.\n● Makanan & material vomit juga dapat masuk ke hidung via sfingter \nnasopharynx yang inkompeten.\nIDisease of ear, nose and throat textbook, Jaypee\nBenda asing\nHidup: seranggaBenda mati\nNon-organik: kertas, kapur, kancing, \nkelereng, batrai, manik-manik\nOrganik: biji-bijian, makanan, \nmaterial vomit\nDIAGNOSA KERJA:\nForeign body nose\n\n● Riwayat adanya kemasukan benda asing di hidung.\n● Bersin, nose block/ hidung tersumbat, perdarahan. \n● Unilateral foul smelling nasal discharge/ bau tidak sedap dari sekret \nhidung, dengan atau tanpa blood staining/ bercak darah.\nGEJALA KLINIS DIAGNOSA KERJA:Foreign body nose\nIDisease of ear, nose and throat textbook, Jaypee\n\n● Otoskopi: \n1. Cavum nasi tampak hiperemis dan terlihat sekret mukopurulen, \nkadang dapat bercampur darah dan tidak.\n2. Terlihat adanya benda asing pada hidung.\nPF\nIDisease of ear, nose and throat textbook, Jaypee\nDIAGNOSA KERJA:\nForeign body nose\n\n1. X-ray kepala\n1. CT-scan kepala & sinus\nPP\nIDisease of ear, nose and throat textbook, Jaypee\nDIAGNOSA KERJA:\nForeign body nose\n\n● Bila benda asing tidak dikeluarkan, \nmaka dapat menyebabkan:\n1. Infeksi nasal &",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Klem lurus panjang berisiko tergelincir pada permukaan licin manik-manik dan justru mendorong benda asing lebih jauh ke posterior.",
+        "B": "SALAH. Pinset hidung hanya efektif untuk benda asing lunak atau pipih seperti kapas dan kertas, bukan benda bulat keras.",
+        "C": "SALAH. Pinset anatomis tidak dapat mencengkeram benda asing bulat yang licin secara aman sehingga berisiko menyebabkan aspirasi ke nasofaring.",
+        "D": "SALAH. Suction hanya efektif untuk menyedot sekret cair atau benda kecil lunak, bukan untuk mengekstraksi manik-manik bulat yang tersangkut.",
+        "E": "BENAR. Ekstraktor hook (pengait tumpul) diselipkan melewati bagian belakang benda asing bulat dan licin untuk menariknya keluar ke anterior tanpa mendorongnya ke arah nasofaring."
+      }
+    },
+    {
+      "nomor": 4,
+      "bidang": "THT-KL",
+      "pertanyaan": "Seorang anak 2 tahun datang dengan keluhan hidung berbau sejak 3 hari, demam 1 hari ini. Riwayat sakit yang sama 1 minggu lalu, dibawa ke dokter dan membaik dengan obat. Pemeriksaan rhinoskopi anterior didapatkan sekret kental di hidung kanan. Tatalaksana yang tepat untuk kasus tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Ekstraksi korpus alienum",
+        "B": "Irigasi sinus",
+        "C": "Pemberian antibiotik",
+        "D": "Pemberian nasal dekongestan",
+        "E": "Pemberian steroid SOAL"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "DEFINISI DIAGNOSA KERJA:Rhinosinusitis\n● Sinusitis: salah satu keluhan kesehatan paling umum yang mengarah ke \nkunjungan dokter, serta salah satu penyebab utama diberikannya obat \nresep antibiotik, dimana pasien akan merasa lebih nyaman setelahnya.\n● (+) Imobilitas siliaris → peningkatan viskositas lendir → menghambat \ndrainase. Bakteri masuk ke dalam sinus dengan batuk & hembusan \nhidung. Sinusitis bakteri biasanya terjadi setelah infeksi saluran \npernapasan atas & gejala yang memburuk setelah 5 hari / gejala \npersisten setelah 10 hari.\nIA; SB Sinusitis [Internet]. Statpearls publishing. U.S. National Library of Medicine; 2020 [cited 2020Jul5]. Available from:\nhttps://www.ncbi.nlm.nih.gov/books/NBK470383/\n\nDEFINISI DIAGNOSA KERJA:Rhinosinusitis\n● Rhinosinusitis adalah inflamasi hidung dan paranasal sinus.\n● Adanya gangguan klirens mukosiliar dan patensi ostium sinus.\n● Semua terlibat bila ada peradangan pada hidung maka oleh Rhinology \n& Paranasal Sinus Committee 1997, memilih menggunakan \nrhinosinusitis (RS) dibandingkan dengan sinusitis, walaupun \nsebelumnya, kedua diagnosis ini dipisah.\nIDisease of ear, nose and throat textbook, Jaypee\n\nANATOMI SINUS DIAGNOSA KERJA:Rhinosinusit",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Pemeriksaan rinoskopi anterior hanya menemukan sekret kental tanpa visualisasi benda asing sehingga ekstraksi korpus alienum tidak terindikasi.",
+        "B": "BENAR. Pada kasus rhinosinusitis anak dengan sekret kental persisten yang mengalami kekambuhan setelah pengobatan sebelumnya, irigasi sinus/nasal berperan penting membersihkan akumulasi sekret mukopurulen dan memulihkan klirens mukosiliar.",
+        "C": "SALAH. Pemberian antibiotik tunggal kurang memadai apabila tidak disertai pembersihan sekret kental yang menyumbat drainase sinus setelah terapi sebelumnya gagal bertahan.",
+        "D": "SALAH. Dekongestan nasal topikal tidak dianjurkan pada anak usia 2 tahun karena risiko efek samping sistemik serta tidak membersihkan sekret kental.",
+        "E": "SALAH. Kortikosteroid tidak mengatasi akumulasi sekret mukopurulen dan tidak tepat sebagai terapi utama pada infeksi akut yang sedang berlangsung."
+      }
+    },
+    {
+      "nomor": 5,
+      "bidang": "THT-KL",
+      "pertanyaan": "Seorang laki-laki usia 20 th datang dengan keluhan hidung tersumbat secara bergantian, Sekret cair dan jernih. Keluhan terutama dirasakan setiap pagi hari dan saat terkena debu. Ibu pasien memiliki riwayat sesak bila mengkonsumsi ikan laut. Diagnosa pada pasien ini adalah?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Rhinitis alergi",
+        "B": "Rhinitis viral",
+        "C": "Sinusitis",
+        "D": "Sindroma kobener",
+        "E": "Rhinitis vasomotor SOAL"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "DEFINISI\n● Rhinitis alergi: gangguan gejala hidung yang disebabkan oleh inflamasi yang \ndimediasi oleh IgE setelah paparan alergen, berkaitan dengan asthma (45%).\n● Patogenesis: mediasi IgE allergen spesifik, stimuli (perubahan cuaca-emosi-\npolusi) → sel mast (sekresi mediator kimia-histamin, \nprostaglandin,leukotrienes) & penurunan rasio cAMP/cGMP → peningkatan \npermeabilitas vaskular & vasodilatasi (edema jaringan & obstruksi nasal) → \nkontraksi otot polos (bronkospasme) & stimulasi sekresi \nkelenjar(rhinorrhea).\nIDisease of ear, nose and throat textbook, Jaypee\nDIAGNOSA KERJA:\nRhinitis alergi\n\nPATOFISIOLOGI\n● 2 fase, dimana tahap sensitisasi diikuti oleh tahap provokasi/reaksi alergi:\n1. Immediate phase allergic reaction / RAFC-Reaksi alergi fase cepat:\nBerlangsung 1 jam sejak kontak dengan alergen.\n1. Late phase allergic reaction / RAFL-Reaksi alergi fase lambat:\nBerlangsung 2-4 jam dengan puncak 6-8jam setelah paparan, bertahan hingga 24-48 jam.\n● Kontak 1st → sensitisasi, makrofag/monosit (APC) menangkap alergen → antigen fragmen \npendek peptida (+ HLA kelas II → MHC kelas II) → disensitasi oleh Th0/T helper → IL1 \ndilepas → Th0 proliferasi menjadi Th1&2. Th2 → IL3,4,5,13 (IL",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Keluhan hidung tersumbat bergantian dengan sekret cair jernih yang memberat di pagi hari serta saat terpajan debu disertai riwayat atopi keluarga merupakan manifestasi khas rhinitis alergi yang dimediasi IgE.",
+        "B": "SALAH. Rhinitis viral bersifat akut dengan gejala prodromal infeksi seperti demam atau nyeri tenggorok dan tidak berkaitan dengan paparan debu maupun riwayat atopi.",
+        "C": "SALAH. Sinusitis ditandai oleh sekret mukopurulen kental, nyeri tekan pada wajah, dan sering disertai demam atau gangguan penghidu.",
+        "D": "SALAH. Sindrom Koebner merupakan fenomena munculnya lesi kulit pada area trauma dalam bidang dermatologi, bukan diagnosis kelainan hidung.",
+        "E": "SALAH. Rhinitis vasomotor merupakan rinitis nonalergi yang dicetuskan perubahan suhu, kelembapan, atau iritan tanpa riwayat atopi keluarga maupun alergen debu yang spesifik."
+      }
+    },
+    {
+      "nomor": 6,
+      "bidang": "THT-KL",
+      "pertanyaan": "Seorang laki-laki usia 35 tahun datang dengan keluhan pilek sejak 2 minggu yang lalu. Hidung tersumbat dan dirasakan nyeri pada wajah. Tenggorok terasa berlendir(+). Demam dan kadang disertai batuk. Pemeriksaan fisik TTV dbn. Didapatkan konka hiperemis, sekret mukopurulen di meatus media media dan nyeri ketok wajah. Diagnosa pada pasien ini?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Faringitis akut",
+        "B": "Rhinitis kronik",
+        "C": "Rhinitis akut",
+        "D": "Rhinosinusitis akut",
+        "E": "Rhinitis alergi SOAL"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "DEFINISI DIAGNOSA KERJA:Rhinosinusitis\n● Rhinosinusitis adalah inflamasi hidung dan paranasal sinus.\n● Adanya gangguan klirens mukosiliar dan patensi ostium sinus.\n● Semua terlibat bila ada peradangan pada hidung maka oleh Rhinology \n& Paranasal Sinus Committee 1997, memilih menggunakan \nrhinosinusitis (RS) dibandingkan dengan sinusitis, walaupun \nsebelumnya, kedua diagnosis ini dipisah.\nIDisease of ear, nose and throat textbook, Jaypee\n\nANATOMI SINUS DIAGNOSA KERJA:Rhinosinusitis\nIDisease of ear, nose and throat textbook Jaypee, Sobotta atlas of human anatomy 15th edition\n1. Sinus maxillaris\n2. Sinus ethmoidal\n3. Sinus frontal\n4. Sinus sphenoidal\n⇒ Multi sinusitis: melibatkan > 1 sinus\n⇒ Pansinusitis: melibatkan semua sinus\n⇒ Sinus yang sering terlibat: \nmaxillaris & ethmoid\n\nKLASIFIKASI DIAGNOSA KERJA:Rhinosinusitis\nRhinosinusitis\nAkut: < 12 minggu Kronis: > 12 minggu\nIDisease of ear, nose and throat textbook, Jaypee\n⇒ Pernah sembuh total, bertahan > 7 hari = rhinosinusitis rekuren\n1. Rhinosinusitis akut (durasi < 4 minggu): viral & bakterial\n2. Rhinosinusitis subakut (durasi 4-12 minggu)\n3. Rhinosinusitis kronik (>12 minggu)\na. Dengan polip\nb. Tanpa polip\n4. Rhinosinusitis akut ",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Faringitis akut bermanifestasi utama sebagai nyeri telan dan hiperemis faring tanpa nyeri ketok wajah ataupun sekret mukopurulen di meatus media.",
+        "B": "SALAH. Rhinitis kronik berlangsung lebih dari 12 minggu tanpa temuan khas nyeri ketok sinus dan sekret purulen di meatus media.",
+        "C": "SALAH. Rhinitis akut umumnya berlangsung singkat kurang dari 10 hari tanpa menimbulkan nyeri ketok wajah dan sekret mukopurulen meatus media.",
+        "D": "BENAR. Gejala hidung tersumbat, sekret mukopurulen, nyeri wajah, post-nasal drip, dan demam selama 2 minggu disertai temuan sekret mukopurulen di meatus media serta nyeri ketok wajah menegakkan diagnosis rhinosinusitis akut.",
+        "E": "SALAH. Rhinitis alergi ditandai sekret serosa encer, bersin berulang, gatal hidung, dan konka livid tanpa nyeri ketok wajah maupun sekret mukopurulen."
+      }
+    },
+    {
+      "nomor": 7,
+      "bidang": "THT-KL",
+      "pertanyaan": "Laki-laki usia 25 tahun mengeluhkan nyeri hidung sebelah kanan setelah terkena tinju temannya. Pada rinoskopi anterior tampak septum bengkak, hiperemis, dan fluktuatif. Setelah dilakukan pungsi didapatkan berisi darah. Apa komplikasi yang dapat muncul pada pasien?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Vestibulitis",
+        "B": "Sinusitis",
+        "C": "Abses septum",
+        "D": "Perforasi septum",
+        "E": "Polip SOAL"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "DEFINISI\n● Hidung adalah struktur wajah yang paling sering terluka.\n● Hematoma septum adalah hasil dari perdarahan, sering bilateral tapi dapat juga terjadi \nsecara unilateral, diantara subperichondrial plane dari septum. Bila dibiarkan dapat \nmenyebabkan fibrosis kartilago septum diikuti dengan nekrosis dan perforasi dalam 3-4 \nhari. Hilangnya bantuan struktural mengarah ke kolaps dari septum menghasilkan \ndeformitas saddle nose dari dorsum nasal dan retraksi dari columella. \n● Koleksi perdarahan dibawah mucoperichondrium atau mucoperiosteum dari nasal septum.\nDIAGNOSA KERJA:\nHematoma septum\nICurrent diagnosis & treatment 3rd edition, Disease of ear nose and throat, Nasal septal hematoma. [Internet]. NCBI [cited 2020Jul10]. Available\nfrom:https://www.ncbi.nlm.nih.gov/books/NBK470247/\n\nETIOLOGI DIAGNOSA KERJA:Hematoma septum\nGEJALA KLINIS\nObstruksi nasal bilateral, nyeri hidung/kepala, rasa tertekan pada nasal bridge.\n1. Nasal trauma: cedera olahraga/pekerjaan, kecelakaan, serangan. Cedera \nkecil sudah dapat menyebabkan hematoma septum bila pada anak-anak.\n2. Operasi septal: hematoma septum iatrogenik dapat timbul sebagai \nkomplikasi dari operasi hidung seperti koreksi septum, pemb",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Vestibulitis adalah infeksi kulit atau folikel rambut pada vestibulum nasi anterior dan bukan komplikasi langsung dari hematoma septum subperikondrial.",
+        "B": "SALAH. Sinusitis bukan merupakan komplikasi langsung dari penumpukan darah di ruang subperikondrial septum nasi akibat trauma tumpul.",
+        "C": "BENAR. Hematoma septum nasi pascatrauma yang tidak segera dievakuasi menjadi media pertumbuhan bakteri yang baik sehingga komplikasi tersering yang segera muncul adalah abses septum.",
+        "D": "SALAH. Perforasi septum merupakan komplikasi lanjut yang terjadi setelah abses septum menyebabkan iskemia dan nekrosis kartilago septum.",
+        "E": "SALAH. Polip nasi merupakan massa mukosa jinak akibat inflamasi kronis dan bukan komplikasi akut dari trauma atau hematoma septum."
+      }
+    },
+    {
+      "nomor": 8,
+      "bidang": "THT-KL",
+      "pertanyaan": "Seorang wanita 32 tahun datang dengan keluhan hidung gatal dan sering bersin-bersin sejak 1 tahun yang lalu. Dari hidung keluar cairan encer yang dirasakan terus menerus setiap hari sampai mengganggu konsentrasi saat bekerja. Pemeriksaan hidung didapatkan kavum nasi sempit, konka oedem, tidak terdapat cairan serosa. Diagnosis:",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Rhinitis alergi intermiten sedang",
+        "B": "Rhinitis alergi persisten sedang-berat",
+        "C": "Rhinitis alergi persisten ringan",
+        "D": "Rhinitis alergi persisten sedang",
+        "E": "Rhinitis alergi persisten berat SOAL"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "DEFINISI\n● Rhinitis alergi: gangguan gejala hidung yang disebabkan oleh inflamasi yang \ndimediasi oleh IgE setelah paparan alergen, berkaitan dengan asthma (45%).\n● Patogenesis: mediasi IgE allergen spesifik, stimuli (perubahan cuaca-emosi-\npolusi) → sel mast (sekresi mediator kimia-histamin, \nprostaglandin,leukotrienes) & penurunan rasio cAMP/cGMP → peningkatan \npermeabilitas vaskular & vasodilatasi (edema jaringan & obstruksi nasal) → \nkontraksi otot polos (bronkospasme) & stimulasi sekresi \nkelenjar(rhinorrhea).\nIDisease of ear, nose and throat textbook, Jaypee\nDIAGNOSA KERJA:\nRhinitis alergi\n\nPATOFISIOLOGI\n● 2 fase, dimana tahap sensitisasi diikuti oleh tahap provokasi/reaksi alergi:\n1. Immediate phase allergic reaction / RAFC-Reaksi alergi fase cepat:\nBerlangsung 1 jam sejak kontak dengan alergen.\n1. Late phase allergic reaction / RAFL-Reaksi alergi fase lambat:\nBerlangsung 2-4 jam dengan puncak 6-8jam setelah paparan, bertahan hingga 24-48 jam.\n● Kontak 1st → sensitisasi, makrofag/monosit (APC) menangkap alergen → antigen fragmen \npendek peptida (+ HLA kelas II → MHC kelas II) → disensitasi oleh Th0/T helper → IL1 \ndilepas → Th0 proliferasi menjadi Th1&2. Th2 → IL3,4,5,13 (IL",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Klasifikasi intermiten hanya digunakan bila gejala berlangsung kurang dari 4 hari per minggu atau kurang dari 4 minggu berturut-turut.",
+        "B": "BENAR. Berdasarkan klasifikasi ARIA, gejala yang muncul setiap hari selama 1 tahun (>4 hari/minggu dan >4 minggu) dikategorikan sebagai persisten, sementara adanya gangguan konsentrasi saat bekerja menunjukkan derajat sedang-berat.",
+        "C": "SALAH. Derajat ringan hanya berlaku apabila gejala rhinitis alergi tidak mengganggu tidur, aktivitas sehari-hari, sekolah, maupun pekerjaan.",
+        "D": "SALAH. Dalam klasifikasi ARIA, derajat keparahan tidak dibagi menjadi kategori sedang tersendiri melainkan digabung menjadi sedang-berat.",
+        "E": "SALAH. Klasifikasi ARIA menyatukan derajat sedang dan berat menjadi satu kelompok sedang-berat ketika gejala sudah mengganggu aktivitas harian atau pekerjaan."
+      }
+    },
+    {
+      "nomor": 9,
+      "bidang": "THT-KL",
+      "pertanyaan": "Pasien datang dengan keluhan hidung tersumbat sejak 10 hari yang lalu, satu sisi, bergantian kiri dan kanan tergantung posisi tidur pasien. Selain itu pasien juga mengeluh keluar ingus kadang sedikit kental, jarang disertai bersin dan tidak disertai gatal pada mata. Pasien tidak memiliki riwayat alergi di keluarga. Diagnosis yang mungkin pada pasien ini adalah",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Rhinitis vasomotor",
+        "B": "Rhinitis akut",
+        "C": "Laryngitis akut",
+        "D": "Rhinitis alergi",
+        "E": "Rhinitis sika SOAL"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "DEFINISI\n● Rhinitis vasomotor: merupakan bagian dari rhinitis non-alergik.\n● 10% rekuren kronik.\n● Keadaan rhinitis tanpa adanya infeksi, alergi, eosinofilia, perubahan hormonal, \npajanan obat.\n● Rhinitis nonalergi kronis sering dikaitkan dengan kondisi lain seperti sakit \nkepala, disfungsi tabung eustachius, polip hidung, apnea tidur obstruktif, dan \nbatuk kronis. Gejala ini dapat secara signifikan mempersulit manajemen dan \nmerusak kualitas hidup, terutama gangguan bernafas saat tidur.\nDIAGNOSA KERJA:\nRhinitis vasomotor\nIDisease of ear, nose and throat textbook Jaypee, Buku ajar ilmu kesehatan telinga hidung tenggorok kepala leher edisi ketujuh\n\nKAITAN DENGAN POSISI TIDUR\n● Resistensi nasal airflow: dinamik, faktor: struktur piramid nasal, nasal septum, katup \nnasal, & jaringan mukosa turbinate. Faktor-faktor ini memiliki respon terhadap \nperubahan posisi, lingkungan, emosi, siklus nasal, & pengaruh vasomotor lain.\n● Siklus nasal: fenomena vasomotor normal karena pembesaran mukosa turbinate di \nsatu sisi hidung saat vasokonstriksi di sisi yang berlawanan. Siklus terjadi setiap 90 \nmenit dari satu sisi ke sisi lain (bergantian). Normalnya, total nasal resistensi tidak \nberubah sel",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Rhinitis vasomotor memiliki gejala dominan berupa hidung tersumbat bergantian sesuai posisi tidur akibat kongesti pembuluh darah konka yang dipengaruhi gravitasi, tanpa gejala alergi maupun riwayat atopi keluarga.",
+        "B": "SALAH. Rhinitis akut umumnya disebabkan infeksi virus dengan perjalanan penyakit singkat disertai gejala infeksi saluran napas atas lainnya, bukan sumbatan bergantian sesuai posisi tidur.",
+        "C": "SALAH. Laringitis akut menimbulkan gejala utama suara serak atau disfonia akibat peradangan laring, bukan keluhan hidung tersumbat.",
+        "D": "SALAH. Rhinitis alergi ditandai oleh bersin berulang, sekret cair, gatal pada mata atau hidung, serta riwayat atopi yang seluruhnya tidak ditemukan pada pasien ini.",
+        "E": "SALAH. Rhinitis sika ditandai mukosa hidung yang kering berkrusta disertai riwayat epistaksis ringan akibat berkurangnya produksi sekret kelenjar mukosa."
+      }
+    },
+    {
+      "nomor": 10,
+      "bidang": "THT-KL",
+      "pertanyaan": "Laki laki 11 tahun datang dengan keluhan demam disertai batuk dan pilek dengan sekret yg purulen dan berbau. Memiliki riwayat sejak usia 5 tahun sering batuk pilek dengan sekret yg bening. Pada pemeriksaan di dapatkan demam 38 derajat, nyeri serta kemerahan pada pipi kanan, pada RA di dapatkan sekret purulen pada meatus nasi kanan. Penyebab tersering adalah",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Haemophilus influenzae",
+        "B": "Streptococcus pneumonia",
+        "C": "Staphylococcus aureus",
+        "D": "Pseudomonas  aeruginosa",
+        "E": "Moraxella catarrhalis SOAL"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "DEFINISI DIAGNOSA KERJA:Rhinosinusitis\n● Rhinosinusitis adalah inflamasi hidung dan paranasal sinus.\n● Adanya gangguan klirens mukosiliar dan patensi ostium sinus.\n● Semua terlibat bila ada peradangan pada hidung maka oleh Rhinology \n& Paranasal Sinus Committee 1997, memilih menggunakan \nrhinosinusitis (RS) dibandingkan dengan sinusitis, walaupun \nsebelumnya, kedua diagnosis ini dipisah.\nIDisease of ear, nose and throat textbook, Jaypee\n\nANATOMI SINUS DIAGNOSA KERJA:Rhinosinusitis\nIDisease of ear, nose and throat textbook Jaypee, Sobotta atlas of human anatomy 15th edition\n1. Sinus maxillaris\n2. Sinus ethmoidal\n3. Sinus frontal\n4. Sinus sphenoidal\n⇒ Multi sinusitis: melibatkan > 1 sinus.\n⇒ Pansinusitis: melibatkan semua sinus.\n⇒ Sinus yang sering terlibat: \nmaxillaris & ethmoid.\n\nKLASIFIKASI DIAGNOSA KERJA:Rhinosinusitis\nRhinosinusitis\nAkut: < 12 minggu Kronis: > 12 minggu\nIDisease of ear, nose and throat textbook, Jaypee\n⇒ Pernah sembuh total, bertahan > 7 hari = rhinosinusitis rekuren.\n1. Rhinosinusitis akut (durasi < 4 minggu): viral & bakterial.\n2. Rhinosinusitis subakut (durasi 4-12 minggu).\n3. Rhinosinusitis kronik (>12 minggu).\na. Dengan polip\nb. Tanpa polip\n4. Rhinosinusiti",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. *Haemophilus influenzae* merupakan penyebab tersering kedua pada rhinosinusitis bakterial akut setelah *Streptococcus pneumoniae*.",
+        "B": "BENAR. *Streptococcus pneumoniae* merupakan patogen bakteri penyebab tersering pada rhinosinusitis bakterial akut baik pada anak-anak maupun dewasa.",
+        "C": "SALAH. *Staphylococcus aureus* lebih banyak dikaitkan dengan rhinosinusitis kronik atau infeksi nosokomial dibandingkan rhinosinusitis akut komunitas.",
+        "D": "SALAH. *Pseudomonas aeruginosa* umumnya ditemukan pada kasus sinusitis pasien imunokompromais, penggunaan selang nasogastrik/ventilator, atau fibrosis kistik.",
+        "E": "SALAH. *Moraxella catarrhalis* menempati urutan ketiga sebagai penyebab rhinosinusitis bakterial akut setelah *Streptococcus pneumoniae* dan *Haemophilus influenzae*."
+      }
+    },
+    {
+      "nomor": 11,
+      "bidang": "THT-KL",
+      "pertanyaan": "Pasien usia 60 tahun datang dengan keluhan mimisan profuse sejak 2 jam yang lalu sebanyak 2 gelas aqua, mimisan muncul tiba2, darah juga mengalir di tenggorokan, HT +. Arteri apa yang ruptur?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Arteri palatine major",
+        "B": "Arteri sfenopalatina",
+        "C": "Arteri ethmoid anterior",
+        "D": "Arteri labialis superior",
+        "E": "Arteri radialis SOAL"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "DEFINISI\nIDisease of ear, nose and throat textbook, Jaypee\n● Epistaxis: perdarahan dari hidung, disebut juga mimisan / nose bleed.\n● Setidaknya, 50% populasi pernah mengalami mimisan di hidupnya.\n● Anak sering epistaxis anterior, sedangkan lansia epistaxis posterior profuse.\n● Epistaxis lebih banyak terjadi pada pria dibandingkan wanita, tapi setelah \nusia > 50 tahun, gender tidak mempengaruhi lagi.\nEPIDEMIOLOGI\nEpistaxis\n\nETIOLOGI\nIDisease of ear, nose and throat textbook, Jaypee\nEpistaxis\n\nKLASIFIKASI \nIDisease of ear, nose and throat textbook, Jaypee\nEpistaxis\nAnterior Posterior\nEpistaxis\n\nEPISTAXIS ANTERIOR\nIDisease of ear, nose and throat textbook, Jaypee\n● Sumber perdarahan: Little’s area / Kiesselbach’s Plexus: di anterior inferior nasal \nseptum, disupply oleh cabang dari A. karotis eksternal & internal. \n● Terbentuk dari 4 cabang arteri → anastomosis:\n1. Anterior ethmoidal \n2. Cabang septum dari superior labial \n3. Cabang septum dari sphenopalatine\n4. Greater palatine\n● Darah cepat kering karena (+) inspiratory current.\n\nEPISTAXIS POSTERIOR DIAGNOSA KERJA:Epistaxis posterior\n● Sumber perdarahan: Plexus woodruff \n1. Arteri pharyngeal\n2. Arteri nasalis posterior → \nA.sfenopal",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Arteri palatina mayor membentuk pleksus Kiesselbach di septum bagian anterior sehingga lebih berkaitan dengan epistaksis anterior.",
+        "B": "BENAR. Epistaksis posterior profuse pada pasien lansia dengan hipertensi dan darah yang mengalir ke tenggorokan umumnya disebabkan oleh rupturnya cabang arteri sfenopalatina pada pleksus Woodruff.",
+        "C": "SALAH. Arteri etmoidalis anterior memperdarahi bagian anterosuperior rongga hidung dan bukan penyebab utama epistaksis posterior masif akibat hipertensi pada lansia.",
+        "D": "SALAH. Cabang septal arteri labialis superior berada di septum bagian anterior yang berperan pada epistaksis anterior ringan.",
+        "E": "SALAH. Arteri radialis merupakan pembuluh darah ekstremitas atas sehingga tidak berperan dalam vaskularisasi rongga hidung."
+      }
+    },
+    {
+      "nomor": 12,
+      "bidang": "THT-KL",
+      "pertanyaan": "Tindakan apa yang harus dilakukan untuk pasien di atas?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Tampon anterior",
+        "B": "Tampon bellocq",
+        "C": "Pasang kasa di cavum nasi",
+        "D": "Tampon anterior dan posterior",
+        "E": "Berikan asam traneksamat SOAL"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "DEFINISI\nIDisease of ear, nose and throat textbook, Jaypee\n● Epistaxis: perdarahan dari hidung, disebut juga mimisan / nose bleed.\n● Setidaknya, 50% populasi pernah mengalami mimisan di hidupnya.\n● Anak sering epistaxis anterior, sedangkan lansia epistaxis posterior profuse.\n● Epistaxis lebih banyak terjadi pada pria dibandingkan wanita, tapi setelah \nusia > 50 tahun, gender tidak mempengaruhi lagi.\nEPIDEMIOLOGI\nEpistaxis\n\nETIOLOGI\nIDisease of ear, nose and throat textbook, Jaypee\nEpistaxis\n\nKLASIFIKASI \nIDisease of ear, nose and throat textbook, Jaypee\nEpistaxis\nAnterior Posterior\nEpistaxis\n\nEPISTAXIS POSTERIOR DIAGNOSA KERJA:Epistaxis posterior\n● Sumber perdarahan: Plexus woodruff \n1. Arteri pharyngeal\n2. Arteri nasalis posterior → \nA.sfenopalatina\n1. Arteri ethmoidalis posterior\n● Perdarahan biasa lebih hebat (jumlah darah banyak) dan jarang dapat berhenti \nsendiri, sering ditemukan pada pasien dengan hipertensi, arteriosklerosis atau \npasien dengan penyakit kardiovaskular karena pecahnya arteri sfenopalatina.\nIDisease of ear, nose and throat textbook Jaypee, Buku ajar ilmu kesehatan telinga hidung tenggorok kepala leher edisi ketujuh\n\nPENDEKATAN DIAGNOSIS \n- ANAMNESIS\nIDisease ",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Tampon anterior saja tidak dapat menjangkau dan menekan sumber perdarahan yang berada di kavum nasi bagian posterior atau nasofaring.",
+        "B": "BENAR. Tatalaksana mekanik standar untuk menghentikan perdarahan aktif pada epistaksis posterior yang masif adalah pemasangan tampon posterior berupa tampon Bellocq.",
+        "C": "SALAH. Pemasangan kasa biasa di kavum nasi tidak memberikan penekanan yang adekuat terhadap sumber perdarahan arteri di bagian posterior.",
+        "D": "SALAH. Meskipun dalam praktik klinis tampon posterior sering dikombinasikan dengan tampon anterior, tindakan spesifik utama yang dituju untuk mengatasi sumber perdarahan posterior adalah tampon Bellocq.",
+        "E": "SALAH. Pemberian asam traneksamat hanya berperan sebagai terapi adjuvan antifibrinolitik dan tidak mampu menghentikan perdarahan arteri masif tanpa tamponade mekanik."
+      }
+    },
+    {
+      "nomor": 13,
+      "bidang": "THT-KL",
+      "pertanyaan": "Seorang laki-laki berusia 17 tahun datang ke praktek dokter umum dengan keluhan mimisan massif dan sering berulang sejak usia 13 tahun. Keluhan disertai hidung tersumbat. Pada pemeriksaan rinoskopi posterior didapatkan massa tumor lunak, konsistensi kenyal, warna putih keabu-abuan. Pada pemeriksaan radiologi diperoleh massa jaringan lunak pada nasofaring yang menonjol pada rongga hidung. Diagnosanya adalah?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Ca tonsil",
+        "B": "Polip nasi",
+        "C": "Antrokoanal polip",
+        "D": "Ca nasofaring",
+        "E": "Angiofibroma nasofaring juvenile SOAL"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "● Angiofibroma nasofaring juvenile adalah tumor jinak yang umumnya berasal dari kavitas \nhidung dinding posterolateral, di level foramen sfenopalatina, sering ekstensi awal ke \ndalam fossa pterygopalatina, kemudian ekstensi ke nasofaring. Tumor biasanya besar.\n● Tumor jinak pembuluh darah di nasofaring yang secara histologis jinak namun secara klinis \nbersifat ganas, karena memiliki kemampuan destruksi tulang & meluas ke jaringan sekitar \nseperti ke sinus paranasal, pipi, mata, dan tengkorak. Sangat mudah berdarah dan \nperdarahan sulit dihentikan karena memiliki vaskularisasi yang tinggi.\n● Biasanya terjadi pada pria usia muda - remaja (usia 10-25 tahun)\nDEFINISI DIAGNOSA KERJA:\nAngiofibroma nasofaring juvenile\nICurrent diagnosis & treatment 3rd edition, Disease of ear nose and throat, Buku ajar ilmu kesehatan telinga\nhidung tenggorok kepala leher edisi ketujuh\n\n● Penyebab pasti belum diketahui.\n● Penyebab memungkinkan:\n1. Gangguan primer axis pituitary-gonadal.\n2. Tumor eksklusif pada pria remaja, jadi diduga adanya dependensi testosterone.\n3. Hamartomatous nidus dari jaringan vaskular di nasofaring yang diaktivasi saat pubertas.\n● Angiofibroma memiliki banyak vaskular dan jaringa",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Karsinoma tonsil lebih sering terjadi pada usia dewasa dengan lesi massa berulkus di daerah orofaring/tonsil, bukan di nasofaring.",
+        "B": "SALAH. Polip nasi tampak sebagai massa pucat bertangkai di meatus media dan tidak menimbulkan epistaksis masif berulang sejak usia remaja.",
+        "C": "SALAH. Polip antrokoanal berasal dari sinus maksilaris menuju koana dan tidak bersifat hipervaskular sehingga jarang menyebabkan mimisan masif berulang.",
+        "D": "SALAH. Karsinoma nasofaring umumnya menyerang usia dewasa dengan gejala limfadenopati servikal serta defisit saraf kranial, bukan eksklusif pada remaja laki-laki dengan massa kenyal sejak pubertas.",
+        "E": "BENAR. Remaja laki-laki dengan riwayat epistaksis masif berulang, sumbatan hidung progresif, serta massa kenyal putih keabu-abuan di nasofaring yang menonjol ke rongga hidung sangat khas untuk angiofibroma nasofaring juvenil."
+      }
+    },
+    {
+      "nomor": 14,
+      "bidang": "THT-KL",
+      "pertanyaan": "Seorang laki-laki usia 26 th datang ke puskesmas dengan keluhan nyeri saat menelan sejak 4 hari yang lalu. Nyeri disertai demam. Pemeriksaan temp axilla 37.8oC, tanda vital yang lain dalam batas normal. Pemeriksaan fisik faring tampak tonsil membengkak T3-T3 dan hiperemis dan kripte yang melebar. Apa diagnosis pasien ini?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Faringitis akut",
+        "B": "Tonsilitis kronis",
+        "C": "Tonsilitis akut",
+        "D": "Faringitis kronis eksaserbasi akut",
+        "E": "Tonsilitis kronis eksaserbasi akut SOAL"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "● Tonsilitis adalah peradangan tonsil yang merupakan bagian dari Cincin Waldeyer. \nDEFINISI Tonsilitis \nIDisease of ear, nose and throat textbook Jaypee, Buku ajar ilmu kesehatan telinga hidung tenggorok kepala leher edisi ketujuh, A; PMW. Immunology of the\nTonsils [Internet]. Immunology today. U.S. National Library of Medicine; 1998 [cited 2020Jul3]. Available from: https://pubmed.ncbi.nlm.nih.gov/9745205/\n● Cincin Waldeyer:\n1. Tonsil faringeal (adenoid)\n2. Tonsil palatina (tonsil faucial)\n3. Tonsil lingual (tonsil pangkal lidah)\n4. Tonsil tuba Eustachius / tubal /lateral band \ndinding faring / Gerlach’s tonsil)\n\n● Tonsilitis akut folikular/supurativa: infeksi menyebar hingga ke kripta dan kripta terisi \ndengan material purulen.\n● Tonsilitis akut membranosa: adanya membran diatas permukaan tonsil karena pada kripta \ntimbul titik kuning dari pus yang menyatu. Membran mudah di hapus dengan swab.\n● Tonsilitis superfisial: merupakan bagian dari faringitis generalisata, sering oleh virus.\nKLASIFIKASI Tonsilitis \nICurrent diagnosis & treatment otolaryngology head and neck surgery 3rd edition, Buku ajar ilmu kesehatan telinga hidung tenggorok kepala leher edisi ketujuh\nTonsilitis Akut To",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Faringitis akut ditandai oleh peradangan mukosa dinding faring posterior tanpa pembesaran tonsil T3-T3 dan pelebaran kripta.",
+        "B": "BENAR. Adanya pembesaran tonsil T3-T3 yang disertai temuan khas pelebaran kripta pada pemeriksaan fisik menunjukkan kerusakan parenkim tonsil kronis sehingga diagnosis ditegakkan sebagai tonsilitis kronis.",
+        "C": "SALAH. Tonsilitis akut murni tidak menunjukkan gambaran kripta yang melebar karena pelebaran kripta merupakan akibat dari proses inflamasi kronis.",
+        "D": "SALAH. Kelainan utama pada pasien ini berpusat pada tonsil palatina yang membesar dengan kripta melebar, bukan pada mukosa dinding faring.",
+        "E": "SALAH. Diagnosis tonsilitis kronis eksaserbasi akut memerlukan data anamnesis riwayat nyeri telan berulang sebelumnya yang tidak disebutkan secara eksplisit pada kasus ini."
+      }
+    },
+    {
+      "nomor": 15,
+      "bidang": "THT-KL",
+      "pertanyaan": "Seorang anak 7 tahun datang dengan keluhan nyeri tenggorok, mulut bau, nyeri telan sejak 2 hari ini. Pemeriksaan fisik didapatkan: kesadaran compos mentis, suhu 38oC. keluhan disertai sesak nafas. Tonsil T3-T3 hiperemi dengan membran putih yang berdarah saat dilepas. Diagnosis pasien diatas adalah?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Tonsilitis akut",
+        "B": "Tonsilitis difteri",
+        "C": "Abses peritonsil",
+        "D": "Abses retrofaring",
+        "E": "Faringitis difteri SOAL"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "● Tonsilitis adalah peradangan tonsil yang merupakan bagian dari Cincin Waldeyer. \nDEFINISI Tonsilitis \nIDisease of ear, nose and throat textbook Jaypee, Buku ajar ilmu kesehatan telinga hidung tenggorok kepala leher edisi ketujuh, A; PMW. Immunology of the\nTonsils [Internet]. Immunology today. U.S. National Library of Medicine; 1998 [cited 2020Jul3]. Available from: https://pubmed.ncbi.nlm.nih.gov/9745205/\n● Cincin Waldeyer:\n1. Tonsil faringeal (adenoid)\n2. Tonsil palatina (tonsil faucial)\n3. Tonsil lingual (tonsil pangkal lidah)\n4. Tonsil tuba Eustachius / tubal /lateral band \ndinding faring / Gerlach’s tonsil)\n\n● Tonsilitis difteri: peradangan pada tonsil akibat infeksi kuman Corynebacterium \ndiphteriae (Gram +, di saluran nafas bagian atas yaitu hidung, faring, dan laring). \n● Frekuensi penyakit sudah menurun berkat keberhasilan imunisasi pada bayi dan anak.\n● Tidak semua orang yang terinfeksi oleh kuman ini akan menjadi sakit, keadaan ini \ntergantung pada titer anti toksin dalam darah seseorang. Titer anti toksin sebesar 0,03 \nsatuan per cc darah dapat dianggap cukup memberikan dasar imunitas. \n● Tonsilitis difteri sering terjadi pada anak-anak usia <10 tahun, dengan frekuensi",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Tonsilitis akut biasa dapat disertai detritus atau eksudat putih kekuningan, namun mudah dilepas tanpa menimbulkan perdarahan.",
+        "B": "BENAR. Gambaran tonsil T3-T3 hiperemis yang tertutup membran putih melekat erat dan berdarah saat dilepas disertai bau mulut serta sesak napas merupakan tanda patognomonik tonsilitis difteri.",
+        "C": "SALAH. Abses peritonsil ditandai pembengkakan peritonsil unilateral, deviasi uvula ke sisi kontralateral, trismus, dan suara bergumam tanpa pseudomembran.",
+        "D": "SALAH. Abses retrofaring ditandai penonjolan fluktuatif dinding faring posterior disertai kaku leher dan disfagia berat, tanpa pseudomembran pada tonsil.",
+        "E": "SALAH. Pada skenario ini lesi pseudomembran yang khas ditemukan secara spesifik menutupi kedua tonsil sehingga diagnosis yang lebih tepat adalah tonsilitis difteri."
+      }
+    },
+    {
+      "nomor": 16,
+      "bidang": "THT-KL",
+      "pertanyaan": "Seorang anak laki-laki berumur 8 tahun datang ke Puskesmas karena orangtuanya mengeluh anak sering ngorok dan terbangun saat tidur. Anak juga sering panas dan batuk pilek hampir setiap bulan dalam tahun terakhir. Pada pemeriksaan fisik didapatkan keadaan umum baik, tampak anak sering bernafas dari mulut, Vital sign dalam batas normal. Pemeriksaan orofaring didapatkan kedua tonsil hipertrofi, detritus positif, limfonodi submandibula membesar. Tonsil dapat menjadi fokal infeksi dari peradangan organ lain yang jauh dari tonsil diketahui dengan pemeriksaan:",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Biopsi tonsil",
+        "B": "Pemeriksaan darah tepi",
+        "C": "Swab kultur tonsil",
+        "D": "Pemeriksaan immunoglobulin",
+        "E": "Foto rontgen skull AP/Lateral SOAL"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "● OSAS (obstructive sleep apnea syndrome): suatu obstruksi jalan napas atas transien.\n● Disebabkan oleh gangguan air flow intermitten & pernafasan pada usaha nafas \nnormal. \n● Apnea-hypopnea index > 5 episode / jam tidur. Pada episode ini, oxyhemoglobin \ndesaturasi → hingga < 90 %.\n● Sering terjadi pada anak-anak dengan penyebab tersering adenotonsillar hipertrofi.\n● Alkohol, sedatif (antihistamin,supresi batuk), rhinitis alergi , ISPA, obesitas, terlungkup.\nDEFINISI\nIDisease of ear nose and throat, Jaypee\nETIOLOGI\nFAKTOR RISIKO\nObstructive sleep apnea\n\n● Gangguan tidur, episode apnea, menggorok / \nsnoring, bernafas lewat mulut kronik, hiponasal \nspeech (rhinolalia clausa), disfagia, interupsi tidur \nepisode terbangun, nightmare,hipersomnolen, \nperforma sekolah / bekerja yang buruk, failure to \nthrive (OSA mengganggu hormon pertumbuhan \nselama tidur REM), eneuresis, obesitas.\nGEJALA KLINIS\nIDisease of ear nose and throat, Jaypee\nDIAGNOSA KERJA:\nObstructive sleep apnea e.c hipertrofi adenoid\n● Fasies adenoid pada anak dengan hipertrofi adenoid sebagai penyebab OSA.\n\n● Adenoid adalah massa yang terdiri dari jaringan limfoid yang terletak pada dinding \nposterior nasofaring, termasuk d",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Biopsi tonsil bersifat invasif dan hanya dilakukan bila terdapat kecurigaan keganasan seperti pembesaran tonsil unilateral.",
+        "B": "SALAH. Pemeriksaan darah tepi hanya mendeteksi respons inflamasi sistemik nonspesifik dan tidak dapat menilai penyebaran fokal infeksi ke organ tertentu.",
+        "C": "SALAH. Swab kultur tonsil hanya mengidentifikasi jenis kuman di permukaan tonsil tanpa dapat melihat keterlibatan atau komplikasi pada organ lain di kepala.",
+        "D": "SALAH. Pemeriksaan imunoglobulin bertujuan mengevaluasi status imunitas humoral pasien, bukan untuk mendeteksi perluasan fokal infeksi dari tonsil.",
+        "E": "BENAR. Foto rontgen skull AP/Lateral (termasuk evaluasi sinus paranasal dan jaringan lunak nasofaring) digunakan untuk menilai komplikasi perluasan fokal infeksi ke struktur sekitar sekaligus mengevaluasi hipertrofi adenoid yang menyertai keluhan obstruksi jalan napas."
+      }
+    },
+    {
+      "nomor": 17,
+      "bidang": "THT-KL",
+      "pertanyaan": "Seorang laki-laki usia 7 th datang ke puskesmas dibawa ibunya dengan keluhan nyeri saat menelan sejak 3 hari yang lalu. Nyeri disertai demam. Pemeriksaan temp axilla 37.8oC, tanda vital yang lain dalam batas normal. Pemeriksaan fisik faring tampak tonsil membengkak T3-T3 dan hiperemis. Kuman penyebab paling sering adalah?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "S. pyogens",
+        "B": "S. pneumonia",
+        "C": "S. beta hemoilitikus",
+        "D": "S. aureus",
+        "E": "S. viridans SOAL"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "● Tonsilitis adalah peradangan tonsil yang merupakan bagian dari Cincin Waldeyer. \nDEFINISI Tonsilitis \nIDisease of ear, nose and throat textbook Jaypee, Buku ajar ilmu kesehatan telinga hidung tenggorok kepala leher edisi ketujuh, A; PMW. Immunology of the\nTonsils [Internet]. Immunology today. U.S. National Library of Medicine; 1998 [cited 2020Jul3]. Available from: https://pubmed.ncbi.nlm.nih.gov/9745205/\n● Cincin Waldeyer:\n1. Tonsil faringeal (adenoid)\n2. Tonsil palatina (tonsil faucial)\n3. Tonsil lingual (tonsil pangkal lidah)\n4. Tonsil tuba Eustachius / tubal /lateral band \ndinding faring / Gerlach’s tonsil)\n\n● Tonsilitis akut folikular/supurativa: infeksi menyebar hingga ke kripta dan kripta terisi \ndengan material purulen.\n● Tonsilitis akut membranosa: adanya membran diatas permukaan tonsil karena pada kripta \ntimbul titik kuning dari pus yang menyatu. Membran mudah di hapus dengan swab.\n● Tonsilitis superfisial: merupakan bagian dari faringitis generalisata, sering oleh virus.\nKLASIFIKASI Tonsilitis \nICurrent diagnosis & treatment otolaryngology head and neck surgery 3rd edition, Buku ajar ilmu kesehatan telinga hidung tenggorok kepala leher edisi ketujuh\nTonsilitis Akut To",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Meskipun spesiesnya merujuk pada kelompok yang sama, terminologi baku yang digunakan sebagai penyebab tersering tonsilitis bakterial akut pada klasifikasi soal THT adalah kelompok *Streptococcus beta hemolitikus*, dan penulisan opsi ini pun kurang tepat.",
+        "B": "SALAH. *Streptococcus pneumoniae* lebih sering berperan sebagai penyebab utama otitis media akut dan rhinosinusitis akut dibandingkan tonsilitis akut.",
+        "C": "BENAR. *Streptococcus beta hemolitikus* grup A merupakan bakteri patogen yang paling sering menyebabkan tonsilitis bakterial akut pada anak.",
+        "D": "SALAH. *Staphylococcus aureus* jarang menjadi penyebab primer tonsilitis akut komunitas dan lebih sering berkaitan dengan pembentukan abses atau infeksi sekunder.",
+        "E": "SALAH. *Streptococcus viridans* adalah flora komensal normal rongga mulut dan faring yang umumnya tidak menyebabkan tonsilitis akut primer."
+      }
+    },
+    {
+      "nomor": 18,
+      "bidang": "THT-KL",
+      "pertanyaan": "Bayi perempuan 1bln, ke UGD sesak napas sejak 3hr yll, stridor saat inspirasi dan retraksi ringan di suprasternal. sesak berkurang bila penderita tidur miring atau memakai bantal. Tidak ada febris, tidak disertai gangguan makan/minum. pemeriksaan radiologis soft tissue leher memperlihatkan penyempitan di daerah laring. keluhan seperti ini dirasakan sejak 2 bulan yll tetapi sembuh sendiri. Diagnosis?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Laringotrakeitis akut",
+        "B": "Nodul laring",
+        "C": "Tumor laring",
+        "D": "Laringomalasia",
+        "E": "Benda asing laring SOAL"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "● Laringomalasia : penyebab stridor paling umum pada bayi & \nkasus abnormalitas kongenital laring paling sering (60%).\n● Stridor terjadi karena prolaps dari struktur supraglotis ke \ndalam inlet laring saat inspirasi.\n● Normal saat lahir, gejala pernafasan → muncul saat usia \nbeberapa hari/minggu/bulan.\n● Dapat sembuh sendiri , < 5% kasus membutuhkan intervensi.\nDEFINISI\nICurrent diagnosis & treatment 3rd edition, Types of laryngomalacia in children: interrelationship between clinical course and comorbid conditions [Internet]. NCBI\n[cited 2020Jul18]. Available from: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5309268/\nDIAGNOSA KERJA:\nLaringomalasia\n\n● Distress nafas berat hingga gagal nafas → apnea, sianosis.\n● Feeding disorders: anak tidak mau makan / minum → failure to thrive.\n● Kesulitan menelan dan makan dengan adanya choking (mudah tersedak).\n● Regurgitasi dengan episode mikroaspirasi.\n● Kasus laringomalasia umumnya ringan tanpa sekuele jangka panjang, tapi \npada kasus berat → desaturasi → hipertensi pulmo & cor pulmonale → \nmorbiditas meningkat.\nGEJALA\nITypes of laryngomalacia in children: interrelationship between clinical course and comorbid conditions [Internet]. NCBI [cit",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Laringotrakeitis akut (croup) umumnya menyerang anak usia 6 bulan hingga 3 tahun serta disertai demam dan batuk menggonggong.",
+        "B": "SALAH. Nodul laring timbul akibat penyalahgunaan suara kronis dengan manifestasi suara serak, bukan stridor inspiratoar pada bayi usia 1 bulan.",
+        "C": "SALAH. Tumor laring pada bayi sangat jarang ditemukan dan keluhan sesaknya tidak membaik hanya dengan perubahan posisi tidur miring.",
+        "D": "BENAR. Stridor inspiratoar pada bayi tanpa demam atau gangguan makan yang membaik saat tidur miring atau memakai bantal merupakan gambaran klasik laringomalasia akibat prolaps struktur supraglotis saat inspirasi.",
+        "E": "SALAH. Benda asing laring menimbulkan gejala tersedak dan sesak mendadak pascaaspirasi serta tidak membaik dengan posisi tidur miring."
+      }
+    },
+    {
+      "nomor": 19,
+      "bidang": "THT-KL",
+      "pertanyaan": "Pemeriksaan penunjang untuk kasus di atas adalah:",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Laringoskopi",
+        "B": "Foto rontgen kepala dan leher",
+        "C": "Pemeriksaan darah lengkap",
+        "D": "Nasoendoskopi",
+        "E": "Rontgen dada AP/lateral SOAL"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "● Laringomalasia : penyebab stridor paling umum pada bayi & \nkasus abnormalitas kongenital laring paling sering (60%).\n● Stridor terjadi karena prolaps dari struktur supraglotis ke \ndalam inlet laring saat inspirasi.\n● Normal saat lahir, gejala pernafasan → muncul saat usia \nbeberapa hari/minggu/bulan.\n● Dapat sembuh sendiri , < 5% kasus membutuhkan intervensi.\nDEFINISI\nICurrent diagnosis & treatment 3rd edition, Types of laryngomalacia in children: interrelationship between clinical course and comorbid conditions [Internet]. NCBI\n[cited 2020Jul18]. Available from: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5309268/\nDIAGNOSA KERJA:\nLaringomalasia\n\n● Distress nafas berat hingga gagal nafas → apnea, sianosis.\n● Feeding disorders: anak tidak mau makan / minum → failure to thrive.\n● Kesulitan menelan dan makan dengan adanya choking (mudah tersedak).\n● Regurgitasi dengan episode mikroaspirasi.\n● Kasus laringomalasia umumnya ringan tanpa sekuele jangka panjang, tapi \npada kasus berat → desaturasi → hipertensi pulmo & cor pulmonale → \nmorbiditas meningkat.\nGEJALA\nITypes of laryngomalacia in children: interrelationship between clinical course and comorbid conditions [Internet]. NCBI [cit",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Laringoskopi merupakan pemeriksaan penunjang baku emas untuk menegakkan diagnosis laringomalasia karena dapat menilai secara langsung kolapsnya struktur supraglotis ke dalam lumen laring saat inspirasi.",
+        "B": "SALAH. Foto rontgen kepala dan leher hanya memberikan gambaran statis penyempitan jalan napas tanpa mampu menilai kolaps dinamis supraglotis saat bernapas.",
+        "C": "SALAH. Pemeriksaan darah lengkap tidak dapat mengidentifikasi kelainan anatomis maupun fungsional pada struktur laring bayi.",
+        "D": "SALAH. Nasoendoskopi hanya memvisualisasikan kavum nasi hingga nasofaring sehingga tidak mengevaluasi langsung area supraglotis dan laring.",
+        "E": "SALAH. Rontgen dada AP/lateral menilai lapangan paru dan trakea intratorakal, bukan dinamika struktur supraglotis di laring."
+      }
+    },
+    {
+      "nomor": 20,
+      "bidang": "THT-KL",
+      "pertanyaan": "Seorang perempuan usia 23 tahun sering bersin pagi hari saat membuka tumpukan buku. Perempuan ini sering menggosok-gosok hidungnya hingga terbentuk garis di dorsum nasi. Disebut apakah tanda yang terbentuk di dorsum nasi tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Allergic shiners",
+        "B": "Allergic crease",
+        "C": "Allergic salute",
+        "D": "Kerley B lines",
+        "E": "Post nasal drips SOAL"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "DEFINISI\n● Rhinitis alergi: gangguan gejala hidung yang disebabkan oleh inflamasi yang \ndimediasi oleh IgE setelah paparan alergen, berkaitan dengan asthma (45%).\n● Patogenesis: mediasi IgE allergen spesifik, stimuli (perubahan cuaca-emosi-\npolusi) → sel mast (sekresi mediator kimia-histamin, \nprostaglandin,leukotrienes) & penurunan rasio cAMP/cGMP → peningkatan \npermeabilitas vaskular & vasodilatasi (edema jaringan & obstruksi nasal) → \nkontraksi otot polos (bronkospasme) & stimulasi sekresi \nkelenjar(rhinorrhea).\nIDisease of ear, nose and throat textbook, Jaypee\nDIAGNOSA KERJA:\nRhinitis alergi\n\nPATOFISIOLOGI\n● 2 fase, dimana tahap sensitisasi diikuti oleh tahap provokasi/reaksi alergi:\n1. Immediate phase allergic reaction / RAFC-Reaksi alergi fase cepat:\nBerlangsung 1 jam sejak kontak dengan alergen.\n1. Late phase allergic reaction / RAFL-Reaksi alergi fase lambat:\nBerlangsung 2-4 jam dengan puncak 6-8jam setelah paparan, bertahan hingga 24-48 jam.\n● Kontak 1st → sensitisasi, makrofag/monosit (APC) menangkap alergen → antigen fragmen \npendek peptida (+ HLA kelas II → MHC kelas II) → disensitasi oleh Th0/T helper → IL1 \ndilepas → Th0 proliferasi menjadi Th1&2. Th2 → IL3,4,5,13 (IL",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. *Allergic shiners* adalah bayangan gelap di area bawah mata akibat stasis vena kronis pada kongesti hidung alergi.",
+        "B": "BENAR. *Allergic crease* merupakan garis atau lipatan kulit melintang pada sepertiga bawah dorsum nasi yang terbentuk akibat kebiasaan menggosok hidung berulang kali pada rhinitis alergi.",
+        "C": "SALAH. *Allergic salute* adalah istilah untuk gerakan menggosok hidung ke arah atas menggunakan telapak tangan, bukan nama garis yang terbentuk di dorsum nasi.",
+        "D": "SALAH. *Kerley B lines* adalah gambaran radiologis garis horizontal pendek pada foto toraks akibat edema interstisial paru.",
+        "E": "SALAH. *Post-nasal drip* merupakan keluhan aliran sekret dari rongga hidung menuju tenggorokan bagian belakang, bukan tanda pada dorsum nasi."
+      }
+    },
+    {
+      "nomor": 21,
+      "bidang": "THT-KL",
+      "pertanyaan": "Perempuan, 24 tahun datang dengan keluhan, hidung tersumbat tiap pagi hari dan malam hari dan setelah terkena debu. Pemeriksaan fisik didapatkan sekret serous +/+, konka livid +/+ , hiperemia -/-. Pemeriksaan penunjang untuk menegakkan diagnosa?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Tes provokasi",
+        "B": "Tes cukit kulit",
+        "C": "Tes darah",
+        "D": "Tes sensitisasi",
+        "E": "Ig E SOAL"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "DEFINISI\n● Rhinitis alergi: gangguan gejala hidung yang disebabkan oleh inflamasi yang \ndimediasi oleh IgE setelah paparan alergen, berkaitan dengan asthma (45%).\n● Patogenesis: mediasi IgE allergen spesifik, stimuli (perubahan cuaca-emosi-\npolusi) → sel mast (sekresi mediator kimia-histamin, \nprostaglandin,leukotrienes) & penurunan rasio cAMP/cGMP → peningkatan \npermeabilitas vaskular & vasodilatasi (edema jaringan & obstruksi nasal) → \nkontraksi otot polos (bronkospasme) & stimulasi sekresi \nkelenjar(rhinorrhea).\nIDisease of ear, nose and throat textbook, Jaypee\nDIAGNOSA KERJA:\nRhinitis alergi\n\nPATOFISIOLOGI\n● 2 fase, dimana tahap sensitisasi diikuti oleh tahap provokasi/reaksi alergi:\n1. Immediate phase allergic reaction / RAFC-Reaksi alergi fase cepat:\nBerlangsung 1 jam sejak kontak dengan alergen.\n1. Late phase allergic reaction / RAFL-Reaksi alergi fase lambat:\nBerlangsung 2-4 jam dengan puncak 6-8jam setelah paparan, bertahan hingga 24-48 jam.\n● Kontak 1st → sensitisasi, makrofag/monosit (APC) menangkap alergen → antigen fragmen \npendek peptida (+ HLA kelas II → MHC kelas II) → disensitasi oleh Th0/T helper → IL1 \ndilepas → Th0 proliferasi menjadi Th1&2. Th2 → IL3,4,5,13 (IL",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Tes provokasi hidung secara langsung mengevaluasi respons mukosa hidung terhadap paparan alergen spesifik sehingga dapat memastikan hubungan kausal alergen debu dengan gejala rhinitis alergi pada pasien.",
+        "B": "SALAH. Tes cukit kulit hanya mendeteksi adanya sensitisasi IgE pada kulit dan tidak membuktikan secara langsung terjadinya reaksi klinis di mukosa hidung.",
+        "C": "SALAH. Pemeriksaan darah rutin tidak spesifik untuk memastikan diagnosis maupun alergen pemicu pada rhinitis alergi.",
+        "D": "SALAH. Istilah tes sensitisasi bersifat terlalu umum dan hanya menunjukkan adanya antibodi spesifik tanpa membuktikan reaksi klinis organ target hidung.",
+        "E": "SALAH. Pemeriksaan kadar IgE total serum dapat meningkat pada berbagai kondisi atopi lain atau infeksi parasit sehingga kurang spesifik menegakkan diagnosis."
+      }
+    },
+    {
+      "nomor": 22,
+      "bidang": "THT-KL",
+      "pertanyaan": "Seorang pria 19 tahun datang dengan keluhan penurunan penghidu sejak 3 bulan yang lalu. Kakak pasien selalu mencium bau yang tidak enak jika berada di dekat pasien tapi pasien selalu menyangkal. Pada PF didapatkan cavum nasi tampak longgar disertai krusta kehijauan, tes penghidu didapatkan hiposmia. Apa diagnosis yang tepat?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Sinusitis maxilaris",
+        "B": "Ca nasofaring",
+        "C": "Angiofibroma",
+        "D": "Rhinitis atrofikans",
+        "E": "Trauma saraf penghidu SOAL"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "● Rhinitis atrofikans / ozena : inflamasi kronis hidung dengan karakteristik:\n1. Kavitas nasal yang berongga (roomy nasal cavity).\n2. Bau yang tidak sedap dari krusta besar di kavitas nasal posterior.\n3. Atrofi mukosa nasal dan atrofi otot turbinate.\nDEFINISI\nIDisease of ear, nose and throat textbook, Jaypee\nDIAGNOSA KERJA:\nRhinitis atrofikans\nKLASIFIKASI\nRhinitis atrofikans\nPrimer: lebih sering terjadi Sekunder: SLE, rhinoscleroma, \nsifilis, leprosy / kusta\n\n● Genetik: > dari 1 anggota keluarga bisa terkena.\n● Hormonal: mulai saat pubertas, perempuan lebih sering terkena dibanding pria, \ntapi pria juga bisa terkena. Perempuan regresi spontan gejala setelah menopause.\n● Ras: ras kulit putih dan kuning lebih sering terkena dibandingkan hitam.\n● Diet: defisiensi vitamin A,D, zat besi → pada pasien sosioekonomi rendah.\n● Infeksi: Klebsiella ozaenae (Perez bacillus), diphtheroids, Proteus vulgaris, \nEscherichia coli, Staphylococci, & Streptococci.\n● Autoimun: stimulasi antigenisitas → produksi antibodi → destruksi mukosa nasal.\nETIOLOGI\nIDisease of ear, nose and throat textbook, Jaypee\nDIAGNOSA KERJA:\nRhinitis atrofikans\n\n● Epitel kolumnar siliata respiratorik dari kavitas nasal tergan",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Sinusitis maksilaris ditandai oleh nyeri tekan pipi dan sekret mukopurulen di meatus media tanpa kavum nasi yang tampak lapang dan atrofik.",
+        "B": "SALAH. Karsinoma nasofaring bermanifestasi sebagai massa nasofaring, epistaksis ringan berulang, dan pembesaran KGB leher, bukan rongga hidung longgar berkrusta hijau.",
+        "C": "SALAH. Angiofibroma menampilkan massa vaskular di nasofaring dengan gejala sumbatan hidung dan epistaksis masif, bukan atrofi konka.",
+        "D": "BENAR. Temuan kavum nasi yang tampak longgar akibat atrofi konka, adanya krusta kehijauan berbau busuk (*ozena*) yang tercium orang sekitar namun disangkal pasien akibat hiposmia/anosmia merupakan gambaran khas rhinitis atrofikans.",
+        "E": "SALAH. Trauma saraf penghidu menyebabkan gangguan penciuman tanpa disertai atrofi mukosa hidung maupun krusta kehijauan berbau busuk."
+      }
+    },
+    {
+      "nomor": 23,
+      "bidang": "THT-KL",
+      "pertanyaan": "Seorang pasien usia 40 tahun datang ke dokter dengan keluhan pilek berbau sejak 2 bulan yang lalu. Keluhan ini disertai dengan pusing dan rasa nyeri di antara kedua mata. Dari pemeriksaan fisik ditemukan nyeri tekan (+) di pangkal hidung, dari rinoskopi anterior ditemukan sekret mukopurulen di meatus media. Kira-kira komplikasi apa yang ditakutkan akan menyerang organ sekitar?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Abses subperiosteal",
+        "B": "Abses otak",
+        "C": "Meningitis",
+        "D": "Abses epidural",
+        "E": "Abses subdural SOAL"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "● Sinusitis ethmoidal: radang sinus yang terjadi pada area ethmoidalis.\n● Sinus ethmoid pertama terbentuk saat bayi dan mengalami ekspansi di \nusia awal anak.\n● Divisi ini diisi oleh basal lamella dari turbinate meatus media. Pada \ndewasa, ruang sinus 4-5cm dengan tinggi 3cm. Sinus melebar dari \nanterior ke posterior, 0,5cm secara anterior dan 1,5cm secara \nposterior.\n● Tulang frontal, lakrimal, palatine, sfenoid, & maksilaris ikut kontribusi \nmembentuk dinding dari sinus ethmoid.\nDEFINISI DIAGNOSA KERJA:Sinusitis ethmoidalis\nIEthmoid sinusitis historical overview. [Internet]. Medscape [cited 2020Jul19]. Available from: https://emedicine.medscape.com/article/862183-overview#a2\n\nETIOLOGI\nIDisease of ear, nose and throat textbook Jaypee, Buku ajar ilmu kesehatan telinga hidung tenggorok kepala leher edisi ketujuh\n● Patogen sinusitis akut & kronik serupa, dapat terjadi infeksi aerobik dan \nanaerobik via airborne droplets, periode inkubasi 1-4 hari. Atau, alergi.\n● Penyebab tersering: Streptococcus sp. → S. pneumoniae, S. haemolyticus.\n● Penyebab lain: Pneumococci, Staphylococcus, Klebsiella pneumoniae, \nPseudomonas, Rhinovirus, parainfluenza viruses, RSV, H. influenzae & \nM.catarrhali",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Pada sinusitis etmoidalis yang ditandai nyeri di antara kedua mata dan pangkal hidung, struktur yang hanya dibatasi tulang tipis *lamina papyracea* adalah rongga orbita sehingga komplikasi tersering yang dikhawatirkan adalah penyebaran infeksi ke orbita berupa abses subperiosteal.",
+        "B": "SALAH. Abses otak merupakan komplikasi intrakranial lanjut yang lebih jarang terjadi dibandingkan penyebaran langsung ke rongga orbita.",
+        "C": "SALAH. Meningitis lebih sering terjadi akibat perluasan infeksi ke intrakranial melalui atap etmoid atau sinus frontalis dan sfenoidalis dibandingkan komplikasi orbita lokal.",
+        "D": "SALAH. Abses epidural umumnya berkaitan erat dengan erosi dinding posterior pada kasus sinusitis frontalis.",
+        "E": "SALAH. Abses subdural merupakan komplikasi intrakranial yang lebih jarang dan biasanya didahului penyebaran tromboflebitis dari sinus frontalis."
+      }
+    },
+    {
+      "nomor": 24,
+      "bidang": "THT-KL",
+      "pertanyaan": "Seorang laki-laki usia 23 tahun datang dg keluhan nyeri telinga sejak 1 hari ini. Pemeriksaan fisik nyeri tarik aurikula (+) dan tampak massa dengan puncta di dekat lubang telinga. Diagnosis pasien ini?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Mastoiditis",
+        "B": "Otitis eksterna sirkumskripta",
+        "C": "Otitis eksterna difus",
+        "D": "Otitis media akut",
+        "E": "Otomikosis SOAL"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "● Otitis eksterna adalah radang liang telinga luar yang disebabkan oleh infeksi \nbakteri, jamur, dan virus.\n● Faktor yang mempermudah radang: perubahan pH liang telinga (biasanya \nnormal / asam), bila pH menjadi basa → proteksi terhadap infeksi menurun.\nDEFINISI & KLASIFIKASI\nIDisease of ear, nose and throat textbook, Jaypee\nOtitis eksterna \nOtitis \neksterna\nAkut\nSirkumskripta \n(furunkel = bisul)\nDifus\nKronis\n\n● Akut: lapisan serumen hidrofobik melapisi liang telinga luar \nmengekspos epitel ke cairan dan kontaminan lain → eritema & \nedema.\n● Kronis: bila kondisi akut tidak diobati dengan baik, (+) iritasi kulit dari \nsekret telinga, trauma berulang, & benda asing → stenosis → \npenyempitan liang telinga → jaringan parut (sikatriks). Terapi: \nrekonstruksi liang telinga.\nOtitis eksterna \nAKUT & KRONIS\nIDisease of ear, nose and throat textbook, Jaypee\n\n● Penyebab paling sering otitis eksterna: Pseudomonas aeruginosa.\n● Penyebab lain yang sering: Staphylococcus aureus, Staphylococcus \nepidermidis.\n● Penyebab tidak umum: Coryneform (difteri), bakteri Gram negatif \nbatang (Enterobacter, Klebsiella, Proteus, Escherichia coli), \nStreptococcus, Enterococcus, dan Actinomyces israelli (bakteri",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Mastoiditis ditandai nyeri tekan serta pembengkakan di belakang telinga yang mendorong daun telinga ke depan dan bawah, bukan furunkel di liang telinga.",
+        "B": "BENAR. Nyeri tarik aurikula positif disertai massa terlokalisasi dengan titik nanah (*puncta*/furunkel) di dekat muara liang telinga yang berambut merupakan tanda patognomonik otitis eksterna sirkumskripta.",
+        "C": "SALAH. Otitis eksterna difus memperlihatkan edema dan hiperemis menyeluruh sepanjang liang telinga tanpa massa furunkel yang berbatas tegas.",
+        "D": "SALAH. Otitis media akut melibatkan kavum timpani dan membran timpani yang hiperemis atau menonjol tanpa disertai furunkel di liang telinga luar maupun nyeri tarik aurikula.",
+        "E": "SALAH. Otomikosis merupakan infeksi jamur pada liang telinga luar dengan keluhan utama gatal hebat dan debris hifa menyerupai kertas basah, bukan furunkel dengan *puncta*."
+      }
+    },
+    {
+      "nomor": 25,
+      "bidang": "THT-KL",
+      "pertanyaan": "Pasien anak usia 10 tahun mengeluh penurunan pendengaran dan telinga terasa penuh. Pasien pernah didiagnosa menderita asma. Pemeriksaan membran timpani suram dan tampak bentukan gelembung udara. Diagnosis?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Otitis media akut stadium supuratif",
+        "B": "Otitis media supuratif kronis",
+        "C": "Otitis media akut",
+        "D": "Otitis adhesif",
+        "E": "Otitis media efusi SOAL"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "● Disfungsi membran timpani yang sering terjadi pada anak-anak.\n● Adanya obstruksi fungsional karena edema & sekresi telinga masif.\n● Efusi tidak steril, pada pemeriksaan PCR (polymerase chain reaction) \nditemukan bakteri metabolit aktif pada kultur efusi telinga tengah.\n● Termasuk penyakit radang telinga tengah.\n● Faktor risiko: riwayat alergi, rhinitis alergi, riwayat asma\nDEFINISI DIAGNOSA KERJA:Otitis media efusi\nIDisease of ear, nose and throat textbook, Jaypee\n\n● Adanya malfungsi tuba eustachius: gagal ventilasi & drainase telinga \ntengah. Faktor yang mempengaruhi clearance mechanism:\n1. Disfungsi siliaris, edema mukosa & hiperplasia.\n2. Sekresi masif sekret telinga.\n3. Perubahan tekanan telinga tengah/nasofaring.\n4. Rhinitis kronis, sinusitis, tonsillitis.\n5. Tumor hidung jinak & ganas, sinus paranasal, nasofaring.\n6. Cleft palate dan paralisis palatal.\nPATOFISIOLOGI DIAGNOSA KERJA:Otitis media efusi\nIDisease of ear, nose and throat textbook, Jaypee\n\n● Alergi: alergi terhadap inhalan & makanan.\n● Otitis media akut yang tidak sembuh: antibiotik inadekuat.\n● Infeksi low grade: stimulasi mukosa untuk sekresi lebih banyak cairan.\n● Infeksi viral: adenovirus dan rhinovirus (ISPA)",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Otitis media akut stadium supuratif bermanifestasi sebagai nyeri telinga hebat, demam, dan membran timpani yang menonjol (*bulging*) serta hiperemis.",
+        "B": "SALAH. Otitis media supuratif kronis ditandai oleh perforasi membran timpani yang menetap dengan keluarnya sekret telinga lebih dari 2 bulan.",
+        "C": "SALAH. Otitis media akut umumnya disertai gejala infeksi akut seperti demam, otalgia, dan hiperemia membran timpani yang tidak ditemukan pada pasien ini.",
+        "D": "SALAH. Otitis media adhesif merupakan komplikasi kronis berupa retraksi berat dan perlengketan membran timpani ke dinding medial tanpa gambaran gelembung udara.",
+        "E": "BENAR. Keluhan penurunan pendengaran dan telinga terasa penuh tanpa gejala infeksi akut disertai membran timpani suram serta gambaran gelembung udara pada anak dengan riwayat atopi/asma khas untuk otitis media efusi."
+      }
+    },
+    {
+      "nomor": 26,
+      "bidang": "THT-KL",
+      "pertanyaan": "Perempuan usia 27 tahun riwayat keluar cairan dari telinga sejak 3 bulan yang lalu. Pemeriksaan fisik tampak cairan mukopurulen dan perforasi sentral. Diagnosis?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "OMSK tipe bahaya",
+        "B": "OMSK tipe aman",
+        "C": "Otitis media efusi",
+        "D": "Otitis eksterna maligna",
+        "E": "Otitis media akut stadium perforasi SOAL"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "● Otitis Media Supuratif Kronis / OMSK adalah infeksi kronis di telinga tengah \ndengan perforasi membran timpani & sekret yang keluar dari telinga tengah \nterus menerus / hilang timbul → penyebab paling umum dari otorrhea.\n● Merupakan sekuele komplikasi dari otitis media akut & otitis media efusi.\n● Karakteristik: sekret telinga & perforasi membran timpani permanen.\n● Sekret mungkin encer / kental / bening / berupa nanah.\n● Dulu disebut otitis media perforata (OMP) / congek (bahasa sehari-hari). \n● Lebih sering terjadi pada sosioekonomi rendah dan malnutrisi.\nDEFINISI OMSK\nIDisease of ear, nose and throat textbook Jaypee, Buku ajar ilmu kesehatan telinga hidung tenggorok kepala leher edisi ketujuh\n\n● Otitis media akut dengan perforasi membran timpani menjadi OMSK apabila \nproses > 2 bulan. Bila proses infeksi < 2 bulan = otitis media supuratif subakut.\n○ Pinggiran perforasi dilapisi oleh epitel skuamosa.\n○ Tidak sembuh spontan & bisa ada jalur fistula dengan pinggiran epitel. \n○ Dapat menyebabkan gangguan pendengaran pada populasi rural.\n● Faktor OMA → OMSK : terapi terlambat diberikan, terapi tidak adekuat, \nvirulensi kuman tinggi, imunitas pasien rendah (gizi kurang) / higiene bu",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. OMSK tipe bahaya ditandai oleh perforasi marginal atau atik (pars flaksida), kolesteatoma, serta sekret berbau busuk.",
+        "B": "BENAR. Otitis media supuratif kronis (OMSK) tipe aman (tubotimpani) ditandai oleh otore kronis (>2 bulan) dengan perforasi sentral pada pars tensa tanpa kolesteatoma.",
+        "C": "SALAH. Otitis media efusi ditandai oleh penumpukan cairan di telinga tengah dengan membran timpani intak sehingga tidak menimbulkan otore.",
+        "D": "SALAH. Otitis eksterna maligna merupakan infeksi agresif liang telinga luar pada lansia atau penderita diabetes melitus yang disertai nyeri hebat dan jaringan granulasi.",
+        "E": "SALAH. Otitis media akut stadium perforasi berlangsung akut (<3 minggu) akibat ruptur membran timpani mendadak, bukan keluhan kronis selama 3 bulan."
+      }
+    },
+    {
+      "nomor": 27,
+      "bidang": "THT-KL",
+      "pertanyaan": "Pasien berumur 12 thn dtg dengan keluhan nyeri telinga kanan dan kiri. Sebelum nya ada keluhan batuk pilek dan demam sejak 2 hari yang lalu, belum diobati. Pada pemeriksaan otoskop ditemukan (gambar). Apakah kemungkinan diagnosis?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Otitis media stadium hiperemis",
+        "B": "Otitis media stadium oklusi",
+        "C": "Otitis media perforasi",
+        "D": "Otitis media resolusi",
+        "E": "Otitis media akut stadium supurasi SOAL"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "● Otitis media adalah peradangan sebagian / seluruh mukosa telinga tengah, \ntuba Eustachius, antrum mastoid & sel-sel mastoid.\n● Otitis media akut: terjadi karena faktor pertahanan tubuh terganggu. \nSumbatan tuba eustachius merupakan faktor penyebab utama otitis media. \nTelinga tengah biasanya steril meskipun terdapat mikroba di nasofaring & \nfaring. Karena fungsi tuba Eustachius terganggu, pencegahan invasi kuman \nke dalam telinga tengah juga terganggu, sehingga kuman masuk ke dalam \ntelinga tengah & terjadi peradangan.\nDEFINISI\nIBuku ajar ilmu kesehatan telinga hidung tenggorok kepala leher edisi ketujuh\nOtitis media akut\n\nKLASIFIKASI\nIBuku ajar ilmu kesehatan telinga hidung tenggorok kepala leher edisi ketujuh\nOtitis media\nSupuratif\nOtitis media \nNon Supuratif\nAkut \nbarotrauma\nKronis otitis \nmedia efusi\nOtitis media \nakut \nOtitis media supuratif \nkronis (OMSK)\n\nSTADIUM OMA\nIBuku ajar ilmu kesehatan telinga hidung tenggorok kepala leher edisi ketujuh\nSTADIUM\n1. Stadium oklusi \ntuba Eustachius\n2. Stadium \nhiperemis\n3. Stadium \nsupurasi\n4. Stadium \nperforasi\n5. Stadium \nresolusi\nOtitis media akut\n\n● Faktor predisposisi OMA:\nimmunitas berkurang, barotrauma, demam exanthematous, \ngan",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. OMA stadium hiperemis ditandai membran timpani kemerahan akibat pelebaran pembuluh darah tanpa penonjolan eksudat purulen yang berat.",
+        "B": "SALAH. OMA stadium oklusi tuba ditandai oleh retraksi membran timpani akibat tekanan negatif telinga tengah tanpa demam tinggi maupun nyeri hebat.",
+        "C": "SALAH. OMA stadium perforasi ditandai oleh robeknya membran timpani disertai keluarnya cairan purulen dari liang telinga sehingga nyeri dan demam berangsur mereda.",
+        "D": "SALAH. OMA stadium resolusi merupakan fase penyembuhan ketika sekret mengering, membran timpani berangsur normal, dan perforasi menutup.",
+        "E": "BENAR. Otitis media akut (OMA) stadium supurasi ditandai oleh otalgia hebat dan demam setelah ISPA yang belum diobati akibat penumpukan eksudat purulen di telinga tengah yang membuat membran timpani menonjol (bulging)."
+      }
+    },
+    {
+      "nomor": 28,
+      "bidang": "THT-KL",
+      "pertanyaan": "Seorang perempuan 38 th datang ke poli mengeluh nyeri pada telinga kanan disertai bintil berisi cairan. Bintil menyebar sampai ke belakang telinga. Keluhan disertai telinga berdenging. Pasien memiliki riwayat cacar saat kecil. Status lokalis vesikel dgn dasar eritem di pipi kanan, preaurikular, meatus akustikus externum kanan, retroaurikular. Diagnosis pasien ini adalah...",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Ensefalitis",
+        "B": "Mastoiditis",
+        "C": "Ramsay Hunt Syndrome",
+        "D": "Tuli konduktif",
+        "E": "Meningitis SOAL"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "DEFINISI\n● Disebut juga herpes zoster oticus karena varicella-zoster virus (VZV).\n● Penyakit ini timbul karena reaktivasi VZV yang menetap laten di ganglia \ngeniculate untuk beberapa waktu sejak serangan cacar air. VZV kemudian \nreplikasi di ganglia geniculate dan berjalan turun mengenai nervus kranial, \ntelinga tengah, spiral, ganglia trigeminal, CN. VIII, dan ganglia vestibular.\nDIAGNOSA KERJA:\nRamsay Hunt Syndrome\nIDisease of ear, nose and throat textbook Jaypee, Ramsay hunt syndrome. [Internet]. NCBI [cited 2020Jul23]. Available from:\nhttps://www.ncbi.nlm.nih.gov/pmc/articles/PMC6323042/\n\nDIAGNOSA KERJA:\nRamsay Hunt Syndrome\nICJ Sweeney., DH Gilden. Ramsay hunt syndrome. [Internet]. BMJ journal [cited 2020Jul23]. Available from: https://jnnp.bmj.com/content/71/2/149\n\nGEJALA KLINIS\n● Nyeri telinga (otalgia) berat prodromal.\n● Stimuli untuk reaktivasi virus: imunosupresi, stresor fisik & psikologi.\n● Vesikel kulit yang nyeri dengan dasar eritema di kanal telinga & konka, \nbelakang pinna telinga, preaurikular, wajah → bila vesikel ruptur → \nkrusta.\n● Paralisis wajah unilateral & nyeri telinga dalam selama 1-2 hari kemudian. \nParesis wajah biasanya sembuh dalam beberapa minggu.\n● S",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Ensefalitis merupakan peradangan parenkim otak dengan manifestasi penurunan kesadaran, kejang, atau defisit neurologis fokal tanpa erupsi vesikular di telinga.",
+        "B": "SALAH. Mastoiditis adalah komplikasi otitis media berupa radang tulang mastoid yang ditandai nyeri tekan dan edema retroaurikular tanpa vesikel herpetiformis.",
+        "C": "BENAR. Ramsay Hunt syndrome (herpes zoster otikus) disebabkan oleh reaktivasi virus varisela-zoster di ganglion genikulatum, menimbulkan vesikel berkelompok dengan dasar eritema di liang telinga, preaurikular, hingga retroaurikular disertai otalgia dan tinitus.",
+        "D": "SALAH. Tuli konduktif merupakan jenis gangguan pendengaran akibat kelainan hantaran suara, bukan diagnosis penyakit dengan lesi vesikular akibat reaktivasi virus.",
+        "E": "SALAH. Meningitis adalah infeksi selaput otak yang ditandai demam, nyeri kepala hebat, dan kaku kuduk, bukan vesikel terlokalisasi pada area telinga."
+      }
+    },
+    {
+      "nomor": 29,
+      "bidang": "THT-KL",
+      "pertanyaan": "Perempuan usia 25 tahun mengeluhkan telinga kiri keluar cairan sejak 1 tahun lalu. 3 bulan ini mengeluh pusing berputar dan tidak bisa merasakan manis/asin. Pemeriksaan otoskopi tampak perforasi membran timpani. Pada pemeriksaan garpu tala didapatkan tuli konduksi. Diagnosa yang paling mungkin adalah?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "OMSK tipe bahaya",
+        "B": "OMSK tipe aman",
+        "C": "OMA",
+        "D": "Otitis eksterna difusa",
+        "E": "Otitis eksterna maligna SOAL"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "● Otitis Media Supuratif Kronis / OMSK adalah infeksi kronis di telinga tengah \ndengan perforasi membran timpani & sekret yang keluar dari telinga tengah \nterus menerus / hilang timbul → penyebab paling umum dari otorrhea.\n● Merupakan sekuele komplikasi dari otitis media akut & otitis media efusi.\n● Karakteristik: sekret telinga & perforasi membran timpani permanen.\n● Sekret mungkin encer / kental / bening / berupa nanah.\n● Dulu disebut otitis media perforata (OMP) / congek (bahasa sehari-hari). \n● Lebih sering terjadi pada sosioekonomi rendah dan malnutrisi.\nDEFINISI OMSK\nIDisease of ear, nose and throat textbook Jaypee, Buku ajar ilmu kesehatan telinga hidung tenggorok kepala leher edisi ketujuh\n\n● Otitis media akut dengan perforasi membran timpani menjadi OMSK apabila \nproses > 2 bulan. Bila proses infeksi < 2 bulan = otitis media supuratif subakut.\n○ Pinggiran perforasi dilapisi oleh epitel skuamosa.\n○ Tidak sembuh spontan & bisa ada jalur fistula dengan pinggiran epitel. \n○ Dapat menyebabkan gangguan pendengaran pada populasi rural.\n● Faktor OMA → OMSK : terapi terlambat diberikan, terapi tidak adekuat, \nvirulensi kuman tinggi, imunitas pasien rendah (gizi kurang) / higiene bu",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. OMSK tipe bahaya (atikoantral) bersifat destruktif akibat kolesteatoma sehingga dapat menginvasi struktur sekitar dan menimbulkan komplikasi seperti vertigo (labirinitis) serta gangguan pengecapan manis/asin (keterlibatan korda timpani/N. VII).",
+        "B": "SALAH. OMSK tipe aman terbatas pada mukosa telinga tengah dan umumnya tidak menimbulkan komplikasi destruktif ke telinga dalam maupun saraf korda timpani.",
+        "C": "SALAH. Otitis media akut berlangsung singkat (<3 minggu), tidak sesuai dengan riwayat otore kronis selama 1 tahun.",
+        "D": "SALAH. Otitis eksterna difusa adalah infeksi liang telinga luar dengan membran timpani utuh serta tidak menyebabkan vertigo maupun gangguan pengecapan.",
+        "E": "SALAH. Otitis eksterna maligna khas ditemukan pada pasien lansia dengan diabetes melitus dan nyeri telinga hebat tanpa riwayat otore kronis 1 tahun dengan perforasi membran timpani."
+      }
+    },
+    {
+      "nomor": 30,
+      "bidang": "THT-KL",
+      "pertanyaan": "Komplikasi yang muncul pada pasien di atas adalah?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Labirinitis dan Parese N VII",
+        "B": "Komplikasi intrakranial",
+        "C": "Abses Bezold",
+        "D": "Abses submandibula",
+        "E": "Peningkatan intrakranial SOAL"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "● Otitis Media Supuratif Kronis / OMSK adalah infeksi kronis di telinga tengah \ndengan perforasi membran timpani & sekret yang keluar dari telinga tengah \nterus menerus / hilang timbul → penyebab paling umum dari otorrhea.\n● Merupakan sekuele komplikasi dari otitis media akut & otitis media efusi.\n● Karakteristik: sekret telinga & perforasi membran timpani permanen.\n● Sekret mungkin encer / kental / bening / berupa nanah.\n● Dulu disebut otitis media perforata (OMP) / congek (bahasa sehari-hari). \n● Lebih sering terjadi pada sosioekonomi rendah dan malnutrisi.\nDEFINISI OMSK\nIDisease of ear, nose and throat textbook Jaypee, Buku ajar ilmu kesehatan telinga hidung tenggorok kepala leher edisi ketujuh\n\n● Otitis media akut dengan perforasi membran timpani menjadi OMSK apabila \nproses > 2 bulan. Bila proses infeksi < 2 bulan = otitis media supuratif subakut.\n○ Pinggiran perforasi dilapisi oleh epitel skuamosa.\n○ Tidak sembuh spontan & bisa ada jalur fistula dengan pinggiran epitel. \n○ Dapat menyebabkan gangguan pendengaran pada populasi rural.\n● Faktor OMA → OMSK : terapi terlambat diberikan, terapi tidak adekuat, \nvirulensi kuman tinggi, imunitas pasien rendah (gizi kurang) / higiene bu",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Keluhan pusing berputar (vertigo) menandakan penyebaran infeksi/kolesteatoma ke telinga dalam (labirinitis), sedangkan hilangnya sensasi manis/asin pada 2/3 anterior lidah menunjukkan parese nervus fasialis (N. VII) cabang korda timpani.",
+        "B": "SALAH. Komplikasi intrakranial seperti meningitis atau abses otak bermanifestasi sebagai demam tinggi, nyeri kepala hebat, kaku kuduk, kejang, atau penurunan kesadaran yang tidak ditemukan pada pasien.",
+        "C": "SALAH. Abses Bezold adalah penyebaran pus dari mastoiditis ke otot sternokleidomastoideus yang tampak sebagai pembengkakan nyeri di daerah leher lateral.",
+        "D": "SALAH. Abses submandibula umumnya bersumber dari infeksi odontogenik atau kelenjar liur dasar mulut, bukan komplikasi telinga dengan gejala vertigo dan ageusia.",
+        "E": "SALAH. Peningkatan tekanan intrakranial ditandai nyeri kepala progresif, muntah proyektil, dan penurunan kesadaran, bukan vertigo perifer dan hilangnya pengecapan."
+      }
+    },
+    {
+      "nomor": 31,
+      "bidang": "THT-KL",
+      "pertanyaan": "Laki-laki 70 tahun, DM tipe 2, datang dengan keluhan nyeri telinga kiri sejak 3 hari ini. Pemeriksaan fisik Temp = 38°C, pinna dan kanal auditori eksterna radang dan edema. MT sulit dievaluasi. Organisme yang mungkin sebagai penyebab?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Pseudomonas aeruginosa",
+        "B": "Streptokokus viridans",
+        "C": "Stafilokokus aureus",
+        "D": "Streptokokus pneumonia",
+        "E": "Moraxella catarhalis SOAL"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "● Otitis eksterna adalah radang liang telinga luar yang disebabkan oleh infeksi \nbakteri, jamur, dan virus.\n● Faktor yang mempermudah radang: perubahan pH liang telinga (biasanya \nnormal / asam), bila pH menjadi basa → proteksi terhadap infeksi menurun.\nDEFINISI & KLASIFIKASI\nIDisease of ear, nose and throat textbook, Jaypee\nOtitis eksterna \nOtitis \neksterna\nAkut\nSirkumskripta \n(furunkel = bisul)\nDifus\nKronis\n\n● Akut: lapisan serumen hidrofobik melapisi liang telinga luar \nmengekspos epitel ke cairan dan kontaminan lain → eritema & \nedema.\n● Kronis: bila kondisi akut tidak diobati dengan baik, (+) iritasi kulit dari \nsekret telinga, trauma berulang, & benda asing → stenosis → \npenyempitan liang telinga → jaringan parut (sikatriks). Terapi: \nrekonstruksi liang telinga.\nOtitis eksterna \nAKUT & KRONIS\nIDisease of ear, nose and throat textbook, Jaypee\n\n● Penyebab paling sering otitis eksterna: Pseudomonas aeruginosa.\n● Penyebab lain yang sering: Staphylococcus aureus, Staphylococcus \nepidermidis.\n● Penyebab tidak umum: Coryneform (difteri), bakteri Gram negatif \nbatang (Enterobacter, Klebsiella, Proteus, Escherichia coli), \nStreptococcus, Enterococcus, dan Actinomyces israelli (bakteri",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Gambaran klinis pasien lansia dengan diabetes melitus tipe 2 yang mengalami nyeri dan edema berat liang telinga serta daun telinga mengarah pada otitis eksterna maligna, dengan patogen penyebab tersering adalah Pseudomonas aeruginosa.",
+        "B": "SALAH. Streptococcus viridans merupakan flora normal rongga mulut yang lebih sering menyebabkan infeksi odontogenik atau endokarditis subakut, bukan otitis eksterna maligna.",
+        "C": "SALAH. Staphylococcus aureus merupakan penyebab tersering otitis eksterna sirkumskripta (furunkel), sedangkan pada pasien DM dengan edema difus/otitis eksterna maligna penyebab utamanya adalah Pseudomonas aeruginosa.",
+        "D": "SALAH. Streptococcus pneumoniae lebih sering menyebabkan otitis media akut dan infeksi saluran napas, bukan otitis eksterna pada pasien diabetes melitus.",
+        "E": "SALAH. Moraxella catarrhalis merupakan patogen saluran napas yang sering memicu otitis media akut dan sinusitis, bukan infeksi liang telinga luar pada penderita DM."
+      }
+    },
+    {
+      "nomor": 32,
+      "bidang": "THT-KL",
+      "pertanyaan": "Seorang anak datang dengan keluhan telinga yang gatal dan sakit hilang timbul sejak 1 hari yang lalu. Keluhan dirasakan seperti ada yang bergerak di dalam telinga. Pemeriksaan tampak serangga yang masih hidup. Apa tatalaksana yang harusnya dilakukan?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Langsung melakukan ekstraksi serangga",
+        "B": "Membius umum pasien dan melakukan ekstraksi",
+        "C": "Menggunakan antibiotik dan membiarkan serangga mati sendiri, baru melakukan ekstraksi",
+        "D": "Menggunakan analgesik lokal pada telinga, lalu melakukan ekstraksi",
+        "E": "Menggunakan analgesik oral, lalu melakukan ekstraksi SOAL"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "DEFINISI\n● Adanya benda asing pada telinga.\nIDisease of ear, nose and throat textbook, Jaypee\nBenda asing\nHidup: seranggaBenda mati\nNon-organik: kertas, kapur, kancing, \nkelereng, batrai, manik-manik\nOrganik: biji-bijian, \nmakanan, material vomit\nDIAGNOSA KERJA:\nForeign body ear\n\n● Kanalis auditorik eksternus berbentuk hampir lurus pada anak-anak, menjadi ukuran \ndewasa (2,5 cm) di usia 9 tahun.\n● Pada orang dewasa, bentuknya lebih sigmoid, bagian tulang rawan yang bersudut \nposterior superior terhadap tulang yang bersudut anterior inferior → maka, pada \norang dewasa, menarik heliks posterior superior akan meluruskan kanalis auditorik \neksternus → memungkinkan visualisasi yang lebih baik dari membran timpani. \nANATOMI\nISeth Lotterman; Maheep Sohal. Ear foreign body removal.[Internet]. NCBI [cited 2020Jul23]. Available from: https://www.ncbi.nlm.nih.gov/books/NBK459136/\nDIAGNOSA KERJA:\nForeign body ear\n\n● Letak anatomi sangat penting bagi manajemen benda asing pada telinga, \nkarena kanalis austikus eksternus memiliki 2 daerah penyempitan alami:\n1. Penyempitan pertama : pada persimpangan tulang-tulang rawan\n2. Penyempitan kedua: lateral dari membran timpani. \n● Ciri anatomis penting ",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Ekstraksi langsung saat serangga masih hidup berisiko membuat serangga meronta lebih dalam dan melukai liang telinga atau merobek membran timpani.",
+        "B": "SALAH. Pembiusan umum tidak diindikasikan sebagai langkah awal apabila serangga dapat dimatikan terlebih dahulu secara lokal dan pasien masih dapat ditangani dengan aman.",
+        "C": "SALAH. Antibiotik tidak membunuh serangga dan membiarkannya hidup di liang telinga akan memperpanjang rasa nyeri serta risiko trauma mukosa.",
+        "D": "BENAR. Pada kasus benda asing hidup berupa serangga di liang telinga, langkah awal adalah mematikan atau melumpuhkan serangga dengan tetes anestesi lokal (misalnya lidokain) atau minyak mineral sebelum dilakukan ekstraksi.",
+        "E": "SALAH. Pemberian analgesik oral hanya meredakan nyeri tanpa melumpuhkan serangga sehingga ekstraksi tetap berisiko mencederai liang telinga."
+      }
+    },
+    {
+      "nomor": 33,
+      "bidang": "THT-KL",
+      "pertanyaan": "Seorang laki-laki berusia 31 tahun datang ke IGD dengan keluhan nyeri telinga kanan. Pasien adalah seorang petinju dan baru selesai bertanding. Tidak ada keluhan nyeri kepala dan gangguan mengunyah. TTV dalam batas normal. Status lokalis telinga kanan: aurikula edema fluktuatif, tidak terdapat krepitasi, tidak ada sekret atau darah dari traktus auditorius. Apakah diagnosis pada pasien ini? SOAL",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Fraktur temporomandibular",
+        "B": "Ruptur bursa temporomandibular",
+        "C": "Hematoma aurikula",
+        "D": "Hematoma periaurikular",
+        "E": "Abses aurikula"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "● Hematoma aurikula merupakan sekuele yang terjadi akibat trauma \nlangsung pada daun telinga yang menyebabkan penimbunan darah \ndalam ruang antar perikondrium dan kartilago.\n● Sering ditemukan pada pegulat atau petinju.\nDEFINISI\nIRyan J. Krogmann;Kevin C.King. Auricular hematoma.[Internet]. NCBI [cited 2020Jul26]. Available from:https://www.ncbi.nlm.nih.gov/books/NBK531499/\nETIOLOGI\n● Oleh trauma multipel: kecelakaan lalu lintas, olahraga wrestling, \nboxing, rugby, fighting, & martial arts.\nDIAGNOSA KERJA:\nHematoma aurikula\n\n● Aurikula terkomposisi dari kulit, jaringan subkutan, muskulus, & \nperikondrium yang menyediakan darah ke kartilago dibawahnya.\n● Aurikula hematoma: (+) koleksi darah antara perikondrium & kartilago. Area \nkartilago telinga primer: tragus, helix, antihelix, triangular dossa, cymba \nconcha, & kavum konka.\n● Pembuluh darah telinga dari: A. temporal superfisial & A. posterior \naurikular.\n● Trauma telinga → perkiondrium & pembuluh darah rusak → separasi dari \nkartilago → (+) potential space untuk akumulasi darah → kongesti.\nPATOFISIOLOGI DIAGNOSA KERJA:Hematoma aurikula\nIRyan J. Krogmann;Kevin C.King. Auricular hematoma.[Internet]. NCBI [cited 2020Jul26]. Availabl",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Fraktur mandibula atau sendi temporomandibular akan menimbulkan nyeri mengunyah, maloklusi, atau krepitasi tulang yang tidak ada pada pasien ini.",
+        "B": "SALAH. Ruptur bursa temporomandibular menyebabkan nyeri lokal di depan telinga saat menggerakkan rahang, bukan pembengkakan fluktuatif pada daun telinga.",
+        "C": "BENAR. Hematoma aurikula merupakan akumulasi darah antara perikondrium dan kartilago daun telinga akibat trauma tumpul (sering pada petinju atau pegulat), yang bermanifestasi sebagai pembengkakan aurikula yang nyeri dan fluktuatif.",
+        "D": "SALAH. Hematoma periaurikular terjadi di jaringan lunak sekitar daun telinga, bukan terbatas pada struktur aurikula sendiri.",
+        "E": "SALAH. Abses aurikula merupakan infeksi bernanah yang umumnya disertai tanda radang sistemik/lokal progresif setelah infeksi, bukan pembengkakan akut segera pascabertanding."
+      }
+    },
+    {
+      "nomor": 34,
+      "bidang": "THT-KL",
+      "pertanyaan": "Laki-laki usia 34th, merasakan nyeri telinga kanan dan pendengaran berkurang sejak 2 hari yg lalu setelah dikorek dengan cotton bud, pasien demam 1 hari ini, keluar cairan dari telinga kekuningan, dari pemeriksaan fisik didapatkan canalis acusticus edema, nyeri tarik pinna. Diagnosisnya adalah SOAL",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "OE difusa",
+        "B": "OE sirkumskripta",
+        "C": "OME",
+        "D": "Miringitis bulosa",
+        "E": "Oma fase supurasi"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "● Otitis eksterna adalah radang liang telinga luar yang disebabkan oleh infeksi \nbakteri, jamur, dan virus.\n● Faktor yang mempermudah radang: perubahan pH liang telinga (biasanya \nnormal / asam), bila pH menjadi basa → proteksi terhadap infeksi menurun.\nDEFINISI & KLASIFIKASI\nIDisease of ear, nose and throat textbook, Jaypee\nOtitis eksterna \nOtitis \neksterna\nAkut\nSirkumskripta \n(furunkel = bisul)\nDifus\nKronis\n\n● Akut: lapisan serumen hidrofobik melapisi liang telinga luar \nmengekspos epitel ke cairan dan kontaminan lain → eritema & \nedema.\n● Kronis: bila kondisi akut tidak diobati dengan baik, (+) iritasi kulit dari \nsekret telinga, trauma berulang, & benda asing → stenosis → \npenyempitan liang telinga → jaringan parut (sikatriks). Terapi: \nrekonstruksi liang telinga.\nOtitis eksterna \nAKUT & KRONIS\nIDisease of ear, nose and throat textbook, Jaypee\n\n● Penyebab paling sering otitis eksterna: Pseudomonas aeruginosa.\n● Penyebab lain yang sering: Staphylococcus aureus, Staphylococcus \nepidermidis.\n● Penyebab tidak umum: Coryneform (difteri), bakteri Gram negatif \nbatang (Enterobacter, Klebsiella, Proteus, Escherichia coli), \nStreptococcus, Enterococcus, dan Actinomyces israelli (bakteri",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Otitis eksterna difusa ditandai oleh peradangan menyeluruh pada liang telinga luar berupa edema kanalis akustikus, sekret, dan nyeri tarik pinna yang sering dipicu trauma korek telinga dengan cotton bud.",
+        "B": "SALAH. Otitis eksterna sirkumskripta (furunkel) berbentuk benjolan bisul terlokalisasi di 1/3 luar liang telinga tanpa edema difus seluruh kanal maupun sekret kekuningan.",
+        "C": "SALAH. Otitis media efusi merupakan penumpukan cairan non-purulen di telinga tengah dengan membran timpani utuh tanpa nyeri tarik pinna maupun edema liang telinga.",
+        "D": "SALAH. Miringitis bulosa ditandai oleh bula hemoragik atau serosa pada membran timpani, bukan edema difus liang telinga luar dengan sekret kekuningan.",
+        "E": "SALAH. Otitis media akut fase supurasi merupakan infeksi telinga tengah dengan membran timpani menonjol dan umumnya tidak menyebabkan nyeri tarik pinna atau edema kanalis akustikus."
+      }
+    },
+    {
+      "nomor": 35,
+      "bidang": "THT-KL",
+      "pertanyaan": "Laki-laki usia 30 tahun datang dengan keluhan telinga kanan kiri keluar cairan sejak 3 bulan lalu. Pada pemeriksaan fisik didapatkan MT kanan perforasi subtotal dan kiri perforasi sentral ukuran 20%. Bila dilakukan tes garpu tala, didapatkan hasil? SOAL",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Swabach kiri memendek",
+        "B": "Rinne telinga kanan positif",
+        "C": "Air conduction telinga kanan normal",
+        "D": "Weber lateralisasi ke kanan",
+        "E": "Swabach kanan memendek"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "● Tuli konduktif: adanya gangguan konduksi suara dari telinga luar ke \nstapediovestibular joint → menyebabkan tuli konduktif / CHL / \nconductive hearing loss.\nDEFINISI\nIDisease of ear nose and throat, Jaypee\nDIAGNOSA KERJA:\nTuli konduksi akibat perforasi MT\n\nPenyebab tuli konduksi, diantaranya:\n1. Obstruksi kanal auditorik eksterna: oleh serumen dan pembengkakan \n(inflamasi).\n2. Perforasi membran timpani: traumatik, OMA, & OMSK.\n3. Obstruksi tuba Eustachius.\n4. Cairan dalam telinga tengah: karena otitis media dengan efusi.\n5. Fiksasi ossicles: otosklerosis, timpanosklerosis, & kongenital. \n6. Disrupsi ossicles: karena penyakit nekrosis dan trauma.\nETIOLOGI\nIDisease of ear nose and throat, Jaypee\nDIAGNOSA KERJA:\nTuli konduksi akibat perforasi MT\n\n● Otitis Media Supuratif Kronis / OMSK adalah infeksi kronis di telinga tengah \ndengan perforasi membran timpani & sekret yang keluar dari telinga tengah \nterus menerus / hilang timbul → penyebab paling umum dari otorrhea.\n● Merupakan sekuele komplikasi dari otitis media akut & otitis media efusi.\n● Karakteristik: sekret telinga & perforasi membran timpani permanen.\n● Sekret mungkin encer / kental / bening / berupa nanah.\n● Dulu disebut oti",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Pada tuli konduktif telinga kiri akibat perforasi membran timpani, tes Schwabach justru memanjang, bukan memendek.",
+        "B": "SALAH. Perforasi subtotal pada telinga kanan menyebabkan tuli konduktif sehingga hantaran tulang lebih baik daripada hantaran udara (tes Rinne negatif, bukan positif).",
+        "C": "SALAH. Perforasi subtotal membran timpani kanan mengganggu penghantaran suara lewat udara sehingga air conduction telinga kanan pasti menurun.",
+        "D": "BENAR. Kedua telinga mengalami tuli konduktif akibat perforasi membran timpani, namun kerusakan sisi kanan (perforasi subtotal) lebih berat daripada sisi kiri (perforasi 20%) sehingga tes Weber mengalami lateralisasi ke telinga kanan yang lebih sakit.",
+        "E": "SALAH. Tes Schwabach memendek merupakan tanda tuli sensorineural, sedangkan perforasi membran timpani menyebabkan tuli konduktif dengan Schwabach memanjang."
+      }
+    },
+    {
+      "nomor": 36,
+      "bidang": "THT-KL",
+      "pertanyaan": "Seorang wanita usia 40 tahun datang dengan keluhan penurunan pendengaran kanan kiri. Pasien merupakan buruh pabrik yang terbiasa mendengar suara mesin. Pada pemeriksaan fisik tampak liang telinga tidak edema dan MT normal. Bila dilakukan tes audiometri, hasil yang akan didapatkan adalah? SOAL",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "penurunan paling parah pada frekuensi 2000 Hz",
+        "B": "penurunan pada air conduction, bone conduction normal",
+        "C": "penurunan pada air dan bone disertai gap",
+        "D": "notch pada 4000 Hz",
+        "E": "audiometri dalam batas normal"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "● Tuli sensorineural dapat terjadi unilateral / bilateral, bisa terjadi \nkarena faktor risiko infeksi, trauma, medikasi, operasi, dan paparan \nterhadap suara yang berlebihan.\nDEFINISI\nIDisease of ear nose and throat, Jaypee\nDIAGNOSA KERJA:\nTuli sensorineural\n\nETIOLOGI\nIDisease of ear nose and throat, Jaypee\nDIAGNOSA KERJA:\nTuli sensorineural\nTuli sensorineural\nKongenital Didapat / acquired\n\nIDisease of ear nose and throat, Jaypee\nPF GARPUTALA\nTuli Konduksi Pemeriksaan \n/ Uji\nTuli Sensoris Neural\nNegatif Rinne Positif / False positif \n/ False negatif\nLateralisasi ke \nsisi sakit\nWeber Lateralisasi ke sisi \nsehat\nMemanjang Schwabach Memendek\nDIAGNOSA KERJA:\nTuli sensorineural\n\n1. Tes Rinne: penala digetarkan → tangkai diletakkan di prosesus mastoid → setelah tidak \nterdengar → ke depan telinga 2 ½ cm. Masih terdengar = (+) Rinne, bila tidak = (-) Rinne.\n1. Tes Weber: penala digetarkan & tangkai penala diletakkan di garis tengah kepala \n(verteks, dahi, pangkal hidung, tengah gigi/dagu). Apabila bunyi penala terdengar lebih \nkeras di salah 1 telinga = (+) lateralisasi.\n1. Tes Schwabach: penala digetarkan → tangkai diletakkan di prosesus mastoideus sampai \n(-) bunyi → pindahkan ke p.mast",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Takik atau penurunan tajam pada frekuensi 2000 Hz (Carhart's notch) merupakan gambaran audiometri khas otosklerosis, bukan tuli akibat bising.",
+        "B": "SALAH. Penurunan air conduction dengan bone conduction normal menunjukkan tuli konduktif, padahal bising mesin merusak koklea dan menimbulkan tuli sensorineural.",
+        "C": "SALAH. Penurunan air dan bone conduction disertai air-bone gap merupakan ciri khas tuli campuran, bukan tuli sensorineural murni akibat bising.",
+        "D": "BENAR. Paparan bising mesin industri jangka panjang menyebabkan noise-induced hearing loss (NIHL), yaitu tuli sensorineural bilateral dengan gambaran audiogram khas berupa takik (notch) pada frekuensi 4000 Hz.",
+        "E": "SALAH. Pasien mengalami penurunan pendengaran bilateral dengan riwayat paparan bising kronis sehingga audiometri akan menunjukkan tuli sensorineural, bukan normal."
+      }
+    },
+    {
+      "nomor": 37,
+      "bidang": "THT-KL",
+      "pertanyaan": "Laki-laki usia 50 tahun datang dengan keluhan penurunan pendengaran kanan. Pada pemeriksaan garpu tala didapatkan hasil swabach kanan memendek dan weber lateralisasi ke kanan. Apakah diagnosa pasien? SOAL",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "tuli sensorineural kanan",
+        "B": "tuli konduksi kanan kiri",
+        "C": "tuli konduksi kanan",
+        "D": "tuli campuran",
+        "E": "tuli sensorineural kanan kiri"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "● Tuli Campuran: merupakan campuran dari tuli konduktif dan tuli \nsensorineural. Dapat terjadi karena masalah di telinga tengah dan \ntelinga dalam, atau pada nervus auditorik.\nDEFINISI\nIDisease of ear nose and throat, Jaypee\nDIAGNOSA KERJA:\nTuli campuran\n\n● Cedera kepala.\n● Infeksi jangka panjang.\n● Penyakit genetik, cacat lahir, dan tumor.\nETIOLOGI\nIDisease of ear nose and throat, Jaypee\nDIAGNOSA KERJA:\nTuli campuran\n● Dapat terjadi pada 1 atau 2 telinga.\n● Penurunan pendengaran. \nGEJALA KLINIS\n\nIDisease of ear nose and throat, Jaypee\nPF GARPUTALA\nTuli Konduksi Pemeriksaan \n/ Uji\nTuli Sensoris Neural\nNegatif Rinne Positif / False positif \n/ False negatif\nLateralisasi ke \nsisi sakit\nWeber Lateralisasi ke sisi \nsehat\nMemanjang Schwabach Memendek\nDIAGNOSA KERJA:\nTuli campuran\n\nPF (TES GARPUTALA)\nIDisease of ear nose and throat, Jaypee\nDIAGNOSA KERJA:\nTuli campuran\n\n1. Tes Rinne: penala digetarkan → tangkai diletakkan di prosesus mastoid → setelah tidak \nterdengar → ke depan telinga 2 ½ cm. Masih terdengar = (+) Rinne, bila tidak = (-) Rinne.\n1. Tes Weber: penala digetarkan & tangkai penala diletakkan di garis tengah kepala \n(verteks, dahi, pangkal hidung, tengah gigi/dagu). Apabila b",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Pada tuli sensorineural kanan murni, tes Weber seharusnya mengalami lateralisasi ke telinga kiri yang sehat, bukan ke telinga kanan.",
+        "B": "SALAH. Pada tuli konduksi bilateral, hasil tes Schwabach seharusnya memanjang dan tidak memendek.",
+        "C": "SALAH. Pada tuli konduksi kanan murni, tes Weber memang lateralisasi ke kanan, namun hasil tes Schwabach akan memanjang (bukan memendek).",
+        "D": "BENAR. Schwabach kanan memendek menandakan adanya komponen tuli sensorineural di telinga kanan, sedangkan Weber lateralisasi ke kanan menunjukkan adanya komponen tuli konduktif di telinga kanan sehingga diagnosisnya adalah tuli campuran.",
+        "E": "SALAH. Pada tuli sensorineural bilateral, tes Weber tidak mengalami lateralisasi ke sisi yang lebih berat kerusakannya dan tidak menjelaskan komponen konduktif kanan."
+      }
+    },
+    {
+      "nomor": 38,
+      "bidang": "THT-KL",
+      "pertanyaan": "Wanita usia 25 tahun mengeluh telinga kiri nyeri dan penurunan pendengaran sejak 3 hari ini. Sebelumnya pasien mengeluh batuk dan pilek dengan ingus hijau kental. Pada pemeriksaan fisik tampak MT kanan normal, kiri tampak menonjol dan hiperemi. Bila dilakukan tes garpu tala, bagaimanakah hasilnya? SOAL",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "swabach kiri memanjang",
+        "B": "rinne kiri positif",
+        "C": "swabach kiri memendek",
+        "D": "Tes batas atas turun",
+        "E": "webber tidak ada lateralisasi"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "● Tuli konduktif: penurunan pendengaran karena adanya gangguan \nkonduksi suara dari telinga luar ke stapediovestibular joint → \nmenyebabkan tuli konduktif / CHL / conductive hearing loss.\nDEFINISI\nIDisease of ear nose and throat, Jaypee\nTuli konduktif\n\n● Otitis media adalah peradangan sebagian / seluruh mukosa telinga tengah, \ntuba Eustachius, antrum mastoid & sel-sel mastoid.\n● Otitis media akut: terjadi karena faktor pertahanan tubuh terganggu. \nSumbatan tuba eustachius merupakan faktor penyebab utama otitis media. \nTelinga tengah biasanya steril meskipun terdapat mikroba di nasofaring & \nfaring. Karena fungsi tuba Eustachius terganggu, pencegahan invasi kuman \nke dalam telinga tengah juga terganggu, sehingga kuman masuk ke dalam \ntelinga tengah & terjadi peradangan.\nDEFINISI\nIBuku ajar ilmu kesehatan telinga hidung tenggorok kepala leher edisi ketujuh\nOtitis media akut\n\n1. Obstruksi kanal auditorik eksterna: oleh serumen dan pembengkakan \n(inflamasi).\n2. Perforasi membran timpani: traumatik, OMA, & OMSK.\n3. Obstruksi tuba Eustachius → patofisiologi OMA / otitis media akut.\n4. Cairan dalam telinga tengah: karena otitis media dengan efusi.\n5. Fiksasi ossicles: otosklerosis, timpan",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Membran timpani kiri yang hiperemis dan menonjol pasca-ISPA menunjukkan otitis media akut stadium supurasi yang menyebabkan tuli konduktif kiri, sehingga pemeriksaan tes Schwabach kiri akan memanjang.",
+        "B": "SALAH. Pada tuli konduktif telinga kiri, hantaran tulang lebih dominan daripada hantaran udara sehingga tes Rinne kiri bernilai negatif, bukan positif.",
+        "C": "SALAH. Schwabach memendek terjadi pada tuli sensorineural, bukan pada tuli konduktif akibat penumpukan eksudat di telinga tengah.",
+        "D": "SALAH. Penurunan batas atas pendengaran merupakan temuan pada tuli sensorineural frekuensi tinggi, sedangkan tuli konduktif menurunkan batas bawah.",
+        "E": "SALAH. Pada tuli konduktif unilateral telinga kiri, tes Weber akan mengalami lateralisasi ke telinga kiri yang sakit."
+      }
+    },
+    {
+      "nomor": 39,
+      "bidang": "THT-KL",
+      "pertanyaan": "Wanita usia 30 tahun datang dengan keluhan pusing berputar sejak 1 minggu ini. Pusing dirasakan terutama setelah perubahan posisi dari tidur kanan ke kiri. Sebelumnya tidak pernah merasakan keluhan serupa. Pendengaran tidak ada keluhan. Penegakkan diagnosa pada pasien ini menggunakan? SOAL",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "audiometri",
+        "B": "Tes Romberg",
+        "C": "Tes kalori",
+        "D": "Tes Dix-Hallpike",
+        "E": "timpanometri"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "● Penyakit penyebab umum vertigo:\n1. BPPV / Benign paroxysmal \npositional vertigo\n2. Acute vestibular neuritis\n3. Meniere’s disease\n● Sekitar 25% pasien vertigo \ndisebabkan oleh BPPV.\nPENDAHULUAN\nIDisease of ear nose and throat, Jaypee\nVertigo\n\nKLASIFIKASI\nIDisease of ear nose and throat, Jaypee\nVertigo\n\n● Merupakan vertigo yang dicetuskan oleh perubahan posisi kepala \natau badan terhadap gaya gravitasi.\n● BPPV adalah penyebab paling umum dari vertigo (20-40% dari \nvertigo perifer).\n● Terjadi pada usia 11-84 tahun dengan onset usia 40-50 tahun, \ninsidensi meningkat seiring usia.\n● Pediatrik BPPV sering dikaitkan dengan migrain.\n● Lebih sering terjadi pada wanita.\nDEFINISI\nIDisease of ear nose and throat, Jaypee\nDIAGNOSA KERJA:\nVertigo (BPPV)\n\n● Terdapat riwayat cedera kepala tertutup & neuronitis vestibular \n(vertigo bertahan selama beberapa hari)\n● Infeksi\n● Usia lanjut\n● Operasi (stapedectomy / non-otologic)\n● Tirah baring & inaktifitas terlalu lama\n● BPPV juga dapat berkembang karena penyakit sebelumnya \n(Meniere’s disease, labirinitis viral, & vestibulopati rekuren)\nETIOLOGI\nIDisease of ear nose and throat, Jaypee\nDIAGNOSA KERJA:\nVertigo (BPPV)\n\n● Otoconia berubah posisi dari u",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Audiometri menilai fungsi pendengaran dan tidak digunakan untuk mendiagnosis vertigo posisional tanpa gangguan dengar.",
+        "B": "SALAH. Tes Romberg mengevaluasi gangguan keseimbangan proprioseptif atau serebelar secara umum, bukan uji provokasi spesifik untuk BPPV.",
+        "C": "SALAH. Tes kalori menilai fungsi kanal semisirkularis lateral terhadap stimulasi termal untuk mendeteksi kelemahan labirin, bukan pemeriksaan utama BPPV.",
+        "D": "BENAR. Pusing berputar yang dipicu perubahan posisi kepala tanpa gangguan pendengaran mengarah pada benign paroxysmal positional vertigo (BPPV), yang penegakan diagnosisnya dilakukan menggunakan manuver Dix-Hallpike.",
+        "E": "SALAH. Timpanometri digunakan untuk menilai komplians membran timpani dan tekanan telinga tengah, bukan untuk menegakkan diagnosis vertigo."
+      }
+    },
+    {
+      "nomor": 40,
+      "bidang": "THT-KL",
+      "pertanyaan": "Laki-laki usia 29 tahun mengeluh telinga kiri berdenging sejak 3 hari ini sehingga pendengaran kiri berkurang. Pasien pernah mengalami keluhan serupa 3 bulan lalu disertai pusing berputar. Riwayat trauma (-) telinga keluar cairan (-). Bila dilakukan tes garpu tala, apakah hasil yang akan didapatkan? SOAL",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "rinne kedua telinga negatif",
+        "B": "swabach kedua telinga memanjang",
+        "C": "webber tidak ada lateralisasi",
+        "D": "swabach telinga kiri memendek",
+        "E": "rinne kanan positif kiri negatif"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "● Penyakit meniere dapat juga disebut idiopatik endolimfatik hidrops.\n● Gejala termasuk kompleks spontan vertigo (pusing berputar) episodik, \nfluktuatif, SNHL / sensorineural hearing loss/tuli sensorineural, \ntinnitus (telinga berdenging), & sensasi rasa penuh telinga. \n● Insidensi 10% keluhan pusing → akibat penyakit Meniere.\n● Onset usia 4-90 tahun, insidensi tinggi di kelompok usia 40-60 tahun.\n● Penyakit bilateral dapat terjadi (47%) tapi lebih sering terjadi \nunilateral (1 sisi saja).\nDEFINISI\nIDisease of ear nose and throat, Jaypee\nDIAGNOSA KERJA:\nPenyakit meniere\n\n● Viral: HSV, sitomegalovirus, varisella zoster virus.\n● Heredier/genetik: 10-20%, autosomal dominan.\n● Autoimun: gangguan HLA/human leukocyte antigens B8/DR3-Cw7.\nETIOLOGI\nIDisease of ear nose and throat, Jaypee\nDIAGNOSA KERJA:\nPenyakit meniere\nPATOGENESIS\n● Iskemia perisakular & fibrosis → absorpsi inadekuat endolimfe oleh \nsakus endolimfatik.\n● Akumulasi berlebihan endolimfe di ruangan perilimfatik → distorsi \nmembranus labirin.\n\n● Membran basilar distensi hingga skala timpani.\n● Distensi sakular & duktus koklear: distorsi utrikel, kaki stapes, & \nsemisirkular kanal → tanda Hennebert.\n● Ruptur membran telinga te",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Penyakit Meniere menyebabkan tuli sensorineural pada telinga yang terkena sehingga tes Rinne tetap positif (atau positif palsu), bukan negatif bilateral.",
+        "B": "SALAH. Tes Schwabach memanjang terjadi pada tuli konduktif, sedangkan gangguan pendengaran pada penyakit Meniere bersifat sensorineural.",
+        "C": "SALAH. Pada tuli sensorineural unilateral telinga kiri, tes Weber tidak seimbang di tengah melainkan mengalami lateralisasi ke telinga kanan yang sehat.",
+        "D": "BENAR. Trias vertigo berulang, tinitus, dan penurunan pendengaran fluktuatif khas untuk penyakit Meniere yang menimbulkan tuli sensorineural telinga kiri, sehingga hasil tes Schwabach telinga kiri akan memendek.",
+        "E": "SALAH. Rinne kiri negatif menandakan tuli konduktif telinga kiri, padahal hidrops endolimfe pada penyakit Meniere merusak koklea (tuli sensorineural)."
+      }
+    },
+    {
+      "nomor": 41,
+      "bidang": "THT-KL",
+      "pertanyaan": "Bayi usia 7 bulan datang dengan keluhan telinga kanan sakit 3 hari ini. Keluhan serupa dialami 3 bulan lalu. Pada pemeriksaan fisik didapati demam 38C, tanda vital lain dalam batas normal. Tampak lubang kecil di depan telinga kanan disertai edema, hiperemi, dan fluktuatif. Diagnosa pasien ini adalah? SOAL",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "OE sirkumskripta",
+        "B": "OE maligna",
+        "C": "Abses preaurikula",
+        "D": "Abses aurikula",
+        "E": "OMSK tipe maligna"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "● Sinus pre-aurikula: sering terjadi sebagai penyakit telinga luar \nkongenital sebagai malformasi di margin anterior pinggir helix telinga.\n● Sinus pre-aurikula sangat rentan terhadap infeksi yang kemudian \nmenyebabkan abses sinus preaurikular.\n● Abses preaurikula: infeksi sering disebabkan oleh Staphylococcus \naureus, jarang (oleh Streptococcus & Proteus). \n● Infeksi → iritasi → drainase cairan → edema → nyeri → sinus ostium di \nblokir oleh pus yang sudah terakumulasi dari infeksi → formasi abses.\nDEFINISI & ETIOLOGI DIAGNOSA KERJA:Infected pre-auricular sinus dengan abses preaurikula\nIPresentation of preauricular sinus and preauricular sinus abscess. [Internet]. NCBI [cited 2020Jul31]. Available from:https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3884798/\n\n● Keluar cairan dari telinga\n● Bengkak telinga\n● Nyeri telinga, dapat terasa secara rekuren\n● Gatal telinga\n● Sakit kepala dan demam (suhu > 37.5 oC)\n● Gangguan pendengaran kongenital atau gangguan ginjal \nkongenital, juga sering dikaitkan dengan sinus pre-aurikular.\nGEJALA KLINIS DIAGNOSA KERJA:Infected pre-auricular sinus dengan abses preaurikula\nIPresentation of preauricular sinus and preauricular sinus abscess. [Internet]. NC",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Otitis eksterna sirkumskripta merupakan furunkel di 1/3 luar liang telinga, bukan infeksi pada lubang kongenital di depan daun telinga.",
+        "B": "SALAH. Otitis eksterna maligna terjadi pada lansia dengan diabetes melitus atau imunokompromais yang menyerang liang telinga dan dasar tengkorak, bukan pada bayi dengan sinus preaurikula.",
+        "C": "BENAR. Adanya lubang kecil kongenital di depan telinga kanan (sinus preaurikularis) yang mengalami infeksi berulang disertai edema, hiperemi, dan fluktuasi khas untuk abses preaurikula.",
+        "D": "SALAH. Abses aurikula terjadi pada struktur daun telinga itu sendiri (sering pasca-hematoma), bukan pada muara fistula di anterior daun telinga.",
+        "E": "SALAH. OMSK tipe maligna merupakan infeksi kronis telinga tengah dengan perforasi membran timpani dan kolesteatoma, bukan abses pada sinus di depan telinga luar."
+      }
+    },
+    {
+      "nomor": 42,
+      "bidang": "THT-KL",
+      "pertanyaan": "Pria 20 tahun mengeluh telinga kanan terasa nyeri telinga 1 hari lalu. Pasien riwayat sering korek2 telinga dengan cotton bud karena telinga terasa penuh, keluhan disertai penurunan pendengaran. Pada pemeriksaan fisik tampak massa kecoklatan memenuhi 2/3 medial liang telinga, membran timpani sulit dievaluasi. Terapi pada kasus ini adalah? SOAL",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "antibiotik dan antinyeri",
+        "B": "antibiotik tetes telinga",
+        "C": "tetes anestesi lokal di telinga",
+        "D": "ekstraksi serumen",
+        "E": "berikan NSAID"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "● Impaksi serumen adalah adanya serumen yang terakumulasi & mengimpaksi / \nmemblokir kanalis akustikus eksterna menyebabkan keluhan pada telinga lokal.\n● Bisa terjadi gangguan telinga akibat serumen, bila:\n1. Kanalis telinga sempit, rambut kaku → rentan retensi serumen → kering lebih \ncepat & malah menyebabkan massa impaksi serumen yang keras.\n2. Sekresi eksesif serumen dan okupasi debu → peningkatan jumlah serumen.\n3. Membersihkan sendiri serumen telinga → mendorong serumen semakin dalam \nke area tulang dari kanalis akustikus eksternus (oleh penggunaan cotton bud).\nIDisease of ear nose and throat, Jaypee\nDIAGNOSA KERJA:\nImpaksi serumen\nDEFINISI\nETIOLOGI\n\n● Serumen adalah substansi kecoklatan dalam telinga, bisa menjadi sebuah \nmassa bila mengeras.\n● Komposisi serumen:\n1. Sekresi kelenjar sebaseus → kaya akan asam lemak\n2. Sekresi kelenjar ceruminous → kaya akan lemak dan granula pigmen\n3. Rambut\n4. Deskuamasi debris epitel & keratin → membran timpani & meatus tulang\n5. Kotoran\nANATOMI SERUMEN\nIDisease of ear nose and throat, Jaypee\nDIAGNOSA KERJA:\nImpaksi serumen\n\n● Serumen / lilin telinga (ear wax): berasal dari kelenjar sebaseus & \nceruminous yang terbuka ke ruangan folikel ramb",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Pemberian antibiotik tidak diperlukan karena penyebab keluhan adalah sumbatan mekanik serumen tanpa tanda infeksi bakteri primer.",
+        "B": "SALAH. Tetes antibiotik tidak berfungsi melarutkan ataupun mengeluarkan massa serumen yang menyumbat liang telinga.",
+        "C": "SALAH. Tetes anestesi lokal digunakan untuk mematikan serangga hidup di telinga dan tidak mengatasi sumbatan serumen obturans.",
+        "D": "BENAR. Massa kecoklatan yang memenuhi liang telinga setelah kebiasaan mengorek dengan cotton bud menunjukkan impaksi serumen (serumen obturans), sehingga tatalaksana definitifnya adalah ekstraksi serumen (secara manual, irigasi, atau didahului serumenolitik bila keras).",
+        "E": "SALAH. NSAID hanya meredakan nyeri sementara dan tidak menghilangkan sumbatan fisik serumen di kanalis akustikus eksternus."
+      }
+    },
+    {
+      "nomor": 43,
+      "bidang": "THT-KL",
+      "pertanyaan": "Seorang anak datang dengan keluhan penurunan pendengaran pada telinga kanan. Dari pemeriksaan otoskop didapatkan adanya serumen obturans, dan hasil tes rinne telinga kanan negatif. Pasien didiagnosis tuli konduktif. Apa yang diharapakan pada pemeriksaan tes weber…. SOAL",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Lateralisasi ketelinga kanan",
+        "B": "Lateralisasi ketelinga kiri",
+        "C": "Lateralisasi ketelinga kanan dan kiri",
+        "D": "Memanjang",
+        "E": "Memendek"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "● Tuli konduktif: adanya gangguan konduksi suara dari telinga luar ke \nstapediovestibular joint → menyebabkan tuli konduktif / CHL / \nconductive hearing loss.\nDEFINISI\nIDisease of ear nose and throat, Jaypee\nDIAGNOSA KERJA:\nTuli konduktif telinga kanan\n\n1. Obstruksi kanal auditorik eksterna: oleh serumen dan pembengkakan \n(inflamasi).\n2. Perforasi membran timpani: traumatik, OMA, & OMSK.\n3. Obstruksi tuba Eustachius.\n4. Cairan dalam telinga tengah: karena otitis media dengan efusi.\n5. Fiksasi ossicles: otosklerosis, timpanosklerosis, & kongenital. \n6. Disrupsi ossicles: karena penyakit nekrosis dan trauma.\nETIOLOGI\nIDisease of ear nose and throat, Jaypee\nDIAGNOSA KERJA:\nTuli konduktif telinga kanan\n\nIDisease of ear nose and throat, Jaypee\nPF GARPUTALA\nTuli Konduksi Pemeriksaan \n/ Uji\nTuli Sensoris Neural\nNegatif Rinne Positif / False positif \n/ False negatif\nLateralisasi ke \nsisi sakit\nWeber Lateralisasi ke sisi \nsehat\nMemanjang Schwabach Memendek\nDIAGNOSA KERJA:\nTuli konduktif telinga kanan\n\nPF (TES GARPUTALA)\nIDisease of ear nose and throat, Jaypee\nDIAGNOSA KERJA:\nTuli konduktif telinga kanan\n\n1. Tes Rinne: penala digetarkan → tangkai diletakkan di prosesus mastoid → setelah tida",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Pada tuli konduktif unilateral telinga kanan akibat serumen obturans, gangguan hantaran udara membuat konduksi tulang lebih dominan dirasakan di sisi sakit sehingga tes Weber mengalami lateralisasi ke telinga kanan.",
+        "B": "SALAH. Lateralisasi ke telinga kiri (sisi sehat) terjadi apabila telinga kanan mengalami tuli sensorineural, bukan tuli konduktif.",
+        "C": "SALAH. Pada gangguan konduktif unilateral yang nyata, getaran garpu tala akan terdengar lebih keras di sisi sakit dan tidak dirasakan sama pada kedua telinga.",
+        "D": "SALAH. Istilah memanjang merupakan interpretasi dari pemeriksaan tes Schwabach, bukan tes Weber.",
+        "E": "SALAH. Istilah memendek merupakan interpretasi dari pemeriksaan tes Schwabach pada tuli sensorineural, bukan tes Weber."
+      }
+    },
+    {
+      "nomor": 44,
+      "bidang": "THT-KL",
+      "pertanyaan": "Anak laki2, 6 tahun berobat ke klinik dengan keluhan tidur ngorok, sering terbangun malam hari karena sesak. Keluhan disertai keluhan hidung tersumbat. Riwayat infeksi saluran napas berulang 2 tahun lalu. Diagnosis? SOAL",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Tonsilitis akut",
+        "B": "Tonsilitis kronik",
+        "C": "Obstruktif sleep apneu",
+        "D": "Angina",
+        "E": "Rhinosinusitis akut"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "1. Snoring: nafas ribut, kasar, rattling inspiratory noise yang dihasilkan oleh vibrasi \nsoft palate & pita suara, selama sedang tertidur.\na. Primary snoring: apnea-hipopnea index < 5 episode / jam tidur.\nb. Upper airway resistance syndrome: apnea-hipopnea index < 5 episode / jam tidur \ntapi memiliki peningkatan arousal index (> 5x / jam).\n1. Pickwickian syndrome: hipersomnolen karena obesitas → dasar lidah & soft \npalate tebal dengan leher yang gemuk → penekanan jalan napas (+) → OSA.\n1. Stridor: high pitched, respirasi ribut seperti tiupan angin → (+) obstruksi napas.\nKLASIFIKASI\nIDisease of ear nose and throat, Jaypee\nSleep disordered breathing\n\n4. Sleep apnea: gangguan nafas intermitten selama tidur (>= 10 detik), laju nafas \nbiasa diukur dari hidung dan bibir.\nKLASIFIKASI\nIDisease of ear nose and throat, Jaypee\nSleep disordered breathing\nSleep apnea\nSentral Obstruktif CampuranKegagalan nafas intermitten \npada pusat nafas di sistem \nsaraf pusat → gangguan air \nflow karena N. phrenicus & \ndiafragma inaktif \nsementara. \nOSAS (obstructive sleep \napnea syndrome): transien \nobstruksi jalan napas atas \n→ intermitten air flow.\nApnea-hypopnea index \n> 5 episode / jam tidur.\nGabungan sl",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Tonsilitis akut menimbulkan nyeri menelan dan demam mendadak, bukan keluhan mengorok kronis serta terbangun malam karena sesak.",
+        "B": "SALAH. Tonsilitis kronik tanpa penekanan pada episode henti napas saat tidur tidak secara spesifik menggambarkan sindrom sumbatan napas malam hari pada pasien ini.",
+        "C": "BENAR. Keluhan tidur mengorok, sumbatan hidung, dan sering terbangun malam hari karena sesak pada anak dengan riwayat ISPA berulang (pemicu hipertrofi adenotonsilar) khas untuk obstructive sleep apnea (OSA).",
+        "D": "SALAH. Angina merujuk pada nyeri dada iskemik atau nyeri tenggorok akut, bukan sumbatan jalan napas kronis saat tidur.",
+        "E": "SALAH. Rinosinusitis akut berlangsung kurang dari 12 minggu dengan sekret purulen dan nyeri wajah, bukan gangguan napas kronis saat tidur selama bertahun-tahun."
+      }
+    },
+    {
+      "nomor": 45,
+      "bidang": "THT-KL",
+      "pertanyaan": "Pemeriksaan garpu tala, Telinga kiri didapatkan Rinne negatif, Weber lateralisasi ke telinga kiri, Swabach telinga kiri memanjang. Diagnosisnya? SOAL",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Tuli konduktif telinga kiri",
+        "B": "Tuli perspektif telinga kiri",
+        "C": "Tuli konduktif telinga kanan",
+        "D": "Tuli perspektif telinga kanan",
+        "E": "Tuli campuran telinga kiri"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "● Tuli konduktif: adanya gangguan konduksi suara dari telinga luar ke \nstapediovestibular joint → menyebabkan tuli konduktif / CHL / \nconductive hearing loss.\nDEFINISI\nIDisease of ear nose and throat, Jaypee\nDIAGNOSA KERJA:\nTuli konduktif telinga kiri\n\n1. Obstruksi kanal auditorik eksterna: oleh serumen dan pembengkakan \n(inflamasi).\n2. Perforasi membran timpani: traumatik, OMA, & OMSK.\n3. Obstruksi tuba Eustachius.\n4. Cairan dalam telinga tengah: karena otitis media dengan efusi.\n5. Fiksasi ossicles: otosklerosis, timpanosklerosis, & kongenital. \n6. Disrupsi ossicles: karena penyakit nekrosis dan trauma.\nETIOLOGI\nIDisease of ear nose and throat, Jaypee\nDIAGNOSA KERJA:\nTuli konduktif telinga kiri\n\nIDisease of ear nose and throat, Jaypee\nPF GARPUTALA\nTuli Konduksi Pemeriksaan \n/ Uji\nTuli Sensoris Neural\nNegatif Rinne Positif / False positif \n/ False negatif\nLateralisasi ke \nsisi sakit\nWeber Lateralisasi ke sisi \nsehat\nMemanjang Schwabach Memendek\nDIAGNOSA KERJA:\nTuli konduktif telinga kiri\n\nPF (TES GARPUTALA)\nIDisease of ear nose and throat, Jaypee\nDIAGNOSA KERJA:\nTuli konduktif telinga kiri\n\n1. Tes Rinne: penala digetarkan → tangkai diletakkan di prosesus mastoid → setelah tidak \nt",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Hasil tes Rinne kiri negatif, Weber lateralisasi ke telinga kiri yang sakit, dan Schwabach telinga kiri memanjang merupakan pola klasik tuli konduktif telinga kiri.",
+        "B": "SALAH. Tuli perseptif (sensorineural) telinga kiri ditandai oleh Rinne positif, Weber lateralisasi ke telinga kanan yang sehat, dan Schwabach kiri memendek.",
+        "C": "SALAH. Seluruh kelainan hasil pemeriksaan garpu tala (Rinne negatif, lateralisasi Weber, dan Schwabach memanjang) terletak pada telinga kiri, bukan telinga kanan.",
+        "D": "SALAH. Tuli perseptif telinga kanan akan menunjukkan gangguan pada sisi kanan dengan Schwabach kanan memendek, tidak sesuai dengan temuan tuli konduktif sisi kiri pada soal.",
+        "E": "SALAH. Pada tuli campuran telinga kiri, terdapat komponen gangguan koklea/saraf yang umumnya membuat tes Schwabach memendek, bukan memanjang."
+      }
+    },
+    {
+      "nomor": 46,
+      "bidang": "THT-KL",
+      "pertanyaan": "Seorang ibu membawa anaknya yang berusia 7 tahun ke dokter THT karena hidung anak sebelah kanan berbau busuk disertai keluar cairan kental seperti ingus keluhan ini dirasakan sudah seminggu. Dari pemeriksaan didapatkan cavum nasi dextra tampak hiperemis dan terlihat sekret mukopurulen. Cavum nasi sinistra dalam batas normal. Apakah kira-kira yang menyebabkan keluhan di atas... SOAL",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Cavum dextra sempit",
+        "B": "Angiofibroma nasofaring juvenile",
+        "C": "Tonsilitis kronis",
+        "D": "Adenoma nasofaring",
+        "E": "Corpus alienum"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "DEFINISI\n● Adanya benda asing pada hidung, sering terjadi pada anak-anak.\n● Makanan & material vomit juga dapat masuk ke hidung via sfingter \nnasopharynx yang inkompeten.\nIDisease of ear, nose and throat textbook, Jaypee\nBenda asing\nHidup: seranggaBenda mati\nNon-organik: kertas, kapur, kancing, \nkelereng, batrai, manik-manik\nOrganik: biji-bijian, makanan, \nmaterial vomit\nDIAGNOSA KERJA:\nCorpus alienum hidung\n\n● Riwayat adanya kemasukan benda asing di hidung.\n● Bersin, nose block/ hidung tersumbat, perdarahan. \n● Unilateral foul smelling nasal discharge/ bau tidak sedap dari sekret \nhidung, dengan atau tanpa blood staining/ bercak darah.\nGEJALA KLINIS\nIDisease of ear, nose and throat textbook, Jaypee\nDIAGNOSA KERJA:\nCorpus alienum hidung\n\n● Otoskopi: \n1. Cavum nasi tampak hiperemis dan terlihat sekret mukopurulen, \nkadang dapat bercampur darah dan tidak.\n2. Terlihat adanya benda asing pada hidung.\nPF\nIDisease of ear, nose and throat textbook, Jaypee\nDIAGNOSA KERJA:\nCorpus alienum hidung\n\n1. X-ray kepala\n1. CT-scan kepala dan sinus\nPP\nIDisease of ear, nose and throat textbook, Jaypee\nDIAGNOSA KERJA:\nCorpus alienum hidung\n\n● Bila benda asing tidak dikeluarkan, \nmaka dapat menyebabkan:",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Kavum nasi dekstra yang sempit saja tidak menyebabkan keluarnya sekret mukopurulen berbau busuk unilateral secara akut pada anak.",
+        "B": "SALAH. Angiofibroma nasofaring juvenil khas terjadi pada remaja laki-laki dengan epistaksis berulang hebat dan sumbatan hidung progresif, bukan sekret berbau busuk dalam 1 minggu.",
+        "C": "SALAH. Tonsilitis kronis menyerang tonsil palatina di orofaring dan tidak menyebabkan rinore mukopurulen unilateral berbau busuk.",
+        "D": "SALAH. Adenoma nasofaring sangat jarang pada anak dan tidak memberikan gambaran khas sekret hidung unilateral berbau busuk seperti pada benda asing.",
+        "E": "BENAR. Keluhan keluarnya sekret mukopurulen unilateral yang berbau busuk pada anak usia muda merupakan tanda khas adanya benda asing (corpus alienum) di dalam kavum nasi sisi tersebut."
+      }
+    }
+  ]
+}

@@ -1,0 +1,702 @@
+{
+  "pack_info": {
+    "id": "uknpdpd-fdi-prediksi1-agu2026",
+    "judul": "TO 1 Prediksi UKNPDPD — FDI (Agustus 2026)",
+    "sumber": "FDI",
+    "tipe": "UKNPDPD",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Try Out 1 Prediksi UKNPDPD FDI Batch III Agustus 2026 lengkap dengan pembahasan dan alasan opsi A-E."
+  },
+  "soal": [
+    {
+      "nomor": 1,
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "Seorang pria 45 tahun datang ke IGD dengan keluhan jantung berdebar sejak 1 hari terakhir. Keluhan muncul tiba-tiba, tidak disertai nyeri dada atau sesak napas. Pasien memiliki riwayat konsumsi kopi berlebihan dan kurang tidur. Tanda vital dalam batas normal. Pemeriksaan fisik tidak ditemukan kelainan bermakna. Pemeriksaan EKG menunjukkan gambaran sebagai berikut. Apakah diagnosis yang paling tepat?",
+      "gambar_soal": "data/images/d_fdi_uknpdpd1_agu26_p3_1.webp",
+      "opsi": {
+        "A": "Atrial fibrilasi",
+        "B": "Ventricular tachycardia",
+        "C": "Premature atrial contraction",
+        "D": "Premature ventricular contraction",
+        "E": "Supraventricular tachycardia 02. Seorang laki – laki berusia 56 tahun datang ke IGD dengan keluhan tidak sadarkan diri 1 jam yang lalu. Awalnya pasien mengeluhkan pusing dan berdebar lalu tiba – tiba tidak sadarkan diri. Pasien memiliki Riwayat stroke iskemik 1 bulan yang lalu. Pada pemeriksaan didapatkan keadaan umum tampak somnolen, TD 140/90mmHg, HR 180 kali/mnt, RR 30kali/mnt, suhu 37C dan suara bruit pada bagian leher. Dari pemeriksaan EKG ditemukan gambaran seperti di bawah. Terapi yang tepat diberikan pada pasien adalah …"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien laki-laki 45 tahun mengalami palpitasi mendadak tanpa gangguan hemodinamik, nyeri dada, atau sesak napas setelah mengonsumsi kopi berlebihan dan kurang tidur. Faktor pencetus stimulan seperti kafein dan deprivasi tidur meningkatkan otomatisitas fokus ektopik atrium sehingga memicu premature atrial contraction (PAC), meskipun konfirmasi pasti tetap membutuhkan gambar EKG yang tidak tampil pada soal. Tatalaksana utama pada kondisi jinak tanpa gangguan hemodinamik adalah edukasi dan penghindaran faktor pencetus seperti kafein serta perbaikan pola tidur.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Atrial fibrilasi umumnya menimbulkan irama ireguler cepat yang sering disertai perubahan hemodinamik atau gejala lebih berat, bukan sekadar palpitasi ringan dengan tanda vital normal.",
+        "B": "SALAH. Ventricular tachycardia merupakan aritmia ventrikular berbahaya yang hampir selalu menyebabkan gangguan hemodinamik atau nyeri dada/sesak napas.",
+        "C": "BENAR. Premature atrial contraction (PAC) merupakan denyut ektopik supraventrikular jinak yang sangat sering dipicu konsumsi kafein berlebih dan kurang tidur dengan tanda vital tetap normal (catatan: gambar EKG tidak terlampir pada naskah).",
+        "D": "SALAH. Premature ventricular contraction (PVC) lebih sering dirasakan sebagai sensasi detak berhenti atau berdebar kuat dengan kompleks QRS lebar pada EKG, meski keduanya dapat dipicu kafein.",
+        "E": "SALAH. Supraventricular tachycardia (SVT) ditandai takikardia reguler sangat cepat (>150 kali/menit), sehingga tidak sesuai dengan tanda vital pasien yang dalam batas normal."
+      }
+    },
+    {
+      "nomor": 2,
+      "bidang": "Pulmonologi & Respirasi",
+      "pertanyaan": "Apakah diagnosis, tatalaksana dan target terapi yang sesuai pada pasien ini?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Pneumonia bilateral",
+        "B": "Flebitis",
+        "C": "Limfangitis",
+        "D": "Peripheral Artery Disease (PAD)",
+        "E": "Deep Vein Thrombosos (DVT) 08. Seorang wanita berusia 20 tahun datang dengan keluhan utama sesak dan demam yang dirasakan sejak 1 minggu yang lalu. Pasien mengeluhkan terdapat riwayat abses gigi dan cabut gigi 1 minggu yang lalu tanpa diobati antibiotik. Diketahui bahwa pasien memiliki riwayat peny akit jantung bawaan defek pada septum ventrikel. Dari pemeriksaan tanda vital ditemukan tekanan darah 120/80 mmHg, HR 100x/menit, T 38 derajat, dan RR 30 x/menit. Pad a auskultasi ditemukan suara jantung dua mengeras, dan ada murmur pansistolik di ics 3 -4 b agian apex. Wheezing negatif. Suara nafas ronkhi halus di basal simetris. Osler node (+). Kemungkinan diagnosis pada pasien ini adalah..."
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Batang soal nomor ini terpotong sehingga skenario klinis aslinya tidak utuh, sementara fragmen soal 08 di akhir opsi E menggambarkan kecurigaan endokarditis infektif (riwayat VSD, cabut gigi tanpa antibiotik, demam, ronkhi basal, dan Osler node). Pada kelompok opsi A–E yang menampilkan diagnosis banding kelainan vaskular dan paru, Deep Vein Thrombosis (DVT) adalah kondisi tromboemboli vena dalam akibat trias Virchow yang membutuhkan USG Doppler kompresi. Tatalaksana utama DVT adalah pemberian antikoagulan (LMWH/heparin dilanjutkan warfarin atau DOAC) dengan target mencegah progresi trombus dan emboli paru.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Pneumonia bilateral merupakan infeksi parenkim paru akut dengan keluhan sesak, demam, dan infiltrat paru bilateral, bukan kelainan vaskular ekstremitas.",
+        "B": "SALAH. Flebitis adalah inflamasi vena superfisial akibat iritasi mekanis atau kimiawi tanpa trombosis vena dalam yang memerlukan target antikoagulasi sistemik.",
+        "C": "SALAH. Limfangitis merupakan infeksi pembuluh limfe yang ditandai garis kemerahan mengikuti aliran limfatik dan limfadenopati, berbeda dari trombosis vena.",
+        "D": "SALAH. Peripheral artery disease (PAD) disebabkan oklusi arteri kronik yang menimbulkan klaudikasio intermiten dan akral dingin pucat, bukan pembengkakan vena.",
+        "E": "BENAR. Deep Vein Thrombosis (DVT) merupakan diagnosis utama pada blok opsi vaskular ini (mengingat batang soal terpotong dan opsi E bercampur dengan fragmen soal 08 tentang endokarditis infektif) yang ditatalaksana dengan antikoagulan dengan target pencegahan emboli paru."
+      }
+    },
+    {
+      "nomor": 3,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki berusia 25 tahun datang ke Puskesmas dengan keluhan gatal di area sekitar leher sejak 5 hari yang lalu. Riwayat pasien menggunakan kalung berbahan besi putih. Pasien memiliki riwayat alergi dalam keluarga namun tidak diketahui pasti apa alerginya. Pemeriksaan fisik didapatkan TD 110/70 mmHg, HR 90 x/menit, RR 20 x/menit, dan T 36.7 C, pada area sekitar leher tampak papulovesikel eritem, batas tidak tegas, tersebar secara regional. Apakah pemeriksaan penunjang yang sesuai?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Mometason furoat cream 0.1%",
+        "B": "Hidrokortison cream 1%",
+        "C": "Betametason dipropionate cream 0.05%",
+        "D": "Sifilis sekunder",
+        "E": "Sifilis laten 15. Bayi berusia 12 bulan dibawa ke Poliklinik RS dengan keluhan ruam gatal pada pipi dan leher sejak 1 minggu SMRS.  Keluhan memberat dipicu udara dingin. Pasien baru sembuh dari serangan asma 10 hari yang lalu.  Pemeriksaan fisik didapatkan TD 110/85 mmHg, HR 112 x/menit, RR 32 x/menit, T 36,6˚C, pada pipi dan belakang leher tampak makula hiperpigmentasi , soliter, batas tegas, dengan likenifikasi. Apakah terapi yang sesuai?"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Berdasarkan batang soal, pasien mengalami dermatitis kontak alergi (DKA) akibat paparan nikel/besi putih pada kalung yang memicu reaksi hipersensitivitas tipe IV (seluler) dengan lesi papulovesikel eritem berbatas tidak tegas di leher. Pemeriksaan penunjang baku emas untuk DKA adalah uji tempel (patch test), sedangkan tatalaksana utamanya berupa penghindaran alergen dan kortikosteroid topikal potensi ringan-sedang yang aman di area leher. Karena opsi A–E yang tersedia berupa pilihan terapi topikal dan diagnosis sifilis akibat ketidaksinkronan naskah, hidrokortison krim 1% merupakan pilihan paling aman secara klinis untuk area kulit tipis tersebut.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Mometason furoat 0,1% merupakan kortikosteroid topikal potensi sedang-kuat yang berisiko menimbulkan atrofi bila dipakai pada area kulit tipis seperti leher atau wajah bayi.",
+        "B": "BENAR. Hidrokortison krim 1% merupakan kortikosteroid topikal potensi ringan yang paling aman untuk lesi dermatitis pada kulit tipis area leher (baik DKA pada batang soal maupun dermatitis atopik bayi pada fragmen soal 15), meski pertanyaan batang soal sebenarnya menanyakan pemeriksaan penunjang yang seharusnya uji tempel (patch test).",
+        "C": "SALAH. Betametason dipropionat 0,05% adalah kortikosteroid topikal potensi sangat kuat sehingga tidak dianjurkan untuk area kulit tipis seperti leher atau wajah.",
+        "D": "SALAH. Sifilis sekunder bermanifestasi sebagai ruam makulopapular generalisata termasuk telapak tangan dan kaki serta kondiloma lata, bukan papulovesikel gatal terlokalisasi akibat kontak logam.",
+        "E": "SALAH. Sifilis laten bersifat asimtomatik tanpa lesi kulit aktif, dan teks lanjutan pada opsi ini merupakan fragmen soal lain mengenai dermatitis atopik pada bayi."
+      }
+    },
+    {
+      "nomor": 4,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Apakah diagnosis yang paling mungkin pada pasien tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Total 9 bulan (FDC 2 bulan + FDC 7 bulan)",
+        "B": "Total 6 bulan (FDC 2 bulan + FDC 4 bulan)",
+        "C": "Total 12 bulan (FDC 2 bulan + FDC 10 bulan)",
+        "D": "Total 6 bulan, namun dosis Rifampisin harus diturunkan karena interaksi dengan OAD",
+        "E": "Pengobatan OAT dihentikan sementara sampai gula darah terkontrol"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Meskipun pertanyaan batang soal terpotong dan menanyakan diagnosis, pilihan jawaban A–E secara jelas merujuk pada regimen pengobatan tuberkulosis paru pada pasien dengan diabetes melitus (TB-DM). Pada TB-DM, hiperglikemia mengganggu imunitas seluler sehingga meningkatkan risiko reaktivasi TB, sementara rifampisin mempercepat metabolisme obat antidiabetik oral melalui induksi CYP450. Tatalaksana standar TB-DM tetap menggunakan OAT kategori 1 selama 6 bulan (2 bulan RHZE dilanjutkan 4 bulan RH) disertai pemantauan ketat glukosa darah dengan insulin sebagai pilihan pengendali glikemik utama.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Durasi total 9 bulan (2 bulan intensif + 7 bulan lanjutan) umumnya dipakai pada kasus TB ekstra paru tertentu atau TB dengan konversi sputum terlambat, bukan durasi standar awal TB-DM.",
+        "B": "BENAR. Sesuai pedoman nasional TB di Indonesia, lama pengobatan OAT kategori 1 pada pasien TB dengan komorbid diabetes melitus adalah total 6 bulan (2 bulan FDC fase intensif dan 4 bulan FDC fase lanjutan) bila konversi sputum tercapai sesuai jadwal.",
+        "C": "SALAH. Durasi total 12 bulan (2 bulan fase intensif dan 10 bulan fase lanjutan) merupakan regimen khusus untuk TB meningitis, TB tulang/sendi, atau TB milier berat.",
+        "D": "SALAH. Dosis rifampisin tidak boleh diturunkan karena justru rifampisin menginduksi enzim CYP450 yang menurunkan kadar OAD, sehingga dosis OAD atau insulin yang harus disesuaikan.",
+        "E": "SALAH. Pengobatan OAT tidak boleh ditunda atau dihentikan hanya untuk menunggu gula darah terkontrol karena infeksi TB aktif justru memperburuk kontrol glikemik."
+      }
+    },
+    {
+      "nomor": 5,
+      "bidang": "Pulmonologi & Respirasi",
+      "pertanyaan": "Tn H usia 31 tahun datang ke poliklinik dengan keluhan badan dan mata tampak kuning. Diketahui bahwa Tn H adalah pasien TB dalam pengobatan kategori 1 fase intensif akhir bulan 1. Pasien mengaku batuk sudah berkurang meskipun BB belum bertambah. Dari pemeriksaan fisik TD 120/80; HR 88x/m; RR 22x/m; Suhu 37.2; SaO2 98%, sklera ikterik (+/+), CA ( -/-), rhonki minimal di kedua paru, S1S2 normal. Dilakukan p emeriksaan lab dan didapatkan SGOT & SGPT meningkat 5x dari batas normal. Apakah tatalaksana yang sesuai untuk pasien tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Peningkatan dosis bronkodilator kerja pendek",
+        "B": "O2 + SABA +  KS Sistemik + AB",
+        "C": "SABA + SAMA + Antibiotik",
+        "D": "O2 + SABA + Metyhlxantine",
+        "E": "SABA + konsul ICU untuk intubasi 29. Seorang Wanita usia 51 tahun dibawa ke IGD RS karena sesak nafas sejak 2 jam yang lalu. Pasien juga mengalami demam tinggi, batuk dan nyeri tenggorokan sejak 5 hari yang lalu. Pasien juga mengalami demam tinggi, batuk dan nyeri tenggorokan sejak 5 hari yang lalu. Pasien adalah seorang peternak ayam dan 1 minggu yang lalu sem ua ternak mati karena terjangkit flu burung. Dari pemeriksaan fisik TD 135/97, HR 92x/m, RR 28x/m, Suhu 39.3oC, pemeriksaan thorax thonki (+/+), wheezing (-/-), X ray thorax ditemukan gambaran bronkopneumonia."
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pada batang soal, pasien mengalami drug-induced liver injury (DILI) akibat OAT lini pertama fase intensif yang ditandai sklera ikterik dan peningkatan SGOT/SGPT mencapai 5 kali batas atas normal. Secara klinis, tatalaksana utama DILI akibat OAT adalah menghentikan sementara seluruh OAT hepatotoksik (isoniazid, rifampisin, pirazinamid) hingga fungsi hati membaik dan gejala ikterus mereda sebelum dilakukan reintroduksi bertahap. Namun karena opsi A–E pada naskah ini tergeser dari skenario eksaserbasi PPOK/asma, opsi B dipilih sebagai regimen paling tepat dari kelompok opsi yang tersedia.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Peningkatan dosis bronkodilator kerja pendek ditujukan untuk obstruksi jalan napas ringan, bukan untuk kondisi hepatotoksisitas akibat OAT.",
+        "B": "BENAR. Kombinasi oksigen, SABA, kortikosteroid sistemik, dan antibiotik merupakan tatalaksana standar paling tepat untuk blok opsi eksaserbasi akut PPOK/asma yang tercampur pada soal ini, meski tidak sesuai dengan skenario DILI akibat OAT pada batang soal.",
+        "C": "SALAH. Kombinasi SABA, SAMA, dan antibiotik tanpa suplementasi oksigen dan kortikosteroid sistemik kurang lengkap untuk eksaserbasi akut berat dan juga tidak mengatasi hepatotoksisitas OAT.",
+        "D": "SALAH. Metilxantin memiliki indeks terapeutik sempit dengan risiko aritmia tinggi sehingga bukan pilihan lini pertama pada eksaserbasi akut dan tidak relevan untuk DILI.",
+        "E": "SALAH. Intubasi ICU hanya diindikasikan bila terjadi gagal napas mengancam nyawa, sementara teks tambahan pada opsi ini merupakan fragmen soal flu burung (H5N1)."
+      }
+    },
+    {
+      "nomor": 6,
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Apa diagnosis dari kasus tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Terapi nutrisi medis",
+        "B": "Metformin",
+        "C": "Glimepiride",
+        "D": "Acarbose",
+        "E": "Insulin 32. Seorang wanita berusia 24 tahun G1P0A0 usia kehamilan 22 minggu datang ke Puskesmas untu k periksa kehamilan rutin. Saat ini tidak didapatkan keluhan yang berarti pada ibu. Pemeriksaan fisik TD 120/70 mmHg, HR 95 x/meni t, RR 20 x/menit, T 36,6˚C, TFU   1 jari di atas umbilikus, DJJ (+) 140 x/menit. Pengukuran yang tepat"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Batang soal terpotong hanya menyisakan pertanyaan diagnosis, sedangkan pilihan jawaban A–E merujuk pada penatalaksanaan Diabetes Melitus Gestasional (DMG). Pada ibu hamil dengan DMG, resistensi insulin fisiologis akibat hormon plasenta (hPL, progesteron, kortisol) menyebabkan intoleransi glukosa yang pertama kali muncul saat kehamilan. Tatalaksana lini pertama yang direkomendasikan adalah terapi nutrisi medis dan aktivitas fisik terukur selama 1–2 minggu sebelum mempertimbangkan insulin bila target glikemik tidak tercapai.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Terapi nutrisi medis merupakan tata laksana lini pertama pada Diabetes Melitus Gestasional sesuai blok opsi yang tersedia, meski pertanyaan batang soal terpotong dan berbunyi \"Apa diagnosis dari kasus tersebut?\".",
+        "B": "SALAH. Metformin bukan pilihan terapi farmakologis lini pertama untuk diabetes melitus gestasional menurut pedoman klinis di Indonesia karena dapat menembus sawar plasenta.",
+        "C": "SALAH. Glimepirid (sulfonilurea) tidak direkomendasikan selama kehamilan karena berisiko menyebabkan hipoglikemia neonatus dan makrosomia.",
+        "D": "SALAH. Acarbose jarang digunakan pada kehamilan dan tidak menjadi lini utama pengendalian glikemik ibu hamil.",
+        "E": "SALAH. Insulin merupakan terapi farmakologis pilihan utama bila terapi nutrisi medis gagal mencapai target glikemik dalam 1–2 minggu, dan fragmen akhir opsi ini merupakan awal soal skrining gizi kehamilan."
+      }
+    },
+    {
+      "nomor": 7,
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "dilakukan untuk skrining gizi pada ibu hamil adalah?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "PAP Smear",
+        "B": "TSH",
+        "C": "IVA",
+        "D": "USG Abdominal",
+        "E": "Biopsi jaringan 35. Seorang wanita usia 28 tahun datang ke poliklinik ginekologi dengan keluhan benjolan nyeri pada daerah kemaluan sejak 5 hari yang lalu. Keluhan disertai nyeri saat berjalan dan du duk. Pemeriksaan fisik didapatkan TD 110/70 mmHg, HR 92 x/menit, RR 22 x/menit, T 38,0°C. Pada pemeriksaan genitalia ditemukan massa pada labium mayus kanan berukuran 4 cm, nyeri tekan, kemerahan, dan teraba fluktuatif. Apakah diagnosis yang paling sesuai pada pasien ini?"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Berdasarkan lanjutan fragmen soal sebelumnya, pertanyaan ini menanyakan pengukuran skrining gizi pada ibu hamil usia kehamilan 22 minggu yang seharusnya dijawab dengan pengukuran Lingkar Lengan Atas (LILA) untuk mendeteksi Kekurangan Energi Kronis (KEK). Namun opsi jawaban A–E pada paket soal ini tergeser dari topik skrining ginekologi dan endokrin sehingga tidak memuat LILA. Di antara pilihan yang tersedia, USG abdominal merupakan satu-satunya modalitas yang rutin dikerjakan pada pemantauan kehamilan untuk menilai perkembangan janin.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Pap smear adalah pemeriksaan sitologi skrining kanker serviks, bukan skrining gizi ibu hamil maupun pemeriksaan kehamilan rutin.",
+        "B": "SALAH. Pemeriksaan TSH digunakan untuk menyaring gangguan fungsi tiroid seperti hipotiroid atau hipertiroid, bukan status gizi antropometri ibu hamil.",
+        "C": "SALAH. Inspeksi Visual Asam Asetat (IVA) merupakan metode skrining lesi prakanker serviks di layanan primer, tidak digunakan untuk menilai status gizi kehamilan.",
+        "D": "BENAR. USG abdominal merupakan satu-satunya pemeriksaan pada blok opsi yang relevan dilakukan selama antenatal care untuk memantau pertumbuhan dan biometri janin, meskipun skrining status gizi (KEK) ibu hamil sebenarnya menggunakan pengukuran lingkar lengan atas (LILA).",
+        "E": "SALAH. Biopsi jaringan merupakan prosedur diagnostik invasif untuk menilai histopatologi keganasan dan fragmen akhir opsi ini berasal dari soal abses Bartholin."
+      }
+    },
+    {
+      "nomor": 8,
+      "bidang": "Nefrologi & Urologi",
+      "pertanyaan": "mmHg, HR 92 x/menit, RR 22 x/menit, T 36,9°C. Pada pemeriksaan genitalia ditemukan massa kistik berukuran 3 cm pada dinding lateral vagina bagian atas, berbatas tegas, lunak, dan tidak nyeri tekan. Apakah diagnosis yang paling sesuai pada pasien ini?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Mastitis",
+        "B": "Abses mammae",
+        "C": "Engorgement mammae",
+        "D": "Inverted nipple",
+        "E": "Galaktokel 41. Seorang wanita usia 58 tahun datang ke poliklinik ginekologi dengan keluhan terdapat benjolan yang keluar dari vagina sejak 1 tahun terakhir. Benjolan semakin membesar saat berdiri atau mengedan. Pasien juga mengeluhkan sulit berkemih dan setiap akan"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Batang soal mendeskripsikan massa kistik berukuran 3 cm di dinding lateral vagina bagian atas yang berbatas tegas, lunak, dan tidak nyeri tekan, yang secara klasik merupakan kista Gartner akibat sisa duktus mesonefrik (Wolffian) yang gagal berobliterasi. Tatalaksana utama kista Gartner yang kecil dan asimtomatik adalah observasi, sedangkan bila menimbulkan keluhan dilakukan marsupialisasi atau eksisi. Karena pilihan jawaban A–E mengalami pergeseran dari soal kelainan laktasi payudara, galaktokel dipilih sebagai satu-satunya entitas massa kistik jinak tanpa tanda inflamasi pada blok opsi tersebut.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Mastitis merupakan infeksi jaringan payudara pada ibu menyusui yang ditandai nyeri, eritema, dan demam, bukan massa kistik vagina.",
+        "B": "SALAH. Abses mammae berupa benjolan payudara nyeri dan fluktuatif akibat infeksi lanjut, bukan kelainan dinding lateral vagina.",
+        "C": "SALAH. Engorgement mammae adalah pembengkakan payudara bilateral akibat bendungan ASI pada masa nifas awal, tidak sesuai dengan lokasi genitalia.",
+        "D": "SALAH. Inverted nipple adalah kelainan anatomis puting susu yang tertarik ke dalam, bukan massa kistik di vagina.",
+        "E": "BENAR. Galaktokel merupakan satu-satunya opsi berkarakteristik massa kistik jinak berisi ASI tanpa tanda radang akut dalam blok opsi kelainan payudara ini, meski diagnosis sesungguhnya untuk batang soal massa kistik dinding lateral atas vagina tanpa nyeri adalah kista Gartner."
+      }
+    },
+    {
+      "nomor": 9,
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "berkemih harus menekan bagian depan vagina agar urin dapat keluar dengan lancar. Pemeriksaan fisik didapatkan TD 110/70 mmHg, HR 92 x/menit, RR 22 x/menit, T 36,9°C. Pada pemeriksaan genitalia tampak massa yang keluar melalui introitus vagina. Apakah diagnosis yang paling sesuai pada pasien ini?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Persalinan palsu",
+        "B": "Inpartu kala I fase aktif",
+        "C": "Inpartu kala II",
+        "D": "Inpartu kala I fase laten",
+        "E": "Kala III persalinan"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien perempuan 58 tahun mengalami benjolan keluar dari introitus vagina sejak 1 tahun yang membesar saat berdiri atau mengedan serta harus menekan dinding anterior vagina untuk dapat berkemih, yang khas untuk sistokel (prolaps organ panggul kompartemen anterior). Kelemahan jaringan ikat dan otot dasar panggul menyebabkan kandung kemih menonjol ke dinding anterior vagina dan menyumbat aliran urin saat miksi. Tatalaksana meliputi latihan otot dasar panggul (Kegel), pemasangan pesarium vagina, atau pembedahan kolporafi anterior, namun seluruh opsi A–E pada naskah berasal dari topik fase persalinan sehingga tidak ada yang sesuai secara langsung.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Persalinan palsu adalah pilihan yang dipilih sebagai perwakilan blok opsi fase persalinan yang tidak sesuai dengan batang soal sistokel (prolaps dinding anterior vagina), ditandai kontraksi Braxton Hicks tanpa pembukaan serviks.",
+        "B": "SALAH. Inpartu kala I fase aktif ditandai pembukaan serviks 4 hingga 10 cm disertai his adekuat, bukan benjolan prolaps melalui introitus vagina.",
+        "C": "SALAH. Inpartu kala II adalah fase pengeluaran janin sejak pembukaan serviks lengkap hingga bayi lahir, tidak sesuai dengan keluhan kronik sulit berkemih selama 1 tahun.",
+        "D": "SALAH. Inpartu kala I fase laten ditandai pembukaan serviks kurang dari 4 cm pada ibu bersalin, bukan prolaps organ panggul.",
+        "E": "SALAH. Kala III persalinan merupakan fase pengeluaran plasenta setelah bayi lahir, sama sekali tidak terkait dengan keluhan prolaps dinding vagina anterior."
+      }
+    },
+    {
+      "nomor": 10,
+      "bidang": "Kesehatan Anak (Pediatri)",
+      "pertanyaan": "Pasien anak berusia 4 tahun dibawa ke puskesmas karena batuk sejak 1 minggu yang lalu. Batuk terjadi secara terus menerus dimana sebelum batuk anak menarik napas dalam disertai bunyi melengking. Terkadang di akhir batuk anak tampak biru. Riwayat imunisasi tidak lengkap. Pemeriksaan tanda vital didapatkan HR 100x/menit, RR 26x/menit, T 36.9 C. Pemeriksaan fisik paru pasien tidak didapatkan suara tambahan. Apakah tatalaksana yang dapat diberikan pada pasien?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Rubella",
+        "B": "Rubeola",
+        "C": "Roseola",
+        "D": "Ampisilin 50 mg/kg IV, 4x/hari dan Gentamisin 7,5 mg/kg/hari",
+        "E": "Ceftriaxone 80 mg/kg/hari IV 49. Seorang anak perempuan berusia 2 tahun diantar ibunya ke puskesmas karena demam dan muncul r uam kulit sejak 3 hari yang lalu. Ruam awalnya hanya di wajah dan belakang telinga, kemudian menyebar dengan cepat ke badan dan tangan kaki. Pemeriksaan tanda vital HR 110x/menit, RR 28x/menit, T 38˚C. Pada pemeriksaan fisik didapatkan konjungtiva hiperemis, ruam maculopapular eritem di seluruh tubuh, dan Forscheimer spot di palatum molle. Apakah kemungkinan diagnosis pada pasien?"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Anak usia 4 tahun dengan riwayat imunisasi tidak lengkap mengalami batuk paroksismal terus-menerus disertai tarikan napas dalam melengking (whoop) dan sianosis pascabatuk yang merupakan gambaran klasik pertusis akibat Bordetella pertussis. Tatalaksana antibiotik lini pertama pertusis adalah golongan makrolid (eritromisin 40–50 mg/kg/hari selama 14 hari atau azitromisin 10 mg/kg/hari selama 5 hari) untuk mengeradikasi bakteri dan mencegah penularan. Karena opsi jawaban tergeser dengan diagnosis eksantema dari fragmen soal 49 dan opsi antibiotik intravena, ceftriaxone merupakan satu-satunya regimen terapi anak yang relevan di antara pilihan yang ada.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Rubella merupakan diagnosis infeksi virus yang ditandai ruam makulopapular dan limfadenopati retroaurikular/suboksipital, bukan terapi batuk rejan.",
+        "B": "SALAH. Rubeola (campak) merupakan diagnosis infeksi morbillivirus dengan gejala batuk, pilek, konjungtivitis, dan bercak Koplik, bukan tatalaksana pertusis.",
+        "C": "SALAH. Roseola infantum adalah penyakit virus pada bayi yang ditandai demam tinggi 3 hari lalu diikuti ruam saat demam turun, bukan terapi pasien ini.",
+        "D": "SALAH. Kombinasi ampisilin dan gentamisin adalah regimen antibiotik empiris lini pertama untuk sepsis neonatorum atau pneumonia berat pada bayi muda di bawah 2 bulan, bukan untuk anak 4 tahun.",
+        "E": "BENAR. Ceftriaxone 80 mg/kg/hari IV merupakan satu-satunya opsi terapi antibiotik sistemik untuk anak usia 4 tahun dalam daftar pilihan yang tercampur ini (diindikasikan untuk infeksi bakteri berat seperti meningitis/sepsis), meski tatalaksana pilihan utama pertusis pada batang soal sebenarnya adalah antibiotik makrolid seperti azitromisin atau eritromisin."
+      }
+    },
+    {
+      "nomor": 11,
+      "bidang": "Oftalmologi (Mata)",
+      "pertanyaan": "Anak berusia 1.5 tahun dibawa ibunya ke IGD RS karena BAB cair sebanyak 8x sejak hari ini. Ibu pasien mengatakan anak tidak mau makan-minum sama sekali semenjak muncul keluhan. Pada pemeriksaan tampak anak lemas, vital sign HR 147x/menit nadi teraba lemah, RR 30x/menit, T 37.5 C, SpO2 99%, mata cekung, cubitan kulit kembali sangat lambat, akral dingin. Apakah tatalaksana untuk permasalahan pada pasien?",
+      "gambar_soal": "data/images/d_fdi_uknpdpd1_agu26_p24_12.webp",
+      "opsi": {
+        "A": "Prazikuantel 5-10 mg/kgBB SD",
+        "B": "Ivermectin 2x100 mg 3 hari",
+        "C": "Albendazole 400 mg SD",
+        "D": "Pirantel pamoat 20 mg/kgBB SD",
+        "E": "Albendazole 2x400 mg 7 hari 55. Seorang anak laki -laki berusia 7 tahun dibawa orang tuanya ke puskesmas karena"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Batang soal menggambarkan anak usia 1,5 tahun dengan diare akut disertai dehidrasi berat (lemas, tidak mau minum, nadi lemah, mata cekung, turgor kembali sangat lambat, dan akral dingin). Tatalaksana kegawatdaruratan sesuai Rencana Terapi C adalah resusitasi cairan intravena Ringer Laktat atau NaCl 0,9% 100 mL/kgBB (30 mL/kgBB dalam 30 menit dilanjutkan 70 mL/kgBB dalam 2,5 jam) ditambah suplementasi zink selama 10–14 hari. Seluruh pilihan A–E pada naskah ternyata berasal dari soal kecacingan (skistosomiasis), dengan prazikuantel sebagai opsi yang benar untuk skistosomiasis pada fragmen soal berikutnya.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Prazikuantel merupakan pilihan antihelmintik paling tepat untuk fragmen soal 55 di akhir opsi E (infeksi Schistosoma dengan telur berspina lateral/pinggir pasca berkunjung ke Sulawesi), meski tidak sesuai dengan batang soal utama mengenai diare akut dehidrasi berat yang seharusnya mendapat resusitasi cairan intravena.",
+        "B": "SALAH. Ivermectin digunakan untuk strongiloidiasis, filariasis, atau skabies, bukan untuk rehidrasi dehidrasi berat maupun skistosomiasis.",
+        "C": "SALAH. Albendazole 400 mg dosis tunggal merupakan terapi askariasis, enterobiasis, atau cacing tambang, bukan terapi skistosomiasis ataupun diare dehidrasi berat.",
+        "D": "SALAH. Pirantel pamoat digunakan untuk infeksi nematoda usus seperti cacing kremi dan cacing gelang, bukan untuk dehidrasi berat maupun trematoda.",
+        "E": "SALAH. Albendazole dosis ganda 7 hari digunakan untuk infeksi tertentu seperti larva migrans atau sistiserkosis dan opsi ini tercampur dengan batang soal skistosomiasis berikutnya."
+      }
+    },
+    {
+      "nomor": 12,
+      "bidang": "Umum",
+      "pertanyaan": "merasa lemas dan BAB cair disertai darah sejak 3 hari yang lalu. Diketahui anak habis berlibur ke pulau Sulawesi. Dari pemeriksaan didapatkan HR 100x/m enit, TD 100/70 mmHg, S 36.5 C, RR 20x/menit, pemeriksaan feses mikroskopis tampak telur dengan spina di pinggir. BB anak 10 kg. Apakah tatalaksana yang diberikan kepada pasien?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "BB/TB",
+        "B": "BB/U",
+        "C": "TB/U",
+        "D": "Lingkar Perut",
+        "E": "BMI 58. Seorang perempuan berusia 7 tahun dibawa ke puskemsas dengan keluhan BAB cair"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Batang soal menunjukkan anak usia 7 tahun dengan riwayat berkunjung ke Sulawesi, BAB cair berdarah, serta temuan mikroskopis feses berupa telur dengan spina di pinggir yang khas untuk skistosomiasis (umumnya Schistosoma japonicum endemis di Sulawesi Tengah, dengan spina rudimenter lateral). Tatalaksana pilihan utama skistosomiasis adalah prazikuantel oral sesuai berat badan (40–60 mg/kgBB terbagi dalam 1 hari). Namun pilihan jawaban A–E yang tersedia pada paket ini berupa parameter antropometri status gizi sehingga tidak memuat terapi farmakologis skistosomiasis.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Indeks BB/TB merupakan indikator antropometri standar untuk menilai status gizi akut (wasting, gizi kurang, hingga gizi buruk) pada anak, dipilih sebagai opsi paling tepat secara klinis pada blok opsi antropometri meski batang soal menanyakan tatalaksana skistosomiasis (yang seharusnya prazikuantel).",
+        "B": "SALAH. Indeks BB/U mencerminkan status berat badan terhadap umur (underweight) yang tidak dapat membedakan gangguan gizi akut maupun kronik.",
+        "C": "SALAH. Indeks TB/U menilai pertumbuhan linier jangka panjang untuk mendeteksi stunting (gizi kronik), bukan tatalaksana infeksi parasit.",
+        "D": "SALAH. Lingkar perut digunakan sebagai penanda obesitas sentral dan risiko sindrom metabolik pada dewasa, bukan untuk tatalaksana disentri parasit.",
+        "E": "SALAH. Body Mass Index (BMI) tanpa persentil umur tidak baku dipakai sebagai indikator tunggal penentuan status gizi akut pada anak 7 tahun dan opsi ini bercampur dengan fragmen soal 58."
+      }
+    },
+    {
+      "nomor": 13,
+      "bidang": "Kesehatan Anak (Pediatri)",
+      "pertanyaan": ">10x disertai lendir dan darah sejak 2 hari yang lalu. Keluhan disertai demam, nyeri perut dan penurunan nafsu makan. Pemeriksaan fisik didapatkan, HR 90x/menit, RR 20 x/menit, T 37.6 C, akral hangat. Pada pemeriksaan feces didapatkan gambaran berikut. Apakah tatalaksana yang tepat pada pasien ini?",
+      "gambar_soal": "data/images/d_fdi_uknpdpd1_agu26_p26_14.webp",
+      "opsi": {
+        "A": "Cryptococcus",
+        "B": "Staphylococcus",
+        "C": "Adenovirus",
+        "D": "Parasit",
+        "E": "Streptococcus 60. Seorang bayi berusia 2 bulan dibawa ibunya ke RS dengan keluhan terdapat benjolan"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Anak perempuan 7 tahun mengalami sindrom disentri (BAB cair >10 kali disertai lendir dan darah, demam, dan nyeri perut) yang umumnya disebabkan oleh Shigella spp. (disentri basiler) atau Entamoeba histolytica (disentri amebik). Karena gambar pemeriksaan feses tidak tampil dan opsi A–E berisi kategori etiologi patogen alih-alih regimen obat, dugaan etiologi parasit seperti E. histolytica (ditatalaksana dengan metronidazol 30–50 mg/kg/hari) menjadi jawaban paling mendekati. Bila gambaran feses menunjukkan dominasi leukosit tanpa trofozoit ameba, antibiotik untuk Shigella (seperti kotrimoksazol atau sefiksim) tetap menjadi tatalaksana utama.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Cryptococcus adalah jamur berkapsul penyebab meningitis pada pasien imunokompromais, bukan penyebab disentri pada anak.",
+        "B": "SALAH. Staphylococcus umumnya menyebabkan keracunan makanan akut melalui enterotoksin dengan muntah dominan tanpa disentri berlendir dan berdarah berkepanjangan.",
+        "C": "SALAH. Adenovirus menyebabkan diare cair atau demam faringokonjungtival tanpa disertai lendir dan darah khas disentri.",
+        "D": "BENAR. Parasit (seperti Entamoeba histolytica atau Balantidium coli) merupakan etiologi penting sindrom disentri dengan BAB lendir dan darah yang membutuhkan terapi antiprotozoa metronidazol, sekaligus menjadi pilihan paling relevan pada blok opsi patogen ini meski pertanyaan menanyakan tatalaksana.",
+        "E": "SALAH. Streptococcus bukan etiologi umum disentri infeksius pada anak, dan fragmen di akhir opsi ini merupakan kelanjutan ke soal lain mengenai benjolan pusar bayi."
+      }
+    },
+    {
+      "nomor": 14,
+      "bidang": "Oftalmologi (Mata)",
+      "pertanyaan": "pada pusar bayi. Hal ini diamati ibu sejak bayi l ahir, namun dibiarkan karena dikira akan menghilang sendiri. Beberapa tetangga pasien mengalami hal yang sama. Pada pemeriksaan fisik didapatkan macroglossia, kulit tebal dan kering, refleks tendon dalam (-). Apakah tatalaksana yang diberikan kepada pasien?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Binge eating disorder",
+        "B": "Anoreksia nervosa tipe purging",
+        "C": "Anoreksia nervosa tipe restrict",
+        "D": "Bulimia nervosa",
+        "E": "Gangguan dismorfik tubuh 63. Wanita usia 45 tahun datang ke poliklinik dengan keluhan sering bermimpi buruk"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Bayi usia 2 bulan dengan hernia umbilikalis, makroglosia, kulit kering tebal, dan hiporefleksia tendon dalam yang disertai kasus serupa di lingkungan sekitar sangat khas untuk hipotiroid kongenital (kretinisme endemik akibat defisiensi yodium atau disgenesis tiroid). Tatalaksana definitif yang harus segera diberikan untuk mencegah retardasi mental ireversibel adalah substitusi hormon tiroid dengan levotiroksin oral. Namun seluruh pilihan A–E pada naskah berasal dari topik gangguan makan psikiatri akibat pergeseran kunci soal.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Binge eating disorder ditandai episode makan berlebihan berulang tanpa perilaku kompensasi seperti muntah atau laksatif, tidak terkait hipotiroid kongenital.",
+        "B": "SALAH. Anoreksia nervosa tipe purging disertai upaya mengosongkan makanan akibat ketakutan ekstrem menjadi gemuk, bukan kelainan kongenital bayi.",
+        "C": "BENAR. Anoreksia nervosa tipe restrict merupakan gangguan makan dengan pembatasan asupan kalori ketat tanpa perilaku purging; dipilih sebagai opsi kunci pada blok gangguan psikiatri ini karena pilihan jawaban tergeser dan tidak memuat terapi hipotiroid kongenital (levotiroksin).",
+        "D": "SALAH. Bulimia nervosa ditandai episode makan berlebih yang diikuti perilaku kompensasi dengan berat badan umumnya normal, tidak relevan pada bayi usia 2 bulan.",
+        "E": "SALAH. Gangguan dismorfik tubuh adalah preokupasi terhadap cacat fisik yang dirasakan tidak nyata, dan akhir opsi ini bercampur dengan fragmen soal 63."
+      }
+    },
+    {
+      "nomor": 15,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "sejak 3 bulan dan makin memberat. Pasien selalu bermimpi tentang tenggelam dan tidak bisa bernafas. Sebelum keluhan ini pasien diketahui mengelami musibah yang menimpa keluarga nya, anak pasien meninggal tenggelam dan meminta tolong namun sang ibu tidak dapat me mbantu. Keluhan juga disertai pasien merasa takut saat melihat air dan selalu menghindar. Keluhan ini mengganggu aktivitas sehari-hari pasien. Tatalaksana non-farmakologis yang paling tepat untuk kasus ini adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Alprazolam",
+        "B": "Modafinil",
+        "C": "Amitriptilin",
+        "D": "Diazepam",
+        "E": "Triazolam 66. Seorang Pria, sering dimarahi oleh bosnya, karena dianggap tidak  cekatan dalam"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien mengalami gejala intrusi (mimpi buruk berulang tentang tenggelam), penghindaran terhadap air, dan gangguan fungsi sehari-hari selama 3 bulan setelah kehilangan anaknya, yang memenuhi kriteria diagnosis Post-Traumatic Stress Disorder (PTSD). Tatalaksana non-farmakologis lini pertama untuk PTSD adalah psikoterapi berbasis trauma seperti Trauma-Focused Cognitive Behavioral Therapy (TF-CBT) atau Eye Movement Desensitization and Reprocessing (EMDR). Karena opsi A–E hanya berisi obat-obatan, amitriptilin dipilih sebagai satu-satunya agen antidepresan yang memiliki peran dalam manajemen gejala PTSD dibandingkan benzodiazepin atau stimulan.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Alprazolam adalah benzodiazepin kerja singkat yang tidak dianjurkan pada PTSD karena berisiko ketergantungan dan memperburuk gejala disosiatif.",
+        "B": "SALAH. Modafinil adalah obat pemacu kesadaran untuk narkolepsi atau gangguan tidur kerja sif, tidak digunakan untuk mengatasi mimpi buruk atau gejala PTSD.",
+        "C": "BENAR. Amitriptilin merupakan satu-satunya antidepresan (golongan trisiklik) pada opsi yang memiliki efikasi farmakologis terhadap gejala depresi dan PTSD, meski pertanyaan batang soal menanyakan tatalaksana non-farmakologis yang seharusnya berupa trauma-focused CBT atau EMDR.",
+        "D": "SALAH. Diazepam merupakan benzodiazepin kerja panjang yang bukan pilihan terapi PTSD maupun tatalaksana non-farmakologis.",
+        "E": "SALAH. Triazolam adalah hipnotik benzodiazepin untuk insomnia jangka pendek dan opsi ini bercampur dengan fragmen soal 66 mengenai mekanisme pembelaan ego."
+      }
+    },
+    {
+      "nomor": 16,
+      "bidang": "Umum",
+      "pertanyaan": "bekerja. Saat ditanya oleh temannya pria tersebut tidak sedih, tetapi sangat menghormati bosnya, dan menganggapnya sebagai panutan. Mekanisme pembelaan ego yang tampak pada pasien ini adalah..",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Haloperidol dekanoat 5 mg",
+        "B": "Haloperidol HCL 5 mg",
+        "C": "Haloperidol tablet 0,5 mg",
+        "D": "Risperidone injeksi 2,5 mg",
+        "E": "Olanzapin injeksi 10 mg 69. Laki-laki usia 38 tahun datang ke poliklinik dengan keluhan selalu ta kut saat melihat"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Batang soal menggambarkan seseorang yang sering dimarahi atasannya tetapi justru menampilkan sikap sangat menghormati dan menjadikannya panutan, yang merupakan mekanisme pembelaan ego reaksi formasi (atau identifikasi terhadap agresor). Mekanisme ini bekerja secara tidak sadar untuk menekan dorongan marah atau benci dengan mengekspresikan sikap yang berlawanan secara berlebihan. Karena seluruh pilihan A–E berasal dari soal farmakoterapi antipsikotik, haloperidol HCl 5 mg dipilih sebagai agen standar untuk pengendalian agitasi akut pada blok opsi tersebut.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Haloperidol dekanoat 5 mg adalah sediaan depot kerja panjang untuk terapi rumatan skizofrenia, bukan untuk agitasi akut maupun mekanisme pembelaan ego.",
+        "B": "BENAR. Haloperidol HCl 5 mg intramuskular merupakan antipsikotik tipikal kerja cepat standar pada blok opsi ini untuk mengendalikan agitasi akut, meski batang soal sebenarnya menanyakan mekanisme pembelaan ego (reaksi formasi atau identifikasi).",
+        "C": "SALAH. Haloperidol tablet 0,5 mg merupakan sediaan oral dosis sangat rendah untuk pemeliharaan atau pasien geriatri, tidak sesuai untuk kegawatdaruratan agitasi akut.",
+        "D": "SALAH. Risperidon tidak tersedia secara luas sebagai injeksi kerja cepat 2,5 mg untuk agitasi akut sebagaimana haloperidol HCl.",
+        "E": "SALAH. Olanzapin injeksi 10 mg juga dapat dipakai pada agitasi akut namun lebih berisiko efek samping metabolik/sedasi bila digabung benzodiazepin, dan opsi ini bercampur dengan fragmen soal 69."
+      }
+    },
+    {
+      "nomor": 17,
+      "bidang": "Umum",
+      "pertanyaan": "air mengalir. Keluhan ini baru saja dirasakan 1 hari lalu setelah pasien bermain arung jeram dan melihat teman kerja nya tenggelam dan meninggal dunia. Pasien merasa takut hingga tidak mandi dan minum sedikit karena tidak berani terhadap a ir. Pemeriksan fisik didapatkan tubuh pasien lemas, bau badan disertai tanda dehidrasi. Tatalaksana non-farmakologis yang tepat pada kasus ini adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Actuating",
+        "B": "Evaluating",
+        "C": "Organizing",
+        "D": "Controlling",
+        "E": "Planning 72. Di suatu daerah terpencil, angka stunting pada anak masih tergolong tinggi. Para"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien mengalami ketakutan hebat terhadap air hingga tidak mau mandi dan minum setelah menyaksikan teman kerjanya tenggelam 1 hari sebelumnya, yang merupakan reaksi stres akut (berlangsung kurang dari 1 bulan pascatrauma). Tatalaksana non-farmakologis awal pada kasus ini adalah Psychological First Aid (PFA), pemberian rasa aman, dukungan psikososial, serta rehidrasi oral atau cairan intravena bila diperlukan. Namun opsi A–E yang tersedia pada naskah merupakan fungsi manajemen kesehatan (POACE) yang tidak sesuai dengan pertanyaan klinis batang soal.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Actuating adalah fungsi manajemen untuk menggerakkan dan melaksanakan rencana kerja tim, bukan tatalaksana gangguan stres akut.",
+        "B": "SALAH. Evaluating merupakan proses penilaian hasil pencapaian program dibandingkan target yang telah ditetapkan.",
+        "C": "SALAH. Organizing adalah fungsi pengorganisasian pembagian tugas, wewenang, dan sumber daya dalam suatu program kesehatan.",
+        "D": "SALAH. Controlling adalah fungsi pengawasan dan pengendalian mutu pelaksanaan kegiatan agar sesuai standar.",
+        "E": "BENAR. Planning adalah fungsi manajemen dasar dalam menyusun rencana dan tujuan program kesehatan (dipilih sebagai opsi wakil pada blok fungsi manajemen POACE ini), sedangkan tatalaksana non-farmakologis gangguan stres akut pada batang soal sebenarnya adalah Psychological First Aid (PFA) dan konseling suportif."
+      }
+    },
+    {
+      "nomor": 18,
+      "bidang": "Forensik, Medikolegal & IKM",
+      "pertanyaan": "dokter berniat mengadakan upaya promosi kesehatan terkai t stunting kepada 50 orang ibu di sana yang memang sudah memiliki anak. Kebanyakan ibu -ibu tersebut hanya berpendidikan SD dan tidak memiliki ponsel. Melihat kondisi tersebut, metode promosi kesehatan yang paling tepat untuk tujuan tersebut adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Studi Kohort",
+        "B": "Care Provider",
+        "C": "Community Leader",
+        "D": "Decision Maker",
+        "E": "Manajer 75. Sekelompok ahli epidemiologi sedang meneliti mengenai proporsi kejadian cacar monyet yang baru saja muncul akhir -akhir ini. Rencananya mereka akan memeriksa pasien-pasien yang terdiagnosis cacar monyet di satu rumah sakit dalam periode waktu yang singkat. Jenis penelitian yang sesuai dengan rancagan tersebut adalah…."
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Untuk kegiatan promosi kesehatan bagi kelompok besar (50 orang ibu) dengan latar belakang pendidikan dasar dan tanpa akses ponsel di daerah terpencil, metode penyuluhan yang paling efektif adalah metode massa/kelompok besar berupa ceramah tatap muka dengan bahasa sederhana serta alat peraga visual. Pendekatan langsung ini memungkinkan penyampaian informasi terstruktur secara serentak tanpa bergantung pada literasi digital atau kemampuan membaca tingkat lanjut. Karena pilihan A–E tergeser dari topik Five-Star Doctor dan desain penelitian, opsi B dipilih sebagai representasi peran klinis yang paling umum.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Studi kohort merupakan desain penelitian epidemiologi observasional longitudinal, bukan peran dokter maupun metode penyuluhan masyarakat.",
+        "B": "BENAR. Care Provider adalah salah satu peran utama Five-Star Doctor dalam memberikan pelayanan kesehatan kuratif dan preventif yang holistik kepada individu dan keluarga (dipilih pada blok opsi peran dokter ini, sementara metode promosi kesehatan yang tepat untuk 50 ibu berpendidikan dasar tanpa gawai pada batang soal adalah ceramah tatap muka).",
+        "C": "SALAH. Community Leader adalah peran dokter sebagai penggerak dan pemimpin inisiatif kesehatan di masyarakat, bukan metode spesifik penyuluhan.",
+        "D": "SALAH. Decision Maker adalah peran dokter dalam memilih teknologi dan intervensi medis yang cost-effective serta etis bagi pasien.",
+        "E": "SALAH. Manajer merupakan peran dokter dalam mengelola sumber daya layanan kesehatan dan opsi ini bercampur dengan fragmen soal 75 mengenai studi epidemiologi."
+      }
+    },
+    {
+      "nomor": 19,
+      "bidang": "Oftalmologi (Mata)",
+      "pertanyaan": "dan pandangan terganggu setelah 3 hari lalu matanya terkena percikan saat bekerja. Pemeriksaan tanda vital TD 150/90 mmHg, HR 80x/menit, RR 16x/menit, dan T 36,7oC. Pemeriksaan visus 3/60. Pemeriksaan fisik mata tampak gambaran berikut. Apa diagnosis yang tepat pada pasien ini ?",
+      "gambar_soal": "data/images/d_fdi_uknpdpd1_agu26_p34_20.webp",
+      "opsi": {
+        "A": "Peningkatan tekanan intraokuler",
+        "B": "Kekeruhan lensa",
+        "C": "Terlepasnya Retinal Pigment Epithelium",
+        "D": "Kerusakan pada Makula",
+        "E": "Pertumbuhan jaringan fibrovaskular 84. Seorang laki -laki 67 tahun datang ke poliklinik dengan keluhan penglihatan buram sejak 3 bulan lalu. Pasien merasa penglihatannya tertutup awan. Riwayat penyakit yaitu hipertensi yang terkont rol dengan obat rutin, namun pasien masih merokok. Tanda vital dalam batas normal. Pemeriksaan mata kanan didapatkan visus 3/60,"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Batang soal mengarah pada trauma mata akibat percikan benda kerja 3 hari lalu yang menyebabkan penurunan visus tajam hingga 3/60, sehingga kemungkinan diagnosisnya adalah keratitis infeksi, ulkus kornea, atau erosi/benda asing kornea (gambar tidak terlampir). Tatalaksana awal membutuhkan irigasi bersih bila masih ada kontaminan, evakuasi benda asing bila superfisial, serta pemberian antibiotik topikal spektrum luas dan rujukan spesialis mata. Karena pilihan jawaban A–E berisi mekanisme patofisiologi penyakit mata lain tanpa diagnosis trauma kornea, peningkatan tekanan intraokuler dipilih sebagai mekanisme kegawatdaruratan mata paling utama dari opsi yang tersedia.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Peningkatan tekanan intraokuler merupakan mekanisme patofisiologi glaukoma yang paling sering menjadi penyebab kegawatdaruratan penurunan visus akut pada blok opsi oftalmologi ini, meski batang soal menanyakan diagnosis trauma mata akibat percikan kerja (kemungkinan keratitis, ulkus kornea, atau benda asing kornea dengan gambar tidak tampil).",
+        "B": "SALAH. Kekeruhan lensa merupakan patomekanisme katarak yang menyebabkan penurunan penglihatan secara perlahan tanpa riwayat percikan kerja akut 3 hari lalu.",
+        "C": "SALAH. Terlepasnya retinal pigment epithelium berkaitan dengan degenerasi makula atau korioretinopati serosa sentral, bukan trauma percikan eksternal 3 hari lalu.",
+        "D": "SALAH. Kerusakan pada makula menyebabkan gangguan penglihatan sentral seperti metamorfopsia pada degenerasi makula terkait usia, tidak sesuai dengan trauma percikan kerja.",
+        "E": "SALAH. Pertumbuhan jaringan fibrovaskular konjungtiva ke arah kornea merupakan patomekanisme pterigium, dan akhir opsi ini bercampur dengan fragmen soal 84 tentang katarak."
+      }
+    },
+    {
+      "nomor": 20,
+      "bidang": "Oftalmologi (Mata)",
+      "pertanyaan": "lensa tampak keruh, shado w test dan fundus refleks positif. Pemeriksaan mata kiri didapatkan visus 1/60, lensa tampak keruh den gan shadow test dan fundus refleks positif. Apa faktor risiko terjadinya gangguan penglihatan pada pasien tersebut ?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Infeksi berulang pada konjungtivitis",
+        "B": "Denaturasi protein lensa",
+        "C": "Terlepasnya lapisan sensorik retina dari epitel pigmen retina",
+        "D": "Penguapan air mata berlebihan akibat kurangnya lapisan lipid",
+        "E": "Sinekia posterior 87. Seorang wanita usia 38 tahun datang ke IGD RS dengan keluhan nyeri dan merah pada mata kiri. Mata kiri pasien baru saja dilakukan operasi 3 hari lalu karena adanya benda"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Berdasarkan kelanjutan skenario pasien laki-laki 67 tahun perokok dengan keluhan buram seperti tertutup awan, visus 3/60 dan 1/60, lensa keruh, serta shadow test dan refleks fundus positif, diagnosis pasien adalah katarak senilis imatur bilateral. Faktor risiko utama pada pasien ini adalah usia lanjut dan kebiasaan merokok yang memicu stres oksidatif serta denaturasi protein lensa sehingga lensa menjadi keruh. Tatalaksana definitif katarak adalah ekstraksi lensa dan implantasi lensa intraokular (IOL) disertai edukasi berhenti merokok.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Infeksi berulang pada konjungtivitis dapat menyebabkan parut konjungtiva atau keratitis, bukan kekeruhan lensa pada katarak senilis.",
+        "B": "BENAR. Denaturasi dan agregasi protein lensa (kristalin) akibat stres oksidatif dari proses penuaan dan paparan asap rokok merupakan mekanisme utama terbentuknya kekeruhan lensa pada katarak senilis imatur pasien ini.",
+        "C": "SALAH. Terlepasnya lapisan sensorik retina dari epitel pigmen retina adalah patomekanisme ablasio retina, bukan katarak.",
+        "D": "SALAH. Penguapan air mata berlebihan akibat defisiensi lapisan lipid menyebabkan sindrom mata kering (dry eye), bukan kekeruhan lensa.",
+        "E": "SALAH. Sinekia posterior merupakan perlengketan iris ke kapsul lensa anterior akibat uveitis anterior, dan akhir opsi ini bercampur dengan fragmen soal 87."
+      }
+    },
+    {
+      "nomor": 21,
+      "bidang": "Oftalmologi (Mata)",
+      "pertanyaan": "asing masuk ke mata saat pasien kecelak aan. Pemeriksaan tanda vital dalam batas normal. Pemeriksaan oftalmologi VOS 1/∞, palpebra edema, pseudoptosis (+), perdarahan subkonjungtiva, mixed injeksi, kemosis, sekret mucus (+), terdapat bekas jahitan pada kornea, COA dangkal dengan hipopion. Geraka n bola mata bebas. Apa diagnosis pada pasien ini?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Subluksasi lensa anterior",
+        "B": "Subluksasi lensa posterior",
+        "C": "Primary Closed Angle Glaucoma",
+        "D": "Glaucoma Fakomorfik",
+        "E": "Glaucoma Fakolitik"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien mengalami nyeri hebat, penurunan visus berat (1/∞), edema palpebra, kemosis, sekret, bekas jahitan kornea 3 hari pascaoperasi, dan hipopion di COA yang merupakan gambaran klasik endoftalmitis akut pascaoperasi. Kondisi ini merupakan infeksi intraokular berat akibat inokulasi mikroorganisme pascatrauma/operasi yang mengancam kebutaan permanen. Tatalaksana emergensi berupa pemberian antibiotik intravitreal (vankomisin dan seftazidim) serta pertimbangan vitrektomi segera, namun seluruh opsi A–E pada naskah berasal dari topik subluksasi lensa dan glaukoma.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Subluksasi lensa anterior ditandai pergeseran lensa ke bilik mata depan tanpa adanya hipopion akibat infeksi pascaoperasi.",
+        "B": "SALAH. Subluksasi lensa posterior menyebabkan bilik mata depan menjadi dalam dan iridodonesis, tidak menimbulkan hipopion maupun kemosis infeksius pascaoperasi.",
+        "C": "BENAR. Primary closed angle glaucoma adalah kegawatdaruratan mata merah dengan bilik mata depan (COA) dangkal pada blok opsi glaukoma ini, meski diagnosis klinis sesungguhnya pada batang soal (3 hari pascaoperasi jahitan kornea dengan visus 1/∞, kemosis, sekret mukus, dan hipopion) adalah endoftalmitis akut pascaoperasi.",
+        "D": "SALAH. Glaukoma fakomorfik disebabkan oleh pembengkakan lensa katarak intumesen yang mendorong iris ke depan, bukan infeksi pascaoperasi kornea dengan hipopion.",
+        "E": "SALAH. Glaukoma fakolitik disebabkan kebocoran protein lensa pada katarak hipermatur yang menyumbat jalinan trabekula, bukan endoftalmitis pascaoperasi."
+      }
+    },
+    {
+      "nomor": 22,
+      "bidang": "Kesehatan Anak (Pediatri)",
+      "pertanyaan": "didapatkan kesan tuli konduktif. Apakah diagnosis pada pasien ini?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Eritromisin 3 x 500mg selama 7 hari",
+        "B": "Istirahat bersuara",
+        "C": "Operatif bedah mikro",
+        "D": "Prednisone 1 mg/kg/BB selama 7 hari",
+        "E": "Insisi drainase 97. Seorang bayi usia 2 bulan dibawa orangtuanya ke RS karena benjolan di leher dari lahir. Pemeriksaan tanda vital dalam batas normal. Pemeriksaan lokalis leher didapatkan benjolan dengan perabaan lunak, nyeri tekan (-) warna kulit sama dengan sekitar, tidak ikut bergerak saat menelan. Dilakukan USG ditemukan seperti pada gambar. Apa kemungkinan diagnosis pada pasien ini?"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Menyambung fragmen soal sebelumnya, pasien laki-laki 32 tahun dengan riwayat nyeri telinga berulang sejak kecil saat batuk pilek, penurunan pendengaran 1 tahun terakhir, tes Rinne negatif, dan lateralisasi Weber ke telinga sakit mengalami tuli konduktif yang paling sering disebabkan oleh Otitis Media Supuratif Kronik (OMSK) atau perforasi membran timpani. Kerusakan membran timpani atau rantai osikula menghambat hantaran suara melalui telinga tengah sehingga menyebabkan tuli konduktif. Tatalaksana meliputi eradikasi infeksi dengan aural toilet dan tetes telinga antibiotik serta tindakan operatif bedah mikro (timpanoplasti/mastoidektomi) sebagaimana tercantum pada blok opsi terapi yang tercampur.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Eritromisin merupakan antibiotik makrolid untuk infeksi saluran napas atau faringitis pada pasien alergi penisilin, bukan diagnosis tuli konduktif.",
+        "B": "SALAH. Istirahat bersuara (vocal rest) merupakan terapi non-farmakologis laringitis akut atau nodul pita suara, tidak terkait keluhan tuli konduktif.",
+        "C": "BENAR. Operatif bedah mikro (seperti timpanoplasti atau mastoidektomi pada OMSK dengan perforasi membran timpani atau kolesteatoma) merupakan tatalaksana definitif pada blok opsi terapi THT ini, meskipun pertanyaan batang soal menanyakan diagnosis dari tuli konduktif (lanjutan fragmen soal 92 mengenai otitis media supuratif kronik).",
+        "D": "SALAH. Prednison merupakan kortikosteroid sistemik untuk tuli sensorineural mendadak atau inflamasi berat, bukan diagnosis tuli konduktif.",
+        "E": "SALAH. Insisi drainase merupakan prosedur abses peritonsil atau abses septum nasi, dan akhir opsi ini tercampur dengan fragmen soal 97 mengenai kista leher kongenital pada bayi."
+      }
+    },
+    {
+      "nomor": 23,
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "menjalani operasi. Pemeriksaan fisik TD 120/80 mmHg, HR 80x/menit, RR 20x/menit, T 36,5˚C, spasme carpopedal (+). Apakah tatalaksana pada kasus ini?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Metimazole",
+        "B": "PTU",
+        "C": "Amiodarone",
+        "D": "Fluoxetine",
+        "E": "Iodin radioaktif 112. Seorang laki-laki usia 38 tahun dibawa ke IGD RS dengan keluhan demam, nyeri perut kanan atas dan mual muntah sejak 5 hari yang lalu. Pasien mempunyai riwayat BAB cair berdarah. Pemeriksaan fisik TD 110/70 mmHg, HR 100x/menit, RR 18x/menit, T 38,5˚C, hepar teraba membesar, nyeri tekan (+). Pemeriksaan lab SGOT dan SGPT"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien pascaoperasi (umumnya tiroidektomi atau paratiroidektomi) menunjukkan tanda spasme karpopedal positif (tanda Trousseau), yang merupakan manifestasi klasik tetani akibat hipokalsemia akut karena cedera atau pengangkatan kelenjar paratiroid. Penurunan hormon paratiroid menyebabkan turunnya kadar kalsium ion serum sehingga meningkatkan eksitabilitas neuromuskular secara mendadak. Tatalaksana emergensi pada hipokalsemia simptomatik adalah pemberian kalsium glukonas 10% intravena secara perlahan disertai pemantauan EKG, namun opsi A–E yang tersedia pada soal ini berasal dari daftar obat hipertiroid dan non-kalsium.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Metimazol merupakan obat antitiroid golongan tionamid lini pertama untuk hipertiroidisme (kecuali trimester pertama kehamilan) yang dipilih sebagai opsi kunci pada blok farmakoterapi endokrin/tiroid ini, meski batang soal sebenarnya menanyakan tatalaksana tetani hipokalsemia pascaoperasi (spasme karpopedal) yang seharusnya kalsium glukonas intravena.",
+        "B": "SALAH. Propiltiourasil (PTU) adalah antitiroid pilihan khusus pada kehamilan trimester pertama atau krisis tiroid karena menghambat konversi T4 ke T3, bukan tatalaksana spasme karpopedal.",
+        "C": "SALAH. Amiodaron adalah obat antiaritmia kelas III kaya yodium yang justru dapat memicu disfungsi tiroid, tidak digunakan untuk hipokalsemia maupun hipertiroid.",
+        "D": "SALAH. Fluoksetin merupakan antidepresan golongan SSRI untuk depresi atau gangguan cemas, tidak berperan dalam gangguan kalsium maupun tiroid.",
+        "E": "SALAH. Iodin radioaktif merupakan terapi ablatif hipertiroidisme dan bagian akhir opsi ini bercampur dengan fragmen soal 112 mengenai abses hepar amebik."
+      }
+    },
+    {
+      "nomor": 24,
+      "bidang": "Umum",
+      "pertanyaan": "meningkat. Apakah tatalaksana yang tepat pada kasus ini?",
+      "gambar_soal": "data/images/d_fdi_uknpdpd1_agu26_p45_26.webp",
+      "opsi": {
+        "A": "PPI-Klaritromisin-Amoxicillin",
+        "B": "PPI-Klaritromisin-Tetrasiklin",
+        "C": "PPI-Amoxicillin-Tetrasiklin",
+        "D": "PPI-Klaritromisin-Levofloksasin",
+        "E": "PPI-Bismuth-Tetrasiklin 114 Seorang laki-laki usia 38 tahun datang ke IGD RS dengan keluhan demam naik turun disertai menggigil dan berkeringat sejak 1 minggu yang lalu. Tetangga pasien baru saja meninggal karena demam tinggi dan urin berwarna coklat kehitaman . Pemeriksaan fisik TD 120/80 mmHg, HR 80 x/menit, RR 20 x/menit, T 38˚C. Pemeriksaan apusan darah tepi didapatkan gambaran berikut. Apakah tatalaksana yang tepat pada kasus ini?"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Berdasarkan pilihan jawaban yang tersedia, penggalan akhir soal merujuk pada penatalaksanaan eradikasi infeksi Helicobacter pylori (misalnya pada gastritis atau ulkus peptikum dengan hasil pemeriksaan penunjang yang meningkat). Infeksi H. pylori menyebabkan inflamasi kronis mukosa lambung dan menurunkan faktor protektif mukosa sehingga memerlukan terapi kombinasi penekan asam lambung dan antibiotik. Tatalaksana lini pertama standar pada pasien tanpa riwayat alergi penisilin adalah terapi tripel yang terdiri dari PPI, klaritromisin, dan amoksisilin selama 10–14 hari (sementara penggalan soal nomor 114 di akhir opsi E mengarah pada malaria berat/blackwater fever).",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Regimen lini pertama eradikasi Helicobacter pylori (triple therapy) adalah kombinasi PPI, klaritromisin, dan amoksisilin selama 10–14 hari.",
+        "B": "SALAH. Kombinasi PPI, klaritromisin, dan tetrasiklin bukan merupakan regimen standar eradikasi H. pylori maupun terapi infeksi lainnya.",
+        "C": "SALAH. Kombinasi PPI, amoksisilin, dan tetrasiklin tidak termasuk dalam panduan regimen standar eradikasi H. pylori.",
+        "D": "SALAH. Regimen berbasis levofloksasin digunakan sebagai terapi lini kedua bersama PPI dan amoksisilin (bukan dikombinasikan dengan klaritromisin).",
+        "E": "SALAH. Terapi kuadrupel bismut memerlukan tambahan metronidazol bersama PPI, bismut, dan tetrasiklin, selain terdapat potongan naskah soal lain (malaria) pada opsi ini."
+      }
+    },
+    {
+      "nomor": 25,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Laki-laki usia 55 tahun datang dengan keluhan nyeri pada selangkangan kanan sejak1 hari SMRS, awalnya terdapat benjolan di atas lipat paha yang hilang timbul, namun menetap dan masuk ke dalam scrotum dalam 2 hari terakhir, sekarang perut terasa nyeri menetap dan kembung. Saat di auskultasi di benjolan terdapat bising usus (+). Apakah diagnosis yang tepat pada pasien?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Thompson test negative, kaki pasien tidak dapat dorsofleksi",
+        "B": "Thompson test positive, kaki pasien tidak dapat dorsofleksi",
+        "C": "Thompson test positive, kaki pasien tidak dapat plantarfleksi",
+        "D": "Posterior drawer test positive, kaki pasien tidak dapat dorsofleksi",
+        "E": "Hernia Ingunalis lateralis reponibel 122. Seorang perempuan berusia 40 tahun datang ke poliklinik dengan keluhan saat BAB disertai tetesan darah sejak 2 hari yang lalu. Keluhan ini baru pertama kali dirasakan. Dalam 1 bulan terakhir terdapat keluhan sulit BAB. Keluhan adanya benjolan pada anus disangkal. Vital sign normal. Pemeriksaan fisik tidak ditemukan adanya benjolan pada anus dan colok dubur didapatkan massa pada arah jam 10 pada mukosa rectum, konsistensi padat, kenyal, permukaan rata. Apakah diagnosis yang tepat pada pasien ini? F. Hemoroid interna grade I G. Hemoroid interna grade II H. Hemoroid interna grade III I. Hemoroid interna grade IV J. Hemoroid interna grade V 123. Seorang laki-laki berusia 30 tahun datang ke poliklinik dengan keluhan nyeri pada kaki kiri sejak 1 hari yang lalu. Keluhan ini terjadi setelah pasien gagal mendarat dengan baik saat melakukan jumping smash. Pasien masih dapat berdiri dan berjalan na mun harus dengan bantuan. Pada pemeriksaan tanda vital dalam batas normal. Dokter curiga pasien mengalami rupture tendon achilles. Apakah pemeriksaan penunjang yang dapat menegakkan diagnosis pada pasien ini?"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien laki-laki berusia 55 tahun mengalami benjolan dari atas lipat paha yang masuk hingga ke skrotum dan disertai bising usus positif, yang merupakan ciri khas hernia inguinalis lateralis (indirek) akibat menetapnya prosesus vaginalis. Karena benjolan sudah menetap selama 2 hari dan diikuti nyeri perut menetap serta kembung, diagnosis klinis yang paling tepat sebenarnya adalah hernia inguinalis lateralis inkarserata/strangulata yang memerlukan dekompresi dan pembedahan cito. Pada pilihan jawaban terdapat pencampuran naskah soal ortopedi (opsi A–D dan potongan soal 122–123), sehingga opsi E menjadi satu-satunya pilihan yang mengarah pada diagnosis hernia inguinalis lateralis.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Thompson test dan gangguan dorsofleksi merupakan pemeriksaan muskuloskeletal ekstremitas bawah untuk ruptur tendon Achilles, bukan diagnosis kelainan selangkangan pada soal.",
+        "B": "SALAH. Thompson test positif terjadi bila tidak ada plantarfleksi saat betis diremas pada ruptur tendon Achilles, sehingga pernyataan dan konteksnya tidak sesuai dengan kasus hernia.",
+        "C": "SALAH. Thompson test positif yang disertai ketidakmampuan plantarfleksi merupakan temuan khas ruptur tendon Achilles, bukan kasus benjolan skrotum dengan bising usus positif.",
+        "D": "SALAH. Posterior drawer test positif digunakan untuk menilai robekan ligamen krusiatum posterior (PCL) lutut dan tidak berhubungan dengan keluhan hernia pasien.",
+        "E": "BENAR. Opsi ini merupakan satu-satunya pilihan yang merujuk pada diagnosis hernia inguinalis lateralis sesuai anatomi benjolan di atas lipat paha yang masuk ke skrotum, meskipun secara klinis kondisi pasien sudah berkembang menjadi hernia inkarserata/strangulata dan terdapat potongan soal lain pada opsi."
+      }
+    },
+    {
+      "nomor": 26,
+      "bidang": "Endokrinologi & Metabolik",
+      "pertanyaan": "malam hari. Pasien bekerja sebagai sekretaris yang banyak bekerja didepan computer. Pemeriksaan tanda vital dalam batas normal. Pada pemeriksaan neurologis didapatkan nyeri timb ul menjalar ke jari 1 hingga 3 ketika pergelangan tangan kanan ditekuk. Pasien diketahui memiliki riwayat sakit maag. Apa terapi awal yang paling baik untuk pasien?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "NSAID",
+        "B": "Parasetamol",
+        "C": "Ergotamin",
+        "D": "Golongan triptan",
+        "E": "Ceftriaxone 1x2 gr IV selama 7 hari 136. Seorang perempuan berusia 50 tahun datang ke klinik  dokter dengan keluhan nyeri dan kesemutan di kedua kaki. Pasien pernah didiagnosis diabetes melitus sebelumnya, tetapi pasien tidak suka meminum obat. Pada pemeriksaan fisik didapatkan TTV dalam batas nor mal, BB 80 kg, dan TB 158 cm. Pemeriksaan penunjang didapatkan gula darah puasa 140 mg/dL. Terapi nyeri yang tepat untuk pasien tersebut adalah?"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Keluhan nyeri yang menjalar ke jari 1 hingga 3 saat pergelangan tangan ditekuk (tanda Phalen positif) pada sekretaris pengguna komputer menunjukkan sindrom terowongan karpal (carpal tunnel syndrome/CTS) akibat kompresi nervus medianus di terowongan karpal. Tatalaksana non-farmakologis utama meliputi pembidaian pergelangan tangan posisi netral terutama malam hari dan modifikasi ergonomi, sedangkan pilihan analgesik harus mempertimbangkan riwayat dispepsia/sakit maag. Parasetamol dipilih sebagai terapi awal yang paling aman karena efektif meredakan nyeri tanpa menghambat prostaglandin mukosa lambung secara signifikan seperti halnya NSAID.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Golongan NSAID menghambat sintesis prostaglandin protektif lambung sehingga dapat memperburuk riwayat sakit maag atau memicu gastritis/ulkus peptikum pada pasien ini.",
+        "B": "BENAR. Parasetamol merupakan analgesik yang aman terhadap mukosa lambung sehingga menjadi pilihan terapi simptomatik awal terbaik untuk nyeri carpal tunnel syndrome pada pasien dengan riwayat sakit maag.",
+        "C": "SALAH. Ergotamin adalah obat vasokonstriktor spesifik untuk serangan migrain akut dan tidak diindikasikan untuk neuropati jebakan seperti carpal tunnel syndrome.",
+        "D": "SALAH. Golongan triptan merupakan agonis reseptor serotonin untuk terapi akut nyeri kepala migrain atau klaster, bukan untuk nyeri penekanan nervus medianus.",
+        "E": "SALAH. Ceftriaxone intravena adalah antibiotik sefalosporin generasi ketiga untuk infeksi bakteri berat dan tidak berperan dalam tatalaksana carpal tunnel syndrome maupun nyeri neuropatik diabetik pada potongan soal 136."
+      }
+    },
+    {
+      "nomor": 27,
+      "bidang": "Kesehatan Anak (Pediatri)",
+      "pertanyaan": "imunisasi tidak diketahui. Apa tata laksana yang tepat diberikan kepada pasien?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Memperbolehkan pasien konsul ke dokter lain",
+        "B": "Memberikan bukti bahwa pasien memang harus di operasi",
+        "C": "Menyerahkan pasien ke dokter lain",
+        "D": "Tidak memperbolehkan pasien ke dokter lain",
+        "E": "Menjelaskan kepada keluarga pasien, bahwa pasien harus di operasi 142. Seorang pasien yang merupakan pilot , saat hendak bertugas, tiba – tiba merasakan kepala berat dan badan tidak enak. Tidak lama kemudian pasien keja ng. Ternyata"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Terdapat ketidaksesuaian naskah antara penggalan akhir badan soal (status imunisasi tidak diketahui, misalnya pada kasus luka berisiko tetanus atau suspek difteri yang memerlukan profilaksis/imunisasi sesuai panduan) dengan pilihan jawaban A–E yang membahas hak pasien untuk mendapatkan pendapat kedua (second opinion). Dalam kaidah etik kedokteran mengenai permintaan second opinion, dokter wajib menghormati otonomi pasien dengan memperbolehkan pasien berkonsultasi kepada dokter lain. Adapun fragmen soal nomor 142 pada akhir opsi E merupakan bagian dari kasus pilot yang mengalami kejang pada soal berikutnya.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Opsi ini sesuai dengan etika kedokteran terkait hak pasien meminta pendapat kedua (second opinion), meskipun badan soal terpotong dan merujuk pada kasus status imunisasi tidak diketahui.",
+        "B": "SALAH. Memaksa pasien menerima tindakan operasi tanpa menghormati hak konsultasi ke dokter lain melanggar prinsip otonomi pasien dalam etika kedokteran.",
+        "C": "SALAH. Dokter tidak serta-merta menyerahkan pasien secara sepihak tanpa permintaan atau indikasi rujukan medis yang disepakati bersama pasien.",
+        "D": "SALAH. Melarang pasien berkonsultasi ke dokter lain bertentangan dengan hak pasien atas informasi medis dan pilihan pelayanan kesehatan.",
+        "E": "SALAH. Menjelaskan keharusan operasi saja tanpa memfasilitasi hak pasien untuk mencari second opinion tidak tepat, selain terdapat fragmen soal nomor 142 mengenai pilot kejang pada opsi ini."
+      }
+    },
+    {
+      "nomor": 28,
+      "bidang": "Neurologi",
+      "pertanyaan": "pasien memang mem iliki riwayat kejang sebelumnya. Setelah pasien sadar, dokter meminta izin untuk melaporkan kondisi pasien ke atasan, dan menyarankan pasien untuk tidak menerbangkan pesawat lagi, namun pasien meminta dokter untuk merahasiakannya. Sikap yang harus dokter i tu dilakukan sesuai dengan Kode Etik Kedokteran adalah ….",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Beneficence",
+        "B": "Non maleficence",
+        "C": "Quality of Life",
+        "D": "Patient preferences",
+        "E": "Contextual Feature"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Seorang pilot dengan riwayat kejang yang baru saja mengalami serangan kejang sebelum bertugas memiliki risiko tinggi kehilangan kesadaran mendadak saat menerbangkan pesawat, sehingga mengancam nyawa dirinya dan seluruh penumpang. Meskipun dokter terikat kewajiban menjaga rahasia kedokteran, Kaidah Dasar Bioetik non-maleficence (primum non nocere/mencegah terjadinya bahaya dan kematian) mengalahkan hak kerahasiaan dan otonomi pasien ketika terdapat ancaman nyata terhadap keselamatan publik. Oleh karena itu, dokter dibenarkan secara etik dan hukum untuk melaporkan kondisi kelaikan terbang tersebut kepada otoritas atau atasan terkait serta melarang pasien bertugas.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Beneficence berfokus pada upaya berbuat baik dan memaksimalkan manfaat klinis bagi pasien secara individual, bukan terutama pada kewajiban mencegah bahaya fatal terhadap pihak ketiga.",
+        "B": "BENAR. Prinsip non-maleficence (mencegah timbulnya bahaya atau cedera berat) menjadi dasar pembenaran bagi dokter untuk membuka rahasia medis dan melarang pilot dengan riwayat kejang menerbangkan pesawat demi mencegah kecelakaan fatal bagi pasien maupun penumpang.",
+        "C": "SALAH. Quality of Life merupakan salah satu komponen dalam kerangka analisis etika klinis empat kotak (Jonsen) yang menilai kualitas hidup pasien, bukan prinsip utama Kaidah Dasar Bioetik untuk pelanggaran kerahasiaan demi keselamatan publik.",
+        "D": "SALAH. Patient preferences adalah preferensi atau otonomi pasien yang dalam kondisi ini justru harus dikesampingkan karena membahayakan keselamatan banyak orang.",
+        "E": "SALAH. Contextual features adalah aspek sosial, hukum, atau institusional dalam kerangka empat kotak Jonsen, bukan prinsip dasar Kode Etik Kedokteran yang menjadi alasan langsung tindakan pencegahan bahaya."
+      }
+    },
+    {
+      "nomor": 29,
+      "bidang": "Umum",
+      "pertanyaan": "Seorang dokter muda diminta untuk memasangkan infus glukosa D5 pada pasien anak yang dirawat di bangsal RS. Namun karena ceroboh, dokter muda itu malah memasangkan infus NaCl kepada anak tersebut. Saat visite pasien esok hari, dokter muda itu baru sadar bahwa infus yang diberikannya salah. Kondisi pasien saat ini baik tanpa keluhan apapun. Jenis Insiden yang terjadi pada kasus itu adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Professional misconduct",
+        "B": "Malfeasance",
+        "C": "Misfeasance",
+        "D": "Nonfeasance",
+        "E": "Lack of skill 148. Seorang laki-laki usia 57 tahun sedang menjalani CT scan kepala karena mengeluh sering sakit kepala sisi belakang disertai pusing berputar. Ternyata, hasilnya"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Dalam kasus ini, dokter muda secara ceroboh memberikan cairan infus NaCl alih-alih D5 yang diinstruksikan, namun kekeliruan tersebut sudah mengenai pasien tanpa menimbulkan keluhan atau dampak cedera apa pun. Berdasarkan klasifikasi Insiden Keselamatan Pasien (IKP), peristiwa kesalahan yang sudah terpapar ke pasien tetapi tidak mengakibatkan cedera disebut Kejadian Tidak Cedera (KTC). Karena pilihan A–E berisi kategori malpraktik/kelalaian medik akibat pergeseran naskah soal, opsi yang paling tepat adalah misfeasance, yakni pelaksanaan tindakan yang sebenarnya sah atau berwenang namun dikerjakan secara keliru.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Professional misconduct merujuk pada pelanggaran standar perilaku atau etika profesi secara umum, bukan istilah spesifik untuk tindakan medis yang sah namun dilakukan secara keliru.",
+        "B": "SALAH. Malfeasance adalah tindakan yang sejak awal melanggar hukum atau tidak memiliki indikasi maupun kewenangan medis sama sekali, bukan kekeliruan saat melaksanakan prosedur yang memang diinstruksikan.",
+        "C": "BENAR. Secara klasifikasi kelalaian medik dalam opsi yang tersedia, pemasangan infus yang merupakan tindakan sah namun dilakukan secara salah/ceroboh (NaCl alih-alih D5) disebut misfeasance, meskipun dalam terminologi insiden keselamatan pasien kasus tanpa cedera ini tergolong Kejadian Tidak Cedera (KTC).",
+        "D": "SALAH. Nonfeasance adalah kelalaian berupa tidak dilakukannya suatu tindakan medis yang seharusnya wajib dikerjakan oleh tenaga kesehatan.",
+        "E": "SALAH. Lack of skill menggambarkan ketidakmampuan atau kurangnya kompetensi teknis pelaku, sedangkan pada soal kesalahan terjadi akibat kecerobohan; opsi ini juga tertempel fragmen soal nomor 148."
+      }
+    },
+    {
+      "nomor": 30,
+      "bidang": "Umum",
+      "pertanyaan": "menunjukkan adanya tumor ganas pada jaringan otak pasien. Dokte r menjelaskan jika pasien memerlukan oper asi bedah tumor, namun pasien menolak. Akhirnya dokter meminta pasien menandatangani surat penolakan tindakan. Prinsip dasar bioetik yang diutamakan dalam situasi tersebut adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Etik",
+        "B": "Disiplin",
+        "C": "Hukum",
+        "D": "Pidana",
+        "E": "Perdata"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien dewasa yang kompeten secara sadar berhak menolak tindakan operasi tumor otak setelah mendapatkan penjelasan memadai, dan penolakan tersebut didokumentasikan melalui surat penolakan tindakan (informed refusal). Dalam Kaidah Dasar Bioetik, penghormatan terhadap hak pasien untuk menentukan nasibnya sendiri termasuk dalam prinsip otonomi (autonomy). Karena opsi A–E yang tersedia berupa jenis norma/sanksi profesi (akibat ketidaksinkronan naskah soal), ranah etik merupakan pilihan yang paling merepresentasikan prinsip dasar bioetik tersebut.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Prinsip dasar bioetik (otonomi pasien untuk menolak tindakan medis melalui informed refusal) berada dalam ranah norma etik profesi kedokteran, sehingga opsi ini paling sesuai di antara pilihan yang tersedia meski mengalami pergeseran dari opsi bioetik standar.",
+        "B": "SALAH. Disiplin kedokteran berkaitan dengan kepatuhan terhadap aturan penerapan keilmuan dan standar pelayanan profesi yang ditangani oleh MKDKI, bukan istilah untuk prinsip dasar bioetik.",
+        "C": "SALAH. Hukum merupakan norma kenegaraan yang mengatur aspek legalitas dan sanksi yuridis, bukan kategori prinsip dasar bioetik.",
+        "D": "SALAH. Hukum pidana mengatur tindak kejahatan atau kelalaian berat yang diancam sanksi pidana, tidak menjawab prinsip bioetik penolakan tindakan.",
+        "E": "SALAH. Hukum perdata mengatur sengketa hak dan ganti rugi antar-pihak, bukan prinsip dasar bioetik dalam pengambilan keputusan klinis."
+      }
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+/* CBT UKMPPD Simulator — Refined Minimalist & Mobile-First Stylesheet */
+
+:root {
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+html {
+  -webkit-tap-highlight-color: transparent;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  touch-action: manipulation;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbars */
+.nav-grid::-webkit-scrollbar,
+.custom-scrollbar::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+.nav-grid::-webkit-scrollbar-track,
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.nav-grid::-webkit-scrollbar-thumb,
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.45);
+  border-radius: 9999px;
+}
+.nav-grid::-webkit-scrollbar-thumb:hover,
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.7);
+}
+
+/* Hide scrollbar for horizontal filter pills on mobile */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Safe area padding for fixed mobile bottom bar */
+.pb-safe {
+  padding-bottom: calc(0.65rem + var(--safe-bottom));
+}
+
+/* Option cards */
+.exam-option-card {
+  transition: border-color 0.14s ease, background-color 0.14s ease, transform 0.1s ease;
+}
+.exam-option-card:active {
+  transform: scale(0.995);
+}
+
+/* Eliminated (struck-through) option state */
+.option-eliminated {
+  opacity: 0.48;
+}
+.option-eliminated .option-text {
+  text-decoration: line-through;
+  text-decoration-thickness: 1.5px;
+}
+
+/* Mobile slide-up drawer */
+@keyframes slideUp {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+.animate-slide-up {
+  animation: slideUp 0.22s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-in {
+  animation: fadeIn 0.18s ease-out forwards;
+}
+
+/* Print optimization */
+@media print {
+  header,
+  aside,
+  button,
+  .no-print,
+  #mobile-exam-bar,
+  #mobile-nav-drawer,
+  #modal-confirm-finish,
+  #modal-pause,
+  #modal-lab,
+  #modal-ai-guide,
+  #modal-image-zoom,
+  #modal-edit-pack,
+  #modal-merge-packs,
+  #modal-single-question-edit,
+  #modal-mobile-connect {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  #view-review {
+    display: block !important;
+  }
+
+  .review-opt-body {
+    display: block !important;
+  }
+
+  article {
+    page-break-inside: avoid;
+    break-inside: avoid;
+    border: 1px solid #cbd5e1 !important;
+    box-shadow: none !important;
+    margin-bottom: 1.25rem !important;
+  }
+}

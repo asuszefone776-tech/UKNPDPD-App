@@ -1,0 +1,57 @@
+{
+  "pack_info": {
+    "id": "stase-neuro-bedahsaraf",
+    "judul": "Pendalaman Stase: Neurologi & Bedah Saraf",
+    "tipe": "Stase",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Paket fokus stase neurologi, trauma kraniofasial, dan lesi saraf perifer dengan durasi 1 menit per soal."
+  },
+  "soal": [
+    {
+      "nomor": 1,
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang perempuan usia 42 tahun datang dengan keluhan mulut mencong ke kiri sejak bangun tidur pagi ini. Pasien juga mengeluh mata kanan tidak dapat menutup rapat dan air liur sering menetes dari sudut mulut kanan. Tidak ditemukan riwayat kelemahan separuh tubuh, gangguan bicara pelo, maupun nyeri kepala. Pada pemeriksaan neurologis: kerutan dahi kanan mendatar, lagoftalmus mata kanan (+), sudut bibir kanan tertinggal saat tersenyum. Refleks fisiologis normal, babinski (-). Terapi medikamentosa lini pertama yang paling tepat diberikan adalah?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Kortikosteroid oral (Prednison) dimulai dalam < 72 jam onset",
+        "B": "Aspirin oral 160 mg dosis tunggal",
+        "C": "Klopidogrel 300 mg loading dose",
+        "D": "Karbamazepin 2 x 200 mg",
+        "E": "Injeksi Pirasetam 12 gram bolus IV"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Gejala paresis N. VII perifer unilateral akut idiopatik (melibatkan dahi, mata, dan sudut mulut) sesuai dengan diagnosis Bell's palsy. Terapi lini pertama berbasis bukti adalah pemberian kortikosteroid oral (Prednison dosis 1 mg/kgBB/hari atau 60 mg/hari selama 5-7 hari lalu tapering) yang dimulai secepatnya dalam kurun waktu 72 jam pertama setelah onset untuk mempercepat pemulihan fungsi saraf fasialis dan mencegah sekuele permanen.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Kortikosteroid oral (prednison) merupakan terapi definitif terbukti efektif mengurangi inflamasi dan edema n. fasialis jika diberikan < 72 jam onset.",
+        "B": "SALAH. Antiplatelet (aspirin) diberikan untuk stroke iskemik, sedangkan kasus ini adalah Bell's palsy (lesi LMN perifer).",
+        "C": "SALAH. Klopidogrel diindikasikan pada sindrom koroner akut atau pencegahan stroke aterotrombotik.",
+        "D": "SALAH. Karbamazepin adalah antikonvulsan lini pertama untuk neuralgia trigeminal (N. V), bukan Bell's palsy (N. VII).",
+        "E": "SALAH. Pirasetam bukan terapi lini pertama standar untuk Bell's palsy."
+      }
+    },
+    {
+      "nomor": 2,
+      "bidang": "Bedah Saraf",
+      "pertanyaan": "Seorang laki-laki usia 22 tahun dibawa ke IGD setelah jatuh dari motor tanpa helm. Pasien mengeluh nyeri kepala hebat dan muntah proyektil 2 kali. Pemeriksaan fisik menunjukkan TD 170/100 mmHg, HR 52x/mnt, RR 14x/mnt dengan pola pernapasan ireguler (Cheyne-Stokes). Pemeriksaan pupil anisokor kanan > kiri. Trias klinis tanda vital pada pasien tersebut dikenal dengan nama?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Trias Virchow",
+        "B": "Trias Beck",
+        "C": "Trias Cushing",
+        "D": "Trias Charcot",
+        "E": "Trias Menier"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Trias Cushing adalah respons fisiologis terhadap peningkatan tekanan intrakranial (TIK) yang mengancam terjadinya herniasi otak. Trias Cushing terdiri dari: 1) Hipertensi sistemik dengan widened pulse pressure, 2) Bradikardia, dan 3) Depresi pernapasan / pernapasan ireguler. Tanda ini merupakan kegawatdaruratan bedah saraf.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Trias Virchow terdiri dari hiperkoagulabilitas, stasis vena, dan cedera endotel yang mendasari trombosis vena dalam (DVT).",
+        "B": "SALAH. Trias Beck terdiri dari hipotensi, distensi vena jugularis, dan suara jantung menjauh pada tamponade jantung.",
+        "C": "BENAR. Trias Cushing (hipertensi, bradikardia, napas ireguler) mencerminkan herniasi/peningkatan TIK berat.",
+        "D": "SALAH. Trias Charcot terdiri dari ikterus, demam/menggigil, dan nyeri perut kanan atas pada kolangitis akut.",
+        "E": "SALAH. Trias Meniere terdiri dari vertigo rotatoar episodik, tinitus nada rendah, dan tuli sensoneural."
+      }
+    }
+  ]
+}

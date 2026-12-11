@@ -1,0 +1,34 @@
+{
+  "pack_info": {
+    "id": "pack-contoh-ai",
+    "judul": "Judul Paket Ujian (Contoh: Try Out UKMPPD Batch Februari)",
+    "tipe": "CBT",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Deskripsi singkat paket latihan soal..."
+  },
+  "soal": [
+    {
+      "nomor": 1,
+      "bidang": "Neurologi / Kardiologi / Interna / Bedah / Obgyn / Pediatri / Mata / THT / Psikiatri / Kulit / Forensik",
+      "pertanyaan": "Vignette kasus klinis lengkap dengan identitas, keluhan utama, riwayat, pemeriksaan fisik (tanda vital dll), pemeriksaan penunjang, lalu kalimat tanya.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Pilihan A",
+        "B": "Pilihan B",
+        "C": "Pilihan C",
+        "D": "Pilihan D",
+        "E": "Pilihan E"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pembahasan klinis lengkap: patofisiologi, tinjauan literatur/guideline, langkah diagnostik, dan penatalaksanaan lini 1.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Penjelasan mengapa opsi A adalah jawaban yang tepat.",
+        "B": "SALAH. Penjelasan mengapa opsi B salah / tidak tepat untuk kasus ini.",
+        "C": "SALAH. Penjelasan mengapa opsi C salah.",
+        "D": "SALAH. Penjelasan mengapa opsi D salah.",
+        "E": "SALAH. Penjelasan mengapa opsi E salah."
+      }
+    }
+  ]
+}

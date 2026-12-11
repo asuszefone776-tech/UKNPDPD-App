@@ -1,0 +1,1001 @@
+{
+  "pack_info": {
+    "id": "ukmppd-optima-mantap-top3",
+    "judul": "TO MANTAP TOP 3 — Optima",
+    "sumber": "Optima",
+    "tipe": "UKMPPD",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Paket Try Out MANTAP TOP 3 Optima (Bedah, DV, Forbio, IKM, Interna, Mata) lengkap dengan pembahasan dan alasan opsi A-E."
+  },
+  "soal": [
+    {
+      "nomor": 1,
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Apa gangguan asam basa yang terjadi? 128 Laki-laki, usia 45 tahun, datang ke IGD dibawa oleh keluarga karena mengalami penurunan kesadaran sejak 1 hari yang lalu. Pasien juga sebelumnya mengeluhkan nyeri perut sehingga tidak makan maupun minum sejak 3 hari yang lalu. Pemeriksaan fisik: KU lemah, Tanda Vital: tekanan darah 100/70 mmHg, nadi 64 kali/menit, laju nafas 28 kali/menit, S 36,6 oC. Lab serum CO2 turun, anion gap melebar.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Alkalosis respiratorik terkompensasi",
+        "B": "Alkalosis respiratorik",
+        "C": "Asidosis respiratorik",
+        "D": "Asidosis metabolik",
+        "E": "Alkalosis metabolik"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien mengalami asidosis metabolik dengan peningkatan anion gap (high anion gap metabolic acidosis) yang paling mungkin disebabkan oleh ketoasidosis akibat kelaparan (starvation ketoacidosis) karena tidak makan dan minum selama 3 hari. Penurunan kadar bikarbonat (tercermin dari penurunan CO2 total serum) memicu pusat pernapasan melakukan kompensasi berupa takipnea (28 kali/menit) untuk mengeluarkan CO2. Tatalaksana utama meliputi resusitasi cairan intravena, koreksi elektrolit, pemberian dekstrosa serta tiamin untuk menghentikan ketogenesis.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Alkalosis respiratorik terkompensasi ditandai peningkatan pH atau pH normal dengan penurunan PaCO2 dan penurunan kompensatorik HCO3-, bukan pelebaran anion gap akibat starvasi.",
+        "B": "SALAH. Alkalosis respiratorik murni terjadi akibat hiperventilasi primer dengan peningkatan pH darah tanpa pelebaran anion gap.",
+        "C": "SALAH. Asidosis respiratorik disebabkan hipoventilasi dengan retensi CO2 (PaCO2 meningkat) yang umumnya disertai napas melambat atau dangkal.",
+        "D": "BENAR. Asidosis metabolik dengan anion gap melebar sesuai dengan ketoasidosis starvasi akibat tidak makan-minum 3 hari, yang memicu kompensasi takipnea (napas Kussmaul) dan penurunan kadar CO2/bikarbonat serum.",
+        "E": "SALAH. Alkalosis metabolik ditandai peningkatan bikarbonat (serum CO2 meningkat) dan hipoventilasi kompensatorik, berlawanan dengan temuan laboratorium pasien."
+      }
+    },
+    {
+      "nomor": 2,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Diagnosis yang paling mungkin dari pasien ini adalah …. 134 Seorang laki-laki, usia 20 tahun, diantar ke IGD RS dengan keadaan tidak sadarkan diri. Pasien memiliki riwayat kecelakaan lalu lintas 3 minggu yang lalu dengan keadaan helm yang pecah. Pada pemeriksaan fisik didapatkan pupil anisokor (kiri 5 mm, kanan 3 mm), gerak motorik atas 0/5 dan gerak motorik bawah 5/5. Pada foto CT SCAN kepala didapatkan gambaran lesi hiperdens berbentuk seperti bulan sabit di area parieto-oksipital.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Kontusio cerebri",
+        "B": "Epidural hematoma",
+        "C": "Subdural hematoma",
+        "D": "Intracerebral hemorrhage",
+        "E": "Subarachnoid hemorrhage"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Gambaran CT scan kepala berupa lesi hiperdens berbentuk bulan sabit (crescent-shaped) di area parieto-oksipital merupakan tanda patognomonik subdural hematoma yang terjadi akibat robeknya vena penghubung (bridging veins) pascatrauma kepala. Adanya riwayat trauma 3 minggu lalu disertai pupil anisokor dan defisit motorik menunjukkan efek massa progresif dengan ancaman herniasi unkus. Tatalaksana utama adalah stabilisasi ABC, penurunan tekanan intrakranial, serta konsultasi bedah saraf segera untuk evakuasi hematoma (kraniotomi atau burr hole).",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Kontusio serebri memberikan gambaran fokus hiperdens multipel bercampur hipodens (salt-and-pepper) di parenkim kortikal/subkortikal, bukan lesi bulan sabit ekstra-aksial.",
+        "B": "SALAH. Epidural hematoma pada CT scan kepala tampak sebagai lesi hiperdens bikonveks (lentikuler) yang terbatas oleh sutura kranialis.",
+        "C": "BENAR. Subdural hematoma ditandai oleh gambaran lesi hiperdens berbentuk bulan sabit (crescent-shaped) yang dapat melewati garis sutura akibat robeknya bridging veins, sering muncul secara subakut-kronik atau mengalami perdarahan ulang pascatrauma 3 minggu lalu.",
+        "D": "SALAH. Intracerebral hemorrhage tampak sebagai lesi hiperdens intraparenkim otak di dalam jaringan serebral, bukan di ruang ekstra-aksial berbentuk bulan sabit.",
+        "E": "SALAH. Subarachnoid hemorrhage memberikan gambaran hiperdens yang mengisi sisterna basalis, fisura Sylvii, dan sulkus-sulkus kortikal."
+      }
+    },
+    {
+      "nomor": 3,
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Apa diagnosis kasus tersebut? 136 Bayi laki-laki, usia 2 hari, lahir dengan sectio caesarean dari ibu usia 26 tahun, dengan usia kehamilan 36 minggu. Ibu pasien mengeluhkan anaknya muntah setiap diberikan ASI, air liur sering tampak keluar menetes dari mulutnya, bayi sering batuk dan sesekali sesak disertai sianosis. Saat dicoba dimasukkan orogastric tube, tidak dapat masuk hingga lambung. Hasil pemeriksaan babygram didapatkan gambaran usus yang tidak terisi udara.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Atresia duodenum",
+        "B": "Atresia esofagus",
+        "C": "Hernia diafragmatika",
+        "D": "Crohn’s disease",
+        "E": "Intussusepsi"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Bayi mengalami atresia esofagus yang ditunjukkan oleh hipersalivasi, muntah setiap diberi ASI, episode batuk-sianosis, ketidakmampuan OGT mencapai lambung, serta gambaran usus tanpa udara (gasless abdomen) pada babygram akibat tidak adanya fistula trakeoesofageal distal. Kegagalan rekanalisasi dan pemisahan esofagus-trakea pada masa embriogenesis menyebabkan kantong esofagus buntu sehingga sekret menumpuk dan berisiko aspirasi. Penatalaksanaan awal meliputi penghentian asupan oral, pemasangan suction kontinu di kantong esofagus proksimal, nutrisi parenteral, serta koreksi bedah definitif.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Atresia duodenum ditandai muntah biliosa tanpa riwayat drooling atau gagal pasang OGT, serta gambaran foto polos abdomen berupa double bubble sign.",
+        "B": "BENAR. Atresia esofagus ditandai triad klinis air liur menetes (drooling), muntah/tersedak saat menyusu disertai sianosis, kegagalan insersi OGT hingga lambung, dan gambaran abdomen tanpa udara (gasless abdomen) bila tidak disertai fistula trakeoesofageal distal.",
+        "C": "SALAH. Hernia diafragmatika bermanifestasi sebagai distres napas berat dengan abdomen skafoid dan gambaran lengkung usus berisi udara di rongga toraks pada foto toraks.",
+        "D": "SALAH. Penyakit Crohn adalah penyakit inflamasi usus kronik yang tidak bermanifestasi pada neonatus usia 2 hari dengan kegagalan masuknya OGT.",
+        "E": "SALAH. Intususepsi umumnya terjadi pada bayi usia 6–36 bulan dengan kolik abdomen, muntah, massa sosis, dan tinja seperti jeli kismis (red currant jelly)."
+      }
+    },
+    {
+      "nomor": 4,
+      "bidang": "Kesehatan Anak (Pediatri)",
+      "pertanyaan": "Apakah diagnosis kasus tersebut? 137 Seorang anak perempuan, usia 5 bulan, dengan keluhan perut kembung, oleh ibunya dibawa ke rumah sakit. Pasien sudah lima hari tidak BAB. Riwayat BAB pertama kali pada umur 3 hari. Muntah tidak menyemprot (+). Pada pemeriksaan colon in loop ditemukan penyempitan colon bagian distal.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Divertikel",
+        "B": "Hipertrofi sphincter pylori",
+        "C": "Stenosis duodenum",
+        "D": "Hirschprung disease",
+        "E": "-"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien mengalami penyakit Hirschsprung yang ditandai oleh keterlambatan keluarnya mekonium pertama kali (usia 3 hari atau >48 jam), konstipasi berat, perut kembung, serta penyempitan kolon distal (segmen aganglionik) pada pemeriksaan colon in loop. Kondisi ini disebabkan kegagalan migrasi sel krista neuralis untuk membentuk pleksus Meissner dan Auerbach di dinding kolon distal sehingga terjadi obstruksi fungsional. Tatalaksana awal adalah dekompresi dengan irigasi rektal (washout) sebelum dilakukan pembedahan definitif (prosedur pull-through) setelah biopsi hisap rektum mengonfirmasi diagnosis.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Divertikel saluran cerna jarang terjadi pada bayi 5 bulan dan tidak memberikan gambaran khas penyempitan segmen distal kolon dengan riwayat keterlambatan keluarnya mekonium.",
+        "B": "SALAH. Stenosis pilorus hipertrofi bermanifestasi pada usia 2–8 minggu dengan muntah proyektil non-biliosa dan terabanya massa seperti buah zaitun di epigastrium.",
+        "C": "SALAH. Stenosis duodenum menyebabkan obstruksi saluran cerna atas dengan muntah biliosa sejak dini dan gambaran double bubble pada foto polos abdomen.",
+        "D": "BENAR. Penyakit Hirschsprung (megakolon kongenital) ditandai riwayat keluarnya mekonium terlambat (>48 jam), konstipasi kronis berulang, distensi abdomen, dan zona transisi berupa penyempitan kolon distal pada pemeriksaan colon in loop.",
+        "E": "SALAH. Opsi ini tidak terisi sehingga tidak dapat dipilih sebagai diagnosis klinis yang sah."
+      }
+    },
+    {
+      "nomor": 5,
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "Tindakan yang dilakukan sebaiknya adalah... 139 Seorang pria datang ke IGD dengan luka bakar grade 2-3 1 jam yang lalu. Pada masing-masing ekstremitas atas 3%, ekstremitas bawah 4%, perut 3%, punggung 2%. Pasien kompos mentis, tanda-tanda vital dalam batas normal.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Pemberian cairan koloid agar tidak edema",
+        "B": "Bebaskan airway dengan trakeostomi",
+        "C": "EKG",
+        "D": "Resusitasi cairan dengan rumus Baxter",
+        "E": "Resusitasi cairan dengan memberikan 2000 mL RL"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien datang dalam 1 jam pasca-luka bakar derajat 2–3 dengan luas total permukaan tubuh mencapai 12–19% sehingga memerlukan resusitasi cairan menggunakan rumus Baxter (Parkland). Pada fase akut luka bakar, pelepasan mediator inflamasi meningkatkan permeabilitas kapiler dan memicu perpindahan cairan ke ruang interstisial sehingga cairan kristaloid (Ringer Laktat) diberikan sebanyak 4 mL × BB (kg) × % luas luka bakar dalam 24 jam. Separuh dari total volume cairan tersebut diberikan dalam 8 jam pertama sejak waktu kejadian luka bakar dan sisanya dalam 16 jam berikutnya, disertai pemantauan produksi urin.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Pemberian koloid tidak dianjurkan pada 24 jam pertama resusitasi luka bakar karena peningkatan permeabilitas kapiler dapat menyebabkan kebocoran koloid ke ruang interstisial dan memperberat edema.",
+        "B": "SALAH. Trakeostomi tidak diindikasikan karena pasien sadar penuh (kompos mentis) dengan tanda vital normal serta tidak terdapat tanda trauma inhalasi atau obstruksi jalan napas.",
+        "C": "SALAH. Pemeriksaan EKG bukan tindakan prioritas utama pada luka bakar termal tanpa kecurigaan trauma listrik atau aritmia.",
+        "D": "BENAR. Luka bakar derajat 2–3 dengan luas total >10–15% membutuhkan resusitasi cairan kristaloid (Ringer Laktat) terhitung menggunakan rumus Baxter/Parkland (4 mL × berat badan × % luas luka bakar).",
+        "E": "SALAH. Pemberian cairan bolus tetap 2000 mL RL tanpa memperhitungkan berat badan dan persentase luas luka bakar berisiko menyebabkan under- atau over-resuscitation."
+      }
+    },
+    {
+      "nomor": 6,
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Diagnosis yang paling mungkin adalah? 152 Seorang wanita, usia 55 tahun, datang dengan keluhan nyeri dan bengkak di tangan kanan setelah terjatuh dari tangga dengan posisi tangan menopang badan. Setelah dilakukan X-ray antebrachii dextra AP tampak garis fraktur transversal pada distal radius dengan fragmen distal menuju ke dorsal.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Fraktur Monteggia",
+        "B": "Fraktur Smith",
+        "C": "Fraktur Galeazzi",
+        "D": "Fraktur Colles",
+        "E": "Fraktur Barton"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Temuan fraktur transversal pada distal radius dengan pergeseran fragmen distal ke arah dorsal setelah jatuh menumpu pada tangan merupakan gambaran klasik fraktur Colles. Mekanisme trauma jatuh dengan posisi tangan ekstensi (FOOSH) pada wanita pascamenopause yang rentan osteoporosis menghasilkan deformitas khas menyerupai garpu makan malam (dinner fork deformity). Tatalaksana meliputi reduksi tertutup dan imobilisasi gips (short-arm atau sugar-tong splint), atau fiksasi operatif bila reduksi tidak stabil.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Fraktur Monteggia adalah fraktur sepertiga proksimal ulna yang disertai dislokasi kaput radii.",
+        "B": "SALAH. Fraktur Smith merupakan fraktur distal radius dengan angulasi fragmen distal ke arah volar (anterior) akibat jatuh dengan pergelangan tangan fleksi.",
+        "C": "SALAH. Fraktur Galeazzi adalah fraktur sepertiga distal atau tengah radius yang disertai dislokasi sendi radioulnar distal (DRUJ).",
+        "D": "BENAR. Fraktur Colles merupakan fraktur metafisis distal radius ekstra-artikular dengan pergeseran fragmen distal ke arah dorsal akibat jatuh bertumpu pada telapak tangan (FOOSH).",
+        "E": "SALAH. Fraktur Barton adalah fraktur intra-artikular bibir dorsal atau volar distal radius yang disertai subluksasi atau dislokasi sendi radiokarpal."
+      }
+    },
+    {
+      "nomor": 7,
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Apakah diagnosis pasien tersebut? 153 Seorang sopir taksi dibawa ke IGD setelah mengalami KLL. Dari anamnesa diketahui bahwa pasien terbentur dashboard saat KLL. Dari pemeriksaan fisik didapatkan paha fleksi, endorotasi, dan adduksi.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Dislokasi panggul anterior",
+        "B": "Dislokasi panggul posterior",
+        "C": "Fraktur asetabulum",
+        "D": "Fraktur proksimal femur",
+        "E": "Fraktur pelvis"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Riwayat benturan lutut terhadap dashboard saat kecelakaan disertai posisi paha fleksi, endorotasi, dan adduksi merupakan tanda klasik dislokasi panggul posterior. Gaya aksial yang menghantam femur saat posisi panggul fleksi dan adduksi mendorong kaput femoris keluar ke arah posterior asetabulum, yang berisiko mencederai nervus iskiadikus dan memicu nekrosis avaskular kaput femoris. Tatalaksana utama adalah reduksi tertutup emergensi dalam waktu kurang dari 6 jam di bawah anestesi atau sedasi.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Dislokasi panggul anterior memberikan deformitas tungkai berupa fleksi, eksorotasi (rotasi eksternal), dan abduksi.",
+        "B": "BENAR. Dislokasi panggul posterior terjadi akibat benturan aksial pada lutut saat panggul fleksi (dashboard injury) sehingga paha tampak fleksi, endorotasi (rotasi internal), dan adduksi.",
+        "C": "SALAH. Fraktur asetabulum umumnya menyertai trauma panggul berenergi tinggi namun posisi deformitas klasik fleksi-endorotasi-adduksi tanpa krepitasi panggul mengarah spesifik pada dislokasi panggul posterior.",
+        "D": "SALAH. Fraktur proksimal femur (misalnya fraktur kolum femur) khas menunjukkan tungkai memendek dengan posisi eksorotasi dan abduksi.",
+        "E": "SALAH. Fraktur pelvis ditandai nyeri tekan cincin panggul, instabilitas pelvis, dan tanda syok hipovolemik, bukan deformitas klasik posisi paha tersebut."
+      }
+    },
+    {
+      "nomor": 8,
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Apakah diagnosis pada kasus di atas? 154 Laki-laki, usia 24 tahun, datang ke dokter umum dengan keluhan nyeri di lutut kanan sejak 2 jam yang lalu. Keluhan disertai dengan rasa tidak stabil ketika berjalan. Bila ditekuk, lutut tersebut berbunyi “plop”. Lutut kaku dan sulit diluruskan. Pasien adalah seorang pemain bola. Hasil pemeriksaan fisik didapatkan kemerahan, bengkak, dan hematom pada lutut kanan. Anterior drawer sign positif pada lutut kanan.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Dislokasi patella",
+        "B": "Ruptur ligamentum cruciatum posterior",
+        "C": "Ruptur ligamentum cruciatum anterior",
+        "D": "Fraktur tertutup femur supracondylar",
+        "E": "Osteoarthritis"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien mengalami ruptur ligamentum krusiatum anterior (ACL) yang didukung oleh riwayat cedera olahraga, sensasi bunyi \"plop\", pembengkakan cepat akibat hemartrosis, instabilitas lutut, dan pemeriksaan anterior drawer sign positif. ACL berfungsi menahan translasi anterior tibia terhadap femur sehingga robekan ligamen ini menyebabkan kelonggaran sendi ke arah anterior. Penatalaksanaan awal berupa prinsip RICE dan analgesik, dilanjutkan imobilisasi sementara, fisioterapi, serta rekonstruksi ACL (artroskopi) pada pasien muda atau atlet.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Dislokasi patela menunjukkan pergeseran patela ke sisi lateral disertai defek patela di alur troklear, bukan instabilitas anteroposterior dengan anterior drawer sign positif.",
+        "B": "SALAH. Ruptur ligamentum krusiatum posterior ditandai oleh posterior drawer sign atau posterior sag sign yang positif.",
+        "C": "BENAR. Ruptur ligamentum krusiatum anterior (ACL) khas terjadi pada cedera olahraga dengan bunyi \"pop/plop\", hemartrosis cepat, rasa tidak stabil (giving way), dan hasil positif pada uji anterior drawer serta Lachman.",
+        "D": "SALAH. Fraktur tertutup femur suprakondilar akan memperlihatkan deformitas, krepitasi, dan nyeri tekan tulang hebat di distal paha yang menghalangi gerakan sendi maupun pemeriksaan ligamen.",
+        "E": "SALAH. Osteoartritis merupakan proses degeneratif kronik sendi lutut, tidak sesuai dengan riwayat trauma akut 2 jam lalu pada usia muda dengan hemartrosis."
+      }
+    },
+    {
+      "nomor": 9,
+      "bidang": "Umum",
+      "pertanyaan": "Apakah pemeriksaan radiologi yang sebaiknya dilakukan untuk pasien tersebut? 155 Pria 65 tahun datang dengan keluhan sering buang air kecil namun sedikit-sedikit dan perlu menunggu beberapa saat baru dapat BAK. Malam hari pasien sering terbangun untuk BAK. Riwayat BAK berpasir disangkal.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Foto abdomen 3 posisi",
+        "B": "Rontgen pelvis",
+        "C": "USG transrektal",
+        "D": "CT Scan dengan kontras",
+        "E": "BNO-IVP"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Keluhan pria berusia 65 tahun berupa buang air kecil sedikit-sedikit, harus menunggu untuk memulai berkemih (hesitansi), dan sering terbangun malam hari (nokturia) tanpa riwayat batu mengarah pada Benign Prostatic Hyperplasia (BPH). Pembesaran prostat menekan uretra pars prostatika sehingga menimbulkan gejala obstruktif dan iritatif saluran kemih bawah (LUTS). Pemeriksaan penunjang radiologi yang dianjurkan untuk menilai volume dan struktur prostat adalah USG (transrektal/TRUS atau transabdominal), di samping tatalaksana awal dengan alfa-bloker (misalnya tamsulosin) setelah konfirmasi klinis.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Foto abdomen 3 posisi digunakan untuk mengevaluasi kecurigaan ileus atau perforasi saluran cerna (pneumoperitoneum), bukan pembesaran prostat.",
+        "B": "SALAH. Rontgen pelvis tidak dapat memvisualisasikan jaringan lunak kelenjar prostat secara adekuat.",
+        "C": "BENAR. USG transrektal (TRUS) merupakan modalitas pencitraan radiologi terpilih untuk mengevaluasi ukuran, volume, dan ekostruktur kelenjar prostat pada kecurigaan Benign Prostatic Hyperplasia (BPH).",
+        "D": "SALAH. CT scan dengan kontras tidak diperlukan sebagai pemeriksaan lini pertama pada kasus BPH tanpa komplikasi atau kecurigaan massa retroperitoneal.",
+        "E": "SALAH. BNO-IVP digunakan untuk menilai batu saluran kemih atau anatomi traktus urinarius bagian atas, namun tidak sensitif mengukur volume prostat dan saat ini jarang dipilih sebagai evaluasi awal BPH."
+      }
+    },
+    {
+      "nomor": 10,
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Diagnosis yang mungkin adalah … 157 Pasien laki laki, usia 25 tahun, mengalami kecelakaan lalu lintas sehingga terjepit diantara jok dan dashboard. Terdapat discharge berwarna merah pada ujung penis. Pemeriksaan fisik didapatkan prostat tidak teraba dan ditemukan fraktur pelvis.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Ruptur urethra posterior",
+        "B": "Ruptur urethra anterior",
+        "C": "Ruptur prostat",
+        "D": "Ruptur vesica urinaria",
+        "E": "Ruptur ginjal"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien mengalami ruptur uretra posterior yang ditandai keluarnya darah dari meatus uretra eksterna, ditemukannya fraktur pelvis, dan tidak terabanya prostat saat colok dubur (high-riding/floating prostate). Fraktur cincin pelvis menyebabkan gaya geser yang memutus ligamen puboprostatikum dan merobek uretra pars membranasea. Tatalaksana awal adalah menghindari pemasangan kateter transuretral (karena berisiko memperluas robekan) dan segera melakukan diversi urin dengan sistostomi suprapubik serta pemeriksaan uretrografi retrograd setelah kondisi pasien stabil.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Ruptur uretra posterior khas terjadi bersama fraktur pelvis akibat trauma tumpul hebat dengan tanda keluarnya darah dari meatus uretra (meatal bleeding) dan prostat yang melayang atau tidak teraba (floating prostate) pada colok dubur. (Benar -> opsi ini adalah kunci)",
+        "B": "SALAH. Ruptur uretra anterior umumnya disebabkan straddle injury pada perineum yang ditandai butterfly hematoma, tanpa disertai fraktur pelvis atau prostat tidak teraba.",
+        "C": "SALAH. Ruptur prostat bukan entitas cedera primer yang menyebabkan floating prostate pada trauma fraktur pelvis.",
+        "D": "SALAH. Ruptur buli-buli ditandai oleh hematuria makroskopik dan nyeri suprapubik tanpa temuan khas keluarnya darah murni di meatus maupun prostat melayang.",
+        "E": "SALAH. Ruptur ginjal terjadi akibat trauma regio flank/pinggang dengan hematuria dan hematoma retroperitoneal, tanpa temuan kelainan pada prostat maupun meatus uretra."
+      }
+    },
+    {
+      "nomor": 11,
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Diagnosisnya adalah …. 158 Seorang laki-laki, usia 16 tahun, dibawa keluarganya ke rumah sakit dengan keluhan nyeri pada buah zakar sebelah kanan sejak satu jam yang lalu. Nyeri muncul secara tiba-tiba, terus menerus, dan tajam. Pemeriksaan klinis menunjukkan tanda vital dalam batas normal. Status lokalis : skrotum kanan lebih besar dan lebih tinggi dari sebelah kiri, posisi testis kanan melintang, nyeri saat disentuh atau digerakkan ke proksimal. Pada daerah inguinal kanan tidak didapati pembengkakan.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Epididimoor khitis",
+        "B": "Hernia inkarserata",
+        "C": "Torsio testis",
+        "D": "Tumor testis E. Hidrokel",
+        "E": "-"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Temuan nyeri testis kanan mendadak pada remaja laki-laki dengan posisi testis lebih tinggi dan melintang serta tanda Prehn negatif sangat khas untuk torsio testis. Terpeluntirnya funikulus spermatikus menghentikan aliran balik vena lalu pasokan darah arteri sehingga menimbulkan iskemia akut yang mengancam viabilitas testis dalam 6 jam pertama (golden period). Tatalaksana emergensi adalah detorsi bedah segera (eksplorasi skrotum dan orkidopeksi bilateral) tanpa menunda pemeriksaan pencitraan bila kecurigaan klinis sudah tinggi.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Epididimoorchitis umumnya beronset bertahap disertai demam dan gejala saluran kemih, serta nyeri mereda saat skrotum diangkat ke proksimal (tanda Prehn positif).",
+        "B": "SALAH. Hernia inguinalis inkarserata akan memunculkan benjolan nyeri yang tidak dapat dimasukkan kembali dari regio inguinalis hingga ke skrotum.",
+        "C": "BENAR. Torsio testis ditandai nyeri skrotum mendadak dan hebat pada remaja, posisi testis yang lebih tinggi dan melintang (horizontal lie), serta nyeri tetap atau memberat saat digerakkan ke proksimal (tanda Prehn negatif).",
+        "D": "SALAH. Tumor testis umumnya bermanifestasi sebagai pembesaran massa padat di testis yang tidak nyeri dan berkembang kronik, sedangkan hidrokel memberikan pembengkakan kistik transiluminasi positif tanpa nyeri akut.",
+        "E": "SALAH. Opsi ini tidak terisi sehingga tidak dapat dipilih sebagai jawaban yang benar."
+      }
+    },
+    {
+      "nomor": 12,
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Kemungkinan diagnosisnya adalah … 159 Seorang laki-laki, usia 30 tahun, datang dengan keluhan nyeri perut kanan bawah sejak 2 hari yang lalu. Nyeri awalnya dirasakan pada daerah umbilikus kemudian berpindah ke perut kanan bawah dan sekarang dirasakan pada seluruh bagian perut. Nyeri disertai dengan kembung, mual, muntah, dan demam. Nyeri dirasakan semakin bertambah sejak 2 jam yang lalu. Pasien tidak bisa BAB sejak 2 hari yang lalu. Pemeriksaan fisik abdomen = inspeksi : cembung; auskultasi : bising usus menurun; perkusi : timpani; palpasi : terasa nyeri pada seluruh bagian perut, defans muscular (+), hepar dan lien sulit dinilai karena nyeri.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Peritonitis",
+        "B": "Peritonitis",
+        "C": "Peritonitis",
+        "D": "Peritonitis",
+        "E": "c ulkus peptikum"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien mengalami peritonitis generalisata sekunder akibat perforasi apendiks, terlihat dari perjalanan nyeri awal di periumbilikal yang berpindah ke kuadran kanan bawah kemudian menyebar ke seluruh abdomen dengan tanda ileus paralitik dan defans muskular difus. Kebocoran isi lumen saluran cerna ke rongga peritoneum mengiritasi peritoneum parietal dan memicu respons inflamasi sistemik. Penatalaksanaan utama meliputi resusitasi cairan intravena, pemberian antibiotik spektrum luas, pemasangan NGT, serta laparotomi eksplorasi emergensi untuk kontrol sumber infeksi dan pencucian rongga peritoneum.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Peritonitis generalisata (kemungkinan et causa perforasi apendiks) ditandai riwayat nyeri pindah dari umbilikus ke kanan bawah lalu menyebar ke seluruh perut, disertai demam, ileus paralitik (bising usus menurun), dan defans muskular positif di seluruh lapang abdomen.",
+        "B": "SALAH. Opsi ini merupakan duplikasi teks identik (\"Peritonitis\") dari pilihan A pada naskah soal sehingga tidak dipilih sebagai huruf kunci utama.",
+        "C": "SALAH. Opsi ini merupakan duplikasi teks identik (\"Peritonitis\") dari pilihan A pada naskah soal sehingga tidak dipilih sebagai huruf kunci utama.",
+        "D": "SALAH. Opsi ini merupakan duplikasi teks identik (\"Peritonitis\") dari pilihan A pada naskah soal sehingga tidak dipilih sebagai huruf kunci utama.",
+        "E": "SALAH. Perforasi ulkus peptikum umumnya diawali nyeri epigastrium mendadak yang sangat tajam sejak awal, bukan perpindahan nyeri dari periumbilikal ke fossa iliaka kanan selama 2 hari."
+      }
+    },
+    {
+      "nomor": 13,
+      "bidang": "Umum",
+      "pertanyaan": "Pembuluh darah yang terlibat adalah… 161 Laki-laki, usia 60 tahun, datang dengan keluhan terdapat benjolan dari lubang dubur. Benjolan muncul setiap pasien BAB, dan dapat masuk kembali ke dalam dubur. Pasien juga mengeluhkan BAB disertai darah 3 hari belakangan ini. Pemeriksaan rectal toucher didapatkan massa licin dan menonjol ke arah anus.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Vena rectalis media",
+        "B": "Vena rectalis inferior",
+        "C": "Vena pudenda inferior",
+        "D": "Vena rectalis media dan superior",
+        "E": "Vena rectalis superior dan inferior"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien mengalami hemoroid interna derajat II yang ditandai benjolan anus keluar saat defekasi namun dapat masuk kembali secara spontan, perdarahan segar, dan massa licin pada colok dubur. Secara anatomis, bantalan pembuluh darah di atas linea dentata (pleksus hemoroidalis interna) mengalirkan darah terutama melalui vena rektalis superior (ke sistem porta) dan sebagian melalui vena rektalis media. Tatalaksana awal mencakup modifikasi gaya hidup (diet tinggi serat, hidrasi cukup, hindari mengedan), obat flebotropik, serta tindakan ligasi pita karet atau skleroterapi bila keluhan persisten.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Vena rektalis media saja tidak menjadi drainase utama pleksus hemoroidalis interna karena aliran utamanya bermuara ke vena rektalis superior yang menuju sistem vena porta.",
+        "B": "SALAH. Vena rektalis inferior mendrainase pleksus hemoroidalis eksterna di bawah linea dentata yang menimbulkan benjolan nyeri dan dilapisi epitel skuamosa, bukan benjolan licin yang dapat keluar-masuk.",
+        "C": "SALAH. Vena pudenda interna/eksterna (bukan pudenda inferior) menerima aliran darah dari vena rektalis inferior untuk hemoroid eksterna dan area perineum.",
+        "D": "BENAR. Hemoroid interna grade II (benjolan licin di atas linea dentata yang keluar saat BAB dan masuk kembali spontan) melibatkan pelebaran pleksus hemoroidalis interna yang bermuara ke vena rektalis superior dan media.",
+        "E": "SALAH. Kombinasi vena rektalis superior dan inferior terjadi pada hemoroid campuran (interna dan eksterna), sedangkan gejala pada kasus terbatas pada hemoroid interna yang dapat masuk kembali."
+      }
+    },
+    {
+      "nomor": 14,
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Diagnosisnya adalah … 162 Seorang laki-laki mengeluh terdapat benjolan di lipat paha kanan yang biasanya bisa keluar masuk sendiri. Pada saat mengangkat beban, tiba-tiba benjolan tersebut tidak bisa masuk lagi dan terasa sangat nyeri. Pada pemeriksaan tampak benjolan pada sisi sebelah atas ligamentum inguinale berwarna merah kebiruan, bising usus (-).",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Hernia inguinalis lateralis inkarserata",
+        "B": "Hernia inguinalis lateralis irreponibilis",
+        "C": "Hernia inguinalis medialis irreponibilis",
+        "D": "Hernia inguinalis medialis irreponibilis",
+        "E": "Hernia femoralis irreponibilis"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien mengalami hernia inguinalis lateralis inkarserata (dengan tanda awal strangulasi berupa warna merah kebiruan) berdasarkan lokasi benjolan di atas ligamentum inguinale, sifat awalnya yang reponibel, lalu terjepit akut dengan nyeri hebat saat mengangkat beban. Kondisi terjepitnya isi kantong hernia di cincin inguinalis menyebabkan gangguan pasase usus serta obstruksi aliran balik vena dan arteri yang memicu iskemia jaringan. Tatalaksana utama adalah stabilisasi (puasa, resusitasi cairan, pemasangan NGT, analgesik) dan tindakan bedah emergensi (herniotomi dan herniorafi) segera karena sudah tampak tanda iskemia.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Benjolan di atas ligamentum inguinale menandakan hernia inguinalis (umumnya lateralis/indirek yang paling sering terjepit) yang telah mengalami inkarserasi karena tidak dapat direposisi kembali dan sangat nyeri, bahkan menunjukkan tanda ancaman strangulasi (merah kebiruan).",
+        "B": "SALAH. Hernia inguinalis lateralis ireponibilis ditandai oleh benjolan yang tidak dapat dimasukkan kembali tetapi tidak disertai nyeri hebat, tanda obstruksi, maupun perubahan warna kulit.",
+        "C": "SALAH. Hernia inguinalis medialis (direk) memiliki leher kantong yang lebar sehingga sangat jarang mengalami inkarserasi atau nyeri hebat mendadak, serta tidak sesuai dengan kondisi ireponibilis tak nyeri.",
+        "D": "SALAH. Opsi ini merupakan duplikasi identik dari pilihan C dan tidak mencerminkan kondisi hernia terjepit akut dengan nyeri hebat serta perubahan warna kulit.",
+        "E": "SALAH. Hernia femoralis terletak di bawah ligamentum inguinale (di dalam kanalis femoralis), bukan di sebelah atas ligamentum inguinale."
+      }
+    },
+    {
+      "nomor": 15,
+      "bidang": "Kesehatan Anak (Pediatri)",
+      "pertanyaan": "Apakah diagnosis yang paling mungkin? 163 Pasien wanita, usia 30 tahun, datang dengan keluhan nyeri pada payudara kanan. Pasien baru saja melahirkan 2 minggu yang lalu dan saat ini sedang menyusui bayinya. Dari pemeriksaan tanda vital didapatkan suhu tubuh 37,9°C, sedangkan tanda vital lainnya dalam batas normal. Pada pemeriksaan lokal didapatkan payudara kanan hiperemis, teraba hangat, terdapat massa berbatas tegas, berfluktuasi, dan nyeri saat ditekan.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Fibrocystic breast",
+        "B": "Karsinoma mammae",
+        "C": "Tumor phyllodes",
+        "D": "Abses mammae",
+        "E": "Fibroadeno ma mammae"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Wanita nifas menyusui dengan demam, payudara eritematosa, teraba hangat, serta massa berbatas tegas yang berfluktuasi menunjukkan diagnosis abses mammae. Infeksi bakteri (tersering Staphylococcus aureus) yang masuk melalui fisura puting susu memicu mastitis yang kemudian berkembang menjadi pengumpulan nanah terlokalisasi. Tatalaksana utama adalah insisi dan drainase abses (atau aspirasi jarum berulang dengan panduan USG), pemberian antibiotik yang tepat (seperti kloksasilin atau sefaleksin), analgesik, serta tetap mengosongkan payudara.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Perubahan fibrokistik payudara memberikan benjolan difus multipel yang nyeri menjelang menstruasi tanpa tanda infeksi akut seperti demam dan fluktuasi.",
+        "B": "SALAH. Karsinoma mammae umumnya berupa massa keras, berbatas tidak tegas, terfiksasi, dan tidak nyeri pada wanita lebih tua tanpa tanda peradangan akut pascapersalinan.",
+        "C": "SALAH. Tumor filodes bermanifestasi sebagai massa payudara berukuran besar yang tumbuh cepat tanpa tanda infeksi sistemik maupun fluktuasi pus.",
+        "D": "BENAR. Abses mammae pada ibu menyusui ditandai gejala infeksi akut (demam, payudara hiperemis, hangat, nyeri tekan) yang telah membentuk massa berbatas tegas dengan fluktuasi akibat akumulasi pus.",
+        "E": "SALAH. Fibroadenoma mammae (FAM) merupakan tumor jinak yang kenyal, berbatas tegas, sangat mobile, dan tidak nyeri maupun disertai tanda radang pada usia muda."
+      }
+    },
+    {
+      "nomor": 16,
+      "bidang": "Forensik, Medikolegal & IKM",
+      "pertanyaan": "Terapiyang sesuai berdasarkan kasus tersebut adalah… 179 Seorang pria yang bekerja sebagai supir truk antar kota datang ke puskesmas dengan keluhan keluar cairan kental dari muara saluran kencing. Puskesmas anda tidak memiliki fasilitas pemeriksaan penunjang yang sesuai.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Cefixime 400mg (1 hari) + Doxycyclin 2x100mg (1hari)",
+        "B": "Cefixime 400mg (1 hari) + Doxycyclin 2x100mg (7 hari)",
+        "C": "Cefixime 400mg (7 hari) + Doxycyclin 2x100mg (1 hari)",
+        "D": "Cefixime 400mg (7 hari) + Doxycyclin 2x100mg (7 hari)",
+        "E": "Cefixime 400mg (7 hari) + Doxycyclin 2x100mg (14 hari)"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien dengan faktor risiko pekerjaan berisiko tinggi dan keluhan duh tubuh uretra kental di fasilitas tanpa pemeriksaan penunjang diterapi menggunakan pendekatan sindromik duh tubuh uretra. Terapi ganda ditujukan untuk mengatasi dua penyebab tersering secara bersamaan, yakni infeksi Neisseria gonorrhoeae dan Chlamydia trachomatis. Regimen pilihan adalah cefixime 400 mg per oral dosis tunggal dikombinasikan dengan doksisiklin 2×100 mg per oral selama 7 hari, disertai edukasi abstinensia sementara dan pengobatan pasangan seksual.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Dosis tunggal doksisiklin 1 hari tidak adekuat untuk mengeradikasi infeksi intraseluler Chlamydia trachomatis yang sering menyertai uretritis gonore.",
+        "B": "BENAR. Penatalaksanaan sindromik duh tubuh uretra tanpa fasilitas penunjang harus mencakup terapi ganda untuk Neisseria gonorrhoeae (cefixime 400 mg dosis tunggal) dan Chlamydia trachomatis (doksisiklin 2×100 mg selama 7 hari).",
+        "C": "SALAH. Durasi terapi yang terbalik ini memberikan cefixime berlebih selama 7 hari namun hanya memberikan doksisiklin selama 1 hari sehingga gagal mengatasi klamidiosis.",
+        "D": "SALAH. Pemberian cefixime selama 7 hari tidak diperlukan dan berisiko memicu resistensi karena regimen standar gonore tanpa komplikasi adalah dosis tunggal.",
+        "E": "SALAH. Regimen cefixime 7 hari dan doksisiklin 14 hari bukan regimen standar terapi sindromik uretritis tanpa komplikasi menurut pedoman IMS nasional."
+      }
+    },
+    {
+      "nomor": 17,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Diagnosis yang paling mungkin? 181 Anak laki laki usia 7 tahun datang diantar bapaknya dengan kutil di punggung tangan. Kutil sejak 2 minggu yang lalu. Keluhan disertai gatal tapi tidak nyeri. UKK: papul multiple dengan hiperkeratosis berwarna keabuan, permukaan ireguler, batas tegas, ukuran 5 mm, pada punggung tangan kiri.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Veruka vulgaris",
+        "B": "Liken planus",
+        "C": "Karsinoma sel squamosal",
+        "D": "Herpes zoster",
+        "E": "Moluskum kontagiosum"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Gambaran papul multipel hiperkeratotik keabuan dengan permukaan ireguler berbatas tegas di punggung tangan anak merupakan tanda klasik veruka vulgaris. Lesi ini timbul akibat proliferasi epidermis jinak yang diinduksi oleh infeksi Human Papillomavirus (HPV) tipe 2, 4, atau 7 melalui kontak langsung maupun autoinokulasi. Tatalaksana lini pertama meliputi terapi keratolitik topikal (asam salisilat 10–40%) atau krioterapi menggunakan nitrogen cair.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Veruka vulgaris (kutil) disebabkan oleh infeksi Human Papillomavirus (HPV) dan tampak khas sebagai papul hiperkeratotik berwarna keabuan dengan permukaan kasar ireguler (verukosa) berbatas tegas, tersering di punggung tangan atau jari.",
+        "B": "SALAH. Liken planus bermanifestasi sebagai papul poligonal berwarna keunguan datar dengan Wickham striae yang sangat gatal, bukan papul hiperkeratotik keabuan.",
+        "C": "SALAH. Karsinoma sel skuamosa terjadi pada usia lanjut di area terpajan matahari kronik sebagai nodul/plak ulseratif progresif lambat, bukan kutil 2 minggu pada anak.",
+        "D": "SALAH. Herpes zoster ditandai vesikel berkelompok di atas dasar eritematosa sepanjang satu dermatom disertai nyeri neuropatik hebat.",
+        "E": "SALAH. Moluskum kontagiosum tampak sebagai papul berwarna putih mutiara berbentuk kubah dengan cekungan di tengah (delle/umbilikasi sentral), bukan permukaan hiperkeratotik kasar."
+      }
+    },
+    {
+      "nomor": 18,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Pemeriksaan penunjang untuk menegakkan diagnosis kasus ini? 183 Seorang bayi perempuan usia 4 bulan dibawa oleh ibunya ke puskesmas dengan keluhan bercak kemerahan pada bokong, lipat paha, kelamin yang makin parah sejak 1 minggu ini. Pemeriksaan dermatologis didapatkan plak eritem ukuran plakat sebagian ditutupi skuama dan tersebar disekitarnya papul eritem multipel.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Pulasan gram dari kerokan kulit",
+        "B": "Biakan bakteri dan uji sensitivitas",
+        "C": "Pulasan tzank dari kerokan kulit",
+        "D": "Biakan jamur dengan media ogawa",
+        "E": "Kerokan kulit dengan penambahan larutan KOH 10%"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Bayi menunjukkan gambaran klinis khas kandidiasis kutis pada area popok (diaper rash kandida) berupa plak eritematosa dengan skuama yang dikelilingi oleh lesi satelit papul eritem multipel. Kelembapan dan maserasi akibat popok memfasilitasi pertumbuhan berlebih Candida albicans di kulit. Pemeriksaan penunjang baku emas yang praktis di layanan primer adalah kerokan kulit menggunakan larutan KOH 10% untuk menemukan pseudohifa dan sel ragi (blastospora), sedangkan terapinya berupa antijamur topikal (nistatin atau mikonazol) serta menjaga area popok tetap kering.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Pewarnaan Gram digunakan untuk mengidentifikasi bakteri (kokus/basil Gram positif atau negatif), bukan untuk menegakkan infeksi jamur kandida pada ruam popok.",
+        "B": "SALAH. Biakan bakteri dan uji sensitivitas diindikasikan pada kecurigaan infeksi piogenik sekunder atau resisten antibiotik, bukan kandidiasis kutis.",
+        "C": "SALAH. Pemeriksaan Tzank dilakukan untuk mencari sel datia berinti banyak (multinucleated giant cells) pada infeksi virus herpes simpleks atau varisela-zoster.",
+        "D": "SALAH. Media Ogawa adalah media kultur khusus untuk Mycobacterium tuberculosis, bukan jamur penyebab kandidiasis; kultur jamur menggunakan media agar Sabouraud.",
+        "E": "BENAR. Kandidiasis kutis (diaper dermatitis kandida) yang khas menunjukkan plak eritem dengan lesi satelit papulopustuler dikonfirmasi melalui pemeriksaan kerokan kulit dengan larutan KOH 10% untuk melihat pseudohifa dan blastospora."
+      }
+    },
+    {
+      "nomor": 19,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Regimen obat apa yg cocok utk pasien ini? 185 Seorang laki-laki datang ke klinik dgn keluhan kulit ada bercak kemerahan di badan dan tangan kaki dgn sensasi rasa yg menghilang. Saat diperiksa terdapat 7 lesi kulit tersebar diseluruh tubuh, macula eritema dgn penurunan sensitifitas sentuhan dan suhu. Saat kerokan kulit diperiksa dibawah mikroskop ditemukan kuman BTA (+).",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Rifampisin sekali setiap bulan dan dapsone setiap hari selama 6 bulan",
+        "B": "Rifampisin sekali setiap bulan dan Dapsone sekali sehari selama 12 bulan",
+        "C": "Rifampisin dan Clofazimin sekali setiap bulan serta Clofazimine dan Dapsone sekali sehari selama 12 bulan",
+        "D": "Rifampisin setiap hari dan Dapsone setiap hari",
+        "E": "Rifampisin setiap hari dan Dapsone sebulan sekali"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Temuan 7 lesi makula eritema hipoestesi di seluruh tubuh disertai BTA positif mengklasifikasikan pasien ke dalam kusta (Morbus Hansen) tipe Multibasiler (MB) sesuai kriteria WHO dan Kemenkes RI. Banyaknya lesi (>5 lesi) serta ditemukannya basil tahan asam Mycobacterium leprae menuntut kombinasi tiga antibiotik untuk mengeradikasi bakteri dan mencegah resistensi obat. Tatalaksana standar adalah regimen MDT-MB selama 12 blister (12–18 bulan) yang terdiri atas rifampisin 600 mg dan klofazimin 300 mg dosis bulanan, serta klofazimin 50 mg dan dapson 100 mg setiap hari.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Regimen rifampisin bulanan dan dapson harian selama 6 bulan merupakan terapi Multidrug Therapy tipe Pausibasiler (MDT-PB) untuk pasien dengan jumlah lesi ≤5 dan BTA negatif.",
+        "B": "SALAH. Pengobatan kusta Multibasiler membutuhkan tambahan klofazimin bersama rifampisin dan dapson untuk mencegah resistensi dan menurunkan beban basil yang tinggi.",
+        "C": "BENAR. Pasien dengan >5 lesi kulit (7 lesi) serta hasil BTA positif diklasifikasikan sebagai kusta Multibasiler (MB) sehingga memerlukan regimen MDT-MB selama 12 bulan berupa rifampisin dan klofazimin sebulan sekali serta klofazimin dan dapson setiap hari.",
+        "D": "SALAH. Pemberian rifampisin setiap hari bukanlah regimen standar MDT kusta dan meningkatkan risiko hepatotoksisitas serta efek samping berat.",
+        "E": "SALAH. Regimen ini salah karena menukar frekuensi pemberian obat; dapson harus diminum setiap hari sedangkan rifampisin diberikan sebulan sekali."
+      }
+    },
+    {
+      "nomor": 20,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Apakah diagnosis yang paling mungkin untuk kasus tersebut? 186 Seorang bayi laki-laki berusia 3 bulan dibawa berobat ke puskesmas dengan keluhan kulit mengelupas di hampir seluruh tubuh sejak 2 hari yang lalu. Sebelumnya terdapat demam. Pemeriksaan fisik: temperatur 39°C. Pemeriksaan dermatologi: ditemukan bula kendur, skuama dan erosi, serta kulit tampak mengelupas di hampir seluruh tubuh.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Impetigo bulosa",
+        "B": "Pemfigus vulgaris",
+        "C": "Sindroma Steven Johnson",
+        "D": "Toksik nekrolisis epidermal",
+        "E": "Staphylococac al scalded skin syndrome"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Bayi usia 3 bulan dengan demam tinggi diikuti pengelupasan kulit menyeluruh, bula kendur, dan erosi luas tanpa keterlibatan mukosa berat paling sesuai dengan Staphylococcal Scalded Skin Syndrome (SSSS). Eksotoksin epidermolitik (ETA/ETB) yang dihasilkan oleh Staphylococcus aureus menyebar secara hematogen dan memecah protein desmoglein-1 di stratum granulosum, menyebabkan Nikolsky sign positif. Tatalaksana utama meliputi pemberian antibiotik anti-stafilokokus intravena (seperti kloksasilin atau vankomisin), resusitasi cairan, serta perawatan kulit suportif yang steril.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Impetigo bulosa memiliki lesi bula kendur yang terlokalisasi terutama di daerah lipatan atau ekstremitas tanpa pengelupasan kulit menyeluruh dan gejala sistemik berat seperti demam tinggi.",
+        "B": "SALAH. Pemfigus vulgaris adalah penyakit autoimun kronik yang hampir selalu terjadi pada orang dewasa dengan keterlibatan mukosa mulut yang menonjol, sangat jarang pada bayi usia 3 bulan.",
+        "C": "SALAH. Sindrom Stevens-Johnson mengenai <10% luas permukaan tubuh dan khas disertai keterlibatan berat pada minimal dua permukaan mukosa serta riwayat paparan obat pemicu.",
+        "D": "SALAH. Toksik nekrolisis epidermal (TEN) mengenai >30% luas permukaan tubuh namun umumnya dipicu reaksi hipersensitivitas obat berat dengan erosi mukosa masif, bukan pola khas neonatus/bayi tanpa riwayat obat.",
+        "E": "BENAR. Staphylococcal Scalded Skin Syndrome (SSSS) khas menyerang bayi dan anak kecil akibat eksotoksin eksfoliatif Staphylococcus aureus yang membelah desmoglein-1 sehingga menimbulkan demam, bula kendur, erosi luas, dan pengelupasan kulit hampir di seluruh tubuh."
+      }
+    },
+    {
+      "nomor": 21,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Apakah diagnosis yang mungkin pada pasien ini? 187 Laki-laki 30 tahun datang ke puskesmas dengan keluhan bintil-bintil pada tungkai bawah dan lengan yang terasa sangat gatal. Pada pemeriksaan fisik didapatkan beberapa gambaran lesi papulovesikel yang berbentuk seperti uang logam, erimatosa dan berbatas tegas.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Dermatitis kontak alergi",
+        "B": "Dermatitis kontak iritan",
+        "C": "Dermatitis atopik",
+        "D": "Dermatitis numularis",
+        "E": "Neurodermati tis sirkumskripta"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien mengalami dermatitis numularis yang ditandai lesi papulovesikel eritematosa berbentuk seperti uang logam (koin) berbatas tegas dan terasa sangat gatal pada ekstremitas. Lesi sering muncul akibat gangguan sawar kulit (kulit kering), infeksi fokus, atau stres fisik/emosional yang memicu reaksi inflamasi eksudatif di dermis superfisial. Tatalaksana utama meliputi kortikosteroid topikal potensi sedang hingga tinggi, antihistamin oral untuk meredakan pruritus, serta pelembap (emolien) guna memperbaiki fungsi sawar kulit.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Dermatitis kontak alergi ditandai lesi polimorfik berbatas tegas sesuai bentuk kontak alergen pada lokasi paparan tertentu, bukan papulovesikel berbentuk koin di tungkai dan lengan.",
+        "B": "SALAH. Dermatitis kontak iritan muncul segera setelah pajanan iritan dengan batas relatif jelas pada area kontak saja dan gejala dominan berupa rasa perih atau terbakar.",
+        "C": "SALAH. Dermatitis atopik khas memiliki predileksi di lipatan fleksural pada dewasa atau pipi pada bayi, dengan riwayat atopi dan kulit kering difus tanpa bentuk koin yang khas.",
+        "D": "BENAR. Dermatitis numularis memiliki lesi patognomonik berupa plakat/papulovesikel berbentuk bulat seperti uang logam (koin), eritematosa, berbatas tegas, sangat gatal, dan paling sering berlokasi di ekstensor ekstremitas.",
+        "E": "SALAH. Neurodermatitis sirkumskripta (liken simpleks kronikus) ditandai oleh plak menebal dengan likenifikasi jelas akibat garukan kronik, bukan papulovesikel eksudatif berbentuk uang logam."
+      }
+    },
+    {
+      "nomor": 22,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Diagnosis yang tepat pada kasus tersebut adalah… 188 Pasien 48 tahun datang ke tempat praktek anda dengan keluhan timbul sisik pada daerah sekitar punggung kaki dan lutut. Keluhan sudah sering berulang, sembuh sendiri dan muncul bila pasien stress sehingga pasien sering mengaruk tempat tersebut. Pada pemeriksaan tampak skuama, likenifikasi, dan garis kulit yang terlihat jelas, eritema sebagian hiperpigmentasi.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Dermatitis numularis",
+        "B": "Neuroderma titis",
+        "C": "Tinea pedis",
+        "D": "Herpes zooster",
+        "E": "Tinea korporis"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Keluhan sisik kronik berulang di punggung kaki dan lutut yang kambuh saat stres disertai kebiasaan menggaruk serta tampakan skuama, likenifikasi, garis kulit makin jelas, dan hiperpigmentasi sangat khas untuk neurodermatitis sirkumskripta (liken simpleks kronikus). Kondisi ini terjadi akibat siklus gatal-garuk kronis yang menimbulkan hiperplasia epidermis dan penebalan kulit pada area yang mudah dijangkau tangan. Tatalaksana meliputi kortikosteroid topikal potensi kuat (bila perlu dengan balutan oklusif), antihistamin oral atau sedatif ringan untuk memutus siklus gatal-garuk, serta manajemen stres.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Dermatitis numularis bermanifestasi sebagai plak papulovesikel berbentuk uang logam yang lebih basah/eksudatif, bukan penebalan kulit dengan likenifikasi kronik akibat garukan terkait stres.",
+        "B": "BENAR. Neurodermatitis sirkumskripta (liken simpleks kronikus) khas berupa plak likenifikasi berbatas tegas dengan garis-garis kulit yang makin jelas, skuama, dan hiperpigmentasi pada area yang mudah digaruk (seperti punggung kaki), sering dipicu siklus gatal-garuk saat stres.",
+        "C": "SALAH. Tinea pedis berupa lesi eritematosa berskuama di sela jari atau telapak kaki dengan tepi aktif (central healing), bukan plak likenifikasi akibat garukan berulang saat stres.",
+        "D": "SALAH. Herpes zoster merupakan infeksi virus akut unilateral dengan vesikel berkelompok sesuai dermatom dan nyeri terbakar, tidak berulang kronik dengan likenifikasi.",
+        "E": "SALAH. Tinea korporis menampilkan makula/plak anular dengan tepi aktif yang lebih eritematosa disertai papul/vesikel serta penyembuhan di bagian tengah (central healing)."
+      }
+    },
+    {
+      "nomor": 23,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Diagnosis pada kasus diatas adalah… 189 Seorang wanita 20thn datang dengan keluhan muncul bintik kemerahan pada wajah sejak 1 mnggu.dari pemeriksaan fisik didapatkan komedo lebih dari 20, papul pustul lebih dari 50 pada wajah kanan, nodul 7.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Acne vulgaris derajat ringan",
+        "B": "Acne vulgaris derajat sedang",
+        "C": "Acne vulgaris derajat berat",
+        "D": "Erupsi acneiformis",
+        "E": "Furunkolitis"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Temuan klinis berupa komedo >20, papul-pustul >50, dan 7 nodul di wajah memenuhi kriteria akne vulgaris derajat berat menurut klasifikasi Lehmann (papul-pustul >50 dan/atau nodul >5). Inflamasi folikel pilosebasea akibat hiperkeratinisasi folikular, produksi sebum berlebih, kolonisasi Cutibacterium acnes, serta respons imun menyebabkan terbentuknya nodul dalam yang berisiko meninggalkan jaringan parut. Tatalaksana lini pertama meliputi kombinasi antibiotik oral (doksisiklin) dengan retinoid topikal serta benzoil peroksida, atau isotretinoin oral pada kasus refrakter/berat.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Akne vulgaris derajat ringan ditandai jumlah komedo <20, lesi inflamasi (papul/pustul) <15, dan tidak ditemukannya nodul atau kista.",
+        "B": "SALAH. Akne vulgaris derajat sedang ditandai komedo 20–100, lesi inflamasi 15–50, dan nodul <5, sedangkan pasien ini memiliki papul-pustul >50 dan 7 nodul.",
+        "C": "BENAR. Berdasarkan klasifikasi Lehmann, akne vulgaris derajat berat ditegakkan apabila ditemukan jumlah nodul/kista >5, papul/pustul >50, komedo >100, atau total lesi >125—yang terpenuhi pada pasien ini (papul-pustul >50 dan nodul 7).",
+        "D": "SALAH. Erupsi akneiformis merupakan reaksi kulit menyerupai akne yang umumnya monomorfik (papul/pustul tanpa komedo) akibat paparan obat seperti kortikosteroid atau isoniazid.",
+        "E": "SALAH. Furunkulosis adalah infeksi bakteri mendalam pada folikel rambut berupa nodul nyeri berfluktuasi berisi pus tanpa temuan khas komedo multipel di wajah."
+      }
+    },
+    {
+      "nomor": 24,
+      "bidang": "Forensik, Medikolegal & IKM",
+      "pertanyaan": "Apakah alat tajam yang sesuai? 91 Seorang pria ditemukan tewas di kamar kosnya. Dari hasil pemeriksaan jenazah dengan kecurigaan tertusuk benda tajam. Kedalaman luka 12 cm lebar 4 cm.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "lebar 3 cm panjang 6 cm",
+        "B": "lebar 3 cm panjang 8 cm",
+        "C": "lebar 4 cm panjang 7 cm",
+        "D": "lebar 4 cm panjang 10 cm",
+        "E": "lebar 4 cm panjang 14 cm"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pada luka tusuk benda tajam, kedalaman saluran luka mencerminkan panjang bilah senjata yang masuk sehingga panjang alat umumnya lebih besar atau sama dengan kedalaman luka (≥12 cm). Sementara itu, lebar luka umumnya sama atau sedikit lebih besar daripada lebar bilah senjata akibat pergerakan pisau atau tarikan elastisitas kulit (lebar pisau ≤4 cm). Dengan demikian, senjata tajam yang paling sesuai dari pilihan yang ada berukuran lebar 4 cm dan panjang 14 cm.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Pisau sepanjang 6 cm tidak dapat menghasilkan kedalaman luka tusuk 12 cm pada kasus ini karena jauh lebih pendek daripada kedalaman luka.",
+        "B": "SALAH. Pisau dengan panjang 8 cm tidak mungkin menembus hingga kedalaman 12 cm kecuali terdapat penekanan dinding rongga yang sangat dalam, sementara terdapat pilihan yang secara langsung melampaui 12 cm.",
+        "C": "SALAH. Panjang senjata 7 cm jauh lebih pendek dari kedalaman luka tusuk yang tercatat sebesar 12 cm.",
+        "D": "SALAH. Panjang pisau 10 cm masih lebih pendek dari kedalaman saluran luka 12 cm sehingga tidak sesuai dengan prinsip perkiraan ukuran senjata tajam.",
+        "E": "BENAR. Dalam ilmu forensik, panjang senjata tajam umumnya lebih besar atau sama dengan kedalaman luka tusuk (14 cm ≥ 12 cm), sedangkan lebar senjata lebih kecil atau sama dengan lebar luka (4 cm ≤ 4 cm)."
+      }
+    },
+    {
+      "nomor": 25,
+      "bidang": "Forensik, Medikolegal & IKM",
+      "pertanyaan": "Berapa kemungkinan jarak moncong senjata dengan tubuh korban? 92 Mayat laki-laki korban pembunuhan dibawa ke instalasi forensik. Pada pemeriksaan didapatkan luka berbentuk bundar dengan kelim lecet sama lebar di tiap bagian, kulit tampak hangus terbakar, tampak jelaga dan butir mesiu di saluran luka.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Menempel erat",
+        "B": "15 Sentimeter",
+        "C": "30 Sentimeter",
+        "D": "60 Sentimeter",
+        "E": "> 60 Sentimeter"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Ditemukannya tepi kulit yang hangus terbakar serta jelaga dan butir mesiu yang berada di dalam saluran luka (bukan tersebar di permukaan kulit sekitar) dengan kelim lecet sama lebar merupakan ciri luka tembak tempel (menempel erat secara tegak lurus). Ketika moncong senjata ditekan rapat ke kulit, gas hasil ledakan beserta nyala api, asap/jelaga, dan butir mesiu ikut terdorong ke dalam jaringan subkutan melalui saluran luka bersama anak peluru. Pengukuran karakteristik kelim dan sebaran residu tembakan ini krusial dalam pemeriksaan forensik untuk menentukan jarak tembak dan membedakan kejadian bunuh diri, kecelakaan, atau pembunuhan.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Luka tembak tempel erat ditandai oleh kulit di tepi luka yang hangus terbakar serta terdorongnya jelaga dan butir mesiu masuk ke dalam saluran luka oleh tekanan gas peluru, disertai kelim lecet merata bila laras menempel tegak lurus.",
+        "B": "SALAH. Pada jarak sangat dekat (sekitar 15 cm), api, jelaga, dan mesiu akan tersebar menempel di permukaan kulit di sekitar lubang masuk luka (membentuk kelim jelaga dan kelim tato), bukan seluruhnya masuk ke dalam saluran luka.",
+        "C": "SALAH. Pada jarak 30 cm, efek nyala api (hangus terbakar) sudah tidak lagi mencapai kulit karena jarak jangkau api maksimal sekitar 15 cm.",
+        "D": "SALAH. Pada jarak 60 cm, tidak akan ditemukan tanda hangus terbakar maupun jelaga di kulit dan saluran luka karena jangkauan jelaga maksimal hanya sekitar 30 cm.",
+        "E": "SALAH. Pada jarak >60 cm (luka tembak jauh), seluruh unsur api, jelaga, maupun butir mesiu tidak mencapai sasaran sehingga hanya tampak lubang luka dan kelim lecet saja."
+      }
+    },
+    {
+      "nomor": 26,
+      "bidang": "Kesehatan Anak (Pediatri)",
+      "pertanyaan": "Sebab kematiannya adalah? 93 Seorang anak laki-laki, usia 10 tahun, ditemukan meninggal di tengah lapangan. Pada pemeriksaan luar ditemukan bercak kebiruan seperti cabang batang pohon di region dada.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Luka robek",
+        "B": "Luka tembak",
+        "C": "Luka tusuk",
+        "D": "Luka Listrik",
+        "E": "Luka bakar"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Temuan bercak kebiruan bercabang seperti batang pohon (arborescent markings atau Lichtenberg figures) pada korban yang ditemukan di lapangan terbuka merupakan tanda patognomonik sambaran petir (luka listrik tegangan tinggi). Pola tersebut terjadi akibat pelepasan muatan listrik bertegangan sangat tinggi di permukaan kulit yang memicu dilatasi atau kerusakan kapiler subkutis mengikuti jalur konduksi listrik. Kematian pada kasus sambaran petir umumnya disebabkan oleh henti jantung mendadak (fibrilasi ventrikel/asistol) atau paralisis pusat pernapasan di batang otak.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Luka robek (vulnus laceratum) disebabkan oleh trauma tumpul yang melampaui elastisitas kulit dengan tepi tidak rata dan jembatan jaringan, bukan gambaran bercak bercabang.",
+        "B": "SALAH. Luka tembak ditandai dengan lubang masuk dan/atau keluar disertai kelim lecet, kelim mesiu, atau kelim jelaga tergantung jarak tembak.",
+        "C": "SALAH. Luka tusuk disebabkan oleh benda tajam dengan kedalaman luka lebih besar daripada panjang permukaan luka serta tepi luka yang rata.",
+        "D": "BENAR. Bercak kebiruan berbentuk seperti cabang batang pohon (arborescent markings/Lichtenberg figures) pada dada korban di lapangan terbuka merupakan tanda khas luka listrik akibat sambaran petir.",
+        "E": "SALAH. Luka bakar termal menimbulkan eritema, bula, atau eskar sesuai derajat kedalaman tanpa pola arboresen yang khas seperti pada sambaran petir."
+      }
+    },
+    {
+      "nomor": 27,
+      "bidang": "THT-KL",
+      "pertanyaan": "Apakah penyebab kematian korban? 94 Seorang laki-laki ditemukan meninggal dalam kamar tidurnya dengan posisi lem yang menempel pada daerah hidung. Ditemukan dua buah lem di sekitar pasien.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Keracunan etanol",
+        "B": "Keracunan metanol",
+        "C": "Keracunan LSD",
+        "D": "Keracunan methilbenzene",
+        "E": "Keracunan aeton"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Korban menunjukkan tanda khas penyalahgunaan inhalan berupa inhalasi uap lem (\"ngelem\") yang menempel di area hidung. Pelarut organik volatil utama yang terkandung dalam lem perekat adalah toluena (methylbenzene) yang bersifat sangat lipofilik dan cepat menembus sawar darah otak. Paparan akut kadar tinggi memicu sensitisasi miokardium terhadap katekolamin sehingga menyebabkan aritmia ventrikel fatal (sudden sniffing death syndrome) serta depresi pusat napas.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Keracunan etanol terjadi melalui konsumsi minuman beralkohol yang menyebabkan depresi sistem saraf pusat, bukan melalui inhalasi lem.",
+        "B": "SALAH. Keracunan metanol umumnya akibat konsumsi alkohol oplosan yang dimetabolisme menjadi asam format sehingga menimbulkan asidosis metabolik dan gangguan penglihatan.",
+        "C": "SALAH. LSD (lysergic acid diethylamide) merupakan halusinogen oral/sublingual yang tidak umum ditemukan dalam pelarut lem perekat.",
+        "D": "BENAR. Methylbenzene (toluena) merupakan pelarut organik volatil utama pada lem yang sering disalahgunakan secara inhalasi dan dapat menyebabkan henti jantung mendadak (sudden sniffing death) maupun gagal napas.",
+        "E": "SALAH. Aseton memang pelarut organik, namun komponen toksik utama pada penyalahgunaan lem perekat yang paling sering memicu intoksikasi fatal adalah toluena (methylbenzene)."
+      }
+    },
+    {
+      "nomor": 28,
+      "bidang": "Forensik, Medikolegal & IKM",
+      "pertanyaan": "Apa yang dilakukan oleh anda sebagai dokter umum? 95 Seorang pasien usia 80 tahun meninggal di rumahnya. Kemudian keluarga pasien datang ke praktik dokter umum untuk meminta surat kematian.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Langsung membuatkan surat kematian",
+        "B": "Meminta laporan kematian dari RT/RW",
+        "C": "Mendatangi rumah pasien untuk memeriksa jenazah",
+        "D": "Meminta keluarga pasien membawa pasien ke tempat praktiknya",
+        "E": "Meminta keluarga melapor polisi untuk dimintakan surat permintaan visum"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Dalam kasus kematian di rumah, dokter umum tidak diperkenankan menerbitkan surat kematian hanya berdasarkan keterangan keluarga tanpa verifikasi objektif. Dokter harus memeriksa jenazah secara langsung di lokasi guna memastikan tanda pasti kematian (lebam mayat, kaku mayat) dan menapis ada tidaknya tanda kekerasan atau kecurigaan kematian tidak wajar. Apabila kematian dipastikan wajar, surat keterangan kematian dapat diterbitkan; sebaliknya, jika dicurigai tidak wajar, keluarga diedukasi untuk melapor ke pihak kepolisian agar diterbitkan surat permintaan visum et repertum.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Pembuatan surat kematian tanpa memeriksa jenazah secara langsung menyalahi prosedur medikolegal dan kode etik karena dokter tidak dapat memastikan status kematian maupun menyingkirkan kemungkinan kematian tidak wajar.",
+        "B": "SALAH. Laporan dari RT/RW bukan dasar medis yang sah bagi dokter untuk menerbitkan surat keterangan kematian tanpa pemeriksaan fisik jenazah.",
+        "C": "BENAR. Dokter wajib mendatangi rumah pasien untuk memeriksa jenazah secara langsung guna memastikan tanda pasti kematian serta menilai apakah kematian berlangsung wajar atau terdapat tanda kekerasan sebelum menerbitkan surat kematian.",
+        "D": "SALAH. Membawa jenazah ke ruang praktik dokter tidak sesuai etika dan prosedur pemeriksaan kematian di rumah, terlebih bila dicurigai ada unsur medikolegal.",
+        "E": "SALAH. Pelaporan ke polisi untuk visum et repertum baru dilakukan apabila setelah pemeriksaan jenazah atau anamnesis ditemukan dugaan kematian tidak wajar atau tindak pidana."
+      }
+    },
+    {
+      "nomor": 29,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Apakah yang harus dilakukan agar BPJS dapat digunakan untuk membayar biaya kesehatan ? 99 Seorang pengacara mengikuti keanggotaan BPJS. Ia ingin menggunakan kartu bpjs nya dikarenakan harus rawat inap. Setelah dicek ternyata kartu bpjs tidak aktif karena lupa belum membayar tagihan bpjs selama 2 bulan.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Membayar denda sebanyak 5% dari tagihan dalam waktu 2x24 jam",
+        "B": "Membayar denda sebanyak 5% dari tagihan dalam waktu 3x24 jam kerja",
+        "C": "Membayar denda sebanyak 2,5% dari tagihandalam waktu 3x24 jam kerja",
+        "D": "Membayar denda sebanyak 2,5% dari tagihan dalam waktu 2x24 jam kerja",
+        "E": "Membayar denda sebanyak 7,5% dari tagihan dalam waktu 3x24 jam kerja"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Status kepesertaan BPJS Kesehatan yang nonaktif akibat tunggakan iuran mengharuskan peserta melunasi seluruh tunggakan terlebih dahulu agar kartu aktif kembali. Berdasarkan Perpres Nomor 64 Tahun 2020 Pasal 42, apabila peserta menggunakan layanan rawat inap dalam kurun waktu 45 hari sejak kepesertaan aktif kembali, berlaku denda pelayanan sebesar 5% dari perkiraan biaya paket INA-CBG's berdasarkan diagnosa awal dikali jumlah bulan tertunggak (maksimal 12 bulan). Pembayaran denda pelayanan tersebut harus diselesaikan paling lambat 3x24 jam kerja sejak peserta masuk rawat inap.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Batas waktu pembayaran denda pelayanan rawat inap BPJS menurut ketentuan adalah 3x24 jam kerja sejak pasien dirawat, bukan 2x24 jam.",
+        "B": "BENAR. Sesuai Perpres Nomor 64 Tahun 2020 tentang Jaminan Kesehatan, peserta yang menunggak lalu mengaktifkan kembali kepesertaan dan menjalani rawat inap dalam 45 hari dikenakan denda pelayanan sebesar 5% dari biaya diagnosa awal INA-CBG's dikali jumlah bulan tertunggak yang wajib dibayar paling lambat 3x24 jam kerja.",
+        "C": "SALAH. Besaran denda 2,5% merupakan ketentuan lama pada Perpres sebelumnya yang telah dinaikkan menjadi 5% melalui Perpres Nomor 64 Tahun 2020.",
+        "D": "SALAH. Baik besaran denda 2,5% maupun batas waktu 2x24 jam kerja tidak sesuai dengan ketentuan Perpres Nomor 64 Tahun 2020.",
+        "E": "SALAH. Besaran denda pelayanan JKN-KIS yang berlaku untuk keterlambatan iuran saat rawat inap adalah 5% per bulan tertunggak (maksimal 12 bulan), bukan 7,5%."
+      }
+    },
+    {
+      "nomor": 30,
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Berdasarkan subjek, yang menjadi populasi target dari penelitian tersebut adalah? 192 Pada suatu penelitan pada anak pendrita diare berat dengan hubungan pada pemberian sebuah obat baru secara nasional yang dilakukan pada 2 buah rumah sakit besar. Dengan jumlah sampel 200 orang pasien diare berat. Dan kemudian diteliti mengenai efek pemberian obat baru pada penderita diare berat tersebut.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Anak penderita diare berat",
+        "B": "Anak penderita diare berat yang diinginkan",
+        "C": "Anak penderita diare berat berjumlah 200 orang",
+        "D": "Anak penderita diare berat di dua rumah sakit besar",
+        "E": "Anak penderita diare berat berjumlah 200 orang dari dua rumah sakit besar"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Dalam metodologi penelitian klinis, populasi target (target population) adalah keseluruhan populasi dengan karakteristik klinis yang menjadi sasaran akhir generalisasi hasil penelitian, yaitu anak penderita diare berat. Sebaliknya, anak penderita diare berat di dua rumah sakit besar berperan sebagai populasi terjangkau (accessible population) yang dibatasi oleh tempat dan waktu penelitian. Dari populasi terjangkau inilah diambil 200 subjek sebagai sampel penelitian untuk menilai efektivitas obat baru tersebut.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Populasi target merupakan kelompok subjek secara luas yang memiliki karakteristik klinis dan demografis sesuai tujuan generalisasi hasil penelitian, yakni anak penderita diare berat.",
+        "B": "SALAH. Frasa \"yang diinginkan\" bukan batasan karakteristik klinis maupun demografis baku dalam mendefinisikan populasi target suatu penelitian.",
+        "C": "SALAH. Jumlah 200 orang merupakan besar sampel (sample size) yang diteliti, bukan populasi target.",
+        "D": "SALAH. Anak penderita diare berat di dua rumah sakit besar merupakan populasi terjangkau (accessible population) yang dibatasi oleh lokasi penelitian.",
+        "E": "SALAH. Sebanyak 200 anak penderita diare berat dari dua rumah sakit besar adalah sampel terpilih penelitian, bukan populasi target."
+      }
+    },
+    {
+      "nomor": 31,
+      "bidang": "Oftalmologi (Mata)",
+      "pertanyaan": "Cara pengambilan sampel yang demikian disebut ... 193 Dilakukan penelitian tentang diare pada anak di Kecamatan Cimanuk dengan sampel sebanyak 150 anak. Dari 15 kelurahan yang ada di kecamatan tersebut, diambil 10 sampel acak dari masing-masing kelurahan.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Simple random sampling",
+        "B": "Convenience sampling",
+        "C": "Consecutive sampling",
+        "D": "Cluster sampling",
+        "E": "Stratified sampling"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Penelitian ini membagi wilayah Kecamatan Cimanuk ke dalam 15 strata berdasarkan kelurahan, lalu mengambil 10 anak secara acak dari setiap kelurahan hingga terkumpul 150 sampel. Karena setiap strata terwakili secara sistematis melalui pengambilan acak di dalam masing-masing strata, metode ini merupakan stratified random sampling. Teknik ini memastikan keterwakilan tiap wilayah dan berbeda dari cluster sampling yang hanya mengambil sampel dari beberapa klaster terpilih secara acak.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Simple random sampling mengambil sampel acak langsung dari seluruh kerangka populasi tanpa membaginya terlebih dahulu ke dalam strata kelurahan.",
+        "B": "SALAH. Convenience sampling memilih subjek berdasarkan kemudahan akses peneliti, bukan pengambilan acak terstruktur dari setiap kelurahan.",
+        "C": "SALAH. Consecutive sampling mengambil seluruh subjek yang memenuhi kriteria secara berurutan dalam periode waktu tertentu hingga jumlah sampel terpenuhi.",
+        "D": "SALAH. Cluster sampling memilih hanya sebagian kelompok/klaster wilayah secara acak untuk diteliti, sedangkan pada kasus ini seluruh 15 kelurahan diambil sampelnya masing-masing.",
+        "E": "BENAR. Teknik pengambilan sampel yang membagi populasi ke dalam subkelompok (strata kelurahan) lalu mengambil sampel acak dari setiap subkelompok secara merata disebut stratified random sampling."
+      }
+    },
+    {
+      "nomor": 32,
+      "bidang": "Umum",
+      "pertanyaan": "Analisis yang tepat untuk digunakan adalah …. 195 Dilakukan suatu uji klinis obat penurun kolesterol “LIPICID” dengan obat standar simvastatin. 84 orang dengan dislipidemia akan dibagi menjadi 2 kelompok. Setelah 12 minggu perlakuan, kedua kelompok tersebut diukur kadar kolesterol total (mg/dl). Setelah pengolahan dan analisis, dilakukan uji normalitas dengan menggunakan uji Kolmogorov-Smirnov dengan p=0,45.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Uji Kruskal Wallis",
+        "B": "Uji T independen",
+        "C": "Uji T berpasangan",
+        "D": "Uji Mann- Whitney",
+        "E": "Uji Wilcoxon"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Desain uji klinis ini membandingkan dua kelompok independen, yakni kelompok penerima obat LIPICID dan kelompok penerima simvastatin, dengan variabel terikat berskala numerik (kadar kolesterol total dalam mg/dL). Hasil uji normalitas Kolmogorov-Smirnov menunjukkan p = 0,45 (> 0,05), yang menandakan data berdistribusi normal sehingga memenuhi syarat uji parametrik. Oleh karena itu, perbandingan rerata dua kelompok bebas yang berdistribusi normal dianalisis menggunakan uji T independen (unpaired T-test).",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Uji Kruskal-Wallis adalah uji nonparametrik untuk membandingkan lebih dari dua kelompok independen.",
+        "B": "BENAR. Penelitian membandingkan dua kelompok tidak berpasangan (obat baru vs simvastatin) dengan luaran numerik kadar kolesterol total yang berdistribusi normal (Kolmogorov-Smirnov p = 0,45 > 0,05), sehingga tepat dianalisis dengan uji T independen.",
+        "C": "SALAH. Uji T berpasangan digunakan untuk membandingkan dua pengukuran pada kelompok subjek yang sama (misalnya sebelum dan sesudah perlakuan pada satu kelompok).",
+        "D": "SALAH. Uji Mann-Whitney merupakan alternatif nonparametrik dari uji T independen apabila data numerik tidak berdistribusi normal.",
+        "E": "SALAH. Uji Wilcoxon digunakan sebagai uji nonparametrik untuk dua kelompok berpasangan yang tidak berdistribusi normal."
+      }
+    },
+    {
+      "nomor": 33,
+      "bidang": "Infeksi Tropis",
+      "pertanyaan": "Termasuk ke dalam apakah tindakan dokter tersebut? 199 Seorang wanita, usia 25 tahun, datang ke Puskesmas dengan keluhan demam selama 4 hari. Setelah dilakukan pemeriksaan laboratorium darah, dokter mendiagnosis demam berdarah dengue (DBD). Dokter lalu memeriksa seluruh keluarganyayang menderita demam.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Deteksi dini",
+        "B": "Prompt treatment",
+        "C": "Disability limitation",
+        "D": "Pencegahan primer",
+        "E": "Pencegahan tersier"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Dalam tingkatan pencegahan Leavell dan Clark, pemeriksaan anggota keluarga yang memiliki gejala demam setelah terkonfirmasinya kasus DBD indeks termasuk dalam fase pencegahan sekunder, khususnya deteksi dini (early diagnosis). Langkah penemuan kasus aktif pada kontak serumah ini krusial karena vektor nyamuk Aedes aegypti berada di lingkungan rumah yang sama. Penemuan dini memungkinkan pemantauan tanda bahaya (warning signs) dan tata laksana cairan lebih awal sebelum jatuh ke fase syok dengue.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Memeriksa anggota keluarga lain yang mengalami demam setelah ditemukan kasus indeks DBD bertujuan menemukan kasus sedini mungkin (active case finding/early diagnosis) yang termasuk dalam deteksi dini.",
+        "B": "SALAH. Prompt treatment merujuk pada pemberian terapi segera setelah diagnosis ditegakkan untuk mencegah perburukan penyakit.",
+        "C": "SALAH. Disability limitation adalah upaya pencegahan sekunder untuk mencegah kecacatan atau komplikasi lanjut pada pasien yang sudah sakit berat.",
+        "D": "SALAH. Pencegahan primer ditujukan kepada individu yang masih sehat sebelum sakit, misalnya promosi kesehatan, 3M Plus, atau vaksinasi.",
+        "E": "SALAH. Pencegahan tersier berfokus pada rehabilitasi pasien setelah melewati fase akut atau mengalami kecacatan agar fungsi optimal kembali pulih."
+      }
+    },
+    {
+      "nomor": 34,
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Jumlah Hb yang dianggap bermasalah pada perempuan hamil adalah… 101 Seorang pasien perempuan usia 29 tahun datang berobat dengan keluhan pucat dan tidak bisa beraktivitas. Setelah dilakukan pemeriksaan Hb 9 g/dL, leukosit 5.000 sel/mm3, trombosit 230.000/mm3. Saat ini pasien sedang hamil usia kandungan 28 minggu.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "<8 gr/dL",
+        "B": "<9 gr/dL",
+        "C": "<11 gr/dL",
+        "D": "<12 gr/dL",
+        "E": "<13 gr/dL"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien hamil usia gestasi 28 minggu datang dengan keluhan pucat dan kadar Hb 9 g/dL yang menandakan anemia dalam kehamilan. Secara fisiologis terjadi hemodilusi selama kehamilan akibat peningkatan volume plasma melebihi massa eritrosit, namun menurut standar WHO dan Kemenkes RI kadar Hb < 11 g/dL tetap ditetapkan sebagai batas bermasalah (anemia pada kehamilan). Tatalaksana meliputi penelusuran etiologi (terutama defisiensi besi) serta pemberian suplementasi zat besi dan asam folat sesuai derajat anemia.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Nilai Hb < 8 g/dL menunjukkan anemia derajat sedang hingga berat, bukan ambang batas awal diagnosis anemia pada kehamilan.",
+        "B": "SALAH. Nilai Hb < 9 g/dL merupakan kondisi pasien dalam skenario yang sudah masuk kategori anemia sedang, bukan batas normal minimal pada ibu hamil.",
+        "C": "BENAR. Menurut kriteria WHO dan Kementerian Kesehatan RI, kadar hemoglobin < 11 g/dL pada ibu hamil sudah dikategorikan sebagai anemia dalam kehamilan.",
+        "D": "SALAH. Batas Hb < 12 g/dL merupakan ambang diagnosis anemia untuk wanita dewasa yang tidak sedang hamil.",
+        "E": "SALAH. Batas Hb < 13 g/dL merupakan ambang batas diagnosis anemia untuk laki-laki dewasa."
+      }
+    },
+    {
+      "nomor": 35,
+      "bidang": "Oftalmologi (Mata)",
+      "pertanyaan": "Apa diagnosis yang paling tepat dari kasus di atas? 102 Pasien laki-laki berusia 18 tahun datang dengan keluhan letih, pucat dan lemas. Dari pemeriksaan fisik pasien tampak pucat dengan konjungtiva yang anemis, sklera subikterik dan hepatosplenomegali. Pada pemeriksaan laboratorium ditemukan basophilic stippling, sel target dan tear drop.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Anemia hemolitik (thalassemia)",
+        "B": "Anemia defisiensi besi",
+        "C": "Anemia defisiensi asam folat",
+        "D": "Anemia sel sabit",
+        "E": "Anemia megaloblastik"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Kombinasi klinis anemia kronik, sklera subikterik (tanda hemolisis), serta hepatosplenomegali (eritropoiesis ekstramedular dan destruksi eritrosit berlebih) pada usia muda sangat mengarah pada thalassemia. Gambaran apusan darah tepi berupa sel target, tear drop cells (dakrosit), dan basophilic stippling memperkuat diagnosis gangguan sintesis rantai globin tersebut. Konfirmasi diagnosis dilakukan dengan elektroforesis Hb (HPLC), sedangkan tatalaksana suportif utama mencakup transfusi PRC berkala dan terapi kelasi besi.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Anemia disertai sklera subikterik, hepatosplenomegali akibat eritropoiesis ekstramedular, serta apusan darah tepi berupa basophilic stippling, sel target, dan tear drop cells merupakan gambaran khas thalassemia.",
+        "B": "SALAH. Anemia defisiensi besi memberikan gambaran mikrositik hipokrom dengan anisositosis, koilonikia, dan tanpa ikterus maupun hepatosplenomegali.",
+        "C": "SALAH. Anemia defisiensi asam folat menimbulkan anemia megaloblastik dengan makrosit oval dan neutrofil hipersegmentasi tanpa sel target atau hepatosplenomegali.",
+        "D": "SALAH. Anemia sel sabit memiliki gambaran khas eritrosit berbentuk bulan sabit (sickle cells/drepanocytes) serta riwayat krisis vaso-oklusif.",
+        "E": "SALAH. Anemia megaloblastik ditandai oleh makrositosis (MCV > 100 fL) dan hipersegmentasi neutrofil akibat gangguan sintesis DNA, bukan dominasi sel target dan tear drop."
+      }
+    },
+    {
+      "nomor": 36,
+      "bidang": "Oftalmologi (Mata)",
+      "pertanyaan": "Diagnosa yang mungkin adalah … 103 Seorang wanita 30 tahun mengeluh lesu dan letih disertai kencing bewarna merah gelap sejak 2 minggu yang lalu. Pemeriksaan fisik ditemukan konjungtiva anemis, sclera subikterik, dan splenomegali. Pada pemeriksaan lab ditemukan Hb 7,3 g/dL, Coombs test (+).",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Anemia pernisiosa",
+        "B": "Anemia defisiensi Fe",
+        "C": "Anemia aplastik",
+        "D": "Anemia hemolitik autoimun",
+        "E": "Anemia defisiensi asam folat"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien menunjukkan trias hemolisis berupa anemia (Hb 7,3 g/dL), sklera subikterik, dan splenomegali yang disertai kencing berwarna merah gelap akibat hemoglobinuria. Hasil Coombs test (direct antiglobulin test) yang positif membuktikan adanya antibodi atau komplemen yang menempel pada permukaan eritrosit sebagai dasar patogenesis anemia hemolitik autoimun (AIHA). Tatalaksana lini pertama pada AIHA tipe hangat adalah kortikosteroid sistemik (misalnya prednison) serta mencari penyakit autoimun atau limfoproliferatif yang mendasari.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Anemia pernisiosa adalah anemia megaloblastik akibat defisiensi vitamin B12 karena autoantibodi terhadap faktor intrinsik dan tidak ditandai Coombs test positif.",
+        "B": "SALAH. Anemia defisiensi besi tidak menyebabkan hemolisis intravaskular, ikterus, splenomegali, maupun hasil uji Coombs positif.",
+        "C": "SALAH. Anemia aplastik ditandai pansitopenia akibat kegagalan sumsum tulang tanpa organomegali (splenomegali) dan tanpa tanda hemolisis imun.",
+        "D": "BENAR. Anemia berat disertai ikterus, splenomegali, urin gelap (hemoglobinuria), dan hasil uji Coombs positif merupakan tanda klasik anemia hemolitik autoimun (AIHA).",
+        "E": "SALAH. Anemia defisiensi asam folat menyebabkan gangguan maturasi inti eritrosit (makrositik) tanpa destruksi imun yang dideteksi melalui uji Coombs."
+      }
+    },
+    {
+      "nomor": 37,
+      "bidang": "Umum",
+      "pertanyaan": "Apakah kemungkinan gangguan pada kasus ini? 104 Seorang laki-laki usia 20 tahun datang ke UGD RS dengan keluhan bintik- bintik merah pada kedua tungkai dan lengan sejak 2 hari yang lalu. Keluhan disertai bercak kemerahan di daerah dada. Pada pemeriksaan fisik ditemukan petekia pada kedua tungkai dan lengan, serta ekimosis pada beberapa tempat di dada. Tidak dijumpai pembesaran hati dan limpa. Kadar Hb 11,8 g/dL, leukosit 6100/mm3, PT dan aPTT tidak memanjang.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Vaskuler dan trombosit",
+        "B": "Faktor pembekuan dan trombosit",
+        "C": "Faktor pembekuan dan vaskuler",
+        "D": "Faktor pembekuan E. Fibrinolisis",
+        "E": "-"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Adanya petekia pada ekstremitas dan ekimosis pada dada menandakan gangguan hemostasis primer yang bertugas membentuk sumbat trombosit awal pada dinding pembuluh darah. Hasil laboratorium menunjukkan PT dan aPTT tidak memanjang, sehingga jalur koagulasi intrinsik dan ekstrinsik (hemostasis sekunder) berfungsi normal. Oleh sebab itu, kelainan pada kasus ini terletak pada komponen vaskuler dan trombosit, sehingga pemeriksaan jumlah serta fungsi trombosit (termasuk skrining ITP atau vaskulitis) perlu segera dilakukan.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Manifestasi perdarahan mukokutan berupa petekia dan ekimosis dengan waktu pembekuan (PT dan aPTT) normal menunjukkan gangguan hemostasis primer pada komponen vaskuler dan/atau trombosit.",
+        "B": "SALAH. Gangguan faktor pembekuan (hemostasis sekunder) akan menyebabkan pemanjangan PT dan/atau aPTT disertai perdarahan jaringan dalam seperti hemartrosis atau hematom.",
+        "C": "SALAH. PT dan aPTT yang normal menyingkirkan kelainan pada jalur koagulasi (faktor pembekuan).",
+        "D": "SALAH. Baik kelainan faktor pembekuan maupun fibrinolisis primer umumnya bermanifestasi sebagai gangguan koagulasi dengan pemanjangan PT/aPTT atau peningkatan D-dimer, bukan sekadar petekia terisolasi dengan PT/aPTT normal.",
+        "E": "SALAH. Opsi ini tidak memuat pilihan jawaban klinis yang valid pada naskah soal."
+      }
+    },
+    {
+      "nomor": 38,
+      "bidang": "Umum",
+      "pertanyaan": "Pada fase apa gambaran tersebut didapatkan? 105 Pasien laki-laki, usia 30 tahun, seorang tentara yang baru saja pulang dari Papua datang dengan keluhan demam yang dirasakan terus menerus. Demam disertai dengan keringat dan dingin. Tekanan darah 110/80 mmHg, nadi 100 kali/menit, respirasi 20 kali/menit, dan suhu 38 0C. Telah dilakukan pemeriksaan darah tepi dan didapatkan gambaran banana shaped.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Fase trofozoit muda",
+        "B": "Fase trofozoit tua",
+        "C": "Fase skizont matur D. Fase gametosit E. Pigmen sel polimorfonuklear",
+        "D": "Fase gametosit",
+        "E": "-"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien dengan riwayat perjalanan dari daerah endemis tinggi malaria (Papua) datang dengan gejala demam, keringat, dan menggigil. Temuan apusan darah tepi berupa bentuk pisang atau bulan sabit (banana shaped) secara khas merupakan fase gametosit dari Plasmodium falciparum. Terapi lini pertama malaria falciparum di Indonesia adalah kombinasi artemisinin (DHP/dihydroartemisinin-piperakuin selama 3 hari) ditambah primakuin dosis tunggal 0,25 mg/kgBB untuk membunuh fase gametosit guna memutus rantai penularan.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Fase trofozoit muda (ring form) Plasmodium falciparum berbentuk cincin halus dengan satu atau dua titik kromatin di dalam eritrosit, bukan berbentuk pisang.",
+        "B": "SALAH. Fase trofozoit tua jarang ditemukan di darah tepi pada infeksi P. falciparum karena eritrosit terinfeksi mengalami sekuestrasi di mikrovaskular organ dalam.",
+        "C": "SALAH. Fase skizon matur berbentuk bulat/lonjong berisi banyak merozoit dan umumnya juga tersembunyi di kapiler organ dalam pada P. falciparum.",
+        "D": "BENAR. Gambaran berbentuk pisang atau bulan sabit (banana/crescent shaped) pada apusan darah tepi merupakan morfologi patognomonik fase gametosit Plasmodium falciparum.",
+        "E": "SALAH. Opsi ini tidak memuat pilihan jawaban yang valid pada naskah soal."
+      }
+    },
+    {
+      "nomor": 39,
+      "bidang": "Oftalmologi (Mata)",
+      "pertanyaan": "Apakah organisme yang menjadi penyebab? 107 Seorang laki-laki, 25 tahun, datang ke Puskesmas dengan keluhan lemes dan sering nyeri perut. Pemeriksaan fisik: konjungtiva anemis (+). Pada pemeriksaan feses rutin ditemukan gambaran berikut.",
+      "gambar_soal": "data/images/d_optima_top3_p96_39.webp",
+      "opsi": {
+        "A": "Ascaris lumbricoides",
+        "B": "Tricruris triciura",
+        "C": "Necator americanus",
+        "D": "Ancylostoma duodenale",
+        "E": "Enterobius vermicularis"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Meski gambar hasil pemeriksaan feses rutin tidak terlampir dalam soal, kombinasi gejala lemas, nyeri perut kronik, dan konjungtiva anemis pada pasien dewasa merupakan presentasi klasik infeksi cacing tambang (hookworm) yang menyebabkan perdarahan kronik mukosa usus dan anemia defisiensi besi. Di Indonesia, spesies cacing tambang yang paling dominan adalah Necator americanus (dibandingkan Ancylostoma duodenale yang lebih banyak ditemukan di wilayah Timur Tengah/Mediterania dan dibedakan lewat struktur giginya). Tatalaksana definitif diberikan albendazol 400 mg dosis tunggal atau mebendazol beserta suplementasi zat besi.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Ascaris lumbricoides umumnya menimbulkan keluhan nyeri perut, gangguan nutrisi, atau ileus obstruktif, jarang bermanifestasi utama sebagai anemia defisiensi besi yang menonjol pada dewasa muda.",
+        "B": "SALAH. Trichuris trichiura terutama menyebabkan kolitis kronik, diare berdarah, tenesmus, atau prolaps rekti pada infeksi berat.",
+        "C": "BENAR. Meskipun gambar feses tidak terlampir pada naskah soal, keluhan lemas, nyeri perut, dan konjungtiva anemis pada orang dewasa secara klinis khas untuk infeksi cacing tambang dengan Necator americanus sebagai spesies tersering di Indonesia.",
+        "D": "SALAH. Ancylostoma duodenale juga merupakan cacing tambang penyebab anemia, namun prevalensinya di Indonesia jauh lebih rendah dibandingkan Necator americanus jika morfologi kapsul bukalis tidak dirinci.",
+        "E": "SALAH. Enterobius vermicularis menimbulkan gejala khas pruritus ani terutama pada malam hari tanpa menyebabkan anemia bermakna."
+      }
+    },
+    {
+      "nomor": 40,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Apakah agen penyebab infeksi? 108 Laki-laki usia 45 tahun datang dengan keluhan demam disertai nyeri kepala, diare dan gatal di kaki kiri. Pasien bekerja sehari-hari di peternakan di dekat Danau Lindu, Sulawesi Tengah. Hasil pemeriksaaan fisik tekanan darah 110/80 mmHg, nadi 88 kali/menit, laju nafas 22 kali/menit, suhu 39 0C.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Ancylostoma duodenale",
+        "B": "Necator americanus",
+        "C": "Schistosoma japonicum",
+        "D": "Ascaris lumbrocoides",
+        "E": "Trichuris trichiura"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Daerah Danau Lindu dan Lembah Napu di Sulawesi Tengah merupakan wilayah endemis skistosomiasis di Indonesia yang disebabkan oleh trematoda darah Schistosoma japonicum dengan hospes perantara keong Oncomelania hupensis lindoensis. Penetrasi serkaria melalui kulit kaki saat kontak air tawar menimbulkan gatal lokal (cercarial dermatitis), yang diikuti reaksi hipersensitivitas sistemik akut berupa demam tinggi, nyeri kepala, dan diare (demam Katayama). Tatalaksana pilihan utama untuk skistosomiasis adalah prazikuantel oral.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Ancylostoma duodenale menyebabkan ground itch dan anemia, namun bukan patogen endemis khas Danau Lindu yang disertai demam akut dan diare setelah paparan air tawar.",
+        "B": "SALAH. Necator americanus ditularkan melalui tanah yang terkontaminasi larva filariform dan tidak bersifat endemis spesifik di Danau Lindu.",
+        "C": "BENAR. Infeksi pada pekerja di sekitar Danau Lindu, Sulawesi Tengah dengan gejala gatal di kaki (swimmer's itch), demam tinggi, nyeri kepala, dan diare merupakan gambaran khas skistosomiasis akibat Schistosoma japonicum.",
+        "D": "SALAH. Ascaris lumbricoides ditularkan melalui tertelannya telur infektif secara fekal-oral, bukan penetrasi kulit di kaki.",
+        "E": "SALAH. Trichuris trichiura menular secara fekal-oral melalui makanan/minuman yang terkontaminasi telur, tidak menyebabkan keluhan gatal penetrasi di kaki."
+      }
+    },
+    {
+      "nomor": 41,
+      "bidang": "Umum",
+      "pertanyaan": "Apakah penyebab penyakit pada pasien di atas? 113 Seorang laki-laki 43 tahun datang dengan keluhan nyeri pada jempol kaki kanan saat bangun tidur. Hal ini dirasakan sejak kemarin, setelah mengkonsumsi bayam. Pemeriksaan tanda vital didapatkan tekanan darah 140/90 mmHg, nadi 88 kali/menit, dan suhu 36,9oC. Dari pemeriksaan fisik ditemukan jempol kaki kanan bengkak, hiperemis, hangat, dan nyeri saat disentuh.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Diet tinggi purin",
+        "B": "Diet tinggi purin",
+        "C": "Diet tinggi kalsium",
+        "D": "Diet tinggi zat besi",
+        "E": "Diet tinggi kalium"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien laki-laki paruh baya datang dengan nyeri akut, bengkak, hiperemis, dan hangat pada sendi metatarsofalangeal pertama (podagra) yang muncul setelah mengonsumsi bayam. Gambaran klinis ini merupakan manifestasi klasik artritis gout akut akibat deposisi kristal monosodium urat di rongga sendi yang dipicu oleh asupan diet tinggi purin. Tatalaksana serangan akut meliputi pemberian OAINS, kolkisin, atau kortikosteroid, disertai edukasi pembatasan makanan tinggi purin sebelum memulai terapi penurun asam urat jangka panjang setelah fase akut reda.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Konsumsi makanan tinggi purin seperti bayam memicu peningkatan kadar asam urat serum (hiperurisemia) dan presipitasi kristal monosodium urat yang menyebabkan serangan artritis gout akut pada sendi MTP-1 (podagra).",
+        "B": "SALAH. Opsi ini merupakan duplikasi redaksional dari opsi A pada naskah soal, sedangkan kunci jawaban yang dipilih pada pilihan tunggal adalah A.",
+        "C": "SALAH. Diet tinggi kalsium tidak memicu serangan podagra akut akibat penumpukan kristal urat pada sendi jempol kaki.",
+        "D": "SALAH. Diet tinggi zat besi tidak berhubungan dengan pencetusan artritis gout akut maupun inflamasi mendadak pada sendi MTP-1.",
+        "E": "SALAH. Diet tinggi kalium tidak meningkatkan kadar asam urat darah dan justru sering membantu menurunkan tekanan darah."
+      }
+    },
+    {
+      "nomor": 42,
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Apakah diagnosis yang paling mungkin pada kasus di atas? 148 Seorang wanita 20 tahun datang ke IGD dengan penurunan kesadaran. Pasien memiliki riwayat demam tinggi sejak 4 hari yang lalu disertai mual, muntah, nyeri kepala hebat, dan terdapat perdarahan pada gusi. Pemeriksaan fisik tekanan darah tak dapat terukur, denyut nadi radialis tak teraba, respirasi 26 kali/menit, suhu 39,00C, akral lembap dan dingin.",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Demam dengue",
+        "B": "Demam berdarah dengue derajat 1",
+        "C": "Demam berdarah dengue derajat 2",
+        "D": "Demam berdarah dengue derajat 3",
+        "E": "Demam berdarah dengue derajat 4"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien datang dengan demam hari ke-4, perdarahan gusi, penurunan kesadaran, akral dingin lembap, tekanan darah tidak terukur, serta nadi radialis tidak teraba. Menurut klasifikasi WHO, kondisi syok berat (profound shock) di mana tekanan darah dan denyut nadi tidak lagi terdeteksi pada infeksi dengue dikategorikan sebagai demam berdarah dengue (DBD) derajat 4 (Sindrom Syok Dengue). Penanganan gawat darurat segera dilakukan dengan resusitasi cairan kristaloid intravena bolus cepat (10–20 mL/kgBB), oksigenasi, serta pemantauan ketat respons hemodinamik dan hematokrit.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Demam dengue tidak disertai tanda kebocoran plasma maupun syok hipovolemik (hipotensi, akral dingin, nadi tidak teraba).",
+        "B": "SALAH. Demam berdarah dengue derajat 1 hanya ditandai oleh demam disertai manifestasi perdarahan tidak spontan berupa uji tourniquet (Rumple-Leede) positif tanpa syok.",
+        "C": "SALAH. Demam berdarah dengue derajat 2 ditandai dengan perdarahan spontan (seperti perdarahan gusi), namun belum terdapat kegagalan sirkulasi atau syok.",
+        "D": "SALAH. Demam berdarah dengue derajat 3 ditandai oleh kegagalan sirkulasi dini berupa nadi cepat dan lemah, tekanan nadi menyempit (≤ 20 mmHg), atau hipotensi, namun tekanan darah masih dapat diukur dan nadi masih teraba.",
+        "E": "BENAR. Adanya syok berat (profound shock) dengan tekanan darah tidak terukur dan nadi radialis tidak teraba disertai penurunan kesadaran mengklasifikasikan kondisi ini sebagai demam berdarah dengue derajat 4."
+      }
+    },
+    {
+      "nomor": 43,
+      "bidang": "Oftalmologi (Mata)",
+      "pertanyaan": "Apa komplikasi yang terjadi pada pasien ini? 149 Laki-laki 30 tahun datang dengan keluhan demam dan kencing berwarna gelap. Demam disertai nyeri kepala dan menggigil. Pada pemeriksaan didapatkan konjungtiva anemis dan splenomegali, suhu badan 39 C. Pasien 1 bulan yang lalu pernah bepergian ke luar Jawa. Pemeriksaan laboratorium ditemukan Hb 6 gr/dL, trombosit 250.000/mm3, leukosit 5.000/mm3. Pemeriksaan apusan darah tebal ditemukan plasmodium (+).",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Malaria algid",
+        "B": "Malaria cerebral",
+        "C": "Black water fever",
+        "D": "Urinary tract infection",
+        "E": "Acute renal failure"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien dengan infeksi Plasmodium terkonfirmasi apusan darah tebal datang dengan demam, splenomegali, anemia berat (Hb 6 g/dL), dan kencing berwarna gelap. Kumpulan temuan ini merupakan komplikasi malaria berat yang disebut blackwater fever akibat destruksi eritrosit (hemolisis intravaskular) secara masif yang menghasilkan hemoglobinuria masif sehingga urin tampak gelap kecokelatan atau kehitaman. Penatalaksanaan segera meliputi artesunat intravena sebagai terapi utama malaria berat, rehidrasi adekuat untuk mencegah nekrosis tubular akut, serta transfusi PRC bila diperlukan.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Malaria algid ditandai oleh syok hipovolemik berat, hipotensi, kulit dingin lembap, dan kolaps vaskular yang sering terkait infeksi bakteri sekunder.",
+        "B": "SALAH. Malaria serebral ditandai oleh penurunan kesadaran (koma dengan GCS < 11) atau kejang berulang akibat sekuestrasi eritrosit terparasit di kapiler otak.",
+        "C": "BENAR. Blackwater fever merupakan komplikasi malaria berat berupa hemolisis intravaskular masif (anemia berat Hb 6 g/dL) yang menyebabkan pelepasan hemoglobin ke urin sehingga urin berwarna merah gelap hingga kehitaman.",
+        "D": "SALAH. Infeksi saluran kemih (ISK) ditandai disuria, polakisuria, atau nyeri suprapubik dan tidak menjelaskan anemia hemolitik berat disertai apusan parasit Plasmodium positif.",
+        "E": "SALAH. Gagal ginjal akut dapat terjadi sebagai akibat lanjut hemoglobinuria masif pada malaria berat, namun manifestasi spesifik urin berwarna gelap disertai anemia berat adalah blackwater fever."
+      }
+    }
+  ]
+}

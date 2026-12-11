@@ -1,0 +1,1760 @@
+{
+  "pack_info": {
+    "id": "ukmppd-mediko-to-akbar-agu2024",
+    "judul": "TO Akbar Mediko (Agustus 2024)",
+    "sumber": "Mediko",
+    "tipe": "UKMPPD",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Try Out Akbar Mediko Agustus 2024 lengkap dengan pembahasan dan alasan opsi A-E."
+  },
+  "soal": [
+    {
+      "nomor": 1,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Ny. O, usia 39 tahun, datang ke Puskesmas dengan keluhan muncul bercak tubuh pada siku kanan sejak 3 bulan yang lalu. Keluhan disertai mati rasa pada bercak, tapi gatal dan nyeri disangkal. Pasien belum pernah berobat untuk keluhan ini. Pada pemeriksaan fisik didapatkan bercak hipopigmentasi multipel disertai hipoestesi di lengan atas hingga siku kanan. Pada palpasi ditemukan penebalan nervus auricularis magnus dan nervus medianus. Apa diagnosis yang tepat?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Lepra tipe MB",
+        "B": "Lepra tipe PB",
+        "C": "Reaksi kusta reversal",
+        "D": "Eritema nodosum leprosum",
+        "E": "Fenomena lucio Soal 1"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien mengalami morbus Hansen (lepra) tipe multibasiler (MB) yang ditandai bercak hipopigmentasi multipel dengan hipoestesi dan penebalan dua saraf tepi (n. auricularis magnus dan n. medianus). Klasifikasi WHO menetapkan tipe MB apabila terdapat lebih dari 5 lesi kulit atau keterlibatan lebih dari satu batang saraf tepi akibat invasi Mycobacterium leprae pada sel Schwann dan makrofag. Tatalaksana utamanya adalah regimen Multi-Drug Therapy (MDT) MB selama 12 bulan yang terdiri atas rifampisin, klofazimin, dan dapson.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Pasien memenuhi kriteria kusta multibasiler (MB) menurut WHO karena ditemukan keterlibatan lebih dari satu batang saraf tepi (n. auricularis magnus dan n. medianus) disertai lesi kulit hipopigmentasi multipel dengan hipoestesi.",
+        "B": "SALAH. Kusta tipe pausibasiler (PB) hanya memiliki maksimal 5 lesi kulit dan paling banyak satu keterlibatan batang saraf tepi.",
+        "C": "SALAH. Reaksi kusta reversal merupakan reaksi hipersensitivitas tipe IV yang muncul akut sebagai peradangan eritematosa pada lesi lama dan nyeri saraf mendadak, umumnya selama atau sesudah terapi MDT.",
+        "D": "SALAH. Eritema nodosum leprosum adalah reaksi tipe II berupa nodul eritema nyeri disertai gejala sistemik seperti demam dan artralgia, bukan bercak hipopigmentasi kronis tanpa nyeri.",
+        "E": "SALAH. Fenomena Lucio adalah reaksi nekrotikans berat dengan ulserasi kulit luas pada kusta lepromatosa difus non-noduler yang belum atau tidak terobati."
+      }
+    },
+    {
+      "nomor": 2,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang laki-laki usia 23 tahun dengan keluhan gatal pada dada dan lengan atas kanan dan kiri. Pada pemeriksaan fisik ditemukan patch eritema dengan tepi lesi meninggi, central healing (+). Hasil pemeriksaan penunjang KOH didapatkan hifa panjang dan artrospora (+). Apa diagnosis yang tepat untuk pasien ini?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Candidiasis",
+        "B": "Tinea versikolor",
+        "C": "Tinea kruris",
+        "D": "Tinea corporis",
+        "E": "Psoriasis vulgaris Soal 2"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Gambaran patch eritematosa dengan tepi aktif meninggi dan central healing pada dada serta lengan atas mengarah kuat pada tinea corporis. Infeksi dermatofita pada stratum korneum ini dikonfirmasi melalui pemeriksaan KOH yang menunjukkan hifa panjang bersekat dan artrospora. Terapi lini pertama untuk lesi terbatas adalah antijamur topikal golongan azol atau alilamin (seperti mikonazol atau terbinafin) selama 2-4 minggu.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Kandidiasis kutis umumnya mengenai area lipatan yang lembap dengan lesi satelit serta hasil KOH berupa pseudohifa dan blastospora.",
+        "B": "SALAH. Tinea atau pitiriasis versikolor oleh Malassezia furfur memberikan gambaran hifa pendek dan spora bergerombol (spaghetti and meatballs) tanpa central healing yang khas.",
+        "C": "SALAH. Tinea kruris merupakan dermatofitosis yang berpredileksi di regio inguinal, lipat paha, atau perianal, bukan di dada dan lengan atas.",
+        "D": "BENAR. Tinea corporis merupakan infeksi dermatofita pada kulit glabrosa (seperti dada dan lengan atas) yang khas menunjukkan plak/patch eritematosa dengan tepi aktif meninggi, central healing, serta hifa panjang bersekat dan artrospora pada pemeriksaan KOH.",
+        "E": "SALAH. Psoriasis vulgaris ditandai plak eritematosa dengan skuama tebal berlapis putih keperakan dan Auspitz sign positif tanpa temuan elemen jamur pada KOH."
+      }
+    },
+    {
+      "nomor": 3,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Pasien laki-laki usia 21 tahun datang dengan keluhan muncul kemerahan pada kulit sejak 4 bulan yang lalu. Pada pemeriksaan dermatologi ditemukan plak eritematosa ditutupi skuama kasar putih keperakan pada siku kanan dan kiri. Didapatkan auspitz sign (+), fenomena koebner (+). Apa diagnosis yang tepat untuk kasus ini?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Tinea versikolor",
+        "B": "Tinea corporis",
+        "C": "Psoriasis vulgaris",
+        "D": "Pityriasis rosea",
+        "E": "Dermatitis seboroik Soal 3"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien mengalami psoriasis vulgaris yang khas ditandai plak eritematosa tertutup skuama tebal putih keperakan pada daerah ekstensor (siku bilateral), Auspitz sign positif, dan fenomena Koebner positif. Penyakit inflamasi kronis yang dimediasi sel T ini memicu hiperproliferasi keratinosit epidermis dan pemanjangan papila dermis sehingga pengelupasan skuama menimbulkan bintik perdarahan (Auspitz sign). Terapi awal untuk lesi terbatas meliputi kortikosteroid topikal potensi sedang-kuat dan/atau analog vitamin D (kalsipotriol) serta emolien.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Tinea versikolor bermanifestasi sebagai makula hipopigmentasi atau hiperpigmentasi berskuama halus di tubuh bagian atas dengan finger nail sign positif.",
+        "B": "SALAH. Tinea corporis memberikan lesi anular dengan tepi aktif dan central healing, bukan plak dengan skuama kasar keperakan dan Auspitz sign positif.",
+        "C": "BENAR. Psoriasis vulgaris ditandai plak eritematosa berbatas tegas dengan skuama tebal putih keperakan di area ekstensor (siku) serta tanda khas Auspitz sign dan fenomena Koebner positif.",
+        "D": "SALAH. Pitiriasis rosea ditandai herald patch yang diikuti lesi oval berskuama kolaret tersusun menyerupai pola pohon cemara terbalik di batang tubuh.",
+        "E": "SALAH. Dermatitis seboroik menimbulkan eritema dengan skuama berminyak kekuningan di area kaya kelenjar sebasea seperti kulit kepala, alis, dan lipatan nasolabial."
+      }
+    },
+    {
+      "nomor": 4,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Pasien perempuan usia 31 tahun datang ke poliklinik dengan keluhan gatal pada area dada atas, terutama pada saat berkeringat. Pada pemeriksaan dermatologi didapatkan makula hipopigmentasi dengan skuama halus, finger nail sign (+). Apa terapi farmakologi yang paling tepat?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Ketoconazole",
+        "B": "Eritromisin",
+        "C": "Amoxicillin",
+        "D": "Ciprofloxacin",
+        "E": "Gentamisin Soal 4"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Keluhan gatal saat berkeringat disertai makula hipopigmentasi berskuama halus di dada atas dan finger nail sign positif merupakan ciri khas pitiriasis versikolor. Jamur komensal lipofilik Malassezia furfur menghasilkan asam azaleat yang menghambat enzim tirosinase melanosit sehingga timbul hipopigmentasi kulit. Tatalaksananya menggunakan antijamur topikal (sampo ketokonazol 2% atau selenium sulfida) maupun ketokonazol oral pada lesi yang luas.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Pasien menderita pitiriasis versikolor (Malassezia furfur) yang ditandai makula hipopigmentasi berskuama halus di dada atas dengan finger nail sign positif, sehingga terapi farmakologi yang tepat adalah antijamur seperti ketokonazol.",
+        "B": "SALAH. Eritromisin merupakan antibiotik makrolid untuk infeksi bakteri seperti eritrasma (Corynebacterium minutissimum), bukan infeksi jamur Malassezia.",
+        "C": "SALAH. Amoksisilin adalah antibiotik beta-laktam yang tidak memiliki aktivitas antijamur terhadap pitiriasis versikolor.",
+        "D": "SALAH. Ciprofloxacin merupakan antibiotik fluorokuinolon untuk infeksi bakteri dan tidak efektif mengatasi mikosis superfisial.",
+        "E": "SALAH. Gentamisin adalah antibiotik aminoglikosida yang tidak bekerja pada infeksi jamur penyebab pitiriasis versikolor."
+      }
+    },
+    {
+      "nomor": 5,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Ny. C, usia 44 tahun, datang ke klinik dengan keluhan gatal dan kemerahan di dada atas. Gatal mulai dirasakan sejak 4 hari yang lalu, terutama saat cuaca panas. Pada pemeriksaan fisik didapatkan makula eritem dengan papul di tepi, sebanyak 3 buah, berbatas tegas dan tepi meninggi disertai skuama halus di atasnya. Apa jenis pemeriksaan penunjang yang dapat dilakukan dan apa hasil yang mungkin didapatkan?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Lampu wood, warna merah",
+        "B": "Lampu wood, kuning keemasan",
+        "C": "Swab kulit dengan KOH 20%, hifa panjang bersekat",
+        "D": "Kerokan kulit dengan KOH, hifa pendek dan blastospora",
+        "E": "Swab kulit dengan KOH 10%, hifa panjang dan atrospora Soal 5"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Temuan makula eritematosa berbatas tegas dengan tepi aktif meninggi, papul di tepi, dan skuama halus di dada atas mengarah pada diagnosis tinea corporis. Pemeriksaan penunjang langsung menggunakan larutan KOH 10% untuk sampel kulit bertujuan melisiskan keratin sehingga elemen dermatofita berupa hifa panjang bersekat dan artrospora dapat terlihat di bawah mikroskop. Penatalaksanaan diberikan dengan antijamur topikal golongan azol atau alilamin secara teratur.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Fluoresensi merah bata (coral red) pada lampu Wood merupakan hasil khas eritrasma akibat porfirin yang diproduksi Corynebacterium minutissimum.",
+        "B": "SALAH. Fluoresensi kuning keemasan pada pemeriksaan lampu Wood merupakan temuan khas pitiriasis versikolor, bukan tinea corporis dengan tepi meninggi dan papul tepi.",
+        "C": "SALAH. Konsentrasi KOH 20% lazim digunakan untuk spesimen tebal seperti kuku atau hiperkeratosis berat, sedangkan kulit tipis dada cukup menggunakan KOH 10%.",
+        "D": "SALAH. Hifa pendek dan blastospora tidak menggambarkan morfologi dermatofita, melainkan campuran gambaran pitiriasis versikolor (hifa pendek) dan kandidiasis (blastospora).",
+        "E": "BENAR. Lesi makula eritematosa berbatas tegas dengan tepi meninggi dan papul tepi mengarah pada tinea corporis, yang pada pemeriksaan spesimen kulit dengan KOH 10% menunjukkan hifa panjang dan artrospora."
+      }
+    },
+    {
+      "nomor": 6,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang perempuan usia 39 tahun datang dengan keluhan rambut rontok sejak 2 bulan terakhir. Pasien baru saja pindah dari Jawa ke Sulawesi dan pasien merasa sulit beradaptasi. Rambut rontok sangat banyak setiap kali menyisir rambut, mengakibatkan rambut terasa tipis. Pada pemeriksaan didapatkan rambut tipis difus dan hair pull test (+). Apa diagnosis yang tepat pada pasien?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Alopesia areata",
+        "B": "Anagen effluvium",
+        "C": "Telogen effluvium",
+        "D": "Alopesia androgenik",
+        "E": "Dermatitis seboroik Soal 6"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Kerontokan rambut difus yang muncul 2 bulan setelah stres psikologis akibat pindah domisili disertai hair pull test positif khas untuk telogen effluvium. Kondisi ini terjadi karena stresor memicu pergeseran dini banyak folikel rambut dari fase pertumbuhan (anagen) ke fase istirahat (telogen) sehingga rontok bersamaan saat menyisir. Tatalaksana utamanya adalah edukasi bahwa kondisi bersifat swasirna (reversibel dalam 6 bulan), manajemen stres, serta memastikan kecukupan nutrisi.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Alopesia areata berupa kebotakan setempat berbentuk bulat berbatas tegas dengan temuan khas exclamation mark hair.",
+        "B": "SALAH. Anagen effluvium terjadi mendadak dalam hitungan hari hingga minggu akibat terhentinya fase anagen oleh paparan toksin, radiasi, atau kemoterapi.",
+        "C": "BENAR. Telogen effluvium ditandai kerontokan rambut difus yang terjadi sekitar 2-3 bulan setelah pemicu stres psikologis atau adaptasi lingkungan dengan hasil hair pull test positif.",
+        "D": "SALAH. Alopesia androgenik menimbulkan penipisan rambut kronis progresif dengan pola khas (pola Ludwig pada wanita) tanpa riwayat pemicu stres akut dalam 2 bulan terakhir.",
+        "E": "SALAH. Dermatitis seboroik ditandai skuama berminyak kekuningan dengan dasar eritema di kulit kepala, bukan kerontokan rambut difus sebagai keluhan utama."
+      }
+    },
+    {
+      "nomor": 7,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang anak usia 15 tahun diantar gurunya ke Puskesmas karena mengeluhkan kemerahan di tangan dan kaki, dan mulai muncul bintil-bintil yang disertai gatal pada sela sela jarinya. Gatal terutama sangat hebat di malam hari. Pasien merupakan murid pesantren yang tinggal dalam 1 kamar bersama 5 murid lainnya. Pada pemeriksaan dermatologi ditemukan papul kemerahan multipel dengan gambaran kanalikuli di telapak tangan dan kaki. Apa tatalaksana yang tepat untuk pasien?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Sulfur presipitatum 25% minimal 3 malam berturut-turut",
+        "B": "Permetrin 5% selama 8 jam, diulang 1 pekan kemudian",
+        "C": "Permetrin 10% selama 8 jam, diulang 1 pekan kemudian",
+        "D": "Emulsi benzil benzoat 10% selama 8 jam, diulang 1 pekan kemudian",
+        "E": "Lindane 5% selama 8 jam, bisa diulang 1 pekan kemudian Soal 7"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien mengalami skabies yang ditegakkan berdasarkan pruritus nokturna, tinggal berkelompok di pesantren, predileksi sela jari serta telapak tangan/kaki, dan temuan kanalikuli (terowongan) akibat Sarcoptes scabiei var. hominis. Terapi lini pertama yang paling aman dan efektif adalah krim permetrin 5% yang dioleskan ke seluruh tubuh selama 8-12 jam dan dapat diulang 7 hari kemudian. Pengobatan harus dilakukan serentak pada seluruh penghuni sekamar serta disertai dekontaminasi pakaian dan seprai dengan air panas.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Sediaan sulfur presipitatum yang digunakan untuk skabies adalah konsentrasi 4-10% (umumnya 5-10%) selama 3 malam berturut-turut, bukan 25%.",
+        "B": "BENAR. Permetrin 5% merupakan terapi lini pertama skabies yang dioleskan ke seluruh tubuh selama 8-12 jam lalu dibilas, dan dapat diulang 1 minggu kemudian.",
+        "C": "SALAH. Konsentrasi krim permetrin standar untuk skabies adalah 5%, bukan 10%.",
+        "D": "SALAH. Emulsi benzil benzoat digunakan pada konsentrasi 20-25% dan dioleskan selama 24 jam, bukan 10% selama 8 jam.",
+        "E": "SALAH. Lindane digunakan dengan konsentrasi 1% (bukan 5%) dan tidak lagi menjadi pilihan utama karena risiko neurotoksisitas."
+      }
+    },
+    {
+      "nomor": 8,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang wanita usia 60 tahun datang ke dokter mengeluhkan muncul plenting-plenting pada area perut kanan sejak 2 hari yang lalu. Lesi kulit terasa seperti terbakar, nyeri, dan gatal. Pasien belum pernah mengalami keluhan yang sama sebelumnya. Pada pemeriksaan fisik didapatkan vesikel bergerombol sesuai dermatom unilateral. Apakah diagnosis yang tepat untuk pasien?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Herpes zoster",
+        "B": "Varisela zoster",
+        "C": "Impetigo bulosa",
+        "D": "Herpes simpleks",
+        "E": "Varisella Soal 8"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Vesikel bergerombol unilateral mengikuti dermatom abdomen kanan disertai nyeri terbakar pada pasien berusia 60 tahun merupakan gambaran khas herpes zoster. Kondisi ini terjadi akibat reaktivasi virus Varicella-Zoster dari ganglion saraf sensorik ketika imunitas seluler menurun. Tatalaksana utama meliputi pemberian antivirus oral (seperti asiklovir 5x800 mg/hari selama 7 hari atau valasiklovir 3x1000 mg/hari selama 7 hari) idealnya dalam 72 jam sejak onset ruam beserta analgesik.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Herpes zoster disebabkan reaktivasi virus Varicella-Zoster yang dorman di ganglion radiks dorsalis sehingga menimbulkan vesikel berkelompok unilateral sesuai dermatom yang terasa nyeri seperti terbakar.",
+        "B": "SALAH. Varisela zoster merujuk pada nama virus penyebab (Varicella-Zoster Virus), bukan nama diagnosis klinis penyakit kulitnya.",
+        "C": "SALAH. Impetigo bulosa adalah infeksi bakteri Staphylococcus aureus dengan gambaran bula kendur atau bula hipopion tanpa distribusi dermatomal unilateral.",
+        "D": "SALAH. Herpes simpleks umumnya menimbulkan vesikel berkelompok di area orofasial atau anogenital dan jarang menyebar mengikuti satu dermatom penuh di abdomen.",
+        "E": "SALAH. Varisela merupakan infeksi primer yang menimbulkan vesikel tersebar sentrifugal bilateral di berbagai stadium (polimorfik) disertai gejala prodromal demam, bukan dermatomal unilateral."
+      }
+    },
+    {
+      "nomor": 9,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang wanita usia 60 tahun datang ke dokter mengeluhkan muncul plenting- plenting pada area perut kanan sejak 2 hari yang lalu. Lesi kulit terasa seperti terbakar, nyeri, dan gatal. Pasien belum pernah mengalami keluhan yang sama sebelumnya. Pada pemeriksaan fisik didapatkan vesikel bergerombol sesuai dermatom unilateral. Apakah diagnosis yang tepat untuk pasien?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Herpes zoster",
+        "B": "Varisela zoster (Virus penyebab varisela)",
+        "C": "Impetigo bulosa (Infeksi bakteri dengan gambaran bula hipopion",
+        "D": "Herpes simpleks (Vesikel berkelompok, ditemukan di orofacial atau genital)",
+        "E": "Varisella (Demam, nyeri kepala, dan lesu, lesi kulit bentuk vesikel; ditemukan lesi kulit di berbagai stadium) Soal 8"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Keluhan vesikel bergerombol unilateral yang terbatas pada satu dermatom abdomen kanan disertai sensasi terbakar pada wanita usia lanjut mengarah pada diagnosis herpes zoster. Reaktivasi laten Varicella-Zoster Virus di ganglion dorsalis memicu inflamasi saraf dan erupsi kulit dermatomal. Pemberian antivirus sistemik (asiklovir 5x800 mg/hari selama 7 hari) secepatnya bertujuan mempercepat penyembuhan lesi dan menurunkan risiko neuralgia pascaherpes.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Herpes zoster ditandai munculnya vesikel berkelompok unilateral sepanjang dermatom akibat reaktivasi virus Varicella-Zoster, disertai rasa nyeri terbakar pada lesi.",
+        "B": "SALAH. Varisela zoster adalah nama agen virus penyebabnya, bukan diagnosis klinis erupsi vesikular dermatomal.",
+        "C": "SALAH. Impetigo bulosa merupakan infeksi bakteri dengan bula kendur berisi cairan jernih hingga keruh (hipopion) yang tidak tersusun menurut dermatom unilateral.",
+        "D": "SALAH. Herpes simpleks menimbulkan vesikel bergerombol terutama di daerah mukokutan orofasial atau genital dan tidak mengikuti pola dermatomal abdomen.",
+        "E": "SALAH. Varisela bermanifestasi sebagai vesikel generalisata di berbagai stadium perkembangan (dewdrop on a rose petal) disertai demam, bukan vesikel bergerombol unilateral dermatomal."
+      }
+    },
+    {
+      "nomor": 10,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Ny. W usia 50 tahun datang dengan keluhan adanya bercak kecoklatan di dahi dan pipi kanan sejak 1 bulan terakhir. Pasien adalah pengguna kontrasepsi implant. Saat usia lebih muda, pasien mengatakan kulit wajahnya tidak pernah bermasalah. Tanda vital dalam batas normal. Status lokalis berupa plak hiperpigmentasi berbentuk numular hingga plakat multipel. Apa tatalaksana yang sesuai untuk pasien ini?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Salep kloramfenikol",
+        "B": "Mikonazole 2%",
+        "C": "Tabir surya SPF 20",
+        "D": "Salep hidroquinon 2%",
+        "E": "Tabir surya SPF 25 Soal 9"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Plak hiperpigmentasi kecoklatan multipel di dahi dan pipi pada pengguna kontrasepsi implan mengarah pada diagnosis melasma (kloasma). Paparan estrogen/progestin eksogen bersama radiasi ultraviolet menstimulasi melanogenesis berlebih di epidermis maupun dermis. Penatalaksanaan utama meliputi pemberian agen depigmentasi topikal lini pertama seperti hidrokuinon 2-4% (atau kombinasi tiga agen) disertai tabir surya spektrum luas SPF ≥30 serta evaluasi penggantian kontrasepsi hormonal.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Salep kloramfenikol adalah antibiotik topikal untuk infeksi bakteri dan tidak berperan mengatasi kelainan hiperpigmentasi melasma.",
+        "B": "SALAH. Mikonazol 2% merupakan antijamur topikal yang tidak efektif untuk melasma.",
+        "C": "SALAH. Tabir surya SPF 20 memiliki proteksi UV yang kurang memadai karena melasma memerlukan tabir surya spektrum luas minimal SPF 30 disertai agen depigmentasi.",
+        "D": "BENAR. Pasien mengalami melasma yang dipicu kontrasepsi hormonal (implan) dan usia dewasa, sehingga terapi topikal lini pertama yang tepat adalah agen depigmentasi salep hidrokuinon 2%.",
+        "E": "SALAH. Tabir surya SPF 25 belum mencapai rekomendasi minimal SPF 30 untuk pencegahan melasma dan tidak mengandung zat pemudar pigmen aktif."
+      }
+    },
+    {
+      "nomor": 11,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Anak usia 1 tahun dibawa ke Puskesmas dengan keluhan muncul bintik-bintik kecil pada dada dan perut sejak 1 minggu yang lalu. Menurut ibu anak tidak demam maupun rewel, dan anak tidak pernah dipakaikan lotion atau bedak. Pada pemeriksaan tanda tanda vital didapatkan hasil normal, dan pada pemeriksaan dermatologi ditemukan lesi papul vesikel yang berisi cairan jernih, eritema (-). Apakah diagnosis yang sesuai untuk kasus ini?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Dermatitis kontak iritan",
+        "B": "Dermatitis kontak alergi",
+        "C": "Miliaria rubra",
+        "D": "Miliaria kristalina",
+        "E": "Varisella Soal 10"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Lesi papul-vesikel berisi cairan jernih tanpa eritema pada dada dan perut bayi yang tetap aktif, tidak demam, dan tidak rewel merupakan gambaran khas miliaria kristalina. Kondisi ini disebabkan oleh obstruksi duktus kelenjar keringat ekrin tepat di bawah stratum korneum sehingga retensi keringat membentuk vesikel subkorneal tanpa inflamasi dermis. Penatalaksanaannya bersifat konservatif berupa menjaga suhu lingkungan tetap sejuk, mengenakan pakaian tipis yang menyerap keringat, dan menjaga kebersihan kulit.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Dermatitis kontak iritan menimbulkan makula/plak eritematosa yang gatal atau perih sesuai area kontak bahan iritan, bukan vesikel jernih tanpa eritema.",
+        "B": "SALAH. Dermatitis kontak alergi ditandai lesi eritematosa gatal dengan riwayat pajanan alergen sebelumnya seperti losion atau bedak.",
+        "C": "SALAH. Miliaria rubra akibat sumbatan kelenjar keringat di epidermis tengah selalu disertai dasar eritema dan keluhan gatal/perih (anak tampak rewel).",
+        "D": "BENAR. Miliaria kristalina terjadi akibat sumbatan saluran keringat superfisial di stratum korneum sehingga tampak papul-vesikel berisi cairan jernih tanpa dasar eritema dan asimtomatik.",
+        "E": "SALAH. Varisela disertai gejala prodromal demam, rewel, serta vesikel dengan dasar eritematosa yang menyebar progresif di berbagai stadium."
+      }
+    },
+    {
+      "nomor": 12,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang wanita usia 47 tahun datang dengan keluhan timbul bercak coklat-kehitaman pada pipi sejak 2 tahun yang lalu. Bercak tidak menghilang ataupun berubah warna, gatal dan nyeri disangkal. Pasien sehari-hari bekerja sebagai nelayan. Dari pemeriksaan dermatologi didapatkan lesi seperti gambar di bawah ini. Apakah diagnosis yang paling mungkin untuk kasus ini?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Freckles",
+        "B": "Keratosis seboroik",
+        "C": "Hiperpigmentasi pasca inflamasi",
+        "D": "Nevus pigmentosa",
+        "E": "Lentigo solaris Soal 11"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Bercak coklat-kehitaman menetap selama 2 tahun di pipi tanpa rasa gatal atau nyeri pada nelayan berusia 47 tahun paling sesuai untuk lentigo solaris. Pajanan radiasi ultraviolet kronis menginduksi proliferasi melanosit lokal dan peningkatan akumulasi melanin pada lapisan basal epidermis. Tatalaksana utamanya adalah fotoproteksi ketat dengan tabir surya serta terapi kosmetik bila diinginkan seperti krioterapi, terapi laser pigmen, atau agen topikal pencerah.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Freckles (efelid) umumnya muncul sejak usia kanak-kanak pada kulit terang dan warnanya memudar saat pajanan matahari berkurang.",
+        "B": "SALAH. Keratosis seboroik berbentuk papul atau plak verukosa hiperkeratotik yang tampak menempel di permukaan kulit (stuck-on appearance), bukan sekadar bercak datar kronis.",
+        "C": "SALAH. Hiperpigmentasi pasca inflamasi didahului riwayat peradangan atau trauma kulit sebelumnya dan cenderung memudar seiring waktu.",
+        "D": "SALAH. Nevus pigmentosus umumnya muncul sejak lahir atau usia muda dan berbatas berupa papul/makula melanositik tanpa ketergantungan mutlak pada pajanan matahari kronis usia paruh baya.",
+        "E": "BENAR. Lentigo solaris ditandai bercak coklat kehitaman menetap pada area terpajan matahari (pipi) pada pasien paruh baya dengan pajanan sinar UV kronis seperti nelayan."
+      }
+    },
+    {
+      "nomor": 13,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Nn. M usia 28 tahun datang ke Puskesmas dengan keluhan muncul plenting-plenting di atas bibir. Keluhan diawali dengan rasa nyeri dan mati rasa pada bibir, lalu muncul plenting-plenting yang lama-lama bertambah banyak dan bergerombol. Saat ini pada lesi terasa nyeri dan kadang gatal. Sebelumnya pasien pernah mengalami keluhan serupa. Pada pemeriksaan didapatkan temuan seperti di gambar. Apa pilihan terapi farmakologi yang bisa diberikan?",
+      "gambar_soal": "data/images/d_mediko_akbar_agu24_p44_13.webp",
+      "opsi": {
+        "A": "Asiklovir 5x200mg/hari selama 7 hari",
+        "B": "Asiklovir 3x400mg/hari selama 7 hari",
+        "C": "Asiklovir 3x400mg/hari selama 5 hari",
+        "D": "Valasiklovir 2x500mg/hari selama 7 hari",
+        "E": "Famsiklovir 3x250mg/hari selama 7 hari Soal 12"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Vesikel bergerombol di bibir yang diawali nyeri serta kesemutan dengan riwayat keluhan berulang merupakan manifestasi herpes simpleks labialis rekuren. Reaktivasi HSV-1 laten dari ganglion trigeminal memicu replikasi virus di epitel mukokutan bibir. Terapi episodik pada kekambuhan menggunakan asiklovir 3x400 mg/hari (atau 5x200 mg/hari) selama 5 hari yang efektif bila dimulai saat fase prodromal atau awal lesi.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Regimen asiklovir 5x200 mg/hari selama 7 hari merupakan dosis standar untuk infeksi herpes simpleks episode primer, sedangkan pasien sudah pernah mengalami keluhan serupa.",
+        "B": "SALAH. Asiklovir 3x400 mg/hari selama 7 hari diberikan pada episode pertama (primer), bukan episode rekuren.",
+        "C": "BENAR. Pasien mengalami herpes simpleks labialis rekuren (riwayat keluhan serupa sebelumnya), sehingga pilihan terapi antivirus yang tepat adalah asiklovir 3x400 mg/hari selama 5 hari.",
+        "D": "SALAH. Valasiklovir 2x500 mg/hari untuk episode rekuren diberikan selama 3-5 hari, bukan 7 hari (dosis primer 2x1000 mg selama 7-10 hari).",
+        "E": "SALAH. Famsiklovir 3x250 mg/hari selama 7 hari merupakan regimen untuk episode primer, sedangkan episode rekuren menggunakan dosis lebih rendah dan durasi lebih singkat."
+      }
+    },
+    {
+      "nomor": 14,
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang pria usia 35 tahun dibawa ke IGD RS post KLL dengan penurunan kesadaran. Dari pemeriksaan didapatkan snoring (+), GCS E2M5V2, terdapat hematom pada frontoparietal dextra Apa tatalaksana yang tepat pada pasien ini?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Head till + chin lift",
+        "B": "Jaw thrust",
+        "C": "Pemasangan OPA",
+        "D": "Suction",
+        "E": "Oksigenasi 100% 5 lpm Soal 13"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Suara napas mendengkur (snoring) pada pasien penurunan kesadaran pascakecelakaan lalu lintas menandakan sumbatan jalan napas oleh pangkal lidah dengan kecurigaan cedera servikal. Pada kondisi trauma kapitis, pembebasan jalan napas (airway dengan kontrol servikal) harus dilakukan menggunakan manuver jaw thrust tanpa melakukan ekstensi leher. Setelah jalan napas terbuka, tindakan dilanjutkan dengan pemasangan oropharyngeal airway bila refleks muntah negatif dan pemberian oksigen aliran tinggi.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Manuver head tilt dan chin lift dikontraindikasikan pada pasien trauma kecelakaan dengan penurunan kesadaran dan jejas kepala karena berisiko memperparah cedera tulang belakang servikal.",
+        "B": "BENAR. Pasien mengalami obstruksi jalan napas parsial (snoring) pascatrauma kepala dengan kecurigaan cedera servikal, sehingga pembebasan jalan napas awal yang aman adalah manuver jaw thrust.",
+        "C": "SALAH. Pemasangan oropharyngeal airway (OPA) dapat dilakukan setelah pembebasan jalan napas manual apabila tidak ada refleks muntah, namun tidak mendahului stabilisasi servikal dengan jaw thrust.",
+        "D": "SALAH. Suction diindikasikan pada obstruksi akibat cairan atau sekret yang ditandai suara gurgling, bukan suara mendengkur (snoring) akibat jatuhnya pangkal lidah.",
+        "E": "SALAH. Pemberian oksigen tidak akan efektif sebelum patensi jalan napas dibebaskan dari obstruksi lidah."
+      }
+    },
+    {
+      "nomor": 15,
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang pria berusia 30 tahun mengalami kecelakaan lalu lintas dan terjadi perdarahan aktif. Saat dilakukan pemeriksaan didapatkan kesadaran menurun, tekanan darah 60/palpasi, nadi 123x/menit, napas 32x/menit. Akral teraba dingin, berkeringat, dan pucat. Berdasarkan skenario di atas, termasuk kelas berapakah klasifikasi perkiraan kehilangan darah pada pasien ini?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "I",
+        "B": "II",
+        "C": "III",
+        "D": "IV",
+        "E": "V Soal 14"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien mengalami syok hemoragik kelas III berdasarkan parameter ATLS yaitu nadi 123x/menit (120-140x/menit), frekuensi napas 32x/menit (30-40x/menit), tekanan darah menurun (60/palpasi), akral dingin, dan penurunan kesadaran. Kondisi ini mencerminkan kehilangan volume darah sekitar 30-40% (1500-2000 mL) sehingga mekanisme kompensasi vasokonstriksi tidak lagi mampu mempertahankan perfusi organ. Tatalaksana segera meliputi penghentian sumber perdarahan aktif dan resusitasi cairan kristaloid hangat serta transfusi darah (produk darah).",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Syok hemoragik kelas I (<15% volume darah) menunjukkan tanda vital dalam batas normal dengan nadi <100x/menit dan kesadaran hanya sedikit cemas.",
+        "B": "SALAH. Syok hemoragik kelas II (15-30% volume darah) ditandai nadi 100-120x/menit, napas 20-30x/menit, dan tekanan darah sistolik masih normal.",
+        "C": "BENAR. Berdasarkan klasifikasi ATLS, pasien dengan nadi 123x/menit (rentang 120-140x/menit), napas 32x/menit (rentang 30-40x/menit), penurunan kesadaran, dan hipotensi termasuk syok hemoragik kelas III (kehilangan darah 30-40%).",
+        "D": "SALAH. Syok hemoragik kelas IV (>40% volume darah) umumnya ditandai takikardia >140x/menit dan takipnea >35x/menit disertai letargi berat.",
+        "E": "SALAH. Klasifikasi perkiraan kehilangan darah menurut ATLS hanya terbagi menjadi empat kelas (I sampai IV), tidak ada kelas V."
+      }
+    },
+    {
+      "nomor": 16,
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang pria berusia 55 tahun dengan keadaan tidak sadarkan diri sejak 3 jam yang lalu setelah terlibat kecelakaan lalu lintas. Didapatkan TD 80/50, nadi 90x/menit, RR tidak jelas dan ireguler, suhu 37˚C, dan tipe napas ataxic. Di mana letak lesi pada keadaan pasien ini?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Diensephalon",
+        "B": "Tegmentum lateral",
+        "C": "Pons inferior",
+        "D": "Midbrain tegmentum",
+        "E": "Medula Oblongata Soal 15"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pola pernapasan ataksik yang ditandai irama dan kedalaman napas tidak menentu serta ireguler menunjukkan lesi berat pada medula oblongata. Medula oblongata merupakan lokasi pusat kendali ritme pernapasan otonom sehingga kerusakannya akibat trauma atau herniasi batang otak mengganggu koordinasi respirasi secara total. Kondisi ini merupakan tanda bahaya henti napas yang memerlukan pengamanan jalan napas definitif (intubasi endotrakeal) dan ventilasi mekanik segera.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Lesi pada diensefalon menimbulkan pola pernapasan Cheyne-Stokes yang bersifat ritmis kresendo-dekresendo diikuti periode apnea.",
+        "B": "SALAH. Lesi pada tegmentum lateral pons bawah menyebabkan pola pernapasan apneustik berupa jeda inspirasi yang memanjang.",
+        "C": "SALAH. Lesi di pons inferior menimbulkan pernapasan klaster (cluster breathing) berupa kelompok napas ireguler diselingi apnea periodik.",
+        "D": "SALAH. Lesi pada tegmentum mesensefalon (midbrain) menyebabkan pola hiperventilasi neurogenik sentral yang cepat dan dalam.",
+        "E": "BENAR. Pola pernapasan ataksik (Biot) yang benar-benar ireguler baik kedalaman maupun ritmenya merupakan tanda khas kerusakan pusat napas di medula oblongata."
+      }
+    },
+    {
+      "nomor": 17,
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang pria berusia 55 tahun dengan keadaan tidak sadarkan diri sejak 2 jam yang lalu setelah terlibat kecelakaan lalu lintas. Didapatkan TD 90/60, nadi 84x/menit, RR tidak jelas dan ireguler, suhu 37˚C, dan tipe napas ataxic. Di mana letak lesi pada keadaan pasien ini?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Diensephalon (tipe napas cheyne – stokes)",
+        "B": "Tegmentum lateral (tipe napas apneustic)",
+        "C": "Pons inferior (tipe napas cluster)",
+        "D": "Midbrain tegmentum (tipe napas hiperventilasi)",
+        "E": "Medula Oblongata Soal 15"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Penurunan kesadaran disertai pola pernapasan ataksik yang tidak teratur menandakan kerusakan struktural pada medula oblongata. Pusat generator ritme pernapasan berada di medula oblongata, sehingga disfungsi di area ini mendahului terjadinya apnea sentral. Penanganan prioritas meliputi intubasi dini dengan ventilasi mekanik dan tatalaksana peningkatan tekanan intrakranial akibat trauma kepala.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Lesi diensefalon menyebabkan pola napas Cheyne-Stokes dengan siklus hiperventilasi dan apnea yang teratur, bukan napas ataksik.",
+        "B": "SALAH. Kerusakan tegmentum lateral pons bawah menghasilkan pola pernapasan apneustik berupa fase inspirasi yang tertahan lama.",
+        "C": "SALAH. Lesi pons inferior memberikan gambaran pernapasan klaster, bukan ketidakteraturan total pernapasan ataksik.",
+        "D": "SALAH. Lesi midbrain tegmentum bermanifestasi sebagai hiperventilasi neurogenik sentral yang cepat dan teratur.",
+        "E": "BENAR. Pola pernapasan ataksik dengan frekuensi napas ireguler dan tidak jelas menandakan gangguan pada pusat respirasi primer di medula oblongata."
+      }
+    },
+    {
+      "nomor": 18,
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang pria berusia 38 tahun dibawa ke UGD setelah mengalami kecelakaan saat mengendarai mobil. Pasien pingsan selama 15 menit. Tanda vital TD 140/100 mmHg, Nadi 92x/menit, RR 20x/menit. Dari pemeriksaan CT-scan kepala didapatkan gambaran salt and pepper appearance. Diagnosa yang mungkin pada pasien ini adalah?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Komusio serebri",
+        "B": "Kontusio serebri",
+        "C": "Epidural hematom",
+        "D": "Subdural hematom",
+        "E": "Perdarahan subarachnoid Soal 16"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien mengalami kontusio serebri yang ditegakkan berdasarkan riwayat trauma kepala disertai gambaran salt and pepper appearance pada CT-scan kepala. Benturan akselerasi-deselerasi merusak parenkim otak dan pembuluh darah kecil kortikal sehingga timbul fokus perdarahan mikroskopik hiperdens bercampur edema hipodens. Penatalaksanaan berfokus pada pemantauan neurologis ketat, pengendalian tekanan intrakranial (elevasi kepala 30°, menjaga oksigenasi dan tekanan perfusi serebral), serta pencegahan kejang bila diperlukan.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Komusio serebri merupakan gegar otak fungsional tanpa kerusakan struktural sehingga gambaran CT-scan kepala tampak normal.",
+        "B": "BENAR. Kontusio serebri menunjukkan gambaran khas salt and pepper appearance pada CT-scan kepala berupa bercak hiperdens perdarahan petekial di dalam area hipodens edema parenkim otak.",
+        "C": "SALAH. Epidural hematom memberikan gambaran lesi hiperdens bikonveks (lentikuler) yang tidak melewati garis sutura kranialis.",
+        "D": "SALAH. Subdural hematom tampak sebagai lesi hiperdens berbentuk bulan sabit (crescent-shaped) di antara dura dan araknoid yang dapat melewati garis sutura.",
+        "E": "SALAH. Perdarahan subaraknoid menampilkan hiperdensitas yang mengisi sulkus serebri, fisura Sylvii, dan sisterna basalis."
+      }
+    },
+    {
+      "nomor": 19,
+      "bidang": "Kesehatan Anak (Pediatri)",
+      "pertanyaan": "Anak laki-laki usia 3 tahun diantar ibunya ke RS karena kesulitan saat kencing dan nyeri. Alat kelamin pasien tampak bengkak. Dari pemeriksaan fisik didapatkan pembengkakan alat kelamin, preputium tidak dapat kembali ke depan. Ibu pasien mengatakan 6 bulan lalu dokter menyarankan agar dilakukan tindakan operasi. Komplikasi apa yang bisa terjadi pada pasien tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "ISK berulang",
+        "B": "Torsio testis",
+        "C": "Prostatitis",
+        "D": "Nekrosis penis",
+        "E": "Parafimosis Soal 17"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Pasien anak ini sedang mengalami parafimosis, yaitu kondisi ketika preputium yang telah ditarik ke belakang sulkus koronarius tidak dapat dikembalikan ke depan sehingga membengkak dan nyeri saat berkemih. Cincin konstriksi preputium menghambat aliran balik vena dan limfe yang selanjutnya menekan suplai arteri sehingga berisiko tinggi menimbulkan komplikasi iskemia hingga nekrosis glans penis. Tatalaksana emergensinya adalah kompresi manual untuk mengurangi edema diikuti reduksi manual preputium atau dorsumsisi segera bila reduksi gagal.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Infeksi saluran kemih berulang lebih khas terjadi sebagai komplikasi kronis fimosis atau kelainan anatomis saluran kemih, bukan kondisi emergensi strangulasi yang sedang terjadi.",
+        "B": "SALAH. Torsio testis merupakan terpuntirnya funikulus spermatikus di dalam skrotum dan tidak berkaitan dengan preputium yang menjepit glans penis.",
+        "C": "SALAH. Prostatitis adalah peradangan kelenjar prostat yang jarang terjadi pada anak usia 3 tahun dan bukan komplikasi mekanis parafimosis.",
+        "D": "BENAR. Pasien saat ini mengalami parafimosis (preputium terjebak di proksimal glans dan tidak dapat kembali ke depan) yang bila tidak segera direduksi dapat menyebabkan obstruksi vaskular dan berujung pada nekrosis penis/glans.",
+        "E": "SALAH. Parafimosis adalah kondisi akut yang sudah terjadi saat ini (preputium tidak dapat kembali ke depan disertai pembengkakan penis), bukan komplikasi lanjutan yang baru akan timbul."
+      }
+    },
+    {
+      "nomor": 20,
+      "bidang": "Pulmonologi & Respirasi",
+      "pertanyaan": "Tn. Bayu, 50 tahun, dilarikan ke IGD RS dengan keluhan sesak napas paska kecelakaan lalu lintas 30 menit yang lalu. Pasien mengalami kecelakaan dan terjatuh dengan posisi dada membentur trotoar. Pada pemeriksaan didapatkan TD 90/60 mmHg, HR 120x/menit, RR 36x/menit, suhu afebris. Pada pemeriksaan fisik didapatkan TVJ meningkat, terdapat jejas pada hemithoraks dekstra, perkusi hipersonor, auskultasi suara napas menghilang. Dari hasil pemeriksaan foto thorax didapatkan gambaran hiperlusen avaskular,deviasi trakea kontralateral. Apakah diagnosa yang tepat pada pasien ini?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Pneumothorax tertutup",
+        "B": "Pnenumothorax ventil",
+        "C": "Tension pneumothorax",
+        "D": "Hemothorax masif",
+        "E": "Gagal napas Soal 18"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Temuan sesak napas berat, hipotensi (90/60 mmHg), peningkatan tekanan vena jugularis, perkusi hipersonor, suara napas menghilang, serta deviasi trakea ke sisi kontralateral memastikan diagnosis tension pneumothorax. Kebocoran udara melalui mekanisme katup satu arah menyebabkan akumulasi tekanan intrapleura yang mengempiskan paru dan menekan mediastinum sehingga mengganggu aliran balik vena ke jantung (syok obstruktif). Tatalaksana emergensi penyelamat nyawa adalah needle decompression segera yang dilanjutkan pemasangan Water Sealed Drainage (WSD) sebagai terapi definitif.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Pneumothorax tertutup sederhana tidak menimbulkan syok obstruktif berat, peningkatan TVJ, maupun deviasi trakea ke arah kontralateral.",
+        "B": "SALAH. Meskipun pneumothorax ventil secara konseptual merujuk pada mekanisme katup satu arah, istilah klinis baku yang tepat dan tanpa salah penulisan untuk sindrom gawat napas ini adalah tension pneumothorax.",
+        "C": "BENAR. Tension pneumothorax ditandai sesak berat, hipotensi, takikardia, peningkatan TVJ, perkusi hipersonor, suara napas menghilang, serta gambaran hiperlusen avaskular dengan deviasi trakea kontralateral.",
+        "D": "SALAH. Hemothorax masif menimbulkan perkusi redup (pekak) dan gambaran radioopak pada hemithoraks yang terkena, bukan hipersonor dan hiperlusen.",
+        "E": "SALAH. Gagal napas merupakan akibat fungsional yang dapat terjadi, bukan diagnosis spesifik kelainan rongga pleura berdasarkan temuan fisik dan radiologis pasien."
+      }
+    },
+    {
+      "nomor": 21,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Tn. Wowo usia 63 tahun datang ke IGD RS dengan keluhan BAK berdarah. Keluhan dirasakan sejak 1 bulan yang lalu, dan tidak disertai rasa nyeri. Keadaan umum pasien tampak lemas dan pucat. Tanda vital TD 130/80 mmHg, Nadi 80x/menit, RR 18x/menit, dan suhu afebris. Dokter melakukan Rectal Toucher dengan hasil didapatkan prostat membesar, teraba keras, berbenjol-benjol, dan nyeri tekan (-). Pemeriksaan PSA 10. Dimana lokasi tersering penyakit tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Zona transisional",
+        "B": "Zona perifer",
+        "C": "Zona central",
+        "D": "Zona Posterior",
+        "E": "Zona Anterior Soal 19"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Hematuria tanpa nyeri pada pria usia lanjut disertai temuan colok dubur prostat keras berbenjol-benjol dan kadar PSA 10 ng/mL sangat mengarah pada kecurigaan karsinoma prostat. Sekitar 70-80% adenokarsinoma prostat muncul di zona perifer yang berbatasan dengan dinding anterior rektum sehingga mudah teraba saat pemeriksaan digital rectal examination. Langkah diagnostik lanjutan berupa biopsi prostat terpandu USG transrektal (TRUS) untuk menentukan skor Gleason sebelum menentukan terapi definitif.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Zona transisional merupakan lokasi tersering terjadinya hiperplasia prostat jinak (BPH) yang umumnya teraba kenyal, rata, dan simetris pada colok dubur.",
+        "B": "BENAR. Temuan prostat membesar, keras, berbenjol-benjol tanpa nyeri tekan disertai peningkatan PSA 10 ng/mL mengarah pada karsinoma prostat yang paling sering berasal dari zona perifer (sekitar 70-80% kasus).",
+        "C": "SALAH. Zona sentral hanya menyumbang sebagian kecil (sekitar 5-10%) kejadian karsinoma prostat.",
+        "D": "SALAH. Secara histoanatomi McNeal, kelenjar prostat dibagi menjadi zona perifer, transisional, sentral, dan stroma fibromuskular anterior, bukan zona posterior.",
+        "E": "SALAH. Bagian anterior prostat terdiri atas stroma fibromuskular tanpa jaringan kelenjar sehingga bukan lokasi utama keganasan adenokarsinoma prostat."
+      }
+    },
+    {
+      "nomor": 22,
+      "bidang": "Kesehatan Anak (Pediatri)",
+      "pertanyaan": "Anak laki-laki usia 8 tahun diantar ibunya ke RS karena karena nyeri ketika BAK. Keluhan disertai ujung penis agak menggembung saat BAK. Pada pemeriksaan fisik didapatkan keadaan umum: compos mentis, nadi 100x/menit, RR 22x/menit, suhu 37,4˚C. Pada hasil pemeriksaan inspeksi tampak OUE hiperemis dan terdapat smegma, preputium tidak dapat ditarik. Apa tatalaksana yang tepat pada kasus di atas?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Sirkumsisi",
+        "B": "Dorsumsisi",
+        "C": "Pemberian kortikosteroidtopikal",
+        "D": "Pemasangan kateter foley",
+        "E": "Kompres dingin dengan NaCl Soal 20"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Anak berusia 8 tahun dengan preputium tidak dapat ditarik, ujung penis menggembung saat berkemih (ballooning), nyeri BAK, smegma, dan OUE hiperemis mengalami fimosis patologis/simtomatik. Perlengketan dan penyempitan cincin preputium menyebabkan retensi urin parsial di ruang preputium serta iritasi akibat akumulasi smegma. Tatalaksana definitif untuk fimosis simtomatik atau persisten pada anak usia >5 tahun adalah sirkumsisi (setelah peradangan akut diredakan bila diperlukan).",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Anak usia 8 tahun dengan fimosis simtomatik (nyeri saat BAK, ujung penis menggembung/ballooning, penumpukan smegma, dan OUE hiperemis) memiliki indikasi kuat untuk menjalani terapi definitif sirkumsisi.",
+        "B": "SALAH. Dorsumsisi merupakan tindakan insisi sementara untuk membebaskan cincin konstriksi pada kasus gawat darurat seperti parafimosis yang gagal reduksi manual atau retensi urin akut.",
+        "C": "SALAH. Kortikosteroid topikal digunakan sebagai lini awal fimosis fisiologis tanpa komplikasi pada anak kecil, sedangkan pada pasien usia 8 tahun dengan tanda iritasi/radang (OUE hiperemis) dan keluhan obstruktif sudah diperlukan sirkumsisi.",
+        "D": "SALAH. Pemasangan kateter Foley tidak mengatasi obstruksi ujung preputium pada fimosis dan sulit atau berisiko melukai OUE yang sedang hiperemis.",
+        "E": "SALAH. Kompres dingin NaCl hanya membantu mengurangi edema sementara pada kasus parafimosis, bukan terapi untuk fimosis dengan gejala obstruktif."
+      }
+    },
+    {
+      "nomor": 23,
+      "bidang": "Kesehatan Anak (Pediatri)",
+      "pertanyaan": "Seorang bayi laki-laki berusia 3 hari rewel dan dikeluhkan belum BAB sejak lahir. Keluhan disertai muntah kehijauan dan perut membesar. Pada pemeriksaan fisik didapatkan bayi rewel, distensi abdomen (+), pada pemeriksaan RT didapatkan lubang ani (+), BAB menyemprot. Apakah gold standard pemeriksaan pada pasien tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Barium enema",
+        "B": "Foto BNO",
+        "C": "USG Abdomen",
+        "D": "Rectal Biopsy",
+        "E": "Anorectal manometry Soal 21"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Bayi berusia 3 hari yang belum mengeluarkan mekonium sejak lahir disertai muntah kehijauan, distensi abdomen, dan keluarnya feses menyemprot saat colok dubur (squirt sign) khas untuk penyakit Hirschsprung. Kelainan kongenital ini terjadi akibat kegagalan migrasi sel krista neuralis ke segmen distal kolon (aganglionosis) sehingga segmen usus gagal berelaksasi dan menyebabkan obstruksi fungsional. Baku emas diagnostiknya adalah biopsi rektum yang dilanjutkan terapi pembedahan definitif berupa prosedur pull-through.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Barium enema merupakan pemeriksaan radiologis awal yang dapat memperlihatkan zona transisi atau gambaran saw-tooth, namun bukan baku emas diagnostik penyakit Hirschsprung.",
+        "B": "SALAH. Foto polos abdomen (BNO) hanya menunjukkan tanda obstruksi usus letak rendah berupa dilatasi lengkung usus tanpa udara di rektum dan tidak dapat menegakkan diagnosis pasti.",
+        "C": "SALAH. USG abdomen tidak mampu menilai ketiadaan sel ganglion pada dinding rektum.",
+        "D": "BENAR. Biopsi rektum (rectal suction biopsy) merupakan gold standard penegakan diagnosis penyakit Hirschsprung dengan menunjukkan ketiadaan sel ganglion pada pleksus submukosa Meissner dan mienterikus Auerbach.",
+        "E": "SALAH. Manometri anorektal hanya berfungsi sebagai pemeriksaan skrining non-invasif untuk melihat hilangnya refleks inhibisi rektoanal, bukan baku emas histopatologis."
+      }
+    },
+    {
+      "nomor": 24,
+      "bidang": "Kesehatan Anak (Pediatri)",
+      "pertanyaan": "Bayi usia 5 hari datang dibawa ibunya karena tampak lemas. Menurut orang tua, pasien tidak mau menyusu. Orang tua pasien juga mengatakan bahwa pasien sempat muntah kehijauan. Pada pemeriksaan fisik didapatkan distensi abdomen. Pada pemeriksaan foto polos didapatkan gambaran double bubble. Diagnosis yang tepat adalah?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Hipertrophy Pyloric Stenosis",
+        "B": "Atresia duodenal",
+        "C": "Malrotasi intestinal",
+        "D": "Hirschsprung disease",
+        "E": "Atresia esofagus (Soal UKMPPD Batch I 2019) Soal 22"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Muntah kehijauan pada bayi baru lahir usia 5 hari disertai gambaran radiologis double bubble sangat khas untuk atresia duodenal. Kegagalan rekanalisasi lumen duodenum pada masa embrio menyebabkan obstruksi total di distal ampula Vateri sehingga lambung dan bulbus duodenum berdilatasi membentuk dua gelembung udara tanpa gas di bagian distal. Penatalaksanaan awal berupa dekompresi lambung dengan selang nasogastrik serta koreksi cairan dan elektrolit sebelum dilakukan pembedahan duodenoduodenostomi.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Hipertrofi stenosis pilorus menimbulkan muntah proyektil non-bilier (tidak kehijauan) pada usia 2-8 minggu dengan gambaran single bubble pada foto polos abdomen.",
+        "B": "BENAR. Atresia duodenal bermanifestasi pada neonatus hari-hari awal kehidupan berupa muntah kehijauan (bilier) dan gambaran klasik double bubble (dilatasi lambung dan duodenum proksimal) tanpa udara di usus distal.",
+        "C": "SALAH. Malrotasi intestinal dengan volvulus midgut menunjukkan gambaran corkscrew appearance pada pemeriksaan kontras saluran cerna atas.",
+        "D": "SALAH. Penyakit Hirschsprung menyebabkan distensi abdomen menyeluruh, kegagalan keluarnya mekonium >24 jam, dan dilatasi multipel usus letak rendah, bukan gambaran double bubble.",
+        "E": "SALAH. Atresia esofagus ditandai hipersalivasi, tersedak saat minum, dan terlipatnya selang NGT di esofagus proksimal tanpa gambaran double bubble."
+      }
+    },
+    {
+      "nomor": 25,
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Tn. Ali usia 40 tahun dibawa ke UGD setelah mengalami kecelakaan lalu lintas. Pasien mengeluh adanya nyeri dan sesak napas. Pada pemeriksaan fisik TD 90/60 mmHg, HR 130x/menit, RR 40x/menit. Pada dada kanan didapatkan gerak napas paradoksal dan bunyi napas melemah. Pada foto thorax menunjukkan gambaran radiolusen paru kanan dan fraktur iga 3-6 kanan. Apa tatalaksana definitif untuk pasien ini?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Plester 3 sisi",
+        "B": "Needle Decompression",
+        "C": "WSD",
+        "D": "Fiksasi",
+        "E": "Oksigenasi Soal 23"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien mengalami trauma toraks berat berupa pneumothorax dekstra (suara napas melemah dan gambaran radiolusen paru kanan) yang menyertai flail chest (gerak napas paradoksal serta fraktur iga 3-6 kanan) dengan tanda syok dan distres napas. Akumulasi udara di rongga pleura menyebabkan kolaps paru dan gangguan ventilasi-perfusi yang memperburuk kondisi flail chest. Tatalaksana definitif untuk mengevakuasi udara intrapleura dan mengembalikan ekspansi paru adalah pemasangan Water Sealed Drainage (WSD) disertai oksigenasi dan analgesik adekuat.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Plester tiga sisi merupakan tatalaksana awal pada open pneumothorax dengan luka dada menghisap (sucking chest wound), bukan pneumothorax tertutup dengan fraktur iga.",
+        "B": "SALAH. Needle decompression merupakan tindakan darurat awal untuk menurunkan tekanan pada tension pneumothorax sebelum pemasangan WSD, bukan tatalaksana definitifnya.",
+        "C": "BENAR. Pasien mengalami pneumothorax kanan (bunyi napas melemah dan gambaran radiolusen paru kanan) yang menyertai flail chest (fraktur iga 3-6 kanan dengan gerak napas paradoksal), sehingga tatalaksana definitif untuk mengevakuasi udara pleura dan mengembangkan paru kembali adalah pemasangan Water Sealed Drainage (WSD).",
+        "D": "SALAH. Fiksasi eksternal pada flail chest justru tidak dianjurkan karena membatasi ekspansi dinding dada dan memperburuk hipoventilasi, sedangkan penanganan utama kelainan intrapleura (radiolusen paru) pada pasien ini adalah WSD.",
+        "E": "SALAH. Pemberian oksigen merupakan terapi suportif awal untuk mengatasi hipoksia, bukan tindakan definitif untuk mengosongkan rongga pleura pada pneumothorax."
+      }
+    },
+    {
+      "nomor": 26,
+      "bidang": "Kesehatan Anak (Pediatri)",
+      "pertanyaan": "Seorang bayi usia 8 bulan dibawa ke IGD dengan keluhan BAB cair bercampur lendir dan darah seperti selai strawberry. Pada pemeriksaan fisik teraba massa di kuadran kiri dan tengah abdomen. Pada pemeriksaan rectal toucher ditemukan portio like sign. Pemeriksaan penunjang awal yang dapat dilakukan pada pasien adalah?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Barium enema",
+        "B": "Foto BNO",
+        "C": "USG Abdomen",
+        "D": "Rectal Biopsy",
+        "E": "Anorectal manometry Soal 24"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Bayi usia 8 bulan dengan BAB lendir darah menyerupai selai stroberi, massa abdomen, dan portio-like sign pada colok dubur sangat khas untuk intususepsi (invaginasi) ileokolika. Masuknya segmen usus proksimal ke distal menyebabkan obstruksi, kongesti vena, dan iskemia mukosa sehingga timbul perdarahan bercampur mukus. Pemeriksaan penunjang awal pilihan adalah USG abdomen (gambaran target sign atau pseudokidney sign), diikuti resusitasi cairan dan reduksi enema jika tidak ada tanda perforasi atau peritonitis.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Barium enema dapat digunakan untuk diagnosis sekaligus reduksi terapeutik, namun bukan pemeriksaan penunjang awal yang paling aman karena bersifat invasif dan berisiko perforasi pada kecurigaan iskemia usus.",
+        "B": "SALAH. Foto polos abdomen (BNO) hanya membantu menyingkirkan perforasi atau melihat tanda obstruksi nonspesifik, bukan modalitas awal terbaik untuk mengonfirmasi invaginasi.",
+        "C": "BENAR. USG abdomen merupakan pemeriksaan penunjang awal pilihan pada intususepsi karena noninvasif, cepat, dan sangat sensitif dengan temuan khas target sign atau doughnut sign.",
+        "D": "SALAH. Biopsi rektum digunakan untuk menegakkan diagnosis penyakit Hirschsprung dengan menilai ada tidaknya sel ganglion pleksus Auerbach/Meissner.",
+        "E": "SALAH. Manometri anorektal merupakan pemeriksaan penunjang untuk menilai refleks inhibisi rektoanal pada penyakit Hirschsprung atau konstipasi kronis."
+      }
+    },
+    {
+      "nomor": 27,
+      "bidang": "THT-KL",
+      "pertanyaan": "Seorang anak perempuan usia 6 tahun dibawa oleh orang tuanya ke puskesmas dikeluhkan sering mengorok saat tidur. Orang tuanya juga mengatakan pertumbuhan anaknya tampak lebih lambat dibandingkan anak tetangga seusianya. Sejak usia 3 tahun pasien sering mengalami bersin-bersn, hidung tersumbat dan lemas tetapi hilang timbul. Pemeriksaan fisik didapatkan tonsil T1/T1, faring dan laring dalam batas normal, tampak hidung kecil dan arkus faring tinggi. Pada pemeriksaan digital didapatkan adenoid membesar. Diagnosis yang paling mungkin pada pasien tersebut adalah ?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Tonsilitis kronis",
+        "B": "Sinusitis",
+        "C": "Mumps",
+        "D": "Hipertrofi adenoid",
+        "E": "Karsinoma adenoid Soal 25"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Anak dengan riwayat rinitis berulang, kebiasaan mengorok, keterlambatan pertumbuhan, arkus faring tinggi (fasies adenoid), serta terabanya pembesaran adenoid pada palpasi digital tanpa hipertrofi tonsil mengarah pada hipertrofi adenoid. Hipertrofi jaringan limfoid nasofaring ini menyebabkan obstruksi jalan napas atas kronis yang mengganggu kualitas tidur dan sekresi hormon pertumbuhan. Tatalaksana meliputi pengendalian faktor alergi/infeksi serta adenoidektomi bila terdapat indikasi obstruksi berat atau gangguan tumbuh kembang.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Tonsilitis kronis umumnya ditandai pembesaran tonsil, kripta melebar dengan detritus, dan nyeri menelan berulang, sedangkan pada pasien ini tonsil T1/T1.",
+        "B": "SALAH. Sinusitis bermanifestasi sebagai nyeri tekan wajah/sinus, sekret mukopurulen, dan post-nasal drip tanpa gambaran fasies adenoid atau pembesaran adenoid pada palpasi digital.",
+        "C": "SALAH. Mumps (parotitis epidemika) menyebabkan pembengkakan kelenjar parotis akut di area preaurikular dan demam, bukan obstruksi napas kronis saat tidur.",
+        "D": "BENAR. Hipertrofi adenoid ditandai oleh mendengkur saat tidur, gangguan pertumbuhan, riwayat atopi/infeksi saluran napas berulang, fasies adenoid (arkus faring tinggi, hidung kecil), serta pembesaran adenoid pada pemeriksaan digital.",
+        "E": "SALAH. Karsinoma adenoid sangat jarang terjadi pada anak dan tidak khas bermanifestasi sejak usia 3 tahun bersamaan dengan gejala rinitis alergi hilang timbul."
+      }
+    },
+    {
+      "nomor": 28,
+      "bidang": "THT-KL",
+      "pertanyaan": "Seorang anak laki-laki usia 8 tahun datang diantar oleh orang tuanya dengan keluhan penurunan pendengaran telinga kiri. Pasien juga merasa telinga kirinya penuh. Pasien merupakan atlet renang yang berlatih setiap hari. Pada pemeriksaan fisik tidak didapatkan nyeri tarik tragus dan tidak ada sekret. Dari otoskopi didapatkan massa bergumpal warna coklat pada liang telinga kiri, membrane timpani sulit dievalusia. Dari pemeriksaan garpu tala didapatkan kesan tuli konduksi. Tatalaksana yang tepat untuk kasus tersebut adalah ?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Tetes karbogliserin 10%",
+        "B": "Antibiotika tetes telinga",
+        "C": "Nystatin ear drops",
+        "D": "Tetes rivanol",
+        "E": "Analgesik tetes telinga Soal 26"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Keluhan penurunan pendengaran konduktif dan rasa penuh pada telinga tanpa nyeri tekan tragus pada perenang dengan massa cokelat menyumbat liang telinga menunjukkan impaksi serumen (serumen prop). Paparan air saat berenang membuat serumen mengembang dan menutup seluruh lumen kanalis akustikus eksternus. Tatalaksana awal adalah pemberian tetes serumenolitik seperti karbogliserin 10% untuk melunakkan serumen sebelum dilakukan ekstraksi atau irigasi telinga.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Tetes karbogliserin 10% berfungsi sebagai serumenolitik untuk melunakkan gumpalan serumen yang mengeras sehingga dapat dievakuasi atau dibersihkan dengan aman.",
+        "B": "SALAH. Antibiotik tetes telinga diindikasikan pada otitis eksterna atau otitis media supuratif kronis dengan perforasi, bukan pada impaksi serumen tanpa tanda infeksi.",
+        "C": "SALAH. Nystatin tetes telinga digunakan untuk terapi otomikosis yang ditandai hifa/debris jamur pada liang telinga.",
+        "D": "SALAH. Tetes atau kompres rivanol digunakan sebagai antiseptik pada otitis eksterna dengan edema atau sekret, bukan untuk melunakkan serumen prop.",
+        "E": "SALAH. Analgesik tetes telinga hanya meredakan nyeri lokal sementara dan tidak memiliki efek serumenolitik untuk mengatasi sumbatan serumen."
+      }
+    },
+    {
+      "nomor": 29,
+      "bidang": "THT-KL",
+      "pertanyaan": "Perempuan usia 35 tahun datang ke poliklinik dengan keluhan hidung tersumbat sejak 2 bulan yang lalu. Keluhan disertai keluarnya sekret yang bening hingga purulent dari hidung. Terkadang pasien juga merasa pusing. Pasien sering bernapas melalui mulut untuk meringankan keluhan. Pasien dan Ibunya memiliki riwayat alergi seafood. Tanda vital dalam batas normal. Pada pemeriksaan rinoskopi anterior terlihat masa bertangkai berasal dari meatus media yang berwarna pucat memenuhi seluruh rongga hidung kanan dan mudah digerakkan. Stadium penyakit yang dialami pasien adalah ?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Stadium 1",
+        "B": "Stadium 2",
+        "C": "Stadium 3",
+        "D": "Stadium 4",
+        "E": "Stadium 5 Soal 27"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien dengan riwayat atopi yang mengeluhkan hidung tersumbat kronis dan pada rinoskopi anterior tampak massa pucat bertangkai dari meatus media yang mudah digerakkan mengalami polip nasi. Berdasarkan klasifikasi Mackay dan Lund, polip yang sudah keluar dan memenuhi seluruh rongga hidung dikategorikan sebagai stadium 3. Tatalaksana meliputi kortikosteroid intranasal/oral serta pertimbangan polipektomi atau bedah sinus endoskopi fungsional bila tidak responsif terhadap medikamentosa.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Stadium 1 pada polip nasi adalah polip yang masih terbatas di dalam meatus medius.",
+        "B": "SALAH. Stadium 2 adalah polip yang sudah keluar dari meatus medius dan tampak di rongga hidung, namun belum memenuhi seluruh rongga hidung.",
+        "C": "BENAR. Stadium 3 menurut klasifikasi Mackay dan Lund ditandai oleh polip masif yang telah memenuhi seluruh rongga hidung dan menyebabkan sumbatan total.",
+        "D": "SALAH. Klasifikasi stadium polip nasi yang digunakan secara standar di Indonesia (Mackay dan Lund) hanya terbagi hingga stadium 3.",
+        "E": "SALAH. Tidak terdapat stadium 5 dalam sistem klasifikasi klinis derajat polip nasi."
+      }
+    },
+    {
+      "nomor": 30,
+      "bidang": "THT-KL",
+      "pertanyaan": "Pasien anak perempuan usia 10 tahun dibawa orang tuanya ke IGD dengan keluhan nyeri telinga kanan yang menjalar ke leher sejak 2 minggu, disertai dengan keluhan demam, telinga berdenging dan keluarnya cairan dari telinga kanan. Pasien juga dikeluhkan sering tidak mendengar saat diajak bicara. Enam bulan yang lalu pasien memiliki riwayat nyeri dan keluar cairan dari telinga kanan. Pemeriksaan suhu didapatkan 39oC. Otoskopi telinga kiri normal sedangkan pada telinga kanan didapatkan sekret mukopurulen, membrane timpani perforasi total. Terdapat pembengkakan pada belakang telinga yang menjalar hingga ke leher, fluktuasi (+). Diagnosis yang tepat adalah ?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Angina Ludwig",
+        "B": "Abses quinsy",
+        "C": "Mastoiditis",
+        "D": "Abses bezold",
+        "E": "OMSK tipe benigna Soal 28"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Riwayat keluar cairan telinga kronis disertai demam tinggi, perforasi total membran timpani, dan pembengkakan fluktuatif dari belakang telinga yang menjalar ke leher mengarah pada abses Bezold akibat komplikasi OMSK tipe maligna. Infeksi mastoid yang tidak terkontrol mengerosi korteks medial ujung prosesus mastoideus sehingga pus turun mengikuti fasia leher sepanjang otot sternokleidomastoideus. Penanganan memerlukan antibiotik intravena spektrum luas segera, insisi drainase abses, serta mastoidektomi untuk mengeradikasi sumber infeksi.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Angina Ludwig merupakan selulitis dasar mulut bilateral yang berasal dari infeksi odontogenik dan menyebabkan lidah terangkat, bukan dari infeksi telinga.",
+        "B": "SALAH. Abses quinsy (abses peritonsilar) merupakan komplikasi tonsilitis akut dengan trismus, deviasi uvula, dan pembengkakan peritonsilar.",
+        "C": "SALAH. Mastoiditis akut hanya menimbulkan nyeri dan pembengkakan di area retroaurikular tanpa penjalaran fluktuatif hingga ke otot leher.",
+        "D": "BENAR. Abses Bezold adalah komplikasi ekstrakranial OMSK di mana pus dari selulae mastoid menembus ujung mastoid dan menyebar sepanjang otot sternokleidomastoideus hingga menyebabkan pembengkakan leher yang fluktuatif.",
+        "E": "SALAH. OMSK tipe benigna umumnya memiliki perforasi sentral tanpa kolesteatoma dan jarang menimbulkan komplikasi abses leher, sedangkan kondisi pasien sudah mengalami komplikasi abses Bezold."
+      }
+    },
+    {
+      "nomor": 31,
+      "bidang": "THT-KL",
+      "pertanyaan": "Pasien perempuan usia 28 tahun datang ke poliklinik RS dengan keluhan keluar cairan hijau berbau dari hidung sejak 6 hari yang lalu. Keluhan disertai dengan rasa nyeri pada pipi kiri saat ditekan dan hidung tersumbat. Pada pemeriksaan fisik didapatkan nyeri ketok pada pipi kiri. Dari rinoskopi ditemukan konka edema, pus purulent, post nasal drip (+). Hasil transluminasi didapatkan redup di pipi kiri. Pemeriksaan gold standard untuk menegakkan diagnosis pasien adalah ?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Waters X-ray",
+        "B": "Foto rontgen panoramic",
+        "C": "MRI",
+        "D": "CT scan",
+        "E": "Foto rontgen schuller Soal 29"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Sekret hidung hijau berbau selama 6 hari disertai nyeri tekan/ketok pipi kiri, konka edema dengan pus, post-nasal drip, dan transluminasi redup menunjukkan rinosinusitis maksilaris akut. Proses inflamasi dan infeksi bakteri menyebabkan edema mukosa kompleks osteomeatal sehingga drainase sinus maksilaris terhambat dan terisi eksudat purulen. Baku emas pencitraan untuk menilai sinus paranasal adalah CT scan, sedangkan terapi awal meliputi antibiotik, dekongestan, analgetik, dan irigasi salin.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Foto rontgen Waters merupakan pemeriksaan penunjang awal yang lebih terjangkau untuk melihat perselubungan sinus maksilaris, namun bukan baku emas.",
+        "B": "SALAH. Foto panoramik digunakan untuk mengevaluasi struktur gigi dan rahang, bukan sebagai baku emas sinusitis maksilaris.",
+        "C": "SALAH. MRI lebih unggul untuk mengevaluasi jaringan lunak, tumor, atau komplikasi intrakranial/orbital dibandingkan menilai detail tulang sinus paranasal.",
+        "D": "BENAR. CT scan sinus paranasal merupakan pemeriksaan baku emas (gold standard) untuk menegakkan diagnosis sinusitis karena mampu memvisualisasikan anatomi kompleks osteomeatal, mukosa, dan luas perselubungan sinus secara akurat.",
+        "E": "SALAH. Foto rontgen Schuller digunakan untuk menilai selulae mastoid dan telinga tengah, bukan sinus paranasal."
+      }
+    },
+    {
+      "nomor": 32,
+      "bidang": "THT-KL",
+      "pertanyaan": "Pasien laki-laki usia 28 tahun datang ke puskesmas dengan keluhan gatal pada telinga kiri sejak 10 hari yang lalu. Pasien sudah menggunakan obat tetes telinga yang dibelinya sendiri namun keluhan tidak membaik. Saat ini keluhan disertai penurunan pendengaran, telinga kiri yang terasa penuh dan kadang berdenging. Dari otoskopi telinga kiri didapatkan liang telinga hiperemis dipenuhi debris putih kehitaman sampa ke membran timpani. Tatalaksana yang paling sesuai untuk mengatasi kondisi pasien adalah ?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Miringotomi",
+        "B": "Antibiotika tetes telinga",
+        "C": "Antibiotika salep",
+        "D": "Antifungal",
+        "E": "Antiviral Soal 30"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Keluhan telinga gatal yang memberat setelah penggunaan tetes telinga mandiri disertai debris putih kehitaman memenuhi liang telinga pada otoskopi sangat khas untuk otomikosis. Penggunaan tetes antibiotik atau steroid sebelumnya mengganggu flora normal dan keasaman liang telinga sehingga memicu kolonisasi jamur seperti Aspergillus sp. Tatalaksana utama meliputi ear toilet untuk membersihkan debris hifa, menjaga telinga tetap kering, serta pemberian obat tetes telinga antifungal.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Miringotomi merupakan tindakan insisi membran timpani pada otitis media akut stadium supurasi, bukan untuk infeksi jamur di liang telinga.",
+        "B": "SALAH. Pemberian antibiotik tetes telinga tidak efektif untuk infeksi jamur dan justru dapat memperburuk pertumbuhan jamur pada liang telinga.",
+        "C": "SALAH. Salep antibiotik diindikasikan pada otitis eksterna sirkumskripta (furunkel) akibat bakteri, bukan otomikosis.",
+        "D": "BENAR. Otomikosis dengan debris putih kehitaman khas infeksi Aspergillus niger harus ditatalaksana dengan pembersihan liang telinga (ear toilet) dan pemberian tetes telinga antifungal topikal seperti klotrimazol atau nistatin.",
+        "E": "SALAH. Antiviral diberikan pada infeksi virus seperti herpes zoster otikus (sindrom Ramsay Hunt), bukan pada infeksi jamur."
+      }
+    },
+    {
+      "nomor": 33,
+      "bidang": "THT-KL",
+      "pertanyaan": "Pasien anak perempuan usia 8 tahun datang ke dokter diantar orang tuanya dengan keluhan nyeri pada telinga kiri sejak 5 minggu yang lalu. Keluhan disertai demam dan penurunan nafsu makan. Anak sebelumnya mengalami batuk dan pilek satu minggu yang lalu namun sudah membaik. Tanda vital suhu 38,7oC. Pada pemeriksaan fisik tidak ditemukan nyeri tekan tragus, daun telinga tidak hiperemis. Pada otoskopi telinga kiri didadapatkan membran timpani intak, hiperemis, dan menonjol. Terapi yang tepat untuk pasien adalah ?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Miringotomi dan antibiotik oral",
+        "B": "Tetes hidung efedrin 0,5%",
+        "C": "Tetes hidung oksimetazolin 0,05%",
+        "D": "Cuci telinga H2O2 3%",
+        "E": "Nystatin drops Soal 31"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Anak dengan riwayat infeksi saluran napas atas disertai demam tinggi, otalgia, dan gambaran otoskopi membran timpani intak, hiperemis, dan menonjol (bulging) mengalami otitis media akut (OMA) stadium supurasi. Akumulasi eksudat purulen di kavum timpani meningkatkan tekanan telinga tengah dan berisiko menyebabkan perforasi spontan atau komplikasi jika tidak didekompresi. Tatalaksana definitif pada stadium ini adalah miringotomi untuk mengevakuasi pus serta pemberian antibiotik sistemik oral.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Otitis media akut (OMA) stadium supurasi yang ditandai demam tinggi dan membran timpani intak, hiperemis, serta menonjol (bulging) ditatalaksana dengan miringotomi untuk drainase pus disertai antibiotik oral.",
+        "B": "SALAH. Tetes hidung efedrin saja digunakan sebagai dekongestan pada OMA stadium oklusi tuba atau hiperemis awal, tidak cukup untuk stadium supurasi.",
+        "C": "SALAH. Oksimetazolin hanya merupakan terapi suportif dekongestan untuk membuka tuba Eustachius dan tidak mengatasi akumulasi pus di telinga tengah.",
+        "D": "SALAH. Cuci telinga H2O2 3% hanya diberikan pada OMA stadium perforasi dengan sekret aktif, sedangkan membran timpani pasien ini masih intak.",
+        "E": "SALAH. Nystatin merupakan antijamur untuk otomikosis pada liang telinga luar, bukan untuk otitis media akut bakterial."
+      }
+    },
+    {
+      "nomor": 34,
+      "bidang": "THT-KL",
+      "pertanyaan": "Pasien laki-laki usia 24 tahun datang ke puskesmas dengan keluhan penurunan kemampuan menghidu sejak 4 bulan lalu. Keluhan disertai keluarnya sekret berwarna hijau dan sakit kepala. Orang disekitar pasien mengeluhkan bahwa napas pasien berbau. Pemeriksaan tanda vital dalam batas normal. Pemeriksaan fisik didapatkan rongga hidung lapang, atrofi konka inferior dan media, sekret purulent, dan krusta kehijauan. Tatalaksana yang tepat untuk pasien adalah ?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Antibiotik spectrum luas",
+        "B": "Dekongestan",
+        "C": "Analgetik tetes hidung",
+        "D": "Steroid intranasal",
+        "E": "Tampon adrenalin Soal 32"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Keluhan anosmia/hiposmia kronis, sekret hijau, napas berbau (foetor ex nasi), serta temuan rongga hidung lapang dengan atrofi konka dan krusta kehijauan merupakan gambaran klasik rhinitis atrofi (ozaena). Kondisi ini ditandai oleh atrofi mukosa dan kelenjar hidung yang sering berkaitan dengan infeksi Klebsiella ozaenae. Penatalaksanaan utama meliputi pemberian antibiotik spektrum luas, irigasi hidung rutin dengan larutan NaCl fisiologis untuk membersihkan krusta, serta hidrasi mukosa.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Rhinitis atrofi (ozaena) ditandai oleh atrofi konka, rongga hidung lapang, krusta kehijauan, dan bau busuk (foetor ex nasi), sehingga tatalaksana utamanya adalah antibiotik spektrum luas disertai cuci hidung untuk mengeradikasi infeksi kronis seperti Klebsiella ozaenae.",
+        "B": "SALAH. Dekongestan justru memperburuk vasokonstriksi dan kekeringan mukosa sehingga dikontraindikasikan pada rhinitis atrofi.",
+        "C": "SALAH. Analgetik tetes hidung tidak mengobati proses infeksi kronis maupun membersihkan krusta pada rhinitis atrofi.",
+        "D": "SALAH. Steroid intranasal digunakan pada rhinitis alergi atau polip nasi dan dapat memperparah atrofi mukosa hidung pada ozaena.",
+        "E": "SALAH. Tampon adrenalin digunakan untuk menghentikan perdarahan pada epistaksis, bukan untuk tata laksana rhinitis atrofi."
+      }
+    },
+    {
+      "nomor": 35,
+      "bidang": "THT-KL",
+      "pertanyaan": "Pasien perempuan usia 52 tahun datang dengan keluhan keluar darah dari kedua lubang hidung. Pasien memiliki riwayat hipertensi sejak 5 tahun yang lalu. Hasil pemeriksaan tanda-tanda vital didapatkan TD 180/90 mmHg, nadi 92x/menit, suhu 36,5oC, RR 22x/menit. Pada pemeriksaan rhinoskopi anterior ditemukan adanya post nasal bleeding dari kedua hidung. Arteri yang mengalami cedera adalah?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Arteri etmoidalis anterior",
+        "B": "Pleksus kisselbach",
+        "C": "Arteri spenofalatina",
+        "D": "Arteri labialis superior",
+        "E": "Arteri palatina mayor Sumber : Soal AIPKI Regio V Batch I 2021 Soal 33"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien hipertensi emergensi/urgensi yang datang dengan perdarahan dari kedua lubang hidung dan ditemukan post-nasal bleeding pada rinoskopi anterior mengalami epistaksis posterior. Epistaksis posterior umumnya berasal dari arteri berkaliber lebih besar di bagian belakang rongga hidung, terutama arteri sfenopalatina (dan arteri etmoidalis posterior). Tatalaksana mencakup stabilisasi jalan napas dan hemodinamik, penurunan tekanan darah secara terkontrol, serta pemasangan tampon posterior (tampon Belloq) atau kateter balon.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Arteri etmoidalis anterior menyuplai bagian anterosuperior septum nasi sehingga perdarahannya menimbulkan epistaksis anterior.",
+        "B": "SALAH. Pleksus Kiesselbach (area Little) berada di septum nasi bagian anterior dan merupakan sumber tersering epistaksis anterior, bukan perdarahan post-nasal.",
+        "C": "BENAR. Perdarahan post-nasal pada pasien lanjut usia dengan hipertensi merupakan epistaksis posterior yang paling sering bersumber dari pecahnya cabang arteri sfenopalatina.",
+        "D": "SALAH. Arteri labialis superior hanya memperdarahi bagian anterior septum nasi sebagai salah satu komponen pleksus Kiesselbach.",
+        "E": "SALAH. Arteri palatina mayor juga berkontribusi pada pleksus Kiesselbach di bagian anterior septum nasi sehingga menimbulkan epistaksis anterior."
+      }
+    },
+    {
+      "nomor": 36,
+      "bidang": "Neurologi",
+      "pertanyaan": "Pasien laki-laki usia 35 tahun datang ke UGD RS dengan keluhan sesak napas sejak tadi malam. Keluhan diawali dengan nyeri tenggorok dan leher, namun pasien tidak berobat, kemudian menjadi bengkak pada dasar mulut. Pasien memiliki riwayat sakit gigi sejak 1 tahun yang lalu, hilang timbul dan tidak diobati ke dokter. Tanda vital didapatkan TD 140/90 mmHg, RR 34x/menit, suhu 39oC, nadi 88x/menit. Pada inspeksi dan palpasi ditemukan pembengkakan ekstraoral pada rahang bawah bilateral simetris, teraba keras dan lidah tampak terangkat. Terdapat trismus 2 jari. Komplikasi yang mungkin terjadi apabila pasien tidak segera ditangani adalah ?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Abses otak",
+        "B": "Sumbatan jalan napas",
+        "C": "Angina Ludovici",
+        "D": "Meningitis",
+        "E": "Mastoiditis Soal 34"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pembengkakan ekstraoral submandibula bilateral simetris yang teraba keras, lidah terangkat, trismus, dan demam pasca sakit gigi tidak terobati merupakan gambaran klasik Angina Ludwig. Selulitis progresif pada ruang submandibula, sublingual, dan submental ini mendorong lidah ke posterior serta memicu edema supraglotis. Komplikasi paling mendesak dan mengancam nyawa adalah sumbatan jalan napas, sehingga pengamanan jalan napas segera bersama antibiotik spektrum luas intravena menjadi prioritas utama.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Abses otak merupakan komplikasi penyebaran infeksi intrakranial yang jauh lebih jarang dan bukan ancaman segera dibandingkan obstruksi jalan napas pada infeksi dasar mulut.",
+        "B": "BENAR. Angina Ludwig menyebabkan pembengkakan cepat dan indurasi keras pada dasar mulut yang mendorong lidah ke atas dan belakang sehingga berisiko tinggi menimbulkan sumbatan jalan napas fatal.",
+        "C": "SALAH. Angina Ludovici adalah diagnosis utama kondisi pasien saat ini berdasarkan pembengkakan submandibula bilateral keras, lidah terangkat, dan trismus, bukan komplikasinya.",
+        "D": "SALAH. Meningitis bukanlah komplikasi langsung yang paling umum dan segera mengancam nyawa pada selulitis ruang submandibula.",
+        "E": "SALAH. Mastoiditis merupakan komplikasi otitis media akut/kronis dan tidak berkaitan langsung dengan selulitis odontogenik pada dasar mulut."
+      }
+    },
+    {
+      "nomor": 37,
+      "bidang": "THT-KL",
+      "pertanyaan": "Pasien anak laki-laki usia 7 tahun datang ke puskesmas diantar oleh orang tuanya dengan keluhan telinga kanan terasa nyeri dan gatal yang hilang timbul sejak tadi malam. Keluhan tersebut muncul setelah pasien tertidur di lantai di rumah saudaranya. Pasien juga merasa ada yang bergerak-gerak di dalam telinga kanannya. Pada pemeriksaan telinga kanan tampak serangga yang masih bergerak. Komplikasi yang paling mungkin terjadi bila tidak segera ditangani adalah ?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Otitis media akut",
+        "B": "Ruptur membran timpani",
+        "C": "Kerusakan tulang pendengaran",
+        "D": "Otosklerosis",
+        "E": "Ruptur koklea Soal 35"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Adanya serangga yang masih hidup dan bergerak di dalam liang telinga menyebabkan nyeri hebat, sensasi berisik, dan risiko trauma mekanis langsung pada dinding kanalis maupun gendang telinga. Jika tidak segera dimatikan dan diekstraksi, gerakan serangga dapat mencederai hingga merobek membran timpani (ruptur membran timpani). Tatalaksana yang tepat adalah mematikan serangga terlebih dahulu dengan meneteskan cairan seperti minyak mineral atau lidokain sebelum mengeluarkannya dengan pinset atau irigasi bila membran timpani utuh.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Otitis media akut umumnya berasal dari penyebaran infeksi saluran napas atas melalui tuba Eustachius, bukan akibat langsung serangga di kanalis akustikus eksternus selama membran timpani masih utuh.",
+        "B": "BENAR. Serangga hidup yang terus bergerak di liang telinga dapat menggigit, mencakar, atau menekan membran timpani sehingga menimbulkan komplikasi ruptur membran timpani.",
+        "C": "SALAH. Kerusakan osikula pendengaran merupakan komplikasi lanjut yang hanya terjadi apabila serangga atau infeksi sekunder sudah menembus membran timpani ke telinga tengah.",
+        "D": "SALAH. Otosklerosis adalah kelainan pertumbuhan tulang abnormal yang memfiksasi stapes di telinga tengah dan tidak disebabkan oleh benda asing liang telinga.",
+        "E": "SALAH. Koklea berada jauh di telinga dalam sehingga tidak mengalami ruptur langsung akibat serangga di liang telinga luar."
+      }
+    },
+    {
+      "nomor": 38,
+      "bidang": "Oftalmologi (Mata)",
+      "pertanyaan": "Seorang anak perempuan berusia 15 tahun dibawa ibunya ke puskesmas karena mata sering berkedip kedip sendiri. Gerakan berulang, cepat, dan dialami sudah lama sejak kecil. Karena hal ini pasien jadi sering diejek teman-temannya. Pasien merasa sedih dan malu, serta jadi akhirnya tidak mau sekolah serta aktivitas keluar rumah. Apakah tatalaksana yang sesuai diberikan pada pasien kasus diatas?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Haloperidol",
+        "B": "Metilphenidat",
+        "C": "Diazepam",
+        "D": "Sertralin",
+        "E": "Risperidon Soal 36"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Gerakan berkedip cepat, berulang, dan involunter yang berlangsung sejak kecil lebih dari satu tahun dengan dampak psikososial mengarah pada gangguan tic motorik kronis. Patofisiologi gangguan tic melibatkan hiperaktivitas jaras dopaminergik di ganglia basalis sehingga membutuhkan blokade reseptor dopamin D2. Tatalaksana farmakologis klasik meliputi antipsikotik seperti haloperidol (terutama di setting layanan primer), disertai psikoterapi perilaku seperti habit reversal training dan dukungan psikososial.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Haloperidol merupakan antipsikotik tipikal penghambat reseptor dopamin D2 yang menjadi pilihan farmakoterapi klasik di layanan primer/UKMPPD untuk menekan gerakan berulang pada gangguan tic motorik kronis.",
+        "B": "SALAH. Metilfenidat adalah psikostimulan untuk ADHD yang justru dapat memicu atau memperberat gejala tic.",
+        "C": "SALAH. Diazepam merupakan benzodiazepin untuk ansietas akut atau kejang, bukan terapi definitif jangka panjang untuk gangguan tic.",
+        "D": "SALAH. Sertralin adalah antidepresan golongan SSRI untuk depresi, gangguan cemas, atau OCD, namun tidak mengatasi gangguan tic primer.",
+        "E": "SALAH. Meskipun antipsikotik atipikal seperti risperidon dapat dipakai sebagai alternatif pada layanan rujukan, haloperidol merupakan agen standar klasik dan pilihan yang tersedia di fasilitas kesehatan tingkat pertama (puskesmas) dalam konteks soal ini."
+      }
+    },
+    {
+      "nomor": 39,
+      "bidang": "Umum",
+      "pertanyaan": "Pada sebuah pesta dimana berbagai obat-obatan illegal digunakan, seorang perempuan berusia 24 tahun yang sebelumnya sehat, tiba-tiba tidak sadarkan diri. Pasien langsung dibawa ke IGD RS oleh temannya, tindakan resusitasi dilakukan. Pada waktu masuk, tanda vital menunjukkan suhu 40C, frekuensi napas 36 x/menit, denyut jantung 110x/menit, dan tekanan darah 175/90 mmHg. Pupil dilatasi. Apakah obat yang paling mungkin sebagai penyebab pasien ini?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Etanol",
+        "B": "Heroin",
+        "C": "Mariyuana",
+        "D": "Phencyclidine",
+        "E": "Kokain Soal 37"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien dengan penurunan kesadaran akut disertai hipertermia (40°C), hipertensi (175/90 mmHg), takikardia, takipnea, dan midriasis pasca penggunaan obat ilegal menunjukkan sindrom toksisitas simpatomimetik akibat intoksikasi kokain. Kokain bekerja menghambat reuptake norepinefrin dan dopamin di celah sinaptik sehingga terjadi aktivasi saraf simpatis secara masif. Penatalaksanaan utama meliputi pendinginan agresif, pemberian benzodiazepin untuk agitasi dan pencegahan kejang, serta pengendalian tekanan darah.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Intoksikasi etanol menyebabkan depresi susunan saraf pusat dengan tanda vital cenderung menurun atau normal serta hipotermia, bukan hipertensi dan hipertermia.",
+        "B": "SALAH. Overdosis heroin menimbulkan trias opioid berupa depresi napas, penurunan kesadaran, dan pupil miosis (pinpoint), berlawanan dengan temuan midriasis dan takipnea pada pasien.",
+        "C": "SALAH. Konsumsi mariyuana umumnya hanya menyebabkan takikardia ringan dan injeksi konjungtiva tanpa krisis hipertensi, hipertermia berat, atau koma.",
+        "D": "SALAH. Phencyclidine (PCP) khas menimbulkan nistagmus, perilaku agresif atau disosiatif, sedangkan kombinasi klasik koma dengan hipertermia berat, hipertensi, takipnea, dan midriasis mengarah kuat pada kokain.",
+        "E": "BENAR. Kokain menghambat ambilan kembali katekolamin (dopamin, norepinefrin, serotonin) sehingga memicu sindrom simpatomimetik berat berupa hipertensi, takikardia, takipnea, hipertermia, dan pupil dilatasi."
+      }
+    },
+    {
+      "nomor": 40,
+      "bidang": "Umum",
+      "pertanyaan": "Seorang laki laki berusia 26 tahun datang bersama dengan istrinya ke klinik dokter untuk berkonsultasi mengenai masalah seksualnya. Pasien mengatakan bahwa dirinya sulit mencapai gairah seksual Ketika berhubungan berdua dengan istrinya. Namun, dirinya mengaku bahwa gairah seksualnya akan sangat meningkat apabila saat berhubungan badan dengan istrinya, ia juga melihat istrinya disetubuhi oleh lelaki lain. Apakah diagnosis yang tepat pada pasien ini?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Troilisme",
+        "B": "Voyeurisme",
+        "C": "Masokisme",
+        "D": "Sadisme",
+        "E": "Ekshibisionism Soal 38"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien mengalami peningkatan gairah seksual hanya ketika melihat istrinya disetubuhi oleh laki-laki lain saat berhubungan intim, yang merupakan ciri khas parafilia jenis troilisme. Berbeda dari voyeurisme yang melibatkan pengintipan diam-diam terhadap orang yang tidak sadar diawasi, troilisme melibatkan partisipasi atau pengamatan langsung aktivitas seksual pasangan dengan pihak ketiga atas kesepakatan. Tatalaksana mencakup psikoterapi kognitif-perilaku dan konseling pasangan.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Troilisme adalah gangguan parafilia di mana gairah atau kepuasan seksual individu meningkat ketika melakukan aktivitas seksual sambil melihat pasangannya berhubungan badan dengan orang lain atau melibatkan pihak ketiga.",
+        "B": "SALAH. Voyeurisme adalah kepuasan seksual dengan mengintip orang lain yang tidak menaruh curiga saat sedang telanjang atau berhubungan seksual.",
+        "C": "SALAH. Masokisme seksual adalah pencapaian gairah seksual melalui pengalaman disakiti, diikat, atau dipermalukan oleh pasangan.",
+        "D": "SALAH. Sadisme seksual adalah pencapaian gairah seksual melalui tindakan menyakiti fisik atau psikologis pasangan seksualnya.",
+        "E": "SALAH. Ekshibisionisme adalah dorongan memperoleh kepuasan seksual dengan memamerkan alat kelamin kepada orang asing yang tidak menaruh curiga."
+      }
+    },
+    {
+      "nomor": 41,
+      "bidang": "Forensik, Medikolegal & IKM",
+      "pertanyaan": "Seorang pasien perempuan berusia 22 tahun datang ke puskesmas dengan keluhan sering mengecek pintu rumah walaupun sudah terkunci. Pasien mengaku bahwa keluhan tarsebut sudah dirasakan beberapa tahun yang lalu dan semakin lama semakin dirasakan mengganggu. Pasien juga sering pulang kerumah untuk mengecek kompor apakah sudah mati saat jam kantor, pasien sadar bahwa kebiasaan tersebut mengganggu karena melakukan kegiatan ini berulangulang. Apakah diagnosis yang tepat untuk kasus diatas?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Gangguan obsesif hoarding",
+        "B": "Gangguan obsesif checking",
+        "C": "Gangguan obsesif symmetrical",
+        "D": "Gangguan obsesif intrussive thought",
+        "E": "Gangguan obsesif contamination Soal 39"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Dorongan berulang yang bersifat mengganggu dan disadari tidak rasional untuk mengecek pintu terkunci maupun kompor hingga mengganggu pekerjaan menunjukkan gangguan obsesif kompulsif (OCD) subtipe checking. Pikiran obsesif berupa keraguan patologis memicu ansietas yang diredakan sementara melalui perilaku kompulsif memeriksa objek secara repetitif. Penatalaksanaan lini pertama adalah psikoterapi Exposure and Response Prevention (ERP) yang dapat dikombinasikan dengan antidepresan golongan SSRI.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Gangguan obsesif hoarding ditandai oleh kesulitan membuang dan kebiasaan menimbun barang yang tidak diperlukan, bukan memeriksa berulang kali.",
+        "B": "BENAR. Kebiasaan berulang memeriksa pintu yang sudah terkunci dan kompor secara terus-menerus meski disadari mengganggu dan tidak masuk akal (ego-distonik) merupakan ciri khas gangguan obsesif kompulsif tipe checking.",
+        "C": "SALAH. Gangguan obsesif symmetrical ditandai oleh dorongan menyusun atau menata benda agar simetris dan tepat secara berlebihan.",
+        "D": "SALAH. Gangguan obsesif intrusive thought merujuk pada pikiran berulang yang mengganggu tanpa harus disertai tindakan motorik kompulsif memeriksa pintu atau kompor.",
+        "E": "SALAH. Gangguan obsesif contamination berfokus pada ketakutan berlebihan terhadap kotoran atau kuman yang disertai kompulsi mencuci atau membersihkan berulang."
+      }
+    },
+    {
+      "nomor": 42,
+      "bidang": "Psikiatri",
+      "pertanyaan": "Seorang perempuan berusia 23 tahun datang berobat ke klinik dokter dengan keluhan sering berdebar-debar dan takut mati secara tiba-tiba. Keluhan terkadang disertai dengan nyeri dada dan sesak sampai tercekik. Gejala hilang dan timbul secara mendadak seringkali selama beberapa menit. Keluhan muncul setiap kali pasien keluar rumah sendirian sehingga pasien tidak mau berpergian sendiri keluar rumah. Apakah diagnosis yang tepat pada pasien ini?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Gangguan fobia spesifik",
+        "B": "Gangguan kepribadian dependen",
+        "C": "Gangguan panik tanpa agoraphobia",
+        "D": "Gangguan panik dengan agoraphobia",
+        "E": "Gangguan cemas menyeluruh Soal 40"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Episode berdebar, nyeri dada, rasa tercekik, dan ketakutan mati yang muncul mendadak selama beberapa menit memenuhi kriteria serangan panik. Karena serangan tersebut membuat pasien takut dan menghindari bepergian keluar rumah sendirian, diagnosis yang tepat adalah gangguan panik dengan agorafobia. Tatalaksana lini pertama meliputi terapi perilaku kognitif (CBT) dan farmakoterapi antidepresan golongan SSRI.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Fobia spesifik ditandai ketakutan berlebih terhadap objek atau situasi tertentu yang spesifik (seperti ketinggian atau hewan), bukan serangan panik berulang yang memicu ketakutan keluar rumah sendirian.",
+        "B": "SALAH. Gangguan kepribadian dependen ditandai oleh pola menetap ketidakmampuan mengambil keputusan sehari-hari tanpa saran dan persetujuan orang lain, bukan serangan panik mendadak.",
+        "C": "SALAH. Gangguan panik tanpa agorafobia tidak disertai perilaku menghindar dari tempat terbuka atau keengganan keluar rumah sendirian.",
+        "D": "BENAR. Serangan panik mendadak berulang (berdebar, nyeri dada, sesak, takut mati) yang diikuti ketakutan dan penghindaran untuk pergi keluar rumah sendirian merupakan diagnosis gangguan panik dengan agorafobia.",
+        "E": "SALAH. Gangguan cemas menyeluruh ditandai rasa khawatir persisten hampir setiap hari minimal 6 bulan, bukan episode serangan panik akut yang berlangsung beberapa menit."
+      }
+    },
+    {
+      "nomor": 43,
+      "bidang": "Umum",
+      "pertanyaan": "Seorang perempuan berusia 25 tahun merupakan seorang atlet basket terbaik datang ke klinik dokter untuk melakukan konseling. Ketika ditanya mengenai riwayat masa kecilnya ternyata diketahui bahwa saat kecil pasien sering ditegur oleh orang tua dan gurunya karena sering melempar barang ke orang lain, bahkan sampai menyebabkan temannya terluka. Namun pada saat dewasa hal tersebut justru membuatnya semakin termotivasi untuk menggunakan keahliannya melempar tersebut. Apakah mekanisme pertahanan terjadap stress yang dilakukan oleh pasien?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Sublimasi",
+        "B": "Proyeksi",
+        "C": "Splitting",
+        "D": "Fantasi",
+        "E": "Reaksi formasi Soal 41"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien mengubah kebiasaan masa kecilnya yang agresif dalam melempar barang menjadi keterampilan produktif sebagai atlet basket berprestasi. Proses penyaluran dorongan agresif atau impuls yang tidak diterima secara sosial menjadi prestasi atau aktivitas yang konstruktif dan diterima masyarakat disebut sublimasi. Sublimasi termasuk mekanisme pertahanan ego tingkat matur yang adaptif.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Sublimasi adalah mekanisme pertahanan ego matur berupa penyaluran impuls agresif atau dorongan yang tidak dapat diterima secara sosial (melempar barang hingga melukai teman) ke dalam aktivitas yang diterima dan bernilai positif (atlet basket).",
+        "B": "SALAH. Proyeksi adalah mekanisme pertahanan imatur dengan melemparkan impuls atau kesalahan diri sendiri yang tidak dapat diterima kepada orang lain.",
+        "C": "SALAH. Splitting adalah mekanisme pertahanan imatur berupa penilaian ekstrem terhadap seseorang atau situasi sebagai sepenuhnya baik atau sepenuhnya buruk.",
+        "D": "SALAH. Fantasi adalah mekanisme pertahanan dengan menarik diri dari realitas ke dalam khayalan untuk memuaskan keinginan yang tidak terpenuhi.",
+        "E": "SALAH. Reaksi formasi adalah mekanisme pertahanan neurotik dengan menampilkan sikap atau perilaku yang berlawanan secara ekstrem dari impuls aslinya."
+      }
+    },
+    {
+      "nomor": 44,
+      "bidang": "Kesehatan Anak (Pediatri)",
+      "pertanyaan": "Seorang anak perempuan berusia 9 tahun dibawa ibunya berobat ke klinik dokter karena mengeluh sakit perut dan muntah-muntah sejak 1 hari lalu. Ibu pasien mengaku bahwa sejak 2 tahun lalu, pasien sering makan rambut, kertas, tanah liat, batu bata dan serpihan sekrup. Pasien sangat senang mengonsumsi benda tersebut. Ibu pasien mangatakan bahwa tidak ada riwayat stressor psikis sebelumnya pada pasien. Apakah kemungkinan etiologi gangguan yang terjadi pada pasien?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Defisiensi vitamin C",
+        "B": "Defisiensi Besi",
+        "C": "Defisiensi kalsium",
+        "D": "Defisiensi protein",
+        "E": "Defisiensi magnesium Soal 42"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Anak yang gemar mengonsumsi benda-benda non-makanan seperti rambut, kertas, tanah liat, dan batu bata selama 2 tahun tanpa gangguan psikis mendasari diagnosis gangguan pika (pica), yang kini datang dengan komplikasi nyeri perut dan muntah (dicurigai bezoar atau obstruksi). Secara organik, etiologi paling sering yang mendasari pika adalah defisiensi mikronutrien, terutama defisiensi besi (sering disertai anemia) dan zink. Tatalaksana meliputi pemeriksaan kadar besi/darah lengkap, koreksi defisiensi besi, evaluasi bedah bila terjadi obstruksi saluran cerna, serta modifikasi perilaku.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Defisiensi vitamin C menyebabkan skurvi (perdarahan gusi, petekie, gangguan penyembuhan luka) dan bukan etiologi klasik gangguan makan pika.",
+        "B": "BENAR. Kebiasaan mengonsumsi bahan non-nutritif secara persisten selama minimal 1 bulan (pika) pada anak sangat berkaitan dengan defisiensi zat besi (atau zink) dan anemia defisiensi besi.",
+        "C": "SALAH. Defisiensi kalsium menyebabkan tetani, kejang, atau rakitis pada anak, bukan perilaku memakan rambut, tanah liat, atau batu bata.",
+        "D": "SALAH. Defisiensi protein bermanifestasi sebagai malnutrisi energi-protein (kwashiorkor) dengan edema dan hipoalbuminemia, bukan pika.",
+        "E": "SALAH. Defisiensi magnesium menimbulkan gejala neuromuskular seperti tremor, tetani, atau aritmia, bukan etiologi utama pika."
+      }
+    },
+    {
+      "nomor": 45,
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang laki-laki berusia 21 tahun diantar oleh ibunya ke IGD RS karena mengalami kejang beberapa menit yang lalu. Sebelum kejang, ibu pasien mengatakan bahwa pasien sangat sensitif dan sering marah-marah. Ibu pasien tahu bahwa sebelumnya pasien mengkonsumsi kokain yang diberikan temannya untuk menghibur karena ia putus cinta ditinggal pacarnya. Apa tatalaksana yang paling tepat untuk kondisi pasien saat ini?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Epinefrin",
+        "B": "Diazepam",
+        "C": "Chlorpromazine",
+        "D": "Amitriptilin",
+        "E": "Metadone Soal 43"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Kejang dan agitasi yang terjadi setelah konsumsi kokain disebabkan oleh eksitotoksisitas sistem saraf pusat dan blokade reuptake katekolamin yang memicu hiperaktivitas simpatis berat. Lini pertama untuk mengatasi kejang maupun agitasi akibat intoksikasi kokain adalah pemberian benzodiazepin seperti diazepam intravena. Penanganan suportif tambahan meliputi pemantauan kardiorespirasi, pendinginan bila ada hipertermia, serta menghindari obat penyekat beta nonselektif murni atau agen yang menurunkan ambang kejang.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Pemberian epinefrin akan memperparah aktivasi reseptor adrenergik akibat kokain dan memicu vasokonstriksi koroner serta aritmia fatal.",
+        "B": "BENAR. Benzodiazepin seperti diazepam merupakan terapi lini pertama untuk menghentikan kejang, agitasi, serta meredakan hiperaktivitas simpatis pada intoksikasi kokain.",
+        "C": "SALAH. Chlorpromazine merupakan antipsikotik tipikal yang dapat menurunkan ambang kejang dan memperburuk toksisitas intoksikasi kokain.",
+        "D": "SALAH. Amitriptilin adalah antidepresan trisiklik yang menurunkan ambang kejang serta meningkatkan risiko aritmia dan toksisitas kardiovaskular bila diberikan bersama kokain.",
+        "E": "SALAH. Metadon adalah agonis opioid yang digunakan untuk terapi ketergantungan atau putus zat opioid, tidak berperan pada kejang akibat kokain."
+      }
+    },
+    {
+      "nomor": 46,
+      "bidang": "Psikiatri",
+      "pertanyaan": "Seorang laki-laki berusia 35 tahun dibawa keluarganya ke puskesmas dengan keluhan dada kadang berdebar sejak 6 bulan lalu. Keluhan disertai dengan pusing, kedua telapak tangan berkeringat, dan cemas. Keluhan hampir dirasakan setiap hari sehingga mengganggu pekerjaan dan aktivitas setiap hari. Pasien mengatakan bahwa dirinya takut terkena musibah di masa depan. Riwayat konsumsi zat tertentu disangkal. Pemeriksaan fisik dan penunjang dalam batas normal. Apakah diagnosis yang tepat pada pasien ini?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Gangguan kepribadian ambang",
+        "B": "Gangguan panik",
+        "C": "Fobia spesifik",
+        "D": "Agorafobia dengan gangguan panik",
+        "E": "Generalized anxiety disorder Soal 44"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Kecemasan kronis selama 6 bulan yang dirasakan hampir setiap hari berupa kekhawatiran berlebihan akan musibah di masa depan (free-floating anxiety) disertai keluhan otonom (berdebar, pusing, berkeringat) merupakan ciri khas Generalized Anxiety Disorder (GAD). Kondisi ini mengganggu fungsi pekerjaan pasien dan tidak disebabkan oleh penggunaan zat maupun penyakit organik. Tatalaksana utama mencakup psikoterapi (CBT) dan farmakoterapi lini pertama golongan SSRI atau SNRI.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Gangguan kepribadian ambang ditandai oleh pola ketidakstabilan hubungan interpersonal, citra diri, impulsivitas, dan perilaku menyakiti diri, bukan kecemasan somatik terhadap musibah masa depan.",
+        "B": "SALAH. Gangguan panik bermanifestasi sebagai serangan kecemasan mendadak yang memuncak dalam hitungan menit, bukan keluhan cemas konstan hampir setiap hari selama 6 bulan.",
+        "C": "SALAH. Fobia spesifik berupa ketakutan berlebih hanya saat berhadapan atau membayangkan objek maupun situasi tertentu.",
+        "D": "SALAH. Agorafobia dengan gangguan panik ditandai ketakutan berada di tempat ramai/terbuka atau keluar rumah sendirian karena khawatir mengalami serangan panik.",
+        "E": "BENAR. Rasa cemas yang mengambang (khawatir terkena musibah di masa depan), berlangsung hampir setiap hari minimal 6 bulan, disertai gejala otonom seperti berdebar dan telapak tangan berkeringat tanpa kelainan organik merupakan kriteria gangguan cemas menyeluruh (GAD)."
+      }
+    },
+    {
+      "nomor": 47,
+      "bidang": "Psikiatri",
+      "pertanyaan": "Seorang laki-laki berusia 31 tahun datang ke klinik dokter dengan keluhan nyeri dada dan otot sering kaku. Keluhan ini sering muncul sejak 3 bulan terakhir dan memberat setiap pasien teringat pekerjaan kantor. 4 bulan yang lalu pasien dipindah tugaskan dari kantor tempat sebelumnya ia bekerja. Pasien merasa cukup tertekan dengan tuntutan kerja yang besar di tempat barunya. Apakah diagnosis yang tepat pada pasien?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Gangguan disosiatif",
+        "B": "Gangguan penyesuaian",
+        "C": "Gangguan campuran cemas dan depresi",
+        "D": "Reaksi stress akut",
+        "E": "Gangguan somatisasi Soal 45"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Keluhan nyeri dada dan ketegangan otot selama 3 bulan terakhir yang memberat saat teringat pekerjaan setelah mengalami pemindahtugasan 4 bulan lalu mengarah pada gangguan penyesuaian (adjustment disorder). Gangguan ini muncul dalam waktu 1-3 bulan setelah adanya stresor psikososial yang teridentifikasi (perubahan tuntutan kerja) dan menimbulkan distres atau hendaya bermakna. Penatalaksanaan utamanya adalah psikoterapi suportif atau terapi kognitif-perilaku untuk membantu adaptasi terhadap stresor.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Gangguan disosiatif ditandai oleh terputusnya integrasi kesadaran, memori, identitas, atau persepsi tanpa dipicu langsung sebagai respons somatik kronis terhadap mutasi kerja.",
+        "B": "BENAR. Gejala fisik dan tekanan psikologis yang muncul sejak 3 bulan terakhir (dalam kurun waktu 3 bulan setelah stresor psikososial jelas berupa pemindahtugasan kerja 4 bulan lalu) sesuai dengan diagnosis gangguan penyesuaian.",
+        "C": "SALAH. Gangguan campuran cemas dan depresi ditegakkan bila gejala cemas dan afek depresif sama-sama menonjol tanpa dipicu stresor spesifik sebagai faktor etiologi utama yang mendasari klasifikasi sindrom.",
+        "D": "SALAH. Reaksi stres akut terjadi segera setelah peristiwa traumatik luar biasa dan berlangsung singkat mulai dari beberapa jam hingga maksimal 1 bulan.",
+        "E": "SALAH. Gangguan somatisasi memerlukan riwayat keluhan fisik multipel pada berbagai sistem organ yang berlangsung kronis (minimal 2 tahun), bukan keluhan terbatas yang jelas dipicu stresor pekerjaan baru."
+      }
+    },
+    {
+      "nomor": 48,
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang wanita berusia 53 tahun datang ke puskesmas dengan keluhan gangguan tidur dalam beberapa minggu yang lalu karena setiap mendengar suara keras, pasien selalu terbayang kecelakaan yang dialaminya 2 minggu yang lalu. Pada kecelakaan itu anak dan istrinya meninggal di tempat. Hal tersebut membuat pasien sering merasa sedih dan tidak berminat melakukan hal-hal yang dulunya menyenangkan baginya. Apakah tatalaksana yang tepat diberikan pada pasien?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Benzodiazepine",
+        "B": "Anti depressan SSRI",
+        "C": "Mood stabilizer",
+        "D": "Anti depresan trisiklik",
+        "E": "Anti psikotik Soal 46"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien mengalami gejala intrusif berulang (terbayang kecelakaan saat mendengar suara keras), gangguan tidur, serta suasana perasaan sedih dan hilangnya minat selama beberapa minggu pascatrauma kecelakaan berat 2 minggu lalu (spektrum gangguan stres akut dengan gejala depresif). Bila keluhan menetap di atas 1 bulan akan memenuhi kriteria PTSD. Farmakoterapi lini pertama yang aman dan efektif untuk mengatasi gejala pascatrauma beserta komponen depresinya adalah antidepresan golongan SSRI, yang dikombinasikan dengan psikoterapi berbasis trauma.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Benzodiazepin tidak direkomendasikan sebagai terapi utama pada gangguan akibat trauma akut maupun PTSD karena tidak memperbaiki gejala inti dan dapat mengganggu proses pemrosesan trauma serta berisiko ketergantungan.",
+        "B": "BENAR. Antidepresan golongan SSRI merupakan farmakoterapi lini pertama pada gangguan stres terkait trauma dengan gejala intrusif (flashback), gangguan tidur, serta gejala afek depresif dan anhedonia.",
+        "C": "SALAH. Mood stabilizer digunakan untuk gangguan bipolar atau gangguan skizoafektif tipe manik, bukan sebagai terapi utama trauma psikologis dan kesedihan pasca kecelakaan.",
+        "D": "SALAH. Antidepresan trisiklik memiliki profil efek samping antikolinergik dan kardiovaskular lebih tinggi pada pasien usia 53 tahun sehingga bukan pilihan lini pertama dibanding SSRI.",
+        "E": "SALAH. Antipsikotik diindikasikan pada gangguan psikotik dengan waham atau halusinasi nyata, bukan untuk flashback dan gejala depresi pascatrauma."
+      }
+    },
+    {
+      "nomor": 49,
+      "bidang": "Psikiatri",
+      "pertanyaan": "Seorang laki-laki berusia 18 tahun datang ke dokter diantar orang tuanya dengan keluhan sering sedih tanpa alasan jelas. Ketika ditanya pasien juga tidak tahu mengapa selalu merasakan rasa sedih yang berkepanjangan. Pasien mengaku bahwa dirinya susah Bahagia. Keluhan ini sudah berlangsung selama 2 tahun, namun pasien masih bisa menjalankan aktivitasnya sebagai seorang mahasiswa. Apakah kemungkinana diagnosis pada pasien?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Gangguan cemas menyeluruh",
+        "B": "Distimia",
+        "C": "Depresi berat tanpa gejala psikotik",
+        "D": "Siklotimia",
+        "E": "Gangguan campuran cemas depresi Soal 47"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien mengeluhkan rasa sedih dan sulit merasa bahagia yang menetap selama 2 tahun namun masih dapat menjalankan aktivitasnya sebagai mahasiswa, yang merupakan gambaran klasik distimia (persistent depressive disorder). Berbeda dengan depresi mayor, gejala pada distimia bersifat kronis (minimal 2 tahun) dengan intensitas lebih ringan dan tidak melumpuhkan fungsi dasar penderita sepenuhnya. Penatalaksanaan meliputi kombinasi psikoterapi (CBT atau terapi interpersonal) dan antidepresan golongan SSRI.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Gangguan cemas menyeluruh didominasi oleh kekhawatiran berlebihan yang menetap tentang berbagai peristiwa, bukan suasana perasaan sedih kronis.",
+        "B": "BENAR. Afek depresif atau rasa sedih berkepanjangan selama minimal 2 tahun dengan intensitas lebih ringan sehingga pasien masih mampu menjalankan aktivitas kuliahnya sesuai dengan diagnosis distimia (gangguan depresi persisten).",
+        "C": "SALAH. Episode depresi berat ditandai oleh gejala yang berat dan menyebabkan hendaya nyata dalam fungsi akademik atau sosial sehari-hari, serta cukup ditegakkan dalam durasi minimal 2 minggu.",
+        "D": "SALAH. Siklotimia ditandai oleh fluktuasi kronis antara periode gejala hipomanik ringan dan periode gejala depresif ringan selama minimal 2 tahun, bukan sedih menetap saja.",
+        "E": "SALAH. Gangguan campuran cemas dan depresi melibatkan gejala kecemasan dan depresi yang sama-sama muncul secara seimbang tanpa memenuhi kriteria penuh gangguan depresi kronis seperti distimia."
+      }
+    },
+    {
+      "nomor": 50,
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Ny. Y 27 tahun G2P1A0 hamil 15 minggu datang ke puskesmas untuk memeriksa kehamilannya. Pasien belum pernah melakukan USG. Pada pemeriksaan leopold didapatkan TFU lebih besar dibandingkan usia kehamilannya, teraba dua ballottement, dan terdengar 2 DJJ yang jelas. Apa yang bukan menjadi komplikasi ibu pada kasus tersebut …",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Perdarahan post partum",
+        "B": "Polihidramnion",
+        "C": "Anemia",
+        "D": "Twin to twin transfusion syndrome",
+        "E": "Preeklampsia Soal 48"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Tinggi fundus uteri yang lebih besar dari usia kehamilan disertai terabanya dua ballottement dan terdengarnya dua denyut jantung janin menandakan kehamilan ganda (gemelli). Kehamilan kembar meningkatkan risiko berbagai komplikasi maternal seperti anemia, polihidramnion, preeklampsia, dan perdarahan postpartum akibat atonia uteri. Sebaliknya, twin-to-twin transfusion syndrome (TTTS) adalah komplikasi spesifik pada janin kembar monokorionik akibat ketidakseimbangan aliran darah melalui anastomosis pembuluh darah plasenta.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Perdarahan postpartum merupakan komplikasi ibu akibat overdistensi uterus pada kehamilan ganda yang memicu atonia uteri pascapersalinan.",
+        "B": "SALAH. Polihidramnion sering menyertai kehamilan ganda dan meningkatkan distensi uterus serta risiko komplikasi obstetrik pada ibu.",
+        "C": "SALAH. Anemia pada ibu sering terjadi pada kehamilan kembar karena peningkatan kebutuhan zat besi, asam folat, dan ekspansi volume plasma yang lebih besar.",
+        "D": "BENAR. Twin-to-twin transfusion syndrome (TTTS) merupakan komplikasi pada janin akibat anastomosis vaskular plasenta pada kehamilan ganda monokorionik, bukan komplikasi langsung pada ibu.",
+        "E": "SALAH. Preeklampsia merupakan komplikasi maternal yang risikonya meningkat signifikan pada kehamilan ganda akibat massa plasenta yang lebih besar."
+      }
+    },
+    {
+      "nomor": 51,
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Ny. S 27 tahun G2P1A0 hamil 36 minggu, pasien mengaku hamil kembar. Ia datang ke poliklnik untuk memeriksa kehamilannya. Pasien belum merakan mulas-mulas dan menyangkal keluarnya air-air dan lender bercampur darah. Pemeriksaan TTV ibu dbn. Bagian terbawah janin pertama teraba bulat, keras, melenting. Sedangkan janin kedua teraba bulat, lunak, kurang melenting. TBJ janin pertama lebih besar dibandingkan anak kedua. DJJ 145x/m dan 149x/m. Pasien bertanya apakah memungknkan jika ia melahirkan pervaginam. Edukasi yang tepat adalah …",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Pasien dapat direncanakan persalinan pervaginam sembari menunggu kehamilan cukup bulan dan tanda-tanda persalinan muncul",
+        "B": "Pasien dapat direncanakan persalinan pervaginam dengan bantuan putaran paksi luar",
+        "C": "Dianjurkan untuk SC elektif",
+        "D": "Pasien dapat direncanakan persalinan pervaginam dengan bantuan ekstraksi forcep",
+        "E": "Pasien dapat direncanakan persalinan pervaginam dengan induksi Soal UKMPPD Batch Mei 2023 Soal 49"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien mengalami kehamilan ganda (gemelli) usia 36 minggu dengan janin pertama presentasi kepala dan taksiran berat janin (TBJ) lebih besar daripada janin kedua yang presentasi bokong. Pada kombinasi presentasi kepala-bokong tanpa risiko interlocking dan dengan TBJ janin pertama lebih besar, persalinan pervaginam aman direncanakan. Karena belum memasuki usia cukup bulan dan belum ada tanda inpartu maupun gawat janin, edukasi yang tepat adalah observasi hingga aterm dan menunggu onset persalinan spontan.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Pada kehamilan kembar dengan janin pertama presentasi kepala dan taksiran berat janin lebih besar dari janin kedua, persalinan pervaginam dapat direncanakan sambil menunggu usia kehamilan cukup bulan dan munculnya tanda inpartu.",
+        "B": "SALAH. Putaran paksi luar adalah fase fisiologis spontan mekanisme persalinan kepala, bukan indikasi intervensi rencana persalinan utama pada kasus ini.",
+        "C": "SALAH. Seksio sesarea elektif pada kehamilan kembar diindikasikan bila janin pertama bukan presentasi kepala, kehamilan monoamniotik, atau terdapat kontraindikasi obstetri lain.",
+        "D": "SALAH. Ekstraksi forseps hanya dilakukan sebagai tindakan operatif pervaginam bila terdapat indikasi kala II lama atau gawat janin saat pembukaan lengkap.",
+        "E": "SALAH. Induksi persalinan belum diperlukan pada usia kehamilan 36 minggu karena belum cukup bulan dan tidak ada indikasi terminasi segera pada ibu maupun janin."
+      }
+    },
+    {
+      "nomor": 52,
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Ny. Y, 30 tahun, G3P2A0 hamil 36 minggu datang ke IGD dengan keluhan perut mulas. Pada pemeriksaan fisik TTV dalam batas normal. Leopold 1 teraba bulat, keras, melenting. Leopold 2 teraba tahanan memanjang di sisi kiri ibu dengan bagian kecil jani di sisi kanan ibu. Leopold 3 teraba bulat, lunak, kurang melenting. Pemeriksaan dalam didapatkan ketuban (+), teraba tali pusat berdenyut. Diagnosis sesuai kasus tersebut adalah …",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Presentasi kepala dengan tali pusat menumbung",
+        "B": "Presentasi bokong dengan tali pusat terkemuka",
+        "C": "Presentasi bokong dengan occult prolapse",
+        "D": "Presentasi bokong dengan tali pusat menumbung",
+        "E": "Presentasi kepala dengan tali pusat terkemuka Soal UKMPPD Batch Mei 2023 Soal 50"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pemeriksaan Leopold menunjukkan kepala berada di fundus (Leopold 1), punggung di kiri (Leopold 2), dan bokong di segmen bawah rahim (Leopold 3), sehingga diagnosis presentasinya adalah presentasi bokong. Pemeriksaan dalam menemukan tali pusat berdenyut di depan bagian terbawah janin dengan selaput ketuban yang masih utuh, yang disebut tali pusat terkemuka (cord presentation). Tata laksana awal meliputi posisi knee-chest atau Trendelenburg untuk mengurangi penekanan tali pusat serta persiapan seksio sesarea bila kondisi tidak memungkinkan untuk partus pervaginam aman.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Presentasi kepala berarti kepala berada di segmen bawah rahim, sedangkan pada kasus ini bagian terbawah janin adalah bokong dan selaput ketuban masih utuh.",
+        "B": "BENAR. Leopold 3 teraba bagian bulat lunak kurang melenting menunjukkan presentasi bokong, dan terabanya tali pusat berdenyut dengan ketuban masih utuh merupakan definisi tali pusat terkemuka.",
+        "C": "SALAH. Occult prolapse adalah kondisi tali pusat turun berada di samping bagian terbawah janin sehingga tidak teraba di depan presentasi saat pemeriksaan dalam.",
+        "D": "SALAH. Tali pusat menumbung terjadi apabila tali pusat teraba melewati bagian terbawah janin disertai selaput ketuban yang sudah pecah.",
+        "E": "SALAH. Meskipun tali pusat terkemuka sesuai dengan kondisi ketuban masih utuh, letak janin pada kasus ini adalah presentasi bokong, bukan presentasi kepala."
+      }
+    },
+    {
+      "nomor": 53,
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang dokter merasa nyeri kepala hebat. Dokter tersebut menduga keluhan migrainnya sedang kambuh. Dokter tersebut meminum obat dan tetap pergi ke tempat praktek untuk menemui pasien yang telah membuat janji di hari-hari sebelumnya. Saat praktek, dokter hendak menyuntik pasien. Namun karena sakit kepala, dokter tidak dapat berkonsentrasi dengan baik dan hampir salah menyuktikkan obat ke pasien. Dokter menyadari obat yang hendak disuntikkan salah sehingga tidak jadi menyuntik dan segera mengganti dengan obat yang benar. Apa insiden keselamatan pasien pada kasus tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Kejadian nyaris cedera",
+        "B": "Kejadian tidak diharapkan",
+        "C": "Kejadian potensi cedera",
+        "D": "Kejadian tidak cedera",
+        "E": "Kejadian sentinel - Soal 5"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Dokter hampir menyuntikkan obat yang keliru akibat penurunan konsentrasi, tetapi segera menyadarinya sebelum penyuntikan dilakukan sehingga obat belum sempat masuk ke tubuh pasien. Berdasarkan klasifikasi insiden keselamatan pasien, peristiwa kesalahan yang berhasil dicegah sebelum mencapai pasien disebut Kejadian Nyaris Cedera (KNC/near miss). Pelaporan KNC penting untuk evaluasi sistem kerja dan pencegahan terulangnya risiko kesalahan di fasilitas pelayanan kesehatan.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Kejadian nyaris cedera (KNC) adalah insiden keselamatan pasien yang belum sampai terpapar ke pasien karena kesalahan berhasil dicegah sebelum obat disuntikkan.",
+        "B": "SALAH. Kejadian tidak diharapkan (KTD) adalah insiden yang sudah terpapar ke pasien dan menimbulkan cedera atau dampak merugikan bagi pasien.",
+        "C": "SALAH. Kondisi potensial cedera (KPC) merupakan keadaan atau faktor risiko yang berpotensi menimbulkan cedera, namun belum terjadi insiden kesalahan tindakan.",
+        "D": "SALAH. Kejadian tidak cedera (KTC) terjadi apabila obat yang salah sudah terlanjur disuntikkan atau terpapar ke pasien, tetapi tidak menimbulkan cedera.",
+        "E": "SALAH. Kejadian sentinel adalah kejadian tidak diharapkan yang mengakibatkan kematian, cedera permanen, atau cedera berat yang memerlukan intervensi penyelamatan nyawa."
+      }
+    },
+    {
+      "nomor": 54,
+      "bidang": "Pulmonologi & Respirasi",
+      "pertanyaan": "Sekelompok dokter paru dan rehabilitasi medik menyusun program rehabilitasi untuk pasien-pasien PPOK. Kegiatan tersebut terdiri dari program fisioterapi dan modifikasi gaya hidup yang ditujukan untuk pasien PPOK agar dapat memaksimalkan fungsi parunya. Apa tingkat pencegahan yang dilakukan dokter pada kasus di atas?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Health promotion",
+        "B": "Specific protection",
+        "C": "Early diagnosis and prompt treatment",
+        "D": "Disability limitation",
+        "E": "Rehabilitation - Soal 6"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Tingkat pencegahan menurut Leavell dan Clark dibagi menjadi lima tahap, dengan tahap kelima adalah rehabilitasi (tertiary prevention). Program fisioterapi dan modifikasi gaya hidup pada pasien penyakit paru obstruktif kronis (PPOK) yang sudah terdiagnosis dirancang khusus untuk mengoptimalkan kapasitas fungsional paru yang tersisa dan meningkatkan kualitas hidup. Intervensi ini merupakan wujud nyata pencegahan tersier berupa rehabilitasi medik.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Health promotion ditujukan bagi individu atau populasi sehat untuk meningkatkan derajat kesehatan umum sebelum penyakit muncul.",
+        "B": "SALAH. Specific protection merupakan upaya pencegahan khusus terhadap penyakit tertentu pada orang sehat, seperti vaksinasi atau penggunaan alat pelindung diri.",
+        "C": "SALAH. Early diagnosis and prompt treatment bertujuan mendeteksi penyakit sedini mungkin melalui skrining dan memberikan terapi segera agar penyakit tidak berlanjut.",
+        "D": "SALAH. Disability limitation berfokus mencegah komplikasi atau perburukan kecacatan lebih lanjut pada fase penyakit akut atau progresif melalui terapi adekuat.",
+        "E": "BENAR. Rehabilitation bertujuan memulihkan serta memaksimalkan fungsi organ dan kualitas hidup yang tersisa pada pasien penyakit kronis seperti PPOK melalui fisioterapi dan modifikasi gaya hidup."
+      }
+    },
+    {
+      "nomor": 55,
+      "bidang": "Umum",
+      "pertanyaan": "Seorang pasien laki-laki berusia 70 tahun, menjalani tindakan operasi pengangkatan tumor pada kulit di sebuah rumah sakit tipe D. Setelah dilakukan operasi, dokter meminta agar tumor dapat dilakukan pemeriksaan histopatologi. Di rumah sakit tersebut tidak terdapat fasilitas pemeriksaan histopatologi, sehingga spesimen tumor harus dikirimkan ke rumah sakit tipe B untuk diperiksa. Termasuk dalam rujukan apakah kasus tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Rujukan logistik",
+        "B": "Rujukan operasional",
+        "C": "Rujukan pengetahuan",
+        "D": "Rujukan tenaga",
+        "E": "Rujukan spesimen - Soal 7"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Dalam sistem rujukan kesehatan di Indonesia, rujukan medis mencakup rujukan pasien, rujukan spesimen atau bahan pemeriksaan laboratorium, dan rujukan ilmu pengetahuan. Pengiriman sampel jaringan tumor kulit pascaoperasi dari rumah sakit tipe D ke rumah sakit tipe B karena keterbatasan fasilitas patologi anatomi merupakan contoh rujukan spesimen. Langkah ini memastikan diagnosis histopatologi ditegakkan secara akurat tanpa harus memindahkan pasien pascaoperasi.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Rujukan logistik merujuk pada pengiriman atau pemenuhan sarana, prasarana, alat kesehatan, atau obat-obatan antarfasilitas kesehatan.",
+        "B": "SALAH. Rujukan operasional adalah pelimpahan tanggung jawab manajerial atau pelaksanaan program kesehatan masyarakat kepada institusi yang lebih berwenang.",
+        "C": "SALAH. Rujukan pengetahuan berkaitan dengan konsultasi medis atau pengiriman tenaga ahli untuk membimbing dan meningkatkan kompetensi fasilitas perujuk.",
+        "D": "SALAH. Rujukan tenaga adalah pengiriman atau pendatangan sumber daya manusia kesehatan untuk membantu pelayanan di fasilitas yang kekurangan tenaga.",
+        "E": "BENAR. Rujukan spesimen merupakan bentuk rujukan medis berupa pengiriman bahan pemeriksaan penunjang seperti jaringan tumor ke fasilitas dengan laboratorium histopatologi yang memadai."
+      }
+    },
+    {
+      "nomor": 56,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Sebuah Posyandu di sebuah desa memiliki 4 orang kader. Kegiatan posyandu dilakukan dilakukan setiap 3 bulan sekali. Saat ini kegiatan posyandu terbatas pada penimbangan saja. Desa belum dapat mendukung segi pendanaan posyandu karena dana masih dialihkan untuk kepentingan desa yang lain. Apa tipe posyandu tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Posyandu pratama",
+        "B": "Posyandu paripurna",
+        "C": "Posyandu madya",
+        "D": "Posyandu purnama",
+        "E": "Posyandu mandiri - Soal 8"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Tingkat perkembangan Posyandu diklasifikasikan berdasarkan frekuensi kegiatan, jumlah kader, cakupan 5 program utama, program tambahan, dan kemandirian dana sehat. Posyandu pada kasus ini hanya memiliki 4 kader (kurang dari 5), menyelenggarakan kegiatan setiap 3 bulan sekali, hanya terbatas pada penimbangan, dan belum memiliki dukungan pendanaan desa. Seluruh indikator tersebut memenuhi kriteria strata Posyandu pratama, sehingga memerlukan pembinaan kader dan peningkatan frekuensi kegiatan.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Posyandu pratama ditandai oleh pelaksanaan kegiatan yang belum rutin setiap bulan, jumlah kader kurang dari 5 orang, cakupan program masih terbatas, dan belum adanya dukungan dana sehat.",
+        "B": "SALAH. Posyandu paripurna tidak termasuk dalam empat strata resmi tingkat perkembangan posyandu di Indonesia (pratama, madya, purnama, mandiri).",
+        "C": "SALAH. Posyandu madya sudah melaksanakan kegiatan rutin lebih dari 8 kali per tahun dengan minimal 5 kader, meskipun cakupan program utamanya masih di bawah 50%.",
+        "D": "SALAH. Posyandu purnama memiliki kegiatan lebih dari 8 kali per tahun, minimal 5 kader, cakupan program utama >= 50%, program tambahan, dan dana sehat di bawah 50% KK.",
+        "E": "SALAH. Posyandu mandiri merupakan tingkat tertinggi dengan kegiatan rutin bulanan, minimal 5 kader, cakupan >= 50%, program tambahan, serta dukungan dana sehat >= 50% KK."
+      }
+    },
+    {
+      "nomor": 57,
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Seorang dokter melakukan penelitian mengenai efek obat antivirus baru untuk penanganan hepatitis C. Dokter menginginkan jumlah sampel sebesar 50, dengan 25 akan diberikan antivirus baru dan 25 akan diberikan antivirus lama. Dokter kemudian mengambil sampel dari pasien hepatitis yang datang ke poli hingga jumlah sampel pada masing-masing kelompok terpenuhi. Apa teknik sampling yang dilakukan oleh dokter tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Simple random sampling",
+        "B": "Stratified random sampling",
+        "C": "Snow ball sampling",
+        "D": "Quota sampling",
+        "E": "Convenience sampling - Soal 9"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Peneliti menetapkan jumlah target sampel sebanyak 25 pasien pada kelompok antivirus baru dan 25 pasien pada kelompok antivirus lama, kemudian merekrut pasien hepatitis C yang datang ke poli hingga jatah tiap kelompok terpenuhi. Metode ini termasuk non-probability sampling jenis quota sampling karena perekrutan tidak dilakukan secara acak melainkan berhenti setelah kuota masing-masing kelompok tercapai. Teknik ini praktis untuk penelitian klinis di poliklinik, meski memiliki keterbatasan dalam generalisasi statistik dibanding randomisasi.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Simple random sampling dilakukan dengan memilih sampel secara acak sederhana sehingga setiap anggota populasi memiliki peluang yang sama untuk terpilih.",
+        "B": "SALAH. Stratified random sampling membagi populasi ke dalam strata tertentu terlebih dahulu sebelum melakukan pengambilan sampel secara acak di tiap strata.",
+        "C": "SALAH. Snowball sampling digunakan pada populasi sulit dijangkau dengan cara meminta responden awal merekomendasikan calon responden berikutnya.",
+        "D": "BENAR. Quota sampling adalah teknik pengambilan sampel non-probabilitas dengan menetapkan jumlah target (kuota) per kelompok terlebih dahulu lalu merekrut subjek yang datang hingga kuota masing-masing kelompok terpenuhi.",
+        "E": "SALAH. Convenience sampling mengambil sampel berdasarkan ketersediaan dan kemudahan akses peneliti tanpa menetapkan target jumlah berimbang pada tiap subkelompok perlakuan."
+      }
+    },
+    {
+      "nomor": 58,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang perempuan berusia 30 tahun baru saja terdampak PHK dari tempatnya bekerja. Setelah mencari pekerjaan yang baru selama 7 bulan, ia tidak kunjung mendapatkan pekerjaan baru. Ia merupakan anggota JKN. Karena kondisi finansialnya, ia tidak mampu membayar iuran BPJS. Berapa iuran yang wajib dibayarkan perempuan tersebut pada kasus diatas?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "5% dari gaji sebelumnya",
+        "B": "Iuran dibayarkan oleh pemerintah",
+        "C": "150.000",
+        "D": "100.000",
+        "E": "35.000 - Soal 10"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Sesuai ketentuan JKN (Perpres No. 82 Tahun 2018), pekerja penerima upah yang mengalami pemutusan hubungan kerja (PHK) tetap memperoleh manfaat jaminan kesehatan paling lama 6 bulan sejak di-PHK tanpa membayar iuran. Pada kasus ini pasien sudah 7 bulan belum mendapatkan pekerjaan kembali dan dinyatakan tidak mampu membayar iuran. Dengan demikian, kepesertaannya dialihkan menjadi peserta Penerima Bantuan Iuran (PBI) Jaminan Kesehatan yang seluruh iurannya ditanggung oleh pemerintah.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Iuran sebesar 5% dari upah berlaku bagi peserta Pekerja Penerima Upah (PPU) aktif yang ditanggung bersama oleh pemberi kerja dan pekerja, bukan untuk peserta yang telah di-PHK lebih dari 6 bulan.",
+        "B": "BENAR. Berdasarkan Perpres JKN tentang peserta PHK, manfaat jaminan kesehatan ditanggung tanpa iuran selama 6 bulan pertama, dan setelah lewat 6 bulan apabila belum bekerja serta tidak mampu membayar iuran, kepesertaannya dialihkan menjadi PBI yang iurannya dibayarkan pemerintah.",
+        "C": "SALAH. Nominal Rp150.000 merupakan iuran peserta Pekerja Bukan Penerima Upah (PBPU) atau mandiri kelas I yang dibayarkan oleh peserta mampu secara mandiri.",
+        "D": "SALAH. Nominal Rp100.000 merupakan iuran peserta mandiri kelas II, sedangkan pasien pada kasus ini berstatus tidak mampu setelah kehilangan pekerjaan selama 7 bulan.",
+        "E": "SALAH. Nominal Rp35.000 adalah iuran peserta mandiri kelas III setelah subsidi pemerintah, padahal pasien ini memenuhi syarat pengalihan menjadi Penerima Bantuan Iuran (PBI) karena tidak mampu."
+      }
+    },
+    {
+      "nomor": 59,
+      "bidang": "Dermatovenerologi",
+      "pertanyaan": "Seorang dokter melakukan penelitian mengenai uji toksisitas obat anti tuberkulosis regimen terbaru. Dokter membagi sampel menjadi 3 kelompok berdasarkan dosis obat yaitu dosis rendah, sedang, dan tinggi. Setelah pemberian obat selama 1 bulan, dokter melakukan pemeriksaan fungsi ginjal pasien dengan mengukur kadar ureum dengan satuan mg/dL. Uji normalitas memiliki nilai p = 0.7. Apa jenis uji hipotesis yang tepat dilakukan oleh dokter?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Repeated ANOVA",
+        "B": "One-way ANOVA",
+        "C": "Friedman",
+        "D": "Kruskal-Wallis",
+        "E": "Dependent T-test - Soal 11"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Penelitian ini membandingkan kadar ureum darah (variabel numerik/rasio) di antara tiga kelompok independen berdasarkan dosis obat antituberkulosis (rendah, sedang, tinggi). Hasil uji normalitas menunjukkan nilai p = 0,7 (> 0,05) sehingga sebaran data dianggap normal. Untuk uji hipotesis komparatif numerik lebih dari dua kelompok tidak berpasangan dengan distribusi normal, analisis parametrik yang tepat adalah One-way ANOVA.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Repeated ANOVA digunakan untuk membandingkan lebih dari dua kelompok data numerik yang berpasangan atau diukur berulang pada subjek yang sama.",
+        "B": "BENAR. One-way ANOVA merupakan uji parametrik yang tepat untuk membandingkan rata-rata variabel numerik (kadar ureum) antar lebih dari dua kelompok independen (3 kelompok dosis) dengan distribusi data normal (p uji normalitas > 0,05).",
+        "C": "SALAH. Uji Friedman adalah uji non-parametrik untuk membandingkan lebih dari dua kelompok berpasangan ketika data tidak berdistribusi normal atau berskala ordinal.",
+        "D": "SALAH. Uji Kruskal-Wallis adalah alternatif non-parametrik bagi lebih dari dua kelompok independen apabila data numerik tidak berdistribusi normal (p <= 0,05).",
+        "E": "SALAH. Dependent T-test hanya membandingkan rata-rata dua kelompok yang berpasangan dengan data berdistribusi normal."
+      }
+    },
+    {
+      "nomor": 60,
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "Seorang laki - Laki usia 24 tahun mengeluh sering merasa sesak nafas saat beraktifitas. Pasien juga mengeluh bila tidur harus dengan 3 tumpuk bantal. Pada pemeriksaan fisik didapatkan murmur pansistolik pada sela iga 3/4 linea parasternal sinistra. Diagnosis yang tepat adalah….",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Mitral stenosis",
+        "B": "Mitral insufisiensi",
+        "C": "Trikuspid Insufisiensi",
+        "D": "Aorta stenosis",
+        "E": "Aorta Insufisiensi Soal 18"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien mengalami gejala gagal jantung kongestif berupa sesak napas saat beraktivitas dan ortopnea. Pada auskultasi ditemukan murmur pansistolik di sela iga 3/4 linea parasternal sinistra yang merupakan proyeksi anatomis katup trikuspid. Aliran balik darah dari ventrikel kanan ke atrium kanan selama seluruh fase sistolik akibat ketidakmampuan katup menutup sempurna menyebabkan trikuspid insufisiensi, yang ditata laksana dengan terapi diuretik, pengendalian preload/afterload, serta evaluasi ekokardiografi.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Mitral stenosis menimbulkan murmur diastolik bergemuruh (diastolic rumble) yang terdengar paling jelas di area apeks jantung (ICS V linea midklavikularis sinistra).",
+        "B": "SALAH. Mitral insufisiensi juga menghasilkan murmur pansistolik, namun titik pungtum maksimumnya berada di apeks jantung (ICS V linea midklavikularis sinistra) dan menjalar ke aksila.",
+        "C": "BENAR. Murmur pansistolik yang terdengar paling jelas di sela iga 3-4 linea parasternal sinistra merupakan temuan auskultasi khas bagi regurgitasi atau insufisiensi katup trikuspid.",
+        "D": "SALAH. Aorta stenosis menghasilkan murmur ejeksi sistolik (crescendo-decrescendo) yang terdengar di sela iga 2 linea parasternal dextra dan menjalar ke leher.",
+        "E": "SALAH. Aorta insufisiensi menimbulkan murmur diastolik awal tipe dekresendo yang terdengar di sela iga 2 linea parasternal dextra atau Erb's point (ICS 3 sinistra)."
+      }
+    },
+    {
+      "nomor": 61,
+      "bidang": "Ilmu Bedah & Ortopedi",
+      "pertanyaan": "Seorang pria 25 tahun datang dengan keluhan nyeri pada lengan kanan setelah jatuh saat mencuci mobil dengan posisi tangan menahan badan. Pasien mengeluhkan nyeri dan sulit menggerakkan tangannya. Pasien sudah berobat ke ahli urut dan disarankan ke IGD untuk melakukan foto rontgen. Pada foto rontgen didapatkan hasil sebagai berikut. Apa diagnosis dan penanganan awal yang tepat?",
+      "gambar_soal": "data/images/d_mediko_akbar_agu24_p131_61.webp",
+      "opsi": {
+        "A": "Fraktur Galleazi dan Wrist Splinting",
+        "B": "Fraktur Monteggia dan Pembidaian",
+        "C": "Fraktur Colles dan Arm Sling",
+        "D": "Fraktur Smith dan casting",
+        "E": "Fraktur Boxer dan ORIF Soal 32"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien mengeluhkan nyeri pada lengan kanan setelah jatuh dengan mekanisme tangan menahan beban tubuh (fall on outstretched hand). Kelainan pada tulang lengan bawah seperti fraktur Monteggia memerlukan imobilisasi segera yang mencakup dua sendi (sendi pergelangan tangan dan siku) untuk mencegah pergeseran fragmen serta cedera neurovaskular lebih lanjut. Penanganan awal di IGD adalah pembidaian, pemberian analgesik, dan konsultasi bedah ortopedi untuk reduksi serta fiksasi definitif.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Fraktur Galeazzi merupakan fraktur sepertiga distal radius disertai dislokasi sendi radioulnar distal, yang membutuhkan imobilisasi melewati sendi siku (long arm splint) dan bukan sekadar wrist splinting.",
+        "B": "BENAR. Fraktur Monteggia (fraktur sepertiga proksimal ulna disertai dislokasi kaput radius) dapat terjadi akibat jatuh bertumpu pada tangan (FOOSH), dengan penanganan awal di IGD berupa pembidaian melewati dua sendi sebelum koreksi definitif.",
+        "C": "SALAH. Fraktur Colles merupakan fraktur distal radius dengan angulasi dorsal, dan penanganan awalnya adalah imobilisasi bidai/gips pada pergelangan tangan serta reduksi tertutup, bukan hanya pemasangan arm sling.",
+        "D": "SALAH. Fraktur Smith terjadi akibat jatuh pada pergelangan tangan dalam posisi fleksi (punggung tangan), dan pemasangan gips sirkuler penuh bukan tata laksana awal di IGD karena risiko sindrom kompartemen akibat pembengkakan akut.",
+        "E": "SALAH. Fraktur Boxer adalah fraktur leher metakarpal V akibat mekanisme meninju dengan kepalan tangan, dan ORIF merupakan tindakan definitif bukan penanganan awal di IGD."
+      }
+    },
+    {
+      "nomor": 62,
+      "bidang": "Umum",
+      "pertanyaan": "Ny. K, 36 tahun, dibawa adiknya ke IGD karena tidak bisa BAK sejak 12 jam yang lalu. Keluhan seperti ini baru dialami pertama kali. Sebelumnya pasien sempat arisan di restoran bersama teman-temannya dan sempat makan semur jengkol. Teman pasien yang memakan hidangan yang sama juga memiliki keluhan serupa. Mekanisme yang mendasari keluhan di atas adalah...",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Neurogenic bladder akibat intoksikasi jengkol",
+        "B": "Peningkatan tonus leher buli dan uretra",
+        "C": "Peningkatan tonus otot detrusor",
+        "D": "Terbentuknya kristal asam jengkolat di saluran kemih",
+        "E": "Inflamasi akut akibat senyawa terpenoid dalam jengkol - Soal 38"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Keluhan tidak dapat buang air kecil setelah mengonsumsi semur jengkol bersama-sama merupakan manifestasi khas intoksikasi jengkol (jengkolisme). Biji jengkol mengandung asam jengkolat yang sukar larut pada pH urin asam, sehingga membentuk kristal seperti jarum yang melukai epitel dan menyumbat tubulus ginjal maupun saluran kemih hingga memicu gagal ginjal akut pasca-renal. Tata laksana utama meliputi hidrasi agresif dan alkalinisasi urin menggunakan natrium bikarbonat untuk melarutkan kristal asam jengkolat.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Retensi urin akibat intoksikasi jengkol bukan disebabkan oleh gangguan persarafan buli (neurogenic bladder), melainkan oleh sumbatan mekanik kristal.",
+        "B": "SALAH. Keluhan anuria/retensi urin pada keracunan jengkol tidak berasal dari spasme atau peningkatan tonus sfingter leher buli dan uretra.",
+        "C": "SALAH. Peningkatan tonus otot detrusor justru memicu gejala iritatif atau inkontinensia urin, bukan retensi urin atau tidak bisa BAK.",
+        "D": "BENAR. Intoksikasi jengkol (jengkolisme) disebabkan oleh pengendapan asam jengkolat yang tidak larut dalam urin asam sehingga membentuk kristal tajam yang menyumbat tubulus ginjal hingga saluran kemih.",
+        "E": "SALAH. Senyawa aktif penyebab obstruksi saluran kemih pada jengkol adalah asam amino mengandung sulfur bernama asam jengkolat, bukan senyawa terpenoid."
+      }
+    },
+    {
+      "nomor": 63,
+      "bidang": "Oftalmologi (Mata)",
+      "pertanyaan": "Seorang laki-laki berusia 52tahundatanguntukkontrolpenyakithipertensidan diabetes yangsudah dialamisejak10 tahunlalu.Pasiensering lupa mengkonsumsi obat dan tidak rutin control. Saat ini pasien mengeluhsangatlemasdantidak dapat beraktifitassejak1minggulalu.Padapemeriksaan tanda vital didapatkanTD 150/90, HR80x/m,RR20x/m. Pada pemeriksaan fisik tampakkonjungtiva anemis+/+.Dokter melakukan pemeriksaanlaboratorium dan didapatkan hasilHb7.2 g/dl,MCV85,eGFR 25. Kemungkinan hasil pemeriksaan serum iron, transferrin, saturasi transferrin, dan ferritin adalah?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Menurun, menurun, menurun, menurun",
+        "B": "Menurun, menurun, normal, normal",
+        "C": "Menurun, menurun, menurun, meningkat",
+        "D": "Normal, normal, menurun, menurun",
+        "E": "Normal, menurun, normal, menurun SOAL 1"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien dengan hipertensi dan diabetes melitus selama 10 tahun mengalami penurunan fungsi ginjal berat (eGFR 25) disertai anemia normositik normokrom (Hb 7,2 g/dL, MCV 85). Kondisi inflamasi kronik dan penyakit ginjal kronis memicu peningkatan hepcidin yang menghambat pelepasan besi dari makrofag serta absorpsi besi usus, sehingga profil besi menunjukkan serum iron menurun, transferrin menurun, saturasi transferrin menurun, dan ferritin meningkat sebagai reaktan fase akut. Tata laksana mencakup koreksi anemia dengan terapi eritropoietin (ESA), suplementasi besi bila terdapat defisiensi besi fungsional/absolut, serta pengendalian faktor risiko ginjal kronis.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Penurunan keempat parameter termasuk ferritin merupakan profil khas anemia defisiensi besi, bukan anemia penyakit kronis akibat gangguan ginjal dan metabolik kronik.",
+        "B": "SALAH. Pada anemia penyakit kronis akibat inflamasi sistemik menahun, kadar saturasi transferrin ikut menurun seiring rendahnya besi serum yang tersedia di sirkulasi.",
+        "C": "BENAR. Pasien dengan hipertensi, diabetes, dan penyakit ginjal kronis (eGFR 25) mengalami anemia normositik normokrom akibat penyakit kronis yang ditandai oleh penurunan serum iron, transferrin/TIBC, dan saturasi transferrin disertai peningkatan ferritin karena retensi besi oleh hepcidin.",
+        "D": "SALAH. Pada kondisi anemia penyakit kronis, kadar besi serum dan transferrin tidak normal melainkan menurun akibat regulasi hepcidin dan penurunan sintesis transferrin oleh hati.",
+        "E": "SALAH. Anemia akibat penyakit kronis maupun gangguan ginjal tidak menunjukkan serum iron normal dengan ferritin menurun."
+      }
+    },
+    {
+      "nomor": 64,
+      "bidang": "Kesehatan Anak (Pediatri)",
+      "pertanyaan": "Seorang anak laki-laki usia 7 tahun dibawa ibunya ke dokter karena BAB berdarah sejak 4x hari ini. Anak berkata nyeri perut bila hendak BAB namun setelah BAB membaik. Tidak ada tanda-tanda dehidrasi. Ibu khawatir karena nafsu makan anak menurun dan anak sering bermain-main di lumpur. Pada pemeriksaan tinja ditemukan mikroorganisme berbentuk tempayan. Komplikasi yang dapat terjadi pada pasien adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Perforasi usus halus",
+        "B": "Prolaps rekti",
+        "C": "Loeflr syndrome",
+        "D": "Limfadenitis",
+        "E": "Anemia hemolitik Referensi : Soal TO AIPKI Batch IV 2020 SOAL 9"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Anak usia 7 tahun dengan riwayat sering bermain di lumpur mengalami sindrom disentri berupa BAB berdarah disertai tenesmus dan temuan telur berbentuk tempayan dengan sumbat kutub pada kedua ujungnya yang patognomonik untuk Trichuris trichiura. Infestasi cacing cambuk berat pada mukosa sekum dan rektum menyebabkan edema mukosa serta refleks mengejan terus-menerus sehingga berisiko memicu prolaps rekti. Terapi pilihannya adalah mebendazol atau albendazol selama 3 hari berturut-turut.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Perforasi usus halus merupakan komplikasi klasik demam tifoid akibat ulserasi plak Peyer di ileum terminal, bukan komplikasi infeksi Trichuris trichiura di usus besar.",
+        "B": "BENAR. Telur berbentuk tempayan merupakan ciri khas Trichuris trichiura (trikuriasis), yang pada infeksi berat menimbulkan tenesmus berulang dan peradangan mukosa kolon distal hingga berujung pada prolaps rekti.",
+        "C": "SALAH. Sindrom Loeffler terjadi pada fase migrasi larva cacing melalui paru-paru seperti pada infeksi Ascaris lumbricoides, cacing tambang, atau Strongyloides stercoralis, sedangkan Trichuris tidak melewati siklus paru.",
+        "D": "SALAH. Limfadenitis dan limfangitis kronis merupakan komplikasi khas filariasis limfatik akibat cacing Wuchereria bancrofti atau Brugia sp.",
+        "E": "SALAH. Infeksi Trichuris berat dapat menimbulkan anemia defisiensi besi kronis akibat perdarahan mukosa kolon, bukan anemia hemolitik."
+      }
+    },
+    {
+      "nomor": 65,
+      "bidang": "Umum",
+      "pertanyaan": "Seorang wanita usia 32 tahun datang ke klinik Pratama dengan keluhan terdapat benjolan yang nyeri pada leher kirinya, benjolan dirasakan sejak 2 minggu yang lalu, tidak terdapat riwayat keluhan demam, penurunan nafsu makan dan penurunan berat badan. Dari pemeriksaan fisik didapatkan benjolan ukuran 2x3x3 cm di regio colli sinistra, nyeri tekan (+), teraba lunak, mobile dapat digerakkan, hiperemis (+). Tatalaksana yang tepat untuk pasien ini adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Simptomatik",
+        "B": "Mupirocin salep",
+        "C": "Cephalexin 3 x 500 mg",
+        "D": "OAT kategori I",
+        "E": "OAT kategori II SOAL 10"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien wanita mengalami benjolan di regio colli sinistra selama 2 minggu disertai tanda inflamasi akut (hiperemis, nyeri tekan, teraba lunak, mobile) dan tanpa gejala sistemik TB seperti demam lama atau penurunan berat badan. Temuan ini mengarah pada infeksi bakterial akut jaringan lunak atau limfadenitis bakterialis akut yang umumnya disebabkan oleh Staphylococcus aureus atau Streptococcus beta-hemolitikus. Terapi empiris lini pertama yang tepat adalah antibiotik beta-laktam oral dengan spektrum antistafilokokus seperti cephalexin 3 x 500 mg.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Pemberian terapi simptomatik saja tidak mengatasi etiologi infeksi bakteri akut pada pembesaran kelenjar getah bening atau jaringan lunak leher.",
+        "B": "SALAH. Salep topikal mupirosin hanya efektif untuk infeksi kulit superfisial seperti impetigo dan tidak mampu menembus lesi nodul atau limfadenitis berukuran 2x3x3 cm.",
+        "C": "BENAR. Benjolan leher onset akut 2 minggu dengan tanda radang jelas (nyeri tekan, hiperemis, lunak, mobile) tanpa gejala konstitusional TB mengarah pada limfadenitis bakterial akut atau infeksi jaringan lunak yang ditata laksana dengan antibiotik oral seperti cephalexin 3 x 500 mg.",
+        "D": "SALAH. Pemberian OAT kategori I ditujukan untuk limfadenitis tuberkulosis yang umumnya bersifat kronis, tidak nyeri, tidak hiperemis (cold abscess), serta disertai gejala sistemik TB.",
+        "E": "SALAH. OAT kategori II diberikan pada kasus tuberkulosis kambuh atau gagal pengobatan, yang tidak sesuai dengan gambaran klinis infeksi akut non-tuberkulosis pada pasien ini."
+      }
+    },
+    {
+      "nomor": 66,
+      "bidang": "Umum",
+      "pertanyaan": "Seorang perempuan usia 44 tahun datang ke dokter dengan keluhan telapak tangan kanannya bengkak. Keluhan disertai benjolan dan keropeng warna kehitaman. Dari anamnesis didapatkan bahwa pasien telah bekerja di peternakan kambing selama 10 tahun. Pada pemeriksaan mikroskopis dijumpai bakteri berbentuk batang, gram positif, spora (+), aerob. Apakah penyebab dari kasus ini yang paling mungkin?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Staphylococcus aureus",
+        "B": "Streptococcus pyogens",
+        "C": "Bacillus anthracis",
+        "D": "Clostridium perfringens",
+        "E": "Clostridium tetanii SOAL 11"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien bekerja di peternakan kambing selama 10 tahun dan mengalami lesi ulkus dengan krusta kehitaman (black eschar) dikelilingi edema pada telapak tangan yang merupakan gambaran khas antraks kutaneus. Pemeriksaan mikroskopis mengonfirmasi karakteristik Bacillus anthracis berupa bakteri batang gram positif, berspora, dan bersifat aerob. Penatalaksanaan antraks kutaneus tanpa komplikasi sistemik menggunakan antibiotik siprofloksasin atau doksisiklin.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Staphylococcus aureus berbentuk kokus gram positif bergerombol seperti anggur dan tidak membentuk spora.",
+        "B": "SALAH. Streptococcus pyogenes berbentuk kokus gram positif berantai dan tidak memiliki spora.",
+        "C": "BENAR. Bacillus anthracis merupakan bakteri batang gram positif pembentuk spora yang bersifat aerob dan menjadi penyebab antraks kutaneus dengan gambaran khas eskar kehitaman pada pekerja peternakan kambing/domba.",
+        "D": "SALAH. Clostridium perfringens memang berbentuk batang gram positif berspora, namun bersifat anaerob obligat dan umumnya menyebabkan gas gangren.",
+        "E": "SALAH. Clostridium tetani berbentuk batang gram positif berspora terminal (drumstick), bersifat anaerob obligat, dan menyebabkan tetanus melalui neurotoksin tanpa lesi eskar."
+      }
+    },
+    {
+      "nomor": 67,
+      "bidang": "Oftalmologi (Mata)",
+      "pertanyaan": "Tn. Paijo usia 46 tahun datang ke klinik Pratama dengan keluhan BAB cair. Keluhan dirasakan sudah sejak 3 hari yang lalu. Keluhan disertai dengan perut terasa keram dan mual. Dari anamnesis didapatkan riwayat pasien sering mengkonsumsi daging sapi setengah matang. Dari pemeriksaan feses didapatkan gambaran sebagai berikut: Diagnosis yang tepat pada pasien adalah..",
+      "gambar_soal": "data/images/d_mediko_akbar_agu24_p48_67.webp",
+      "opsi": {
+        "A": "Taeniasis",
+        "B": "Anchylostomiasis (Riw. tidak menggunakan alas kaki)",
+        "C": "Filariasis (Limfadema)",
+        "D": "Trichuriasis (Telur seperti tempayan)",
+        "E": "Askariasis (Riw. keluar cacing saat BAB atau batuk) Referensi : Soal TO AIPKI Batch IV 2020 SOAL 12"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien mengalami keluhan gastrointestinal berupa diare, nyeri kram perut, dan mual dengan riwayat spesifik sering mengonsumsi daging sapi setengah matang. Daging sapi merupakan hospes perantara bagi sistiserkus bovis dari cacing pita Taenia saginata yang menyebabkan infeksi taeniasis pada manusia setelah tertelan. Tata laksana definitif taeniasis adalah pemberian obat antihelmintik praziquantel dosis tunggal (atau niclosamid/albendazol).",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Konsumsi daging sapi setengah matang merupakan faktor risiko utama penularan Taenia saginata (taeniasis) yang menimbulkan keluhan nyeri/kram perut, mual, dan diare.",
+        "B": "SALAH. Ankilostomiasis (infeksi cacing tambang) ditularkan melalui penetrasi larva filariform di kulit pada individu yang berjalan tanpa alas kaki di tanah terkontaminasi.",
+        "C": "SALAH. Filariasis ditularkan melalui gigitan vektor nyamuk dan bermanifestasi kronis sebagai limfedema atau hidrokel, bukan gangguan gastrointestinal pascakonsumsi daging sapi.",
+        "D": "SALAH. Trichuriasis ditularkan melalui jalur fekal-oral dari telur infektif di tanah yang terkontaminasi feses, bukan melalui daging sapi setengah matang.",
+        "E": "SALAH. Askariasis ditularkan secara fekal-oral melalui konsumsi makanan atau minuman yang terkontaminasi telur Ascaris lumbricoides, bukan dari daging sapi."
+      }
+    },
+    {
+      "nomor": 68,
+      "bidang": "Forensik, Medikolegal & IKM",
+      "pertanyaan": "An. Mala umur 7 tahun dibawa oleh ibunya ke Puskesmas dengan keluhan utama keluar cacing berwarna putih kekuningan dengan panjang kurang lebih 20 cm pada saat BAB. Anak merasa lemah, nafsu makan berkurang, dan perut buncit. Pada pemeriksaan feses didapatkan gambaran sebagai berikut. Tatalaksana yang tepat diberikan kepada pasien adalah..",
+      "gambar_soal": "data/images/d_mediko_akbar_agu24_p52_68.webp",
+      "opsi": {
+        "A": "Taenia solium",
+        "B": "Taenia saginata",
+        "C": "Trichuris trichiura",
+        "D": "Ascaris lumbricoides",
+        "E": "Fasciola hepatica Referensi : Soal TO AIPKI Batch IV 2020 SOAL 13"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Anak usia 7 tahun dengan gejala malnutrisi, perut buncit, dan riwayat keluarnya cacing berwarna putih kekuningan sepanjang sekitar 20 cm saat buang air besar menunjukkan infeksi askariasis yang disebabkan oleh Ascaris lumbricoides. Cacing gelang dewasa hidup di lumen usus halus dan dapat keluar secara spontan bersama feses maupun muntahan bila beban infeksi tinggi. Tata laksana utama yang diberikan adalah albendazol 400 mg dosis tunggal atau mebendazol.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Taenia solium merupakan cacing pita babi yang keluar dalam bentuk segmen proglotid pipih beruas-ruas, bukan cacing bulat memanjang 20 cm.",
+        "B": "SALAH. Taenia saginata adalah cacing pita sapi dengan bentuk pipih bersegmen panjang hingga beberapa meter yang umumnya keluar sebagai segmen proglotid.",
+        "C": "SALAH. Trichuris trichiura berukuran jauh lebih kecil sekitar 3-5 cm berbentuk seperti cambuk dan jarang keluar utuh sepanjang 20 cm pada saat BAB.",
+        "D": "BENAR. Cacing berukuran besar sekitar 15-35 cm berwarna putih kekuningan yang keluar bersama tinja pada anak dengan perut buncit dan nafsu makan menurun adalah Ascaris lumbricoides.",
+        "E": "SALAH. Fasciola hepatica adalah cacing daun hati berbentuk pipih seperti daun berukuran sekitar 2-3 cm, bukan cacing gilig sepanjang 20 cm."
+      }
+    },
+    {
+      "nomor": 69,
+      "bidang": "Neurologi",
+      "pertanyaan": "Nn. Kania usia 22 tahun datang ke IGD RSU diantar keluarganya dengan keluhan kejang. Keluhan disertai dengan mulut yang tidak dapat membuka dan perut tampak tegang sejak kemarin. Dari alloanamnesis dengan keluarga didapatkan riwayat 2 hari sebelumnya pasien pernah menginjak paku. Pada pemeriksaan fisik didapatkan trismus (+) dan opistotonus (+). Apakah tatalaksana yang tepat untuk diberikan pada pasien?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "ATS SD + metronidazole+ diazepam+ TT",
+        "B": "HTIG SD + metronidazole+ diazepam+ TT",
+        "C": "ATS SD + metronidazole+diazepam",
+        "D": "ATS 7 hari+ metronidazole+ diazepam+ TT",
+        "E": "HTIG 7 hari + metronidazole+ diazepam+ TT Referensi : Soal AIPKI Batch IV 2020 SOAL 14"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Temuan trismus, opistotonus, kejang, dan riwayat luka tusuk paku dua hari sebelumnya menegakkan diagnosis tetanus generalisata akibat neurotoksin tetanospasmin dari Clostridium tetani. Penatalaksanaan komprehensif meliputi netralisasi toksin yang belum terikat menggunakan HTIG dosis tunggal (SD), eradikasi bakteri penghasil toksin dengan metronidazol, pengendalian spasme otot dan kejang menggunakan diazepam intravena, serta pemberian imunisasi aktif TT di lokasi injeksi terpisah. Perawatan luka debridemen dan ruang isolasi minim rangsangan juga wajib dilakukan.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Antisera tetanus (ATS) bukan merupakan pilihan utama dibandingkan HTIG dan pemberiannya memerlukan uji kulit serta regimen yang tepat, bukan sekadar alternatif setara tanpa indikasi kelangkaan HTIG.",
+        "B": "BENAR. Tata laksana tetanus generalisata meliputi netralisasi toksin bebas dengan Human Tetanus Immunoglobulin (HTIG) dosis tunggal (SD), eradikasi kuman dengan metronidazol, kontrol kejang/spasme dengan diazepam, serta imunisasi aktif menggunakan vaksin Tetanus Toxoid (TT).",
+        "C": "SALAH. Regimen ini menggunakan ATS sebagai lini kedua dan tidak menyertakan pemberian vaksin TT untuk membangun kekebalan aktif jangka panjang.",
+        "D": "SALAH. Pemberian antisera tetanus (ATS) diberikan dosis tunggal setelah tes kulit, bukan diberikan berulang selama 7 hari.",
+        "E": "SALAH. Human Tetanus Immunoglobulin (HTIG) cukup diberikan dalam satu kali pemberian (single dose), bukan diberikan selama 7 hari berturut-turut."
+      }
+    },
+    {
+      "nomor": 70,
+      "bidang": "Neurologi",
+      "pertanyaan": "Nn. Kania usia 27 tahun datang ke IGD RSU diantar keluarganya dengan keluhan kejang. Keluhan disertai dengan mulut yang tidak dapat membuka dan perut tampak tegang sejak kemarin. Dari alloanamnesis dengan keluarga didapatkan riwayat 2 hari sebelumnya pasien pernah menginjak paku. Pada pemeriksaan fisik didapatkan trismus (+) dan opistotonus (+). Apakah tatalaksana yang tepat untuk diberikan pada pasien?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "ATS SD + metronidazole+ diazepam+ TT (ATS tidak SD)",
+        "B": "HTIG SD + metronidazole+ diazepam+ TT",
+        "C": "ATS SD + metronidazole+diazepam (ATS tidak SD, Kurang diberikan TT)",
+        "D": "ATS 7 hari+ metronidazole+ diazepam+ TT (Durasi pemberian ATS salah)",
+        "E": "HTIG 7 hari + metronidazole+ diazepam+ TT (HTIG diberikan hanya 1x) Referensi : Soal AIPKI Batch IV 2020 SOAL 14"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien datang dengan manifestasi klinis klasik tetanus generalisata berupa kejang, trismus, dan opistotonus pascatrauma tusuk paku. Prinsip tata laksana tetanus mencakup pemberian HTIG dosis tunggal untuk menetralkan toksin sirkulasi, metronidazol untuk menghentikan produksi toksin oleh Clostridium tetani, diazepam sebagai antispasmodik/antikonvulsan, serta imunisasi aktif dengan toksoid tetanus (TT). Pemilihan HTIG lebih diunggulkan daripada ATS karena profil keamanannya yang lebih baik terhadap reaksi hipersensitivitas.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Pilihan utama netralisasi toksin tetanus adalah HTIG dosis tunggal, bukan ATS, karena HTIG memiliki risiko reaksi anafilaksis yang jauh lebih rendah.",
+        "B": "BENAR. Penanganan komprehensif tetanus meliputi netralisasi toksin dengan HTIG dosis tunggal (SD), antibiotik metronidazol untuk mengeradikasi Clostridium tetani, diazepam untuk mengatasi spasme dan kejang, serta vaksinasi TT.",
+        "C": "SALAH. Selain tidak menggunakan HTIG sebagai pilihan utama, opsi ini juga tidak menyertakan vaksin TT untuk induksi antibodi aktif.",
+        "D": "SALAH. Pemberian imunoglobulin atau antisera tidak diberikan selama 7 hari, melainkan cukup diberikan satu kali dosis untuk menetralkan toksin bebas.",
+        "E": "SALAH. HTIG memiliki waktu paruh yang panjang sehingga hanya diberikan satu kali (single dose), bukan selama 7 hari."
+      }
+    },
+    {
+      "nomor": 71,
+      "bidang": "Gastroenterohepatologi",
+      "pertanyaan": "Seorang perempuan usia 22 tahun datang ke IGD RSUD dengan keluhan diare sebanyak 10 kali selama 4 hari. Diare berlendir, berdarah namun tidak berbau amis. Pasien mengeluhkan nyeri pada perut kiri bawah. Pemeriksaan fisik didapatkan TD 110/80 mmHg Nadi 90 x/menit RR 18 x/menit. Pemeriksaan feses didapatkan eritrosit (+) sel PMN (+). Terapi yang tepat pada pasien ini adalah…",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Ciprofloxacin",
+        "B": "Amoxicillin (Antibiotik broad spectrum)",
+        "C": "Metronidazole (Tx disentri amoeba)",
+        "D": "Tetrasiklin (Tx kolera)",
+        "E": "Na diklofenak (Analgetik) SOAL 15"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien mengalami diare berlendir dan berdarah dengan frekuensi sering (10 kali sehari), nyeri perut kuadran kiri bawah, serta temuan eritrosit dan sel PMN pada pemeriksaan mikroskopis feses. Adanya sel PMN/leukosit dalam jumlah bermakna membedakan disentri basiler (umumnya Shigella sp.) dari disentri ameba yang sel PMN-nya sedikit akibat lisis oleh trofozoit. Terapi antibiotik lini pertama pada dewasa untuk disentri basiler adalah ciprofloxacin 2 x 500 mg selama 3-5 hari disertai rehidrasi adekuat.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Diare akut frekuensi tinggi disertai lendir, darah, nyeri perut kiri bawah, serta leukosit/PMN (+) pada feses mengarah pada disentri basiler (shigellosis), dengan terapi lini pertama ciprofloxacin.",
+        "B": "SALAH. Amoksisilin bukan merupakan terapi pilihan untuk disentri basiler karena tingginya angka resistensi Shigella terhadap golongan aminopenisilin tersebut.",
+        "C": "SALAH. Metronidazol merupakan obat pilihan untuk disentri ameba yang umumnya ditandai oleh feses berbau busuk/amis dengan temuan leukosit PMN minimal dan trofozoit Entamoeba histolytica.",
+        "D": "SALAH. Tetrasiklin atau doksisiklin digunakan sebagai terapi pada diare cair masif seperti air cucian beras akibat infeksi Vibrio cholerae, bukan disentri berdarah.",
+        "E": "SALAH. Natrium diklofenak hanya bersifat analgetik-antiinflamasi yang tidak mengatasi infeksi bakteri penyebab disentri dan berisiko memperburuk iritasi mukosa saluran cerna."
+      }
+    },
+    {
+      "nomor": 72,
+      "bidang": "Neurologi",
+      "pertanyaan": "Tn T berusia 31 tahun datang diantar keluarga ke IGD RS karena penurunan kesadaran sejak 2 hari yang lalu. Sebelumnya pasien sempat mengalami demam tinggi dan bicara meracau. Riwayat trauma, hipertensi dan diabetes mellitus disangkal. Dari pemeriksaan fisik didapat TD 123/78, Nadi 92x/menit, RR 22 x/menit, suhu 38,9oC, GCS E3V2M5, kaku kuduk (+) kernig sign (+). Diagnosis yang paling tepat adalah?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Ensefalitis",
+        "B": "Meningitis",
+        "C": "Meningoensefalitis",
+        "D": "Perdarahan intraserebral",
+        "E": "Perdarahan subarakhnoid SOAL 37 Soal TO AIPKI Regio V Batch I 2021"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Pasien datang dengan penurunan kesadaran (GCS E3V2M5) yang didahului demam tinggi dan bicara meracau (delirium), serta ditemukan kaku kuduk dan Kernig sign positif pada pemeriksaan fisik. Keterlibatan selaput otak ditunjukkan oleh tanda rangsang meningeal positif, sedangkan gangguan kesadaran dan perubahan status mental mencerminkan inflamasi parenkim otak. Gabungan kedua kondisi tersebut mendefinisikan meningoensefalitis, yang memerlukan stabilisasi jalan napas, pemeriksaan pungsi lumbal bila tidak ada kontraindikasi, serta terapi antimikroba/antiviral empiris segera.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Ensefalitis murni ditandai oleh demam dan defisit neurologis fokal atau penurunan kesadaran tanpa adanya tanda rangsang meningeal seperti kaku kuduk dan Kernig sign.",
+        "B": "SALAH. Meningitis murni umumnya menampilkan demam, nyeri kepala, dan tanda rangsang meningeal tanpa gangguan kesadaran berat atau delirium berkepanjangan akibat keterlibatan parenkim otak.",
+        "C": "BENAR. Kombinasi demam tinggi, tanda rangsang meningeal (kaku kuduk dan Kernig sign positif), serta keterlibatan parenkim otak (penurunan kesadaran GCS E3V2M5 dan bicara meracau) menegakkan diagnosis meningoensefalitis.",
+        "D": "SALAH. Perdarahan intraserebral biasanya menimbulkan defisit neurologis fokal mendadak disertai hipertensi berat tanpa demam tinggi dan tanda rangsang meningeal sejak awal.",
+        "E": "SALAH. Perdarahan subaraknoid memang dapat memberikan kaku kuduk positif dan penurunan kesadaran, tetapi ditandai oleh nyeri kepala thunderclap mendadak dan tidak didahului demam tinggi infeksius."
+      }
+    },
+    {
+      "nomor": 73,
+      "bidang": "Neurologi",
+      "pertanyaan": "Tn J berusia 34 tahun diantar ke IGD RS dengan keluhan kelemahan empat ekstremitas. Awalnya pasien mengalami kesemutan pada tungkai bawah kemudian terjadi kelemahan tungkai bawah sejak 5 hari yang lalu. Kelemahan kemudian juga dirasakan pada kedua lengan sejak kemarin. Pasien memiliki riwayat flu 2 minggu lalu dan membaik tanpa pengobatan. Pemeriksaan tanda vital dalam batas normal. Kekuatan motorik tungkai dan lengan +3, refleks fisiologis menurun, dan refleks patologis (-). Apakah diagnosis pasien ini?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Guillain Barre Syndrome",
+        "B": "Poliomyelitis",
+        "C": "Chronic inflammatory demyelinating polyneuropathy",
+        "D": "Myastenia gravis",
+        "E": "Stroke spinal Soal TO AIPKI Regio V Batch I 2021 SOAL 39"
+      },
+      "kunci_jawaban": "A",
+      "pembahasan_umum": "Pasien mengalami kelemahan keempat ekstremitas yang diawali dengan kesemutan dan kelemahan pada kedua tungkai lalu menjalar naik ke kedua lengan dalam kurun waktu 5 hari (ascending paralysis), didahului riwayat infeksi flu 2 minggu sebelumnya. Pemeriksaan fisik menunjukkan tanda lesi lower motor neuron berupa penurunan refleks fisiologis tanpa refleks patologis, yang khas untuk Guillain-Barre Syndrome (GBS) akibat proses demielinisasi autoimun pascainfeksi. Penatalaksanaan utama meliputi pemantauan fungsi respirasi secara ketat serta pemberian imunoglobulin intravena (IVIG) atau plasmaferesis.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "BENAR. Kelemahan simetris progresif yang menjalar dari tungkai ke lengan (ascending paralysis) disertai hiporefleksia pascainfeksi saluran napas merupakan gambaran khas Guillain-Barre Syndrome (GBS).",
+        "B": "SALAH. Poliomielitis menyebabkan paralisis flaksid akut yang bersifat asimetris tanpa disertai keluhan sensorik seperti kesemutan.",
+        "C": "SALAH. Chronic inflammatory demyelinating polyneuropathy (CIDP) memiliki gejala serupa tetapi berlangsung progresif secara kronis selama lebih dari 8 minggu, bukan akut dalam 5 hari.",
+        "D": "SALAH. Miastenia gravis menimbulkan kelemahan otot yang bersifat fluktuatif memburuk saat beraktivitas, sering mengenai otot okular/bulbar, dan mempertahankan refleks fisiologis normal.",
+        "E": "SALAH. Stroke medula spinalis atau mielopati akut menimbulkan defisit sesuai dermatom/miotom dengan manifestasi upper motor neuron (hiperefleksia/refleks patologis positif) setelah fase syok spinal, tanpa pola ascending simetris pascaflu."
+      }
+    },
+    {
+      "nomor": 74,
+      "bidang": "Neurologi",
+      "pertanyaan": "Tn E usia 27 tahun datang dengan keluhan nyeri dan rasa kesemutan pada jari jempol, telunjuk, jari tengah tangan kanan. Pada pemeriksaan fisik ditemukan tinnel sign +, Apakah nervus yang terlibat pada kelainan ini?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "N. Radialis",
+        "B": "N. Ulnaris",
+        "C": "N. Medianus",
+        "D": "N. Axillaris",
+        "E": "N. Ulnaris dan radialis SOAL 41"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Keluhan nyeri dan kesemutan pada ibu jari, telunjuk, dan jari tengah disertai Tinel sign positif merupakan presentasi klasik sindrom terowongan karpal (Carpal Tunnel Syndrome). Kondisi ini disebabkan oleh penekanan atau jebakan nervus medianus di bawah ligamentum karpal transversum pada pergelangan tangan. Tata laksana awal meliputi imobilisasi pergelangan tangan dengan bidai posisi netral, obat antiinflamasi, hingga injeksi steroid lokal atau dekompresi bedah pada kasus berat.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Nervus radialis mempersarafi sensorik aspek dorsal tangan sisi lateral (ibu jari, telunjuk, setengah jari tengah bagian dorsal) dan otot ekstensor lengan bawah, bukan gejala khas Tinel positif di pergelangan tangan bagian palmar.",
+        "B": "SALAH. Nervus ulnaris mempersarafi jari kelingking dan setengah sisi medial jari manis, serta terjepit pada sindrom kanal Guyon atau terowongan kubital.",
+        "C": "BENAR. Nyeri dan parestesia pada ibu jari, jari telunjuk, dan jari tengah disertai Tinel sign positif menunjukkan Carpal Tunnel Syndrome akibat kompresi nervus medianus.",
+        "D": "SALAH. Nervus aksilaris mempersarafi otot deltoid dan sensasi kulit area bahu lateral (regimental badge area), tidak berhubungan dengan jari tangan.",
+        "E": "SALAH. Gejala distribusi tiga jari pertama sisi palmar dan Tinel sign positif di pergelangan tangan merupakan lesi spesifik tunggal pada nervus medianus."
+      }
+    },
+    {
+      "nomor": 75,
+      "bidang": "Umum",
+      "pertanyaan": "Tn K berusia 64 th datang ke klinik dengan keluhan nyeri di wajah kanan seperti tersetrum sejak 5 hari yang lalu. Nyeri dirasakan tajam dan hilang timbul dengan durasi 30-50 detik saat serangan. Keluhan memberat saat pasien sikat gigi atau terkena angin. Pemeriksaan tanda vital dan pemeriksaan neurologis dalam batas normal. Apakah saraf yang mengalami gangguan pada pasien tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "N I",
+        "B": "N II",
+        "C": "N III",
+        "D": "N IV",
+        "E": "N V Soal TO AIPKI Regio V Batch I 2021 SOAL 43"
+      },
+      "kunci_jawaban": "E",
+      "pembahasan_umum": "Pasien lansia mengalami serangan nyeri wajah paroksismal unilateral yang tajam seperti tersetrum selama 30-50 detik dan tercetus oleh stimulus ringan (menyikat gigi atau terkena angin), sementara pemeriksaan neurologis tetap normal. Gambaran ini khas untuk trigeminal neuralgia akibat kompresi vaskular atau iritasi pada nervus kranialis V (nervus trigeminus). Terapi lini pertama untuk meredakan nyeri neuropatik ini adalah karbamazepin atau okskarbazepin.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Nervus I (olfaktorius) berperan khusus dalam fungsi penghidu dan tidak memiliki komponen serabut nyeri somatik wajah.",
+        "B": "SALAH. Nervus II (optikus) berfungsi menghantarkan impuls penglihatan dari retina menuju korteks visual.",
+        "C": "SALAH. Nervus III (okulomotorius) merupakan saraf motorik dan parasimpatik untuk pergerakan bola mata serta konstriksi pupil, tanpa peran sensorik wajah.",
+        "D": "SALAH. Nervus IV (troklearis) hanya mempersarafi otot oblikus superior bola mata dan tidak memiliki serabut sensorik fasial.",
+        "E": "BENAR. Nyeri wajah paroksismal tajam seperti tersengat listrik berdurasi detik yang dipicu sentuhan ringan (sikat gigi atau terkena angin) adalah trigeminal neuralgia akibat gangguan nervus V (trigeminus)."
+      }
+    },
+    {
+      "nomor": 76,
+      "bidang": "Kardiologi & Vaskular",
+      "pertanyaan": "Ny Y usia 36 tahun datang ke dokter mengeluh wajahnya tampak perot sejak 3 hari yang lalu. Pasien mengatakan sudut bibir kanan tampak terjatuh. Kelemahan anggota gerak dan penglihatan dobel disangkal. Tidak ada riwayat hipertensi dan diabetes. Pasien memiliki kebiasaan menggunakan kipas angin saat tidur malam. Pemeriksaan tanda vital dalam batas normal. Pada pemeriksaan neurologis didapatkan wajah asimetris, sudut bibir kanan lebih rendah, serta pasien tidak mampu mengangkat alis dan mengerutkan dahi kanan. Kelainan saraf pada pasien tersebut adalah?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Parese CN V tipe perifer",
+        "B": "Parese CN VII tipe perier",
+        "C": "Parese CN XII tipe sentral",
+        "D": "Parese CN VII tipe sentral",
+        "E": "Parese CN V tipe sentral SOAL 45"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Pasien mengalami Bell's palsy, yaitu kelumpuhan nervus fasialis (CN VII) perifer akut idiopatik yang sering dikaitkan dengan paparan udara dingin atau reaktivasi virus. Keterlibatan otot wajah bagian atas (tidak bisa mengangkat alis dan mengerutkan dahi kanan) disertai otot wajah bagian bawah (sudut bibir kanan jatuh) menegaskan lesi tipe perifer (Lower Motor Neuron), berbeda dengan lesi sentral yang menyisakan fungsi dahi tetap baik. Tatalaksana utama meliputi pemberian kortikosteroid oral sedini mungkin (seperti prednison dalam 72 jam onset) disertai perawatan proteksi kornea apabila terdapat lagoftalmos.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Nervus trigeminus (CN V) berfungsi untuk sensibilitas wajah dan motorik otot pengunyahan, bukan menggerakkan otot ekspresi wajah maupun dahi.",
+        "B": "BENAR. Kelemahan otot wajah sisi kanan baik bagian atas (tidak mampu mengangkat alis dan mengerutkan dahi) maupun bagian bawah (sudut bibir jatuh) menunjukkan lesi Lower Motor Neuron pada nervus fasialis (CN VII) tipe perifer seperti pada Bell's palsy.",
+        "C": "SALAH. Nervus hipoglosus (CN XII) mempersarafi otot-otot lidah sehingga kelainannya menyebabkan deviasi atau atrofi lidah, bukan kelemahan otot wajah dan dahi.",
+        "D": "SALAH. Parese CN VII tipe sentral (lesi Upper Motor Neuron) hanya menyebabkan kelemahan otot wajah bagian bawah kontralateral dan tidak mengganggu kemampuan mengerutkan dahi atau mengangkat alis karena adanya inervasi kortikal bilateral pada wajah bagian atas.",
+        "E": "SALAH. Lesi CN V tipe sentral tidak menyebabkan wajah perot atau ketidakmampuan mengangkat alis karena otot ekspresi wajah dipersarafi oleh nervus fasialis (CN VII)."
+      }
+    }
+  ]
+}

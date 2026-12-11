@@ -1,0 +1,6 @@
+UKMPPD_Offline_Android.html
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db

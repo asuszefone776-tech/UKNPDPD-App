@@ -1,0 +1,126 @@
+{
+  "pack_info": {
+    "id": "simulasi-nasional-batch-1",
+    "judul": "Simulasi Nasional Batch 1 UKMPPD",
+    "tipe": "CBT",
+    "durasi_per_soal_detik": 60,
+    "deskripsi": "Latihan CBT multi-bidang (Neurologi, Bedah Saraf, Endokrinologi, Kardiologi, Obstetri) dengan standar alokasi 1 menit per soal dan pembahasan lengkap."
+  },
+  "soal": [
+    {
+      "nomor": 1,
+      "bidang": "Neurologi",
+      "pertanyaan": "Seorang laki-laki usia 25 tahun datang ke IGD dengan keluhan tangan kanan sulit digerakkan sejak 3 hari yang lalu. Sebelumnya pasien mengalami trauma jatuh dari pohon kelapa dan sempat bergantung menggunakan tangan kanannya untuk menahan diri. Pada pemeriksaan fisik didapatkan TD 110/80 mmHg, nadi 88x/mnt, RR 18x/mnt. Status lokalis tangan kanan: lengan atas dalam batas normal, lengan bawah fleksi dan supinasi, claw hand (+), dan didapatkan ptosis mata kanan. Apakah diagnosis yang tepat pada pasien tersebut?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Saturday night palsy",
+        "B": "Klumpke palsy",
+        "C": "Bell's palsy",
+        "D": "Peroneal palsy",
+        "E": "Erb palsy"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Trauma tarikan ke atas (hiperabduksi lengan saat bergantung dengan satu tangan) mencederai trunkus inferior pleksus brakialis (radiks C8–T1) sehingga menimbulkan Klumpke palsy. Gambaran khasnya meliputi kelemahan otot intrinsik tangan yang dipersarafi n. ulnaris dan n. medianus (claw hand). Kondisi ini dapat disertai sindrom Horner ipsilateral (ptosis, miosis, anhidrosis) akibat lesi serabut simpatis servikal pada rami T1.",
+      "gambar_pembahasan": "data/images/pleksus_brakialis.svg",
+      "alasan_opsi": {
+        "A": "SALAH. Saturday night palsy disebabkan oleh kompresi n. radialis di sulcus spiralis humerus dengan manifestasi klinis khas wrist drop (drop hand).",
+        "B": "BENAR. Cedera pleksus brakialis inferior (C8–T1) akibat traksi hiperabduksi lengan menyebabkan claw hand dan dapat disertai ptosis/Horner syndrome.",
+        "C": "SALAH. Bell's palsy adalah paresis n. fasialis (N. VII) perifer akut idiopatik pada wajah tanpa keterlibatan motorik ekstremitas.",
+        "D": "SALAH. Peroneal palsy melibatkan n. peroneus komunis (fibularis) pada caput fibula tungkai bawah dengan manifestasi khas foot drop.",
+        "E": "SALAH. Erb palsy terjadi akibat traksi ke bawah pada trunkus superior (C5–C6), misalnya distosia bahu, dengan deformitas waiter's tip position (adduksi dan endorotasi bahu, ekstensi siku, pronasi lengan bawah)."
+      }
+    },
+    {
+      "nomor": 2,
+      "bidang": "Bedah Saraf",
+      "pertanyaan": "Seorang laki-laki usia 18 tahun dibawa ke IGD post kecelakaan lalu lintas 1 jam lalu akibat ditabrak truk. Saat di lokasi kejadian pasien sempat pingsan beberapa menit lalu sadar dan dapat berbicara, namun dalam perjalanan ke rumah sakit mengalami penurunan kesadaran progresif. Pemeriksaan fisik IGD: GCS E3M4V3, TD 130/85 mmHg, HR 99x/mnt, pupil anisokor (kanan 4 mm refleks lambat, kiri 3 mm). Pemeriksaan CT scan kepala non-kontras menunjukkan gambaran berikut. Apakah diagnosis yang paling tepat?",
+      "gambar_soal": "data/images/ct_scan_edh.svg",
+      "opsi": {
+        "A": "Intracerebral Hemorrhage (ICH)",
+        "B": "Epidural Hematoma (EDH)",
+        "C": "Subdural Hematoma (SDH)",
+        "D": "Subarachnoid Hemorrhage (SAH)",
+        "E": "Intraventricular Hemorrhage (IVH)"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Epidural hematoma (EDH) paling sering terjadi akibat ruptur arteri meningea media sekunder terhadap fraktur os temporal (pterion). Perjalanan klinis klasik ditandai dengan riwayat lucid interval (periode sadar di antara dua penurunan kesadaran). Pada CT scan kepala non-kontras tampak gambaran khas lesi hiperdens berbentuk bikonveks / lentikuler yang tidak melewati garis sutura kranialis.",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Intracerebral Hemorrhage (ICH) tampak sebagai lesi hiperdens yang berada di dalam parenkim jaringan otak itu sendiri, sering kali disertai edema perifokal.",
+        "B": "BENAR. Riwayat lucid interval dan temuan lesi hiperdens berbentuk bikonveks (lentikuler) yang dibatasi garis sutura kranialis adalah gambaran patognomonik EDH.",
+        "C": "SALAH. Subdural Hematoma (SDH) terjadi akibat robekan bridging veins, gambaran CT scan berupa lesi hiperdens berbentuk bulan sabit (crescent / konkaf) yang dapat melintasi garis sutura.",
+        "D": "SALAH. Subarachnoid Hemorrhage (SAH) ditandai perdarahan di sulkus dan sisterna basalis dengan gejala klasik thunderclap headache mendadak.",
+        "E": "SALAH. Intraventricular Hemorrhage (IVH) memperlihatkan akumulasi cairan darah hiperdens di dalam ventrikel lateralis/tertia/kuarta."
+      }
+    },
+    {
+      "nomor": 3,
+      "bidang": "Endokrinologi",
+      "pertanyaan": "Seorang laki-laki usia 59 tahun datang dengan keluhan kontrol kesehatan rutin. Pasien saat ini tidak memiliki keluhan dada berdebar atau sesak, namun 3 bulan lalu sempat mengalami serangan jantung dan telah dilakukan pemasangan stent (PCI). Pasien memiliki riwayat diabetes melitus tipe 2 dan rutin mengonsumsi metformin. Hasil pemeriksaan tanda vital: TD 120/80 mmHg, nadi 76x/mnt reguler. Pada pemeriksaan laboratorium didapatkan GDP 106 mg/dL, HDL 35 mg/dL, LDL 240 mg/dL, trigliserida 210 mg/dL. Menurut pedoman dislipidemia, target terapi penurunan kadar LDL yang paling tepat pada pasien tersebut adalah?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "LDL < 100 mg/dL",
+        "B": "HDL > 50 mg/dL",
+        "C": "Trigliserida < 100 mg/dL",
+        "D": "LDL < 55 mg/dL dan reduksi ≥ 50% dari baseline",
+        "E": "Meningkatkan HDL sebesar 20%"
+      },
+      "kunci_jawaban": "D",
+      "pembahasan_umum": "Berdasarkan pedoman ESC/EAS dan PERKI mengenai penatalaksanaan dislipidemia, pasien dengan penyakit kardiovaskular aterosklerotik klinis terdokumentasi (ASCVD terbukti: riwayat ACS/infark miokard/stent PCI) ditambah diabetes melitus dikategorikan ke dalam risiko sangat tinggi (Very High Risk). Target penatalaksanaan lipid pada kategori ini adalah mencapai kadar LDL-C < 55 mg/dL serta penurunan minimal 50% dari kadar awal baseline dengan menggunakan statin intensitas tinggi (misal Atorvastatin 40-80 mg atau Rosuvastatin 20-40 mg).",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Target LDL < 100 mg/dL ditujukan untuk kategori risiko sedang (moderate cardiovascular risk).",
+        "B": "SALAH. Peningkatan HDL bukan target terapeutik primer dalam pencegahan sekunder kejadian kardiovaskular.",
+        "C": "SALAH. Penurunan trigliserida merupakan target sekunder, bukan target lini pertama tatalaksana ASCVD risiko sangat tinggi.",
+        "D": "BENAR. Pada pasien risiko sangat tinggi (ASCVD klinis + DM), target LDL adalah < 55 mg/dL dan reduksi ≥ 50% dari nilai baseline.",
+        "E": "SALAH. Tidak terdapat rekomendasi guideline untuk menargetkan angka persentase kenaikan HDL secara terisolasi."
+      }
+    },
+    {
+      "nomor": 4,
+      "bidang": "Kardiologi",
+      "pertanyaan": "Seorang laki-laki usia 58 tahun datang ke IGD dengan keluhan nyeri dada kiri menjalar ke leher dan lengan kiri sejak 2 jam yang lalu. Nyeri dirasakan seperti ditindih beban berat disertai keringat dingin dan mual. Pemeriksaan fisik: TD 140/90 mmHg, HR 96x/mnt, RR 22x/mnt. Pada perekaman EKG 12 lead ditemukan elevasi segmen ST > 2 mm pada lead II, III, dan aVF disertai depresi segmen ST resiprokal pada lead I dan aVL. Diagnosis dan arteri koroner yang paling mungkin mengalami oklusi adalah?",
+      "gambar_soal": "data/images/ekg_stemi_inferior.svg",
+      "opsi": {
+        "A": "STEMI Anterior - Left Anterior Descending (LAD)",
+        "B": "STEMI Inferior - Right Coronary Artery (RCA)",
+        "C": "STEMI Lateral - Left Circumflex (LCx)",
+        "D": "STEMI Posterior - Left Anterior Descending (LAD)",
+        "E": "NSTEMI - Ramus Sirkumfleksa"
+      },
+      "kunci_jawaban": "B",
+      "pembahasan_umum": "Elevasi segmen ST pada sadapan inferior (II, III, aVF) menunjukkan infark miokard dinding inferior (STEMI Inferior). Pembuluh darah koroner yang paling sering mengairi dinding inferior ventrikel kiri adalah Right Coronary Artery (RCA) pada 85-90% populasi (right dominant system), atau kadang cabang Left Circumflex (LCx) pada left dominant system. Resiprokal terlihat pada lead lateral tinggi (I, aVL).",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. STEMI anterior melibatkan sadapan prekordial V1-V4 dan diakibatkan oklusi Left Anterior Descending (LAD).",
+        "B": "BENAR. ST elevasi pada lead II, III, dan aVF merupakan kriteria STEMI inferior yang disuplai oleh Right Coronary Artery (RCA).",
+        "C": "SALAH. STEMI lateral melibatkan sadapan I, aVL, V5, V6 dan umumnya disebabkan oklusi Left Circumflex (LCx).",
+        "D": "SALAH. STEMI posterior ditandai depresi ST horizontal dan gelombang R tinggi pada V1-V3, bukan ST elevasi pada II, III, aVF.",
+        "E": "SALAH. Pada kasus ini terdapat ST elevasi yang jelas (STEMI), bukan NSTEMI."
+      }
+    },
+    {
+      "nomor": 5,
+      "bidang": "Obstetri & Ginekologi",
+      "pertanyaan": "Seorang perempuan G2P1A0 usia kehamilan 34 minggu datang ke Puskesmas dengan keluhan keluar darah merah segar dari jalan lahir tanpa disertai nyeri perut maupun kontraksi rahim. Pasien tidak memiliki riwayat trauma atau riwayat koitus sebelumnya. Pemeriksaan tanda vital TD 110/70 mmHg, nadi 84x/mnt, RR 20x/mnt. Tinggi fundus uteri sesuai usia kehamilan, janin tunggal intrauterin, presentasi kepala belum masuk PAP, DJJ 144x/mnt reguler. Tatalaksana awal yang paling tepat sebelum merujuk pasien ke rumah sakit adalah?",
+      "gambar_soal": null,
+      "opsi": {
+        "A": "Pemeriksaan dalam (vaginal toucher) untuk menilai dilatasi serviks",
+        "B": "Injeksi oksitosin 10 IU intramuskular segera",
+        "C": "Pasang infus kristaloid dua jalur, tirah baring, dan dilarang keras melakukan VT",
+        "D": "Lakukan amniotomi untuk mempercepat persalinan",
+        "E": "Ekstraksi vakum darurat di Puskesmas"
+      },
+      "kunci_jawaban": "C",
+      "pembahasan_umum": "Perdarahan antepartum tanpa nyeri (painless vaginal bleeding) berwarna merah segar pada trimester ketiga kehamilan sangat sugestif terhadap plasenta previa. Pada seluruh kasus suspek plasenta previa, pemeriksaan dalam per vaginam (vaginal toucher / VT) merupakan KONTRAINDIKASI MUTLAK di fasilitas tanpa persiapan operasi karena berisiko memicu perdarahan masif katastropik. Prinsip tatalaksana awal di fasilitas primer: stabilisasi tanda vital, pasang infus cairan kristaloid, tirah baring miring ke kiri, suplementasi O2 bila diperlukan, dan rujukan segera ke fasilitas pelayanan sekunder komprehensif (PONEK).",
+      "gambar_pembahasan": null,
+      "alasan_opsi": {
+        "A": "SALAH. Melakukan vaginal toucher (VT) pada plasenta previa dapat merobek perlekatan plasenta dan memicu hemoragi masif mematikan.",
+        "B": "SALAH. Pemberian oksitosin tidak diindikasikan pada plasenta previa tanpa indikasi persalinan dan dapat memperburuk perdarahan akibat kontraksi.",
+        "C": "BENAR. Tindakan protektif dengan pemasangan akses infus kristaloid, tirah baring, dan tidak melakukan VT adalah prinsip tatalaksana awal wajib sebelum rujukan.",
+        "D": "SALAH. Amniotomi dilarang pada kecurigaan plasenta previa total/parsial di layanan primer.",
+        "E": "SALAH. Ekstraksi vakum hanya dilakukan pada kala II persalinan dengan syarat kepala sudah engaged di Hodge IV dan tidak ada kontraindikasi."
+      }
+    }
+  ]
+}
